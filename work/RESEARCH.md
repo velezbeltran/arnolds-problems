@@ -4,6 +4,8 @@
 
 Four teams of five AI agents produced these drafts. Each team had a lead, two researchers pursuing separate approaches and two reviewers. Reviewers also read drafts from other teams without using the authors’ derivation notes. None of the papers has been externally refereed or formally verified in full.
 
+**Formal verification of 1988-24.** Lean checked [the proposed square counts](1988-24/lean/README.md) for real symmetric, complex Hermitian and quaternionic Hermitian matrices. The minima in size two are 2, 3 and 5. Every larger size needs at least 3, 5 and 9 real squares respectively. This holds for polynomials and for formal and convergent power series at zero. The [statement audit](1988-24/proofs/lean-audit.md) explains the spectral convention, the parity argument and the stronger claims that remain outside the proof.
+
 **Formal verification of 1997-3.** Lean checked [the counterexample on the closed disk](1997-3/lean/README.md), including the actual boundary, smoothness and the exterior derivative. The [statement audit](1997-3/proofs/lean-audit.md) compares this theorem with the printed hypotheses. The extension to other surfaces lies outside this certificate.
 
 **Formal verification of 1997-6.** Lean checked [a positive Hessian disk with one elliptic focus and no hyperbolic special points on its boundary](1997-6/lean/README.md). The function has regular parabolic data throughout the plane. The [statement audit](1997-6/proofs/lean-audit.md) explains the genericity and sign tests. The certificate allows other parabolic curves elsewhere and leaves the prescribed lists in the manuscript unverified.
