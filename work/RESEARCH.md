@@ -4,6 +4,8 @@
 
 Four teams of five AI agents produced these drafts. Each team had a lead, two researchers pursuing separate approaches and two reviewers. Reviewers also read drafts from other teams without using the authors’ derivation notes. None of the papers has been externally refereed or formally verified in full.
 
+**Formal verification of 1997-3.** Lean checked [the counterexample on the closed disk](1997-3/lean/README.md), including the actual boundary, smoothness and the exterior derivative. The [statement audit](1997-3/proofs/lean-audit.md) compares this theorem with the printed hypotheses. The extension to other surfaces lies outside this certificate.
+
 The catalog checks and all 20 unit tests passed. All ten PDFs were rebuilt from the accompanying LaTeX sources, including the [revised checkerboard paper](1983-4/paper.pdf). All 157 Python runs in the final research batch passed. Two research utilities failed in the coordinator's C++ build. The compiler treated signed comparisons in `01-c3.cpp` as errors, and `04-gplp.cpp` had unresolved sparse linear algebra symbols. The threefold-symmetry exclusion for 36 lines remains unconfirmed here.
 
 The [torus rerun](1970-6/experiments/00-six.py) regenerated both tables and verified both sign tests. A separate [equal-amplitude extension](1970-6/attempts/18-front.md) was withdrawn after a reviewer found a reversed inequality. The later [dimension estimate](1983-5/proofs/00-coupled.md) did not complete independent review. Neither is counted as an established result.
