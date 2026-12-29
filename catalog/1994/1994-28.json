@@ -1,21 +1,31 @@
 {
   "id": "1994-28",
-  "title": "Smooth autonomous fast dynamos on the three-torus",
-  "statement": "Can a single smooth time-independent incompressible velocity on the flat three-torus produce exponential magnetic growth at a rate bounded uniformly away from zero for every sufficiently small positive diffusivity? The initial magnetic field may depend on diffusivity.",
+  "title": "Kinematic dynamo on a three-torus",
+  "statement": "Can a steady incompressible flow on the flat three-torus drive exponential magnetic growth with diffusion, and can it be a fast dynamo?",
   "topics": [
     "fluid dynamics",
+    "magnetohydrodynamics",
     "dynamical systems",
     "partial differential equations"
   ],
   "book": {
-    "page": null,
+    "page": 103,
+    "comments": [
+      {
+        "page": 563,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-18"
+    ],
     "status": "unchecked",
-    "note": "Coti Zelati, Sorella and Villringer, p. 2, explicitly identify the Zeldovich–Sakharov conjecture with 1994-28."
+    "note": ""
   },
   "review": {
     "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "The 2026 preprint gives a nonempty family of such velocities, open in a finite differentiability topology among smooth divergence-free fields. It establishes uniform growth for all sufficiently small diffusivities. A later revision of Niebel’s preprint explicitly credits this resolution and distinguishes his Lipschitz example. This assessment reports a preprint result pending independent proof verification.",
+    "finding": "Coti Zelati, Sorella and Villringer report smooth steady incompressible velocities on the flat three-torus with exponential magnetic growth at a rate bounded below uniformly for all sufficiently small diffusivities. The initial magnetic field may depend on diffusivity. This covers both the growth and fast dynamo questions. Niebel credits this resolution and distinguishes his Lipschitz example. The proof is reported here as a preprint result.",
     "first_resolution_year": 2026,
     "known_by_year": null,
     "resolution_evidence": "preprint",

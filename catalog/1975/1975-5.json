@@ -1,0 +1,27 @@
+{
+  "id": "1975-5",
+  "title": "Equivalent quasihomogeneous patterns",
+  "statement": "Does affine equivalence of weight-one exponent configurations extend to higher-weight configurations after reindexing and carry one upper basis to the other?",
+  "topics": [
+    "singularity theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 21,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1985-13",
+  "title": "Polyhedral formulas in representation theory",
+  "statement": "Express Clebsch–Gordan coefficients and 6j-symbols geometrically through convex polyhedra, their volumes or lattice counts.",
+  "topics": [
+    "representation theory",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [
+      {
+        "page": 439,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Kontsevich describes volume asymptotics of 6j-symbols and distinguishes these from exact geometric formulas."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

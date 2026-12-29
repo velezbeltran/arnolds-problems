@@ -1,0 +1,33 @@
+{
+  "id": "1959-1",
+  "title": "Complex periodic orbits near a circle",
+  "statement": "For the sine circle map with irrational rotation number and no analytic conjugacy to a rotation, must complex periodic orbits accumulate on the real circle?",
+  "topics": [
+    "complex dynamics"
+  ],
+  "book": {
+    "page": 2,
+    "comments": [
+      {
+        "page": 192,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-20"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

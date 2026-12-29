@@ -1,0 +1,34 @@
+{
+  "id": "1977-12",
+  "title": "Fourfold-symmetric planar bifurcations",
+  "statement": "For generic A analyze the complex-parameter family ż = εz + Az²z̄ + z̄³ and test topological versality for fields with fourfold symmetry.",
+  "topics": [
+    "bifurcation theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 34,
+    "comments": [
+      {
+        "page": 349,
+        "authors": [
+          "A.I. Neishtadt"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Neishtadt reports numerical evidence for 48 parameter regions and analytic results for many boundaries, with behavior near A = i unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

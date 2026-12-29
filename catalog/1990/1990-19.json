@@ -1,0 +1,34 @@
+{
+  "id": "1990-19",
+  "title": "Local counts of vanishing inflections",
+  "statement": "Given critical point types X and Y, count type-X tangent hyperplane contacts of nearby level hypersurfaces merging at a generic type-Y singularity.",
+  "topics": [
+    "singularity theory",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 512,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-1"
+    ],
+    "status": "partial",
+    "note": "Baryshnikov and Garay’s comment on 1983-1 gives the count (n+1)! for the special parabolic points vanishing at a generic Morse singularity."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

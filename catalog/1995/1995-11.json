@@ -1,0 +1,40 @@
+{
+  "id": "1995-11",
+  "title": "Minimum inflections for a curve class",
+  "statement": "How can one compute the fewest inflections among representatives of an immersed circle class in the plane, sphere, projective plane or a hyperbolic surface?",
+  "topics": [
+    "differential geometry",
+    "plane curves"
+  ],
+  "book": {
+    "page": 111,
+    "comments": [
+      {
+        "page": 576,
+        "authors": [
+          "E. Ferrand"
+        ]
+      },
+      {
+        "page": 576,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Ferrand reports the general problem open and Shapiro reduces minimization for tree-like plane curves to discrete optimization."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

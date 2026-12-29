@@ -1,0 +1,34 @@
+{
+  "id": "1987-6",
+  "title": "Homotopy around the cuspidal edge",
+  "statement": "Compute π₃ of the complement of a swallowtail’s cuspidal edge in ℂⁿ and study real, higher-codimension and higher-homotopy analogues.",
+  "topics": [
+    "algebraic topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 61,
+    "comments": [
+      {
+        "page": 459,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Vassiliev derives π₃ = ℤ for the complex cuspidal edge complement and gives stable ranges for the broader homotopy questions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

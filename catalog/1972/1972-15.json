@@ -1,0 +1,26 @@
+{
+  "id": "1972-15",
+  "title": "Orbit adjacency and simplicity",
+  "statement": "Characterize simple orbits by adjacency to lower-codimension orbits and the absence of adjacency to unions of higher-codimension orbits.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

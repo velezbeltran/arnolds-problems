@@ -1,0 +1,26 @@
+{
+  "id": "1975-16",
+  "title": "Cancellation of isolated singularities",
+  "statement": "Does equivalence of the direct sums f⊕g and f⊕h imply equivalence of g and h for isolated singularities?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

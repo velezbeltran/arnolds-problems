@@ -1,0 +1,34 @@
+{
+  "id": "1995-8",
+  "title": "Legendrian equivalence versus direct tangencies",
+  "statement": "Find the least complicated pair of cooriented plane immersions with equivalent Legendrian lifts that may fail to be regularly homotopic without direct self-tangencies.",
+  "topics": [
+    "contact geometry",
+    "plane curves"
+  ],
+  "book": {
+    "page": 111,
+    "comments": [
+      {
+        "page": 574,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Aicardi confirms connectability through four double points and exhibits a five-crossing candidate where connectability is unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1996-14",
+  "title": "A Morse complex for solenoidal fields",
+  "statement": "Build a Morse complex from flux through spanning surfaces in S³ and compute relative indices of closed trajectories, especially for Legendrian fields.",
+  "topics": [
+    "Morse theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 115,
+    "comments": [
+      {
+        "page": 586,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Kontsevich points to a Floer-type cohomology due to Eliashberg and Hofer for closed two-forms of maximal rank on odd-dimensional manifolds."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

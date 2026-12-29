@@ -1,0 +1,27 @@
+{
+  "id": "1994-12",
+  "title": "Long curves from deformed plane singularities",
+  "statement": "Which long immersions arise from versal deformations of parametrized plane germs, how do they classify chambers, and how do local algebra and complexification affect their invariants?",
+  "topics": [
+    "singularity theory",
+    "plane curves"
+  ],
+  "book": {
+    "page": 100,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1972-10",
+  "title": "Averaging across resonances",
+  "statement": "Estimate errors in the averaging approximation for generic multifrequency systems crossing a resonance.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 261,
+        "authors": [
+          "A.I. Neishtadt"
+        ]
+      }
+    ],
+    "related": [
+      "1966-1",
+      "1970-5",
+      "1972-9"
+    ],
+    "status": "partial",
+    "note": "Neishtadt reports bounds for generic frequency maps but leaves sharper estimates involving how the averaged flow crosses resonance surfaces unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

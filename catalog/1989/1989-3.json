@@ -1,0 +1,36 @@
+{
+  "id": "1989-3",
+  "title": "Second homotopy around the A₃ stratum",
+  "statement": "Compute π₂ of the real swallowtail’s A₃ stratum complement in dimensions outside the stable range.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 69,
+    "comments": [
+      {
+        "page": 491,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1990-18"
+    ],
+    "status": "solved",
+    "note": "Vassiliev reports Makhlin’s circle and wedge models in low dimensions and stabilization to π₂ = ℤ starting at degree nine."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

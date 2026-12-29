@@ -1,0 +1,27 @@
+{
+  "id": "1985-9",
+  "title": "Poisson structures from period maps",
+  "statement": "Determine ranks induced by period-map Poisson structures along discriminant strata and classify structures realizing those ranks.",
+  "topics": [
+    "Poisson geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

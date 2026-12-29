@@ -1,0 +1,33 @@
+{
+  "id": "1983-15",
+  "title": "Maxima and boundaries of hyperbolicity",
+  "statement": "Compare generic singularities at ellipticity and hyperbolicity boundaries with graphs of parameter-dependent maxima under smooth and topological equivalence.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 425,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1982-7"
+    ],
+    "status": "partial",
+    "note": "Shapiro’s comment on 1982-7 describes stabilization and simple singularities of the boundaries without establishing equivalence to all generic maximum graphs."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

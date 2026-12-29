@@ -1,0 +1,34 @@
+{
+  "id": "1994-45",
+  "title": "Periodic points of analytic diffeomorphisms",
+  "statement": "For an analytic diffeomorphism of a compact analytic manifold with only nondegenerate periodic points, is their number bounded exponentially in the period?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 106,
+    "comments": [
+      {
+        "page": 569,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

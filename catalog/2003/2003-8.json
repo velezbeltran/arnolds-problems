@@ -1,0 +1,27 @@
+{
+  "id": "2003-8",
+  "title": "Topological obstructions to elementary formulas",
+  "statement": "Show that elliptic functions and integrals cannot be topologically equivalent to elementary functions, within a broader topological Galois theory.",
+  "topics": [
+    "topology",
+    "Galois theory"
+  ],
+  "book": {
+    "page": 168,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

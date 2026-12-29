@@ -1,0 +1,34 @@
+{
+  "id": "1992-8",
+  "title": "Symplectic flags from chord diagrams",
+  "statement": "Can a knot or Vassiliev diagram be assigned a symplectic flag directly, explaining the shared double-factorial count?",
+  "topics": [
+    "knot theory",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 83,
+    "comments": [
+      {
+        "page": 522,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Khesin describes the symplectic interpretation through flux across a Seifert surface, leaving the assignment of flags to diagrams unspecified."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

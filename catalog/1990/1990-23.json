@@ -1,0 +1,32 @@
+{
+  "id": "1990-23",
+  "title": "Isolated cycles of algebraic circle maps",
+  "statement": "Can the genera of a curve and its self-correspondence together with the bidegree bound isolated cycles of the induced circle diffeomorphism?",
+  "topics": [
+    "dynamical systems",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 513,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

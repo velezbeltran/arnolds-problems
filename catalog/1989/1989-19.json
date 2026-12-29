@@ -1,0 +1,34 @@
+{
+  "id": "1989-19",
+  "title": "Dimension of minimal fluid attractors",
+  "statement": "Does the least Hausdorff dimension of a minimal Navier–Stokes attractor grow with Reynolds number, for example on the two-torus?",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 72,
+    "comments": [
+      {
+        "page": 501,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-11"
+    ],
+    "status": "unclear",
+    "note": "Lukatskii’s comment on 1971-11 discusses upper bounds on maximal attractors, which do not imply growth of minimal attractor dimensions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

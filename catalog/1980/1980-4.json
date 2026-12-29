@@ -1,0 +1,34 @@
+{
+  "id": "1980-4",
+  "title": "Demekhin’s periodic bifurcations",
+  "statement": "Explain the bifurcations of 2π-periodic solutions of k³x⁽⁴⁾ + kx″ + (x′)² = 0 as k varies.",
+  "topics": [
+    "differential equations",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 384,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Sevryuk explains branching by reversibility and Floquet multipliers for an equation with right-hand side Q, whereas the printed question has zero there."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

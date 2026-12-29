@@ -1,0 +1,26 @@
+{
+  "id": "1997-3",
+  "title": "A vanishing two-form on a disk",
+  "statement": "If dα = α ∧ β on a disk and α is nonzero along the boundary but kills its tangents, must dβ vanish somewhere, and what changes on other surfaces?",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 118,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

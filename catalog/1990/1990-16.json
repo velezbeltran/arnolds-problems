@@ -1,20 +1,31 @@
 {
   "id": "1990-16",
-  "title": "Higher-order linking invariants of incompressible fields",
-  "statement": "Can higher-order knot or link invariants of long flow lines yield asymptotic invariants of divergence-free fields that capture information beyond helicity?",
+  "title": "Knot invariants of vector fields",
+  "statement": "Which knot invariants extend to divergence-free or Legendrian fields, and can higher-dimensional linking be defined for diffuse Legendrian submanifolds?",
   "topics": [
-    "fluid dynamics",
-    "knot theory"
+    "knot theory",
+    "fluid dynamics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Komendarczyk and Volić, p. 2, associate the finite-type formulation with 1990-16. Melikhov discusses its relation to higher-order helicity. The full printed scope needs checking."
+    "page": 75,
+    "comments": [
+      {
+        "page": 512,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1976-5"
+    ],
+    "status": "partial",
+    "note": "Khesin identifies the diffuse analogue of ordinary linking with helicity without classifying higher invariants."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For nonvanishing volume-preserving fields tangent to the boundary of a compact domain in three-space, Komendarczyk and Volić prove existence of order-2n asymptotic invariants from type-n knot invariants. For ergodic fields their leading values are constant multiples of powers of helicity. This restricts their ability to distinguish fields having equal helicity.",
+    "finding": "For nonvanishing volume-preserving fields tangent to the boundary of a compact domain in three-space, Komendarczyk and Volić prove existence of order-2n asymptotic invariants from type-n knot invariants. For ergodic fields their leading values are constant multiples of powers of helicity. This restricts their ability to distinguish fields having equal helicity. This covers a class of knot invariants in three dimensions. The higher-dimensional Legendrian linking question remains outside the cited results.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

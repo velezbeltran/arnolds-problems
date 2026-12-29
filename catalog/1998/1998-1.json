@@ -1,0 +1,36 @@
+{
+  "id": "1998-1",
+  "title": "Singularities of differential systems",
+  "statement": "Extend Cartan’s theory to smooth differential systems by distinguishing generic behavior from degeneracies of higher and infinite codimension.",
+  "topics": [
+    "differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 122,
+    "comments": [
+      {
+        "page": 595,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1993-28"
+    ],
+    "status": "open",
+    "note": "Arnold identifies smooth degeneracies even of small codimension and their versal deformations as unexplored."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1974-1",
+  "title": "Recovering a Lie algebra from its roots",
+  "statement": "Does the root configuration of weight-zero monomial vector fields, up to arbitrary linear equivalence, determine their Lie algebra up to isomorphism?",
+  "topics": [
+    "Lie algebras"
+  ],
+  "book": {
+    "page": 19,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

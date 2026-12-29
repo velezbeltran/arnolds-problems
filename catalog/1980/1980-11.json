@@ -1,0 +1,41 @@
+{
+  "id": "1980-11",
+  "title": "Spectral inequalities under adjacency",
+  "statement": "Prove that each ordered spectral number cannot decrease when passing to an adjacent simpler singularity, up to the smaller Milnor number.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [
+      {
+        "page": 387,
+        "authors": []
+      },
+      {
+        "page": 387,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [
+      "1975-8",
+      "1979-3",
+      "1981-24"
+    ],
+    "status": "solved",
+    "note": "Chmutov credits Varchenko and Steenbrink with semicontinuity of the singularity spectrum."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

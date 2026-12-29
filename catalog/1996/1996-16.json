@@ -1,0 +1,27 @@
+{
+  "id": "1996-16",
+  "title": "Linear actions with smooth orbit spaces",
+  "statement": "Classify real-linear actions of (2n−1)-dimensional Lie groups on ℂ²ⁿ with smooth orbit space ℝ²ⁿ⁺¹ as in the Maxwell–Sylvester construction.",
+  "topics": [
+    "Lie theory",
+    "invariant theory"
+  ],
+  "book": {
+    "page": 116,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -14,12 +14,12 @@ h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.12;letter-spaci
 h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(25px,3vw,36px);margin:10px 0 14px}
 h3,.eyebrow{font:700 12px/1.5 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
 h3{margin:24px 0 5px}p{margin:4px 0 12px}small,footer,.small{font-size:13px;color:var(--muted)}
-header .small{max-width:440px;margin:0}nav{justify-content:start;gap:8px;margin-bottom:14px}
+header .small{max-width:460px;margin:0}nav{justify-content:start;gap:8px;margin-bottom:14px}
 button,input,select{font:inherit;color:inherit;border:1px solid #b9c5bf;background:white;border-radius:5px;padding:9px 12px;cursor:pointer}
 button,select{font-size:14px}button:hover,select:hover{background:#e7eee9}
 nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
 nav strong{font-variant-numeric:tabular-nums;margin-left:9px}input{flex:2;min-width:150px;cursor:text;min-height:43px}
-select{max-width:100%;min-height:43px}#reset{color:var(--accent);font-weight:600}
+select{max-width:190px;min-height:43px}#reset{color:var(--accent);font-weight:600}
 :focus-visible{outline:3px solid #b65b2f;outline-offset:1px}
 .board{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(305px,37%) minmax(0,1fr);border:1px solid var(--line);border-radius:7px;background:white;margin:18px 0 10px;overflow:hidden}
 aside{min-height:0;background:#f6f6f0;border-right:1px solid var(--line);display:flex;flex-direction:column}
@@ -37,19 +37,26 @@ article{padding:25px clamp(20px,3.2vw,45px) 36px;overflow-wrap:anywhere}
 .meta{justify-content:start;font-size:13px;gap:8px}
 .topic{font-size:13px;line-height:1.5;color:var(--muted)}.notice{border-left:3px solid #bb6f36;padding:8px 12px;background:#fcf5eb;font-size:14px;color:var(--copper)}
 ol{padding:0 0 0 18px;font-size:14px}li{margin:0 0 13px;padding-left:3px}li small{display:block;margin-top:3px}
-.empty{padding:20px}footer{padding-bottom:6px}#link{font-size:13px}
-@media(max-width:780px){main{padding:18px 14px}.board{display:block;height:auto}aside{border:0;border-bottom:1px solid var(--line)}#results{max-height:245px}article{padding:21px 16px}.filters{gap:7px}input{flex-basis:100%}select{min-width:0;max-width:48%;flex:1;padding:8px 4px}nav button{flex:1 1 40%;padding:8px 4px}aside select{flex:none}header{gap:2px}#reset{padding:9px}}
+.references{display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;font-size:14px;margin:7px 0 14px}
+.references a{white-space:nowrap}
+.track{border-top:1px solid var(--line);margin:20px 0 4px;padding-top:14px}
+.track h3{margin:0 5px 0 0}.track .badge{font-weight:500}
+.related{display:flex;gap:7px;flex-wrap:wrap}.related a{font-size:13px;padding:4px 8px;background:#edf4f0;border-radius:4px}
+#topic{max-width:210px}.empty{padding:20px}footer{padding-bottom:6px}#link{font-size:13px}
+@media(max-width:780px){#topic{max-width:48%}main{padding:18px 14px}.board{display:block;height:auto}aside{border:0;border-bottom:1px solid var(--line)}#results{max-height:245px}article{padding:21px 16px}.filters{gap:7px}input{flex-basis:100%}select{min-width:0;max-width:48%;flex:1 1 44%;padding:8px 4px}nav button{flex:1 1 40%;padding:8px 4px}aside select{flex:none}#reset{flex:1 1 44%}header{gap:2px}#reset{padding:9px}}
 @media print{aside,.filters,nav,#link{display:none}article,.board{display:block;overflow:visible;height:auto;border:0}a{color:inherit}li a:after{content:" (" attr(href) ")"}}
 </style>
 </head>
 <body>
 <main>
 <header><div><div class="eyebrow">Research catalog &nbsp; / &nbsp; 1956–2003</div><h1>Arnold’s Problems</h1></div>
-<p class="small">A first pass through the literature for the <a href="https://doi.org/10.1007/b138219">2004 English edition</a>. Entries come from cited sources. The full book still needs checking. Counts are per problem number, and one result may cover several numbers.</p></header>
+<p class="small">Every numbered question in the <a href="../book/arnolds-problems.pdf" target="_blank" rel="noopener">English edition</a>, with separate assessments for book comments and later research. Each count is a count of IDs. One theorem can answer several questions.</p></header>
 <nav aria-label="Quick filters" id="quick"></nav>
 <div class="filters">
 <input type="search" id="search" aria-label="Search the catalog" placeholder="Search by ID, topic, author or keyword">
-<select id="status" aria-label="Review status"><option value="">All statuses</option></select>
+<select id="status" aria-label="Review status"><option value="">All review statuses</option></select>
+<select id="bookStatus" aria-label="Book status"><option value="">All book statuses</option></select>
+<select id="era" aria-label="Problem year"><option value="">All years</option></select>
 <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
 <button id="reset">Reset</button>
 </div>
@@ -59,7 +66,7 @@ ol{padding:0 0 0 18px;font-size:14px}li{margin:0 0 13px;padding-left:3px}li smal
 <div id="results"></div></aside>
 <article id="entry" aria-label="Problem details" tabindex="0"></article>
 </div>
-<footer>“After 2004” uses the earliest public proof or counterexample located. Preprints are provisional. An incomplete search leaves the status unclear. All data and filters work offline. Source links require a connection.</footer>
+<footer>“After 2004” uses the earliest public proof or counterexample located. Preprints are provisional. “Unchecked” means an assessment is pending. To open page links offline, keep the catalog and book folders together. External citations require a connection.</footer>
 </main>
 <script id="records" type="application/json">{{ROWS}}</script>
 <script>
@@ -72,17 +79,19 @@ const make = (tag, text, css) => {
   return node;
 };
 const statusSelect=byId('status'), topic=byId('topic'), search=byId('search'), order=byId('order');
-const results=byId('results'), entry=byId('entry');
+const results=byId('results'), entry=byId('entry'), bookStatus=byId('bookStatus'), era=byId('era');
 const badge = s => make('span',s,'badge '+s);
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[–—−]/g,'-');
-const haystacks = new Map(rows.map(r=>[r.id,norm([r.id,r.title,r.statement,r.topics.join(' '),r.interest,r.review.finding,r.book.note,
+const haystacks = new Map(rows.map(r=>[r.id,norm([r.id,r.title,r.statement,r.topics.join(' '),r.interest,r.review.finding,r.book.note,...r.book.comments.flatMap(c=>c.authors),
   ...r.review.sources.map(s=>s.citation+' '+s.locator)].join(' '))]));
 let selected=location.hash.slice(1), mode=0;
 const modes=[
  ['All entries',()=>true],
+ ['With comments',r=>r.book.comments.length>0],
+ ['Reviewed',r=>r.review.status!=='unchecked'],
  ['After 2004',r=>r.after==='Yes'],
  ['High priority',r=>r.priority==='high'],
- ['Open or partial',r=>['open','partial'].includes(r.review.status)]
+ ['Book answers',r=>['solved','disproved'].includes(r.book.status)]
 ];
 for (const [index,[label,accept]] of modes.entries()){
   const button=make('button',label);
@@ -97,6 +106,20 @@ function options(el,arr){
 }
 options(statusSelect,rows.map(r=>r.review.status));
 options(topic,rows.flatMap(r=>r.topics));
+options(bookStatus,rows.map(r=>r.book.status));
+options(era,rows.map(r=>r.id.slice(0,4)));
+function pageLink(page,offset,text){
+  const a=make('a',text);
+  a.href='../book/arnolds-problems.pdf#page='+(page+offset);
+  a.target='_blank';a.rel='noopener';a.title='PDF page '+(page+offset);
+  return a;
+}
+function track(title,status,when){
+  const box=make('div',null,'meta track');
+  box.append(make('h3',title),badge(status));
+  if(when)box.append(make('span',when,'small'));
+  entry.append(box);
+}
 function display(r,scroll){
   entry.replaceChildren();
   if(!r){entry.append(make('p','No matching entries. Try a different filter or reset the search.')); return}
@@ -106,21 +129,41 @@ function display(r,scroll){
     if(scroll && el.dataset.id===r.id) results.scrollTop=el.offsetTop-results.firstElementChild.offsetTop;
   }
   const v=r.review, top=make('div',null,'row'), meta=make('div',null,'meta');
-  meta.append(make('span',r.id,'id'),badge(v.status),make('span',r.priority==='unranked'?'Unranked':r.priority+' priority','small'));
+  meta.append(make('span',r.id,'id'));
+  if(r.book.page)meta.append(pageLink(r.book.page,15,'p. '+r.book.page+' · PDF '+(r.book.page+15)));
+  if(r.priority!=='unranked')meta.append(make('span',r.priority+' priority','small'));
   const link=make('a','Link to entry');link.href='#'+r.id;link.id='link';
   top.append(meta,link);
   entry.append(top,make('h2',r.title),make('div',r.topics.join('  ·  '),'topic'));
   function part(name,body){entry.append(make('h3',name),make('p',body))}
   part('Question',r.statement);
+  track('In the book',r.book.status);
+  if(r.book.note)entry.append(make('p',r.book.note));
+  const refs=make('div',null,'references');
+  for(const c of r.book.comments){
+    const ref=make('span');
+    ref.append(pageLink(c.page,14,'p. '+c.page),' · '+(c.authors.join(', ')||'Unsigned'));
+    refs.append(ref);
+  }
+  if(!r.book.comments.length)refs.append(make('small','No separate comment heading found for this ID.'));
+  entry.append(refs);
+  track('Literature review',v.status,v.as_of);
   if(v.resolution_evidence){
     const year=v.first_resolution_year?'First proof located in '+v.first_resolution_year:
           v.known_by_year?'Known by '+v.known_by_year:'First resolution date uncertain';
     const wording={preprint:'Preprint · provisional',published:'Published result',indirect:'Retrospective attribution'};
     entry.append(make('p',wording[v.resolution_evidence]+' · '+year,v.resolution_evidence==='published'?'small':'notice'));
   }
-  part('Literature review'+(v.as_of?' · '+v.as_of:''),v.finding||'Pending');
+  entry.append(make('p',v.finding||'No separate literature review recorded.',v.finding?'':'small'));
   if(r.interest)part('Why it matters',r.interest);
-  part('Book reference · '+(r.book.page?'reported p. '+r.book.page:'page unverified')+' · '+r.book.status,r.book.note||'Commentary pending');
+  if(r.book.related.length){
+    const panel=make('div',null,'related');
+    for(const id of r.book.related){
+      const a=make('a',id);a.href='#'+id;a.title=rows.find(t=>t.id===id).title;
+      panel.append(a);
+    }
+    entry.append(make('h3','Related problems'),panel);
+  }
   if(v.sources.length){
     const list=make('ol');
     for(const s of v.sources){
@@ -136,6 +179,8 @@ function refresh(){
   Array.from(byId('quick').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
   const words=norm(search.value.trim()).split(/\s+/);
   const visible=rows.filter(r=>modes[mode][1](r) && (!statusSelect.value || r.review.status===statusSelect.value)
+    && (!bookStatus.value || r.book.status===bookStatus.value)
+    && (!era.value || r.id.slice(0,4)===era.value)
     && (!topic.value || r.topics.includes(topic.value)) && words.every(w=>haystacks.get(r.id).includes(w)));
   if(order.value==='year')visible.sort((a,b)=>(b.review.first_resolution_year||0)-(a.review.first_resolution_year||0));
   if(order.value==='priority'){
@@ -147,7 +192,12 @@ function refresh(){
   for(const r of visible){
     const button=make('button',null,'item'),line=make('span',null,'row');
     button.dataset.id=r.id;
-    line.append(make('span',r.id,'id'),badge(r.review.status));
+    line.append(make('span',r.id+'  ·  p. '+r.book.page,'id'));
+    if(r.review.status!=='unchecked'){
+      const assessment=badge(r.review.status);assessment.title='Literature review';line.append(assessment);
+    }else if(r.book.status!=='unchecked'){
+      const assessment=badge(r.book.status);assessment.textContent='Book · '+r.book.status;line.append(assessment);
+    }
     button.append(line,make('span',r.title,'name'));
     button.onclick=()=>display(r,false);
     results.append(button);
@@ -155,10 +205,14 @@ function refresh(){
   display(visible.find(r=>r.id===selected)||visible[0],true);
 }
 function reset(id=''){
-  mode=0;search.value='';statusSelect.value='';topic.value='';order.value='book';selected=id;refresh();
+  mode=0;search.value='';bookStatus.value='';era.value='';statusSelect.value='';topic.value='';order.value='book';selected=id;refresh();
 }
 byId('reset').onclick=()=>reset();
-for (const el of [search,statusSelect,topic,order])el.oninput=refresh;
+entry.addEventListener('click',event=>{
+  const a=event.target.closest('a');
+  if(a && a.getAttribute('href')===location.hash && a.id!=='link')reset(location.hash.slice(1));
+});
+for (const el of [search,statusSelect,topic,order,bookStatus,era])el.oninput=refresh;
 window.onhashchange=()=>reset(location.hash.slice(1));
 refresh();
 </script>

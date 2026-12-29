@@ -1,24 +1,38 @@
 {
   "id": "1987-12",
-  "title": "Limits of isomonodromic families",
-  "statement": "Study isomonodromy classes of complex linear differential systems as singularities coalesce. In particular, can a Fuchsian isomonodromic family limit to a system with an irregular singularity?",
+  "title": "Strata of isomonodromic equations",
+  "statement": "Describe fixed-monodromy classes of singular complex linear equations and their versal deformations and bifurcations when singular points merge.",
   "topics": [
-    "complex differential equations",
-    "monodromy"
+    "complex analysis",
+    "differential equations"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Witte and Bibilo–Filipuk discuss 1987-12 and 1984-7 together. This is a shared topic summary pending direct comparison of the two printed questions."
+    "page": 62,
+    "comments": [
+      {
+        "page": 462,
+        "authors": [
+          "A.A. Bolibruch"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Bolibruch reports regular limits under generic isomonodromic confluence of Fuchsian systems while distinguishing the unresolved resonant case."
   },
   "review": {
-    "status": "unclear",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Bibilo and Filipuk credit Bolibrukh with a negative answer to the Fuchsian-to-irregular limit question. In a different setting Bibilo allows source singularities of minimal Poincaré rank and obtains irregular limits. Both the survey and the book review group this entry with 1984-7. They do not assign all questions about limits, deformations and bifurcation diagrams to individual IDs, so this review cannot certify either entire entry as resolved.",
+    "finding": "Bolibruch reports that generic isomonodromic confluences of Fuchsian systems have only regular singularities in the limit, explicitly reserving the resonant case in his commentary. Bibilo and Filipuk discuss this obstruction. Bibilo’s irregular limits allow a different class of initial singularities of minimal Poincaré rank. These results do not classify all monodromy strata or their versal deformations and bifurcation diagrams.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
+      {
+        "citation": "A. A. Bolibruch, comment on 1987-12, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Page 462 states the generic hypotheses, the resonant caveat and the relation to the Schlesinger equations."
+      },
       {
         "citation": "Y. Bibilo and G. Filipuk, Non-Schlesinger Isomonodromic Deformations of Fuchsian Systems and Middle Convolution, SIGMA 11 (2015), 023",
         "url": "https://arxiv.org/abs/1503.03959v1",

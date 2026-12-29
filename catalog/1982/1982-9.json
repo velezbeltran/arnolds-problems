@@ -1,0 +1,26 @@
+{
+  "id": "1982-9",
+  "title": "Legendre duality across singular parameters",
+  "statement": "Describe changes in Legendre transforms and dual fronts when a varying function or hypersurface becomes singular.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 47,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

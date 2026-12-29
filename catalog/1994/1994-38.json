@@ -1,0 +1,35 @@
+{
+  "id": "1994-38",
+  "title": "Analytic solvability of equilibrium stability",
+  "statement": "For sufficiently large dimension or degree, can stability at the origin of a polynomial field be decided using rational maps, set operations, differentiation and integration?",
+  "topics": [
+    "dynamical systems",
+    "real analysis"
+  ],
+  "book": {
+    "page": 105,
+    "comments": [
+      {
+        "page": 566,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1994-41",
+      "1994-42"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

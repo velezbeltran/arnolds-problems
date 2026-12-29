@@ -1,0 +1,34 @@
+{
+  "id": "1973-3",
+  "title": "Singularity theory in economics",
+  "statement": "Use the methods of singularity theory to analyze economic models.",
+  "topics": [
+    "singularity theory",
+    "mathematical economics"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 294,
+        "authors": [
+          "V.M. Zakalyukin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Zakalyukin reports an application of Lagrangian and Legendrian maps to Ekeland’s disaggregation problem in market models, with very degenerate cases excluded."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

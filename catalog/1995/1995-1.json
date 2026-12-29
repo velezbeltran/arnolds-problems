@@ -1,0 +1,39 @@
+{
+  "id": "1995-1",
+  "title": "Strata of trigonometric polynomials",
+  "statement": "Describe the topology of the stratification of real and complex trigonometric polynomials by topological equivalence.",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 109,
+    "comments": [
+      {
+        "page": 571,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      }
+    ],
+    "related": [
+      "1970-15",
+      "1973-27",
+      "1991-2",
+      "1997-1"
+    ],
+    "status": "partial",
+    "note": "Shapiro gives the chamber count by cyclic alternating permutations when the number of distinct real critical values is maximal and reports the other cases open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

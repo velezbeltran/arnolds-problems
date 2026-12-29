@@ -1,0 +1,28 @@
+{
+  "id": "1993-19",
+  "title": "Dimension dependence in bounds for sign conditions",
+  "statement": "Clarify how Pollack–Roy component bounds depend on dimension, compare with Petrovskii–Oleinik theory and examine intersections of hypersurfaces and complements of their unions.",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 89,
+    "comments": [],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

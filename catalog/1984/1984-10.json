@@ -1,0 +1,36 @@
+{
+  "id": "1984-10",
+  "title": "Euler equations for Picard–Fuchs systems",
+  "statement": "Find symplectic and variational descriptions of Picard–Fuchs equations and decide whether they arise as Euler equations on a group.",
+  "topics": [
+    "differential equations",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 53,
+    "comments": [
+      {
+        "page": 433,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1985-12"
+    ],
+    "status": "partial",
+    "note": "Yakovenko reports Givental’s Hamiltonian description for hyperelliptic integrals using the intersection form, without a general Euler equation construction."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

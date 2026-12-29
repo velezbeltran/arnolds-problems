@@ -1,0 +1,42 @@
+{
+  "id": "1972-23",
+  "title": "Thom’s gradient trajectory question",
+  "statement": "Must a gradient field have a trajectory approaching its singular point with a limiting tangent line?",
+  "topics": [
+    "dynamical systems",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 14,
+    "comments": [
+      {
+        "page": 281,
+        "authors": [
+          "A.A. Glutsyuk"
+        ]
+      },
+      {
+        "page": 282,
+        "authors": [
+          "D.I. Novikov"
+        ]
+      }
+    ],
+    "related": [
+      "1976-30"
+    ],
+    "status": "solved",
+    "note": "Glutsyuk and Novikov cite Kurdyka, Mostowski and Parusiński for convergence of secant directions along analytic gradient trajectories approaching a critical point, distinguishing convergence of velocity directions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

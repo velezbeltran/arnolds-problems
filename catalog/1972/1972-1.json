@@ -1,0 +1,27 @@
+{
+  "id": "1972-1",
+  "title": "Asphericity of a caustic complement",
+  "statement": "Is the complement of the caustic Σ²± in complex three-space a K(π,1)?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

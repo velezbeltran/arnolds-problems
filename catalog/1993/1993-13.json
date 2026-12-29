@@ -1,21 +1,38 @@
 {
   "id": "1993-13",
-  "title": "An exact braid relation on a torus with boundary",
-  "statement": "Can one represent the two Dehn twists associated with a meridian and a longitude on a torus with one boundary component by diffeomorphisms a and b satisfying aba = bab exactly? Seek representatives fixing the boundary pointwise.",
+  "title": "Exact braid relations for Dehn twists",
+  "statement": "Can meridian and longitude twists on a one-holed torus satisfy aba = bab as diffeomorphisms, preferably fixing the boundary pointwise?",
   "topics": [
+    "mapping class groups",
+    "singularity theory",
     "braid groups",
     "surface topology",
     "diffeomorphisms"
   ],
   "book": {
     "page": 87,
-    "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 87. The commentary has not been checked."
+    "comments": [
+      {
+        "page": 533,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 533,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Chmutov reports Wajnryb’s nontrivial monodromy kernels for E₆, E₇ and E₈, a related question that leaves the exact A₂ braid relation unresolved."
   },
   "review": {
     "status": "unclear",
     "as_of": "2026-12-29",
-    "finding": "The cited preprint restates the question and proves related braid relations on mapping classes of other spaces. Those identities alone do not give representatives on the torus satisfying equality as maps. No such inference is used here.",
+    "finding": "Gong, Wang and Xue discuss the question and prove related braid relations in mapping class groups of other spaces. An identity of diffeomorphisms on the one-holed torus requires more than an identity of their isotopy classes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -28,5 +45,5 @@
     ]
   },
   "priority": "high",
-  "interest": "The defining relation can be tested on explicit candidate maps. A construction must also check the boundary condition and the mapping classes of both generators."
+  "interest": "A candidate pair must represent the prescribed twists. The version fixing the boundary pointwise imposes an additional constraint."
 }

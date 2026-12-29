@@ -1,0 +1,27 @@
+{
+  "id": "1988-12",
+  "title": "Factoring singular plane maps through curves",
+  "statement": "Make precise when a plane map germ with identically vanishing Jacobian factors through a curve, from formal series to smooth maps.",
+  "topics": [
+    "singularity theory",
+    "analysis"
+  ],
+  "book": {
+    "page": 64,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1978-2",
+  "title": "Singularities of reachable boundaries",
+  "statement": "Classify singularities on the boundary of the reachable set of a generic control system.",
+  "topics": [
+    "control theory",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 34,
+    "comments": [
+      {
+        "page": 350,
+        "authors": [
+          "A.A. Davydov"
+        ]
+      }
+    ],
+    "related": [
+      "1981-21"
+    ],
+    "status": "partial",
+    "note": "Davydov gives a finite classification for the boundary of the closure of a generic reachable set on a closed surface."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

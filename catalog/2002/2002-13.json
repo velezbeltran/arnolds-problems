@@ -1,0 +1,42 @@
+{
+  "id": "2002-13",
+  "title": "Caustics over general algebraic curves",
+  "statement": "Which properties of caustics for periodic functions persist if the base circle is replaced by a general plane curve and the function by a restricted polynomial?",
+  "topics": [
+    "singularity theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 146,
+    "comments": [
+      {
+        "page": 628,
+        "authors": []
+      },
+      {
+        "page": 628,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "2000-9",
+      "2001-4",
+      "2002-12"
+    ],
+    "status": "partial",
+    "note": "Arnold discusses algebraicity and genus and explains the difficulty of deriving higher-genus caustic information from known oscillation theorems."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

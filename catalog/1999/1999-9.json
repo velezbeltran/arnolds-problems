@@ -1,15 +1,24 @@
 {
   "id": "1999-9",
-  "title": "Proportion of representable integers below the conductor",
-  "statement": "For a fixed number m of positive generators of greatest common divisor one, as their magnitudes grow, determine the typical fraction of integers in [0,C) belonging to their numerical semigroup. Does the proportion approach 1/m?",
+  "title": "Proportion represented below the conductor",
+  "statement": "For n ≥ 3 large generators with gcd one, does the proportion of integers represented below the conductor tend to 1/n with overwhelming probability?",
   "topics": [
     "number theory",
     "numerical semigroups"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+    "page": 129,
+    "comments": [
+      {
+        "page": 616,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1999-8"
+    ],
+    "status": "unclear",
+    "note": "Sevryuk’s joint comment on 1999-8 proves the two-generator symmetry and half-density used as motivation for the higher-dimensional conjecture."
   },
   "review": {
     "status": "unclear",

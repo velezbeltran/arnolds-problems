@@ -1,0 +1,33 @@
+{
+  "id": "1977-9",
+  "title": "Quasihomogeneous maps to complex three-space",
+  "statement": "Classify nondegenerate quasihomogeneous maps from complex spaces of dimension two or three into complex three-space.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [
+      {
+        "page": 348,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold distinguishes nondegeneracy of a weight system from minimal deformation dimension and gives counterexamples to related numerical criteria."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

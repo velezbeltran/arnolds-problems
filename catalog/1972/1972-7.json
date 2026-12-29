@@ -1,0 +1,38 @@
+{
+  "id": "1972-7",
+  "title": "Transversality for membrane spectra",
+  "statement": "Does the family of quadratic forms arising from vibrating membranes meet the multiple-eigenvalue strata transversely?",
+  "topics": [
+    "spectral theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 258,
+        "authors": []
+      },
+      {
+        "page": 258,
+        "authors": [
+          "Ya.M. Dymarskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Dymarskii lists sufficient transversality criteria and notes a membrane family outside their scope."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

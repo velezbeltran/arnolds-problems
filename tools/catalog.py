@@ -2,11 +2,13 @@
 
 import argparse
 import csv
+import hashlib
 import html
 import io
 import json
 import re
 import sys
+from itertools import groupby
 from datetime import UTC, date, datetime
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -57,10 +59,23 @@ def validate(record):
         require(has_text(record["interest"]), "explain the priority in interest")
 
     book, review = record["book"], record["review"]
-    check_keys(book, {"page", "status", "note"}, "book")
+    check_keys(book, {"page", "comments", "related", "status", "note"}, "book")
     check_keys(review, {"status", "as_of", "finding", "first_resolution_year", "sources",
                         "resolution_evidence", "known_by_year"},
                "review")
+    require(isinstance(book["comments"], list), "book.comments must be a list")
+    previous = 182
+    for comment in book["comments"]:
+        check_keys(comment, {"page", "authors"}, "comment")
+        page, authors = comment["page"], comment["authors"]
+        require(type(page) is int and previous <= page <= 636, "invalid or unordered comment page")
+        require(isinstance(authors, list) and all(map(has_text, authors)), "invalid comment authors")
+        previous = page
+    links = book["related"]
+    require(isinstance(links, list) and all(map(has_text, links)) and
+            len(links) == len(set(links)) and record["id"] not in links, "invalid related IDs")
+    for identifier in links:
+        record_path(identifier)
     if book["page"] is None:
         require(book["status"] == "unchecked" and has_text(book["note"]) and review["sources"],
                 "missing page requires an unchecked book status, an ID attribution and a source")
@@ -152,8 +167,82 @@ def read_records(folder):
     return sorted(records, key=lambda row: tuple(map(int, row["id"].split("-"))))
 
 
+def check_edition(records):
+    """Compare the inventory with the independent scan locations, including repeated headings."""
+    book = ROOT / "book"
+    with (book / "arnolds-problems.pdf").open("rb") as pdf:
+        checksum = hashlib.file_digest(pdf, "sha256").hexdigest()
+    require(checksum == "6780cac0cf5b117cbc60d321b9b04268e67a23554687a395d3aaf41e9237b1b0",
+            "the source PDF differs from the indexed edition")
+    with (book / "locations.csv").open(encoding="utf-8", newline="") as f:
+        locations = list(csv.DictReader(f))
+    by_id = {r["id"]: r for r in records}
+    require(len(records) == 772 and list(by_id) == [r["id"] for r in locations],
+            "catalog IDs differ from the 772 printed entries in book/locations.csv")
+    for year, group in groupby(by_id, key=lambda k: k[:4]):
+        for ordinal, key in enumerate(group, 1):
+            require(key == f"{year}-{ordinal}", f"gap in printed numbering at {key}")
+    for row, source in zip(records, locations):
+        key, data = row["id"], row["book"]
+        require(row["topics"], f"{key} needs topic tags")
+        require(data["page"] == int(source["print_page"]) == int(source["scan_page"]) - 15,
+                f"{key} statement location differs from scan")
+        pages = [item["page"] for item in data["comments"]]
+        require(pages == list(map(int, source["comment_starts"].split())) ==
+                [int(p) - 14 for p in source["comment_scan_starts"].split()],
+                f"{key} comment locations differ from scan")
+        for target in data["related"]:
+            require(target in by_id and key in by_id[target]["book"]["related"],
+                    f"{key} has a missing or nonreciprocal link to {target}")
+
+
+def scan_link(page, offset):
+    return f"[{page}](../book/arnolds-problems.pdf#page={page + offset})" if page else "—"
+
+
 def cell(text):
     return html.escape(" ".join(text.split())).replace("|", "&#124;")
+
+
+def entry_link(identifier, label=None, prefix=""):
+    return f"[{label or identifier}]({prefix}{identifier[:4]}/README.md#problem-{identifier})"
+
+
+def render_year(records):
+    year = records[0]["id"][:4]
+    lines = [f"# {year} · Arnold’s Problems", "", '<a id="top"></a>', "",
+             f"[All years](../README.md#all-entries) · [Source edition](../../book/README.md) · "
+             f"[Review guide](../../CONTRIBUTING.md#evidence-and-status)", "",
+             " · ".join(f'[{r["id"]}](#problem-{r["id"]})' for r in records), ""]
+    for row in records:
+        key, b, v = row["id"], row["book"], row["review"]
+        links = [f'[JSON]({key}.json)']
+        if b["page"]:
+            links.insert(0, f'[Statement p. {b["page"]}](../../book/arnolds-problems.pdf#page={b["page"] + 15})')
+        links.extend(f'[p. {c["page"]} · {cell(", ".join(c["authors"]) or "Unsigned")}]'
+                     f'(../../book/arnolds-problems.pdf#page={c["page"] + 14})' for c in b["comments"])
+        lines += [f"## Problem {key}", "", f'**{cell(row["title"])}**', "",
+                  cell(row["statement"]), "", " · ".join(links), ""]
+        if b["note"]:
+            lines += [f'**Book · {b["status"]}**', "", cell(b["note"]), ""]
+        elif not b["comments"]:
+            lines += ["No separate comment heading found.", ""]
+        if v["status"] != "unchecked":
+            info = [v["status"], v["as_of"]]
+            if v["resolution_evidence"]:
+                info.insert(1, v["resolution_evidence"])
+            lines += [f'**Literature · {" · ".join(info)}**', "", cell(v["finding"]), ""]
+            for source in v["sources"]:
+                text = cell(source["citation"]).replace("[", "&#91;").replace("]", "&#93;")
+                lines.append(f'- [{text}](<{source["url"]}>) — {cell(source["locator"])}')
+            lines.append("")
+        if row["interest"]:
+            lines += [f'**Research priority · {row["priority"]}**', "", cell(row["interest"]), ""]
+        if b["related"]:
+            lines += ["Related questions · " + " · ".join(entry_link(k, prefix="../")
+                                                        for k in b["related"]), ""]
+        lines += [" · ".join(map(cell, row["topics"])), "", f"[Back to {year}](#top)", ""]
+    return "\n".join(lines)
 
 
 def render(records):
@@ -161,7 +250,7 @@ def render(records):
     later = sum(after_publication(row) == "Yes" for row in records)
     lines = [
         "# Problem catalog", "",
-        "[Project](../README.md) · [HTML](catalog.html) · [CSV](catalog.csv) · [Leads](LEADS.md) · [Status definitions](../CONTRIBUTING.md#evidence-and-status)"
+        "[Project](../README.md) · [HTML](catalog.html) · [CSV](catalog.csv) · [Book](../book/) · [Literature leads](LEADS.md) · [Status definitions](../CONTRIBUTING.md#evidence-and-status)"
         " · [Dating a resolution](../CONTRIBUTING.md#dating-a-resolution)", "",
         "| Cataloged | Literature reviewed | Reported resolutions after 2004 |",
         "| ---: | ---: | ---: |",
@@ -181,22 +270,36 @@ def render(records):
         dated = [r for r in records if after_publication(r) == "Yes"]
         for row in sorted(dated, key=lambda r: r["review"]["first_resolution_year"]):
             r, key = row["review"], row["id"]
-            lines.append(f'| {r["first_resolution_year"]} | [{key}]({record_path(key).as_posix()}) '
+            lines.append(f'| {r["first_resolution_year"]} | {entry_link(key)} '
                          f'| {r["status"]} | {r["resolution_evidence"]} | {cell(row["title"])} |')
         lines += [
-            "", "### All entries", "",
-            "| ID | Title | Topics | In book | Latest review | After 2004? | Checked | Priority |",
-            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "", "## All entries", "",
+            "Select a year, then a problem ID for its summary, notes and sources. "
+            "Page numbers link to the [local scan](../book/README.md). "
+            "Comment pages include bibliographic pointers. An unchecked assessment leaves "
+            "the outcome undecided. The two status columns refer to the book and to the "
+            "separate literature review.", "",
         ]
-        for row in records:
-            identifier = row["id"]
-            review = row["review"]
-            values = [
-                f"[{identifier}]({record_path(identifier).as_posix()})", cell(row["title"]),
-                cell(", ".join(row["topics"])) or "—", row["book"]["status"],
-                review["status"], after_publication(row), review["as_of"] or "—", row["priority"],
+        groups = [(y, list(rows)) for y, rows in groupby(records, lambda r: r["id"][:4])]
+        lines += [" · ".join(f"[{y}](#year-{y}) ({len(rows)})" for y, rows in groups), ""]
+        for year, rows in groups:
+            lines += [
+                f"### Year {year}", "",
+                "| ID | Question | Page | Comments | Book | Literature | After 2004? | Priority |",
+                "| --- | --- | ---: | --- | --- | --- | --- | --- |",
             ]
-            lines.append("| " + " | ".join(values) + " |")
+            for row in rows:
+                identifier, book = row["id"], row["book"]
+                pages = dict.fromkeys(c["page"] for c in book["comments"])
+                values = [
+                    entry_link(identifier), cell(row["title"]),
+                    scan_link(book["page"], 15),
+                    ", ".join(scan_link(p, 14) for p in pages) or "—",
+                    book["status"], row["review"]["status"], after_publication(row),
+                    row["priority"] if row["priority"] != "unranked" else "—",
+                ]
+                lines.append("| " + " | ".join(values) + " |")
+            lines += ["", "[Back to years](#all-entries)", ""]
     return "\n".join(lines) + "\n\n_Generated by `python3 tools/catalog.py index`._\n"
 
 
@@ -205,14 +308,20 @@ def export_csv(records):
     writer = csv.writer(stream, lineterminator="\n")
     writer.writerow(["id", "title", "topics", "status", "after_2004", "first_resolution_year",
                      "known_by_year", "resolution_evidence", "priority", "interest", "statement",
-                     "finding", "as_of", "book_page", "book_status", "book_note", "sources"])
+                     "finding", "as_of", "book_page", "book_status", "book_note", "sources",
+                     "pdf_page", "comment_pages", "comment_pdf_pages", "comments", "related"])
     for row in records:
         r, b = row["review"], row["book"]
         refs = "\n".join(f'{s["citation"]} — {s["locator"]} {s["url"]}' for s in r["sources"])
         values = [row["id"], row["title"], ", ".join(row["topics"]), r["status"],
                   after_publication(row), r["first_resolution_year"], r["known_by_year"],
                   r["resolution_evidence"], row["priority"], row["interest"], row["statement"],
-                  r["finding"], r["as_of"], b["page"], b["status"], b["note"], refs]
+                  r["finding"], r["as_of"], b["page"], b["status"], b["note"], refs,
+                  b["page"] + 15 if b["page"] else None,
+                  " ".join(str(c["page"]) for c in b["comments"]),
+                  " ".join(str(c["page"] + 14) for c in b["comments"]),
+                  "\n".join(f'p. {c["page"]} · {", ".join(c["authors"]) or "Unsigned"}'
+                            for c in b["comments"]), ", ".join(b["related"])]
         writer.writerow(["'" + v if isinstance(v, str) and v.lstrip().startswith(("=", "+", "-", "@"))
                          else v for v in values])
     return stream.getvalue()
@@ -227,10 +336,17 @@ def export_html(records):
 
 def update_index(folder, *, check):
     records = read_records(folder)
-    for filename, generate in (("README.md", render), ("catalog.csv", export_csv),
-                               ("catalog.html", export_html)):
+    if folder == ROOT / "catalog":
+        check_edition(records)
+    views = {
+        "README.md": render(records),
+        "catalog.csv": export_csv(records),
+        "catalog.html": export_html(records),
+    }
+    for year, group in groupby(records, lambda r: r["id"][:4]):
+        views[f"{year}/README.md"] = render_year(list(group))
+    for filename, rendered in views.items():
         path = folder / filename
-        rendered = generate(records)
         if check:
             require(path.exists() and path.read_text(encoding="utf-8") == rendered,
                     f"{filename} is stale. Run python3 tools/catalog.py index")

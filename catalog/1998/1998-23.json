@@ -1,0 +1,27 @@
+{
+  "id": "1998-23",
+  "title": "Discriminant of Poisson-commuting pairs",
+  "statement": "For Poisson-commuting function germs modulo symplectomorphisms, determine the fundamental group and cohomology ring of the discriminant complement and test asphericity.",
+  "topics": [
+    "symplectic geometry",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 127,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

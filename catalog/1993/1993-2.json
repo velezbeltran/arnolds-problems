@@ -1,0 +1,27 @@
+{
+  "id": "1993-2",
+  "title": "Plane-curve invariants and Wilson loops",
+  "statement": "Do the invariants J⁺ and St relate to the polynomial and exponential dependence of Wilson-loop asymptotics on the areas enclosed by the curve?",
+  "topics": [
+    "plane curves",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 84,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The printed entry credits Polyak with a solution in 1997."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1985-4",
+  "title": "Slow modes of diffusion on the circle",
+  "statement": "Analyze eigenfunctions with near-zero eigenvalues as diffusion vanishes for circle transport by a potential field, allowing multivalued potentials.",
+  "topics": [
+    "spectral theory",
+    "partial differential equations"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 436,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-14"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1972-12",
+  "title": "Convex hulls of generic submanifolds",
+  "statement": "Classify the singularities arising on convex hulls of generic submanifolds of a vector space.",
+  "topics": [
+    "singularity theory",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 263,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [
+      "1973-2",
+      "1976-32",
+      "1981-28"
+    ],
+    "status": "partial",
+    "note": "Sedykh gives the three-dimensional classification and describes persistent functional moduli obstructing analogous finite lists in higher dimensions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

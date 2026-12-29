@@ -1,0 +1,27 @@
+{
+  "id": "1979-9",
+  "title": "Nonquasihomogeneous Legendrian discriminants",
+  "statement": "Determine properties and topological types of discriminants for nonquasihomogeneous Legendrian singularities, including classes with smooth moduli.",
+  "topics": [
+    "singularity theory",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

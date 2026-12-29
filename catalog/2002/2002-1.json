@@ -1,0 +1,56 @@
+{
+  "id": "2002-1",
+  "title": "Compact and total counts for Hessian curves",
+  "statement": "For a polynomial of degree D in two real variables maximize the total and closed components of its graph’s parabolic locus, with special attention to quartics.",
+  "topics": [
+    "real algebraic geometry",
+    "Hessian topology"
+  ],
+  "book": {
+    "page": 141,
+    "comments": [
+      {
+        "page": 623,
+        "authors": []
+      },
+      {
+        "page": 623,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26",
+      "2000-1",
+      "2001-1",
+      "2002-2",
+      "2002-3",
+      "2002-4"
+    ],
+    "status": "partial",
+    "note": "The printed bounds for the closed count have different quadratic leading coefficients. The four-component quartic was still posed as a question."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ortiz-Rodríguez and Sottile answer the explicit quartic existence question affirmatively with four ovals. For degree d ≥ 4, Bertrand and Brugallé obtain at least (d−2)² compact components. Exact maxima in general, including the count of all components, need more evidence.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "A. Ortiz-Rodríguez and F. Sottile, Real Hessian Curves (2005 preprint, revised 2006)",
+        "url": "https://arxiv.org/pdf/math/0504040",
+        "locator": "Introduction, pp. 1–2, for attribution, numbering and upper bound. Theorem 2 realizes four ovals."
+      },
+      {
+        "citation": "B. Bertrand and E. Brugallé, On the number of connected components of the parabolic curve (2009 preprint, published 2010)",
+        "url": "https://arxiv.org/pdf/0904.4652",
+        "locator": "Introduction, pp. 1–2, and Theorem 1.1 for the general lower bound."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1990-12",
+  "title": "Strata of nonnegative functions",
+  "statement": "Study bifurcations, stabilization and homology of strata in the space of nonnegative functions and determine how they encode the underlying manifold.",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 75,
+    "comments": [
+      {
+        "page": 510,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1989-14"
+    ],
+    "status": "partial",
+    "note": "Vassiliev reports topological results for finite-dimensional slices of the cone and its dual, together with stratifications of their boundaries."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

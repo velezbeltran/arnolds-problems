@@ -1,24 +1,44 @@
 {
   "id": "1988-5",
-  "title": "Optimal Hölder exponent for filling a cube with a square",
-  "statement": "Determine the supremum of exponents α for which an α-Hölder continuous map from the unit square onto the unit cube exists. Is this supremum attained?",
+  "title": "Hölder regularity of square-to-cube maps",
+  "statement": "Find the optimal Hölder exponent for a continuous surjection from the square onto the cube and decide whether 2/3 is attained.",
   "topics": [
-    "geometric measure theory",
-    "analysis"
+    "analysis",
+    "metric geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 63,
+    "comments": [
+      {
+        "page": 466,
+        "authors": [
+          "Yu.M. Baryshnikov"
+        ]
+      },
+      {
+        "page": 466,
+        "authors": [
+          "E.V. Shchepin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Baryshnikov gives the upper bound 2/3 and smaller exponents, while Shchepin explains why the endpoint proof credited to him in the statement failed."
   },
   "review": {
     "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "A volume estimate gives α ≤ 2/3. Shchepin previously obtained every smaller exponent. In 2026 Badger and Palmer constructed a surjection attaining 2/3, and Shchepin presented another construction. These are preprints. The first paper distinguishes an earlier announcement without proofs from the complete arguments.",
+    "finding": "A volume estimate gives α ≤ 2/3. Shchepin previously obtained every smaller exponent. In 2026 Badger and Palmer constructed a surjection attaining 2/3, and Shchepin presented another construction. These are preprints. The first paper distinguishes an earlier announcement without proofs from the complete arguments. The attribution beside the original problem is premature. In his own book comment Shchepin explains why his proposed subdivision argument failed.",
     "first_resolution_year": 2026,
     "known_by_year": null,
     "resolution_evidence": "preprint",
     "sources": [
+      {
+        "citation": "E. V. Shchepin, comment on 1988-5, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 466–467 describe the failed adjacency condition in the proposed 1988 construction."
+      },
       {
         "citation": "M. Badger and K. Palmer, Space-filling surfaces: Sharp Hölder continuous parameterizations from squares to cubes, preprint (2026)",
         "url": "https://arxiv.org/abs/2608.21246v2",

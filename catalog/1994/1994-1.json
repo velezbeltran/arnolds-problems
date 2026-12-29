@@ -1,0 +1,27 @@
+{
+  "id": "1994-1",
+  "title": "Equator intersections of pseudofunctions",
+  "statement": "Show that an immersed area-bisecting loop on the sphere deformable to an equator without producing a proper half-area subloop meets every equator.",
+  "topics": [
+    "symplectic geometry",
+    "spherical curves"
+  ],
+  "book": {
+    "page": 98,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The statement credits Givental with the equator-intersection result in a more general Lagrangian setting."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

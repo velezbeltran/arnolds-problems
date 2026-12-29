@@ -1,0 +1,39 @@
+{
+  "id": "1976-10",
+  "title": "Measure of deviating trajectories",
+  "statement": "Estimate asymptotically the measure of trajectories deviating under generic perturbation of a k-frequency quasiperiodic system with m slow variables.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 25,
+    "comments": [
+      {
+        "page": 330,
+        "authors": []
+      },
+      {
+        "page": 330,
+        "authors": [
+          "A.I. Neishtadt"
+        ]
+      }
+    ],
+    "related": [
+      "1972-9"
+    ],
+    "status": "partial",
+    "note": "Neishtadt interprets deviations through exceptional sets for averaging and points to the estimates under frequency hypotheses in 1972-10."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

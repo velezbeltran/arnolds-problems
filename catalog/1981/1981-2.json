@@ -1,0 +1,35 @@
+{
+  "id": "1981-2",
+  "title": "Worst Nekhoroshev exponents",
+  "statement": "Determine the worst stability exponents for generic Hamiltonians with n degrees of freedom or estimate their growth with n.",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 43,
+    "comments": [
+      {
+        "page": 390,
+        "authors": [
+          "N.N. Nekhoroshev"
+        ]
+      }
+    ],
+    "related": [
+      "1966-2"
+    ],
+    "status": "open",
+    "note": "Nekhoroshev reports progress on worst steepness exponents but identifies a missing relation needed for the stability indices."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

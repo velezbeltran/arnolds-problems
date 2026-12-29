@@ -1,0 +1,41 @@
+{
+  "id": "1966-2",
+  "title": "Long-time drift outside invariant tori",
+  "statement": "For nearly integrable systems, how well does order-s averaging approximate actions outside invariant tori up to time ε⁻ˢ?",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 6,
+    "comments": [
+      {
+        "page": 216,
+        "authors": []
+      },
+      {
+        "page": 216,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1963-1",
+      "1978-3",
+      "1981-2"
+    ],
+    "status": "partial",
+    "note": "Sevryuk explains long-time stability under steepness assumptions and refinements near resonances. These estimates concern restricted time scales and systems."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

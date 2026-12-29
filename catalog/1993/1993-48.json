@@ -1,0 +1,36 @@
+{
+  "id": "1993-48",
+  "title": "Local types of involutions on invariant tori",
+  "statement": "For Sevryuk’s involution acting by inversion on an invariant n-torus in an N-manifold, can the dimensions of the negative eigenspaces at its 2ⁿ fixed points independently range from n to N?",
+  "topics": [
+    "transformation groups",
+    "differential topology"
+  ],
+  "book": {
+    "page": 97,
+    "comments": [
+      {
+        "page": 552,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1983-3"
+    ],
+    "status": "disproved",
+    "note": "Sevryuk gives a parity constraint on dimensions at quadruples of fixed points and realizes all possibilities for a circle in a surface."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

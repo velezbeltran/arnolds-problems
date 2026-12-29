@@ -1,0 +1,30 @@
+{
+  "id": "2003-9",
+  "title": "Classifying and sampling torus decompositions",
+  "statement": "Determine possible and typical marked torus decompositions of cubic sails and relate equivalence of these decompositions to the associated fields, operators and octants.",
+  "topics": [
+    "geometry of numbers",
+    "continued fractions"
+  ],
+  "book": {
+    "page": 170,
+    "comments": [],
+    "related": [
+      "2000-12",
+      "2002-14"
+    ],
+    "status": "partial",
+    "note": "The statement discusses examples and numerical work of Karpenkov and identifies outstanding realization and equivalence questions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

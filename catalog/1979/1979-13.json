@@ -1,0 +1,29 @@
+{
+  "id": "1979-13",
+  "title": "Reachable boundaries as generic projections",
+  "statement": "Do generic projections of finite-dimensional manifolds with boundary or other singularities model reachable-set boundaries arising from analogous spaces of controls?",
+  "topics": [
+    "control theory",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [],
+    "related": [
+      "1981-21"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

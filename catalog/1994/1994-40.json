@@ -1,0 +1,35 @@
+{
+  "id": "1994-40",
+  "title": "Analytic tests for Hamiltonian integrability",
+  "statement": "Can the analytic operations of 1994-38 decide complete integrability for polynomial Hamiltonians of degree above two with at least two degrees of freedom?",
+  "topics": [
+    "Hamiltonian dynamics",
+    "real analysis"
+  ],
+  "book": {
+    "page": 105,
+    "comments": [
+      {
+        "page": 567,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1994-41",
+      "1994-42"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

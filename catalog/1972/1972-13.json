@@ -1,0 +1,33 @@
+{
+  "id": "1972-13",
+  "title": "Moduli of Brieskorn singularities",
+  "statement": "Determine the number of moduli of a singularity given by a sum of pure powers of the coordinates.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 265,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Vassiliev applies the Arnold–Varchenko modality result to count basis monomials of weighted degree at least one for Brieskorn germs normalized to degree one."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

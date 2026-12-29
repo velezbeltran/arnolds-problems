@@ -1,0 +1,44 @@
+{
+  "id": "1979-17",
+  "title": "Components of real hypersurface parameter spaces",
+  "statement": "Find an asymptotically optimal bound on the number of connected components of the space of smooth real degree-d hypersurfaces.",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [
+      {
+        "page": 374,
+        "authors": []
+      },
+      {
+        "page": 374,
+        "authors": [
+          "V.M. Kharlamov"
+        ]
+      },
+      {
+        "page": 375,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26",
+      "1979-24"
+    ],
+    "status": "partial",
+    "note": "Kharlamov describes upper and lower bounds on the logarithm of the component count differing by a logarithmic factor in the degree."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

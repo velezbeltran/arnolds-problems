@@ -1,0 +1,33 @@
+{
+  "id": "1988-4",
+  "title": "Cycles of elliptic-function circle maps",
+  "statement": "Bound periodic orbit counts for circle diffeomorphisms built from elliptic functions such as x ↦ x+a+ε sn(x).",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 63,
+    "comments": [
+      {
+        "page": 465,
+        "authors": [
+          "O.S. Kozlovskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Kozlovskii reports a solution bounding the orbit count by the number of roots of f′ = −1 in a fundamental parallelogram for a map x ↦ x+a+f(x)."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

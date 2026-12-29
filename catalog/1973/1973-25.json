@@ -1,0 +1,37 @@
+{
+  "id": "1973-25",
+  "title": "Sakharov’s energy bound for knotted fields",
+  "statement": "Do knotted or linked trajectories force a positive energy lower bound under volume-preserving rearrangements of the three-ball?",
+  "topics": [
+    "fluid dynamics",
+    "knot theory"
+  ],
+  "book": {
+    "page": 18,
+    "comments": [
+      {
+        "page": 301,
+        "authors": [
+          "B.A. Khesin",
+          "A.M. Lukatskii"
+        ]
+      }
+    ],
+    "related": [
+      "1991-1"
+    ],
+    "status": "partial",
+    "note": "Khesin and Lukatskii give lower bounds from nonzero helicity and certain invariant tori but leave cases such as linked hyperbolic trajectories unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

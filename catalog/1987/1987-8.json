@@ -1,0 +1,27 @@
+{
+  "id": "1987-8",
+  "title": "Chambers of real versal deformations",
+  "statement": "Count components of the complements of bifurcation diagrams and discriminants in real versal families, starting with simple singularities.",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 61,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

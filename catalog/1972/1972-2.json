@@ -1,0 +1,34 @@
+{
+  "id": "1972-2",
+  "title": "Monodromy of the Fermat cubic singularity",
+  "statement": "Describe the monodromy group of x³+y³+z³ and the topology of its discriminant complement.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 255,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Chmutov credits Gabrielov and Looijenga with the solution through intersection matrices and the simple elliptic discriminant."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,15 +1,27 @@
 {
   "id": "1994-49",
-  "title": "Growth of local intersection multiplicities",
-  "statement": "For a finite holomorphic map germ fixing the origin, must the multiplicities of the intersections of one curve germ with successive images of a second grow at most exponentially if they are all finite?",
+  "title": "Iterated intersections of plane curve germs",
+  "statement": "Is local intersection multiplicity with a fixed plane curve germ at most exponential under iteration of a finite holomorphic germ when the two curves never coincide?",
   "topics": [
+    "complex dynamics",
+    "singularity theory",
     "holomorphic dynamics",
     "complex geometry"
   ],
   "book": {
-    "page": null,
+    "page": 107,
+    "comments": [
+      {
+        "page": 570,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
     "status": "unchecked",
-    "note": "Gignac cites both 1994-49 and 1994-50. Saleh and Yap, p. 4, specifically identify the exponential bound with 1994-49. The separate scope of 1994-50 needs checking."
+    "note": ""
   },
   "review": {
     "status": "disproved",

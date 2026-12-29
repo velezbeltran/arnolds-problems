@@ -1,0 +1,50 @@
+{
+  "id": "1984-4",
+  "title": "Four magnetic orbits on a torus",
+  "statement": "Prove that generically a two-torus has at least four contractible closed curves of prescribed constant positive geodesic curvature.",
+  "topics": [
+    "magnetic flows",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 426,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-9",
+      "1982-24",
+      "1994-14",
+      "1994-35",
+      "1996-17",
+      "1996-18"
+    ],
+    "status": "partial",
+    "note": "Ginzburg’s comment on 1981-9 gives four nondegenerate orbits on a flat torus and a low-energy bound for general metrics."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ginzburg credits Arnold with the all-energy result for flat tori, including four contractible orbits under nondegeneracy. For any torus metric, Ginzburg and Gürel obtain infinitely many distinct contractible periodic orbits at every sufficiently low positive energy for a nowhere vanishing field. For the area form, curvature equals the reciprocal of speed, so this covers every sufficiently large K. The printed question imposes no flatness condition. These results do not establish four curves at arbitrary K for generic metrics.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. L. Ginzburg, comment on 1981-9, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Section 2, p. 396, explicitly discusses 1984-4 and distinguishes the flat and arbitrary metric cases."
+      },
+      {
+        "citation": "V. L. Ginzburg and B. Z. Gürel, Periodic orbits of twisted geodesic flows and the Weinstein–Moser theorem, Commentarii Mathematici Helvetici (2009)",
+        "url": "https://arxiv.org/abs/0705.1818v1",
+        "locator": "Sections 1.3–1.4, Proposition 1.5 and §4.4. The zero section in the twisted cotangent bundle of T² has trivial normal bundle and is symplectically aspherical. Contractibility in the cotangent bundle gives contractibility on T²."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

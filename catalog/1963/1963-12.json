@@ -1,0 +1,34 @@
+{
+  "id": "1963-12",
+  "title": "Flows twisted by monodromy",
+  "statement": "Study extensions of flows by representations of the fundamental group, beginning with transport along geodesics in the system of 1963-11.",
+  "topics": [
+    "dynamical systems",
+    "differential equations"
+  ],
+  "book": {
+    "page": 5,
+    "comments": [
+      {
+        "page": 214,
+        "authors": []
+      }
+    ],
+    "related": [
+      "2002-16"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

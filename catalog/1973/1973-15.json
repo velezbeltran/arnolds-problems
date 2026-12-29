@@ -1,0 +1,34 @@
+{
+  "id": "1973-15",
+  "title": "Cobordism of critical points",
+  "statement": "Develop a cobordism theory for critical points of functions.",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [
+      {
+        "page": 298,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1984-11"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

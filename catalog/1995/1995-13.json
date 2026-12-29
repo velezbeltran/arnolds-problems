@@ -1,0 +1,43 @@
+{
+  "id": "1995-13",
+  "title": "Jacobi’s four-cusp conjecture",
+  "statement": "Does the first conjugate locus of a point on a typical ellipsoid have exactly four cusps?",
+  "topics": [
+    "Riemannian geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 112,
+    "comments": [
+      {
+        "page": 577,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 577,
+        "authors": [
+          "V.M. Zakalyukin"
+        ]
+      }
+    ],
+    "related": [
+      "1993-39",
+      "1993-40"
+    ],
+    "status": "partial",
+    "note": "Arnold gives the lower bound of four for the first caustic on convex surfaces, leaving exact equality on a typical ellipsoid unconfirmed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

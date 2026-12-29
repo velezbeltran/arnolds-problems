@@ -1,0 +1,27 @@
+{
+  "id": "1977-11",
+  "title": "Critical point rearrangements around caustics",
+  "statement": "Study branched covers from ordered or unordered critical points to unordered critical values, including discriminants, fundamental groups and permutations around caustics.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 34,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

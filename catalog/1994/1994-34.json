@@ -1,0 +1,32 @@
+{
+  "id": "1994-34",
+  "title": "Hamiltonian instability without definiteness",
+  "statement": "Is a generic analytic Hamiltonian equilibrium Lyapunov unstable whenever its quadratic part is neither positive nor negative definite?",
+  "topics": [
+    "Hamiltonian dynamics",
+    "stability theory"
+  ],
+  "book": {
+    "page": 104,
+    "comments": [
+      {
+        "page": 565,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

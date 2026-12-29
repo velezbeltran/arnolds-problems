@@ -1,0 +1,33 @@
+{
+  "id": "1993-5",
+  "title": "Weights giving graded algebras without moduli",
+  "statement": "Which generator weights yield a classification without moduli under ordinary or graded isomorphism for commutative complex algebras with one dimension in each nonnegative degree?",
+  "topics": [
+    "commutative algebra"
+  ],
+  "book": {
+    "page": 85,
+    "comments": [
+      {
+        "page": 530,
+        "authors": [
+          "J.-O. Moussafir"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "The statement reports that the complete list was unknown even with four generators, and Moussafir points to Sturmfels’s examples."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

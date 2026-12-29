@@ -1,15 +1,25 @@
 {
   "id": "1988-13",
-  "title": "Algebraic cut volumes in even dimensions",
-  "statement": "Can the volumes on the two sides of a moving affine hyperplane satisfy a nontrivial polynomial equation in volume and plane coefficients for a bounded domain with smooth boundary in even-dimensional Euclidean space?",
+  "title": "Algebraic integrability in even dimensions",
+  "statement": "Rule out algebraic dependence of hyperplane cut volumes in even-dimensional Euclidean spaces, including for nonconvex bodies.",
   "topics": [
     "integral geometry",
+    "algebraic geometry",
     "singularity theory"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Yaskin and Zawalski explicitly assign the even-dimensional question to 1988-13. The general and convex variants have separate entries."
+    "page": 64,
+    "comments": [
+      {
+        "page": 480,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1987-14"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s comment on 1987-14 gives the even-dimensional obstruction for convex domains with smooth algebraic boundary."
   },
   "review": {
     "status": "solved",

@@ -1,0 +1,40 @@
+{
+  "id": "1995-10",
+  "title": "Smooth fronts for Maslov-zero knots",
+  "statement": "Find the simplest front of Maslov index zero whose Legendrian knot may admit no smooth front and establish the obstruction.",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 111,
+    "comments": [
+      {
+        "page": 576,
+        "authors": [
+          "E. Ferrand"
+        ]
+      },
+      {
+        "page": 576,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Ferrand credits Entov and independently Ferrand and Pushkar with the cusp obstruction, while Aicardi suggests a candidate simplest example."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

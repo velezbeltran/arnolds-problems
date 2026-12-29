@@ -1,0 +1,34 @@
+{
+  "id": "1976-13",
+  "title": "Smoothness of stabilizer strata",
+  "statement": "Is a μ-constant stratum smooth, and more generally is the locus of fixed stabilizer dimension smooth for complex algebraic actions on affine space?",
+  "topics": [
+    "group actions",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 331,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-7"
+    ],
+    "status": "disproved",
+    "note": "Gusein-Zade’s linked discussion of 1973-7 cites Luengo’s counterexample to smoothness of the μ-constant locus, refuting the proposed general principle."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

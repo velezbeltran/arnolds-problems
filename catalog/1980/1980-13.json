@@ -1,0 +1,26 @@
+{
+  "id": "1980-13",
+  "title": "Recovering full convolution",
+  "statement": "Can full convolution of invariants be recovered from its linearization by formulas analogous to Baker–Campbell–Hausdorff?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1972-8",
+  "title": "Typical symmetry representations",
+  "statement": "Identify which representations of symmetry groups are most probable.",
+  "topics": [
+    "representation theory",
+    "probability"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 259,
+        "authors": [
+          "V.N. Karpushkin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Karpushkin interprets probability via maximal component dimension and flags an unproved lemma underlying two proposed theorems."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

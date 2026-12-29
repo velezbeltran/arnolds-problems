@@ -1,0 +1,38 @@
+{
+  "id": "1995-3",
+  "title": "Cuspidal edges dual to a perturbed plane",
+  "statement": "Must the dual of every small perturbation of a projective plane in ℝP³ have at least four connected cuspidal edges, even infinitesimally?",
+  "topics": [
+    "projective geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 109,
+    "comments": [
+      {
+        "page": 572,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [
+      "1996-6",
+      "1997-6",
+      "1998-2"
+    ],
+    "status": "disproved",
+    "note": "Aicardi explains Panov’s smooth construction yielding just one parabolic component, refuting the proposed lower bound for the dual."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1987-4",
+  "title": "Projective hypersurfaces of fixed signature",
+  "statement": "Investigate connectedness, separation of projective subspaces and double covering properties for constant-signature hypersurfaces, together with a cone maximum principle for hyperbolic surfaces.",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 60,
+    "comments": [
+      {
+        "page": 457,
+        "authors": [
+          "A.G. Khovanskii",
+          "D.I. Novikov"
+        ]
+      }
+    ],
+    "related": [
+      "1990-4",
+      "1993-37"
+    ],
+    "status": "partial",
+    "note": "Khovanskii and Novikov describe a proof of the cone maximum principle and a line existence result for convex-concave sets in projective three-space."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

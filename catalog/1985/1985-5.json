@@ -1,0 +1,34 @@
+{
+  "id": "1985-5",
+  "title": "Reeb chords of a Legendrian knot",
+  "statement": "For an arbitrary contact form defining a fixed contact structure on S³, how many Reeb chords are forced by a Legendrian knot’s type?",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 436,
+        "authors": [
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Ferrand reports Mohnke’s existence of at least one chord for every contact form defining the standard structure on S³."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

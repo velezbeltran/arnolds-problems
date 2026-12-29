@@ -1,24 +1,38 @@
 {
   "id": "1991-1",
-  "title": "Reducing magnetic energy by volume-preserving deformations",
-  "statement": "Can volume-preserving rearrangements drive the magnetic energy of a field in a three-dimensional ball arbitrarily close to zero? The model case discussed in the literature is a rotation field.",
+  "title": "Energy of a rearranged rotation field",
+  "statement": "Can volume-preserving diffeomorphisms reduce the energy of rigid rotation in a three-ball arbitrarily close to zero, and does Sakharov’s proposed obstruction from knotted or linked trajectories hold for other fields?",
   "topics": [
     "fluid dynamics",
-    "dynamical systems"
+    "topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Navarro-Fernández, p. 5, connects 1991-1 to the Sakharov–Zeldovich energy minimization problem. Exact restrictions on the deformation and initial field need checking."
+    "page": 78,
+    "comments": [
+      {
+        "page": 515,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-25"
+    ],
+    "status": "partial",
+    "note": "Khesin and Lukatskii’s comment on 1973-25 credits Freedman with the rotation construction and leaves the obstruction from a single linked pair unresolved."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Freedman constructed a family of volume-preserving diffeomorphisms reducing the squared L² norm of a rotation field in the ball at rate O(1/t), without controlling the supremum norm. Navarro-Fernández distinguishes this family from iteration of a single flow and gives a periodic-flow example with exponential decay on the three-torus. The latter changes the domain.",
+    "finding": "Freedman answers the rotation question affirmatively. Khesin and Lukatskii date the proof to 1991 and cite the 1999 publication. The linked-orbit extension is a separate part of Sakharov’s conjecture. Nonzero helicity and suitable invariant knotted tori give obstructions, but these sources do not settle a single knotted orbit or linked pair in general. Navarro-Fernández’s periodic-flow example concerns a three-torus.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
+      {
+        "citation": "B. A. Khesin and A. M. Lukatskii, comment on 1973-25 and 1991-1, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 301–302 on Freedman’s construction and the limitations of energy bounds for linked orbits, with the cross-reference on p. 515."
+      },
       {
         "citation": "V. Navarro-Fernández, Exponential growth and decay in the ideal induction equation, preprint (2026)",
         "url": "https://arxiv.org/abs/2608.05997v1",

@@ -1,0 +1,33 @@
+{
+  "id": "1980-8",
+  "title": "Real and complex codimension",
+  "statement": "Explain agreement of real and complex codimensions for singularities and compare with modality and extended self-intersections of the swallowtail and umbrella.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 386,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-6"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s linked account of 1979-6 reports a real and complex codimension discrepancy on intersecting a μ-constant stratum with a fixed-multiplicity locus."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

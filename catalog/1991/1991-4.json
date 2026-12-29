@@ -1,0 +1,27 @@
+{
+  "id": "1991-4",
+  "title": "Singularities of normal operators",
+  "statement": "Describe the singularities of the space of normal operators.",
+  "topics": [
+    "linear algebra",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 79,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

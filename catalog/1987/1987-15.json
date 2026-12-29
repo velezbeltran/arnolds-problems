@@ -1,0 +1,27 @@
+{
+  "id": "1987-15",
+  "title": "An asymptotic Sturm invariant",
+  "statement": "Define an invariant measuring mean Lagrangian oscillations of Hamiltonian variational equations and formalize the related signed-zero interpretation of the asymptotic Hopf invariant.",
+  "topics": [
+    "Hamiltonian dynamics",
+    "ergodic theory"
+  ],
+  "book": {
+    "page": 62,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1990-4",
+  "title": "Subspaces avoiding quasiconvex hypersurfaces",
+  "statement": "Must a connected closed embedded hypersurface of signature {k,l} in ℝPⁿ avoid some projective k-plane and some projective l-plane?",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 73,
+    "comments": [
+      {
+        "page": 502,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1987-4",
+      "1993-37"
+    ],
+    "status": "partial",
+    "note": "Khovanskii and Novikov’s comment on 1987-4 gives a line existence theorem for a related class of convex-concave subsets of projective three-space."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

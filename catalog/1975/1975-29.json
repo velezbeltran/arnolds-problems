@@ -1,0 +1,38 @@
+{
+  "id": "1975-29",
+  "title": "Singularities in variational families",
+  "statement": "Describe singularities of solutions to generic variational problems, including families with a prescribed or arbitrary finite number of parameters.",
+  "topics": [
+    "calculus of variations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [
+      {
+        "page": 321,
+        "authors": [
+          "A.A. Agrachev",
+          "V.I. Arnold",
+          "A.A. Davydov"
+        ]
+      }
+    ],
+    "related": [
+      "1981-21"
+    ],
+    "status": "partial",
+    "note": "Agrachev, Arnold and Davydov report a classification for three-dimensional contact distributions and partial results for four-dimensional quasi-contact distributions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1985-17",
+  "title": "Four-square stabilization and Bott periodicity",
+  "statement": "Does Bott eight-periodicity explain why adding four squares preserves a function singularity’s intersection form?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [
+      {
+        "page": 441,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Gusein-Zade reports that the suggested link with Bott periodicity is unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

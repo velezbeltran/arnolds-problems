@@ -1,0 +1,34 @@
+{
+  "id": "1970-9",
+  "title": "Energy indices on coadjoint orbits",
+  "statement": "Determine generic inertia indices of kinetic energy at critical points on coadjoint orbits and describe their bifurcations.",
+  "topics": [
+    "fluid dynamics",
+    "Lie groups"
+  ],
+  "book": {
+    "page": 9,
+    "comments": [
+      {
+        "page": 237,
+        "authors": [
+          "A.M. Lukatskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Lukatskii distinguishes the unresolved planar indices from the indefinite second variation in dimension three."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

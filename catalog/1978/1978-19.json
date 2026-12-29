@@ -1,0 +1,32 @@
+{
+  "id": "1978-19",
+  "title": "Spatial D₅ bifurcations",
+  "statement": "Describe the topology of type D₅ bifurcations in three-dimensional space.",
+  "topics": [
+    "singularity theory",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 36,
+    "comments": [
+      {
+        "page": 370,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

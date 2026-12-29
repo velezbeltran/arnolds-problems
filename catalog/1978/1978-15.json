@@ -1,0 +1,27 @@
+{
+  "id": "1978-15",
+  "title": "Limit cycle bounds from Newton diagrams",
+  "statement": "Does the Newton diagram alone bound the number of limit cycles bifurcating from a zero of a Newton-nondegenerate field?",
+  "topics": [
+    "dynamical systems",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 36,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

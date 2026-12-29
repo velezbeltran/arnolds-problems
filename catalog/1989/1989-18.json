@@ -1,0 +1,33 @@
+{
+  "id": "1989-18",
+  "title": "Growth of meandric permutations",
+  "statement": "Find asymptotics for the number of bridge orderings realized by a simple river crossing a straight road n times.",
+  "topics": [
+    "combinatorics"
+  ],
+  "book": {
+    "page": 72,
+    "comments": [
+      {
+        "page": 501,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1986-7"
+    ],
+    "status": "open",
+    "note": "Lando’s comment on 1986-7 explicitly includes these permutations and says the leading term is unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

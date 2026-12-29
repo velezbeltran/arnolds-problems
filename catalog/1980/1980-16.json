@@ -1,0 +1,33 @@
+{
+  "id": "1980-16",
+  "title": "Modality of finite-multiplicity real germs",
+  "statement": "Does a finite-multiplicity real function singularity have the same modality before and after complexification?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [
+      {
+        "page": 389,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-6"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev’s related discussion of 1979-6 identifies a codimension discrepancy but leaves several possible explanations for it."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

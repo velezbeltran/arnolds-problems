@@ -1,20 +1,33 @@
 {
   "id": "1956-1",
-  "title": "Can folds increase a square’s perimeter?",
-  "statement": "Can a sheet of square paper be folded into a flat figure whose outer boundary is longer than the boundary of the original square?",
+  "title": "The rumpled dollar",
+  "statement": "Can successive folds and unfolds of a rectangular sheet produce an outline longer than its original perimeter?",
   "topics": [
     "geometry",
-    "origami"
+    "paper folding"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 2,
+    "comments": [
+      {
+        "page": 182,
+        "authors": []
+      },
+      {
+        "page": 182,
+        "authors": [
+          "N.P. Dolbilin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Dolbilin reports that Tarasov constructs realizable folds with arbitrarily large perimeter. The cited work was still in preparation."
   },
   "review": {
     "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "Yes for ordinary origami folds. Petrunin and Yashinski describe a modified crane base, citing a 1998 construction, and explain Tarasov’s 2004 comb construction with unbounded perimeter. The model matters. If every move folds all layers together across a full line, the perimeter cannot increase. No single first year is assigned because of the older origami examples and differing fold conventions.",
+    "finding": "Yes for ordinary origami. Petrunin and Yashinski give a square example based on a modified crane, citing a 1998 construction. A square suffices for the existential question. Tarasov’s 2004 comb construction even allows arbitrarily large perimeter. A more restrictive model that folds every layer across a full line at every step forbids increases. Earlier origami examples and differing conventions complicate priority.",
     "first_resolution_year": null,
     "known_by_year": 1998,
     "resolution_evidence": "indirect",

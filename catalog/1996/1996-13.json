@@ -1,0 +1,35 @@
+{
+  "id": "1996-13",
+  "title": "Critical values of three-pole functions",
+  "statement": "Describe the space of rational functions with three poles and the map assigning to each its critical values.",
+  "topics": [
+    "algebraic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 115,
+    "comments": [
+      {
+        "page": 586,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1970-15",
+      "1991-2"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

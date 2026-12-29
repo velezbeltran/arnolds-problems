@@ -1,0 +1,52 @@
+{
+  "id": "1975-21",
+  "title": "Numerical invariants from Newton diagrams",
+  "statement": "Express numerical invariants of generic singularities, including signature and the genus of a one-dimensional Milnor fiber, through the Newton diagram.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 315,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "The editors consider the numerical problem solved in principle using Khovanskii’s methods relating formulas and geometry."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Both named examples admit formulas in the convenient Newton-nondegenerate complex case. For a plane curve, combine the diagram formulas for the Milnor number μ and branch count r in the Cassou-Noguès–Płoski preprint with the topology of the Milnor fiber to get genus (μ − r + 1)/2. For an isolated surface in three variables, Kerner and Némethi recover the signature from volumes and lattice points, including the correction from size-two Jordan blocks at eigenvalue one. The Łojasiewicz formula adds another numerical invariant. This review verifies these cases without extending the book’s general assessment to every numerical invariant or dimension.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. Cassou-Noguès and A. Płoski, Invariants of plane curve singularities and Newton diagrams, arXiv preprint (2012)",
+        "url": "https://arxiv.org/abs/1207.1600v1",
+        "locator": "Proposition 4.8 and Corollary 5.9 give the branch count and Milnor number for convenient nondegenerate complex plane curves. Theorem 6.4 compares equisingularity types."
+      },
+      {
+        "citation": "P. Portilla Cuadrado and N. Salter, Vanishing cycles, plane curve singularities and framed mapping class groups, Geometry & Topology 25 (2021), 3179–3228",
+        "url": "https://arxiv.org/abs/2004.01208v2",
+        "locator": "§2.1, p. 6, identifies the first Betti number of the connected orientable Milnor fiber with μ and its boundary components with the branches."
+      },
+      {
+        "citation": "D. Kerner and A. Némethi, The Milnor fibre signature is not semi-continuous, Contemporary Mathematics 538 (2011), 369–376",
+        "url": "https://arxiv.org/abs/0907.5252v3",
+        "locator": "§§2.1–2.2, pp. 2–3, give the Newton volume formula and the lattice counts determining the three inertia indices. Example 2.1 evaluates the signature."
+      },
+      {
+        "citation": "S. Brzostowski, T. Krasiński and G. Oleksik, The Łojasiewicz exponent of non-degenerate surface singularities, Canadian Mathematical Bulletin, DOI 10.4153/S0008439523000528 (online 2023)",
+        "url": "https://arxiv.org/abs/2010.06071v1",
+        "locator": "The introduction links 1968-2 and 1975-21 to 1975-1 and distinguishes analytic from topological invariance. Theorem 1 and comment (i) compute the gradient exponent in three variables."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

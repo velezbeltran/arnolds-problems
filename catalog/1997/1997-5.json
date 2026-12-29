@@ -1,0 +1,27 @@
+{
+  "id": "1997-5",
+  "title": "Deciding equivalence without direct tangencies",
+  "statement": "Can an algorithm decide whether two plane circle immersions can be joined through immersions avoiding direct self-tangencies?",
+  "topics": [
+    "plane curves",
+    "computability"
+  ],
+  "book": {
+    "page": 118,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,29 @@
+{
+  "id": "1985-1",
+  "title": "Boundary of fundamental solution systems",
+  "statement": "Classify boundary singularities of the space of fundamental solution systems for linear ordinary differential equations of order n.",
+  "topics": [
+    "differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [],
+    "related": [
+      "1984-1"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

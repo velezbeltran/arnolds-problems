@@ -1,0 +1,27 @@
+{
+  "id": "1979-7",
+  "title": "Envelopes and versal unfoldings",
+  "statement": "Analyze envelopes via versal unfoldings and bifurcation diagrams and explain their symplectic and contact geometry.",
+  "topics": [
+    "singularity theory",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

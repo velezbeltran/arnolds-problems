@@ -1,24 +1,37 @@
 {
   "id": "1984-9",
-  "title": "Finiteness of Dynkin diagrams for an isolated singularity",
-  "statement": "For a fixed isolated complex hypersurface singularity, are there only finitely many Coxeter–Dynkin diagrams associated with distinguished bases of vanishing cycles?",
+  "title": "Finiteness of Dynkin diagrams",
+  "statement": "For a fixed singularity, are there finitely many Dynkin diagrams of strongly distinguished bases of vanishing cycles?",
   "topics": [
-    "singularity theory",
-    "vanishing cycles"
+    "singularity theory"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 53,
+    "comments": [
+      {
+        "page": 432,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "Vassiliev explains how successive reflections give unbounded edge multiplicities and tentatively credits Gabrielov with the argument."
   },
   "review": {
     "status": "disproved",
     "as_of": "2026-12-29",
-    "finding": "Ebeling proves that singularities outside the simple and simple elliptic classes admit arbitrary integral intersection numbers between two members of a distinguished basis, giving infinitely many diagrams. In the simple elliptic case the diagrams are finite even though the bases are infinite. The classification is given in a 2016 preprint, but the earliest negative example has not been dated here.",
+    "finding": "Vassiliev gives a negative answer in the book. Repeated reflections produce diagrams with unbounded edge multiplicity for hyperbolic singularities. He tentatively recalls an earlier seminar argument by Gabrielov, so the first year is uncertain. Ebeling later proves a classification for distinguished bases of isolated hypersurface singularities, with finite diagram sets precisely in the simple and simple elliptic cases.",
     "first_resolution_year": null,
-    "known_by_year": 2016,
+    "known_by_year": 2004,
     "resolution_evidence": "published",
     "sources": [
+      {
+        "citation": "V. A. Vassiliev, comment on 1984-9, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 432–433 give the reflection argument and the qualified attribution to Gabrielov."
+      },
       {
         "citation": "V. A. Vassiliev, Complements of Discriminants of Real Parabolic Function Singularities (2023)",
         "url": "https://arxiv.org/abs/2208.10929v3",

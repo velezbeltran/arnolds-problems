@@ -1,0 +1,27 @@
+{
+  "id": "1985-25",
+  "title": "Strata at the loss of univalence",
+  "statement": "Describe low-codimension strata and bifurcations on the boundary of injectivity for holomorphic maps of a disk into the plane.",
+  "topics": [
+    "complex analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 58,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

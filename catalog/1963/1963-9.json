@@ -1,0 +1,41 @@
+{
+  "id": "1963-9",
+  "title": "Averaging over Lie groups",
+  "statement": "How should the orbit equidistribution in 1963-7 be formulated when a Lie group supplies the time parameter?",
+  "topics": [
+    "ergodic theory",
+    "Lie groups"
+  ],
+  "book": {
+    "page": 4,
+    "comments": [
+      {
+        "page": 212,
+        "authors": []
+      },
+      {
+        "page": 213,
+        "authors": [
+          "R.I. Grigorchuk"
+        ]
+      }
+    ],
+    "related": [
+      "1963-7",
+      "2002-16"
+    ],
+    "status": "partial",
+    "note": "Grigorchuk surveys radial ergodic theorems on several classes of Lie groups and flags an unresolved endpoint at p = 1."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1997-4",
+  "title": "Forward motions of cooriented fronts",
+  "statement": "Compute the directed graph of transitions achievable by forward motion for curves with few crossings and cusps, including the illustrated two-cusp change of coorientation.",
+  "topics": [
+    "contact geometry",
+    "plane curves"
+  ],
+  "book": {
+    "page": 118,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

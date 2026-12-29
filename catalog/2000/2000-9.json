@@ -1,0 +1,37 @@
+{
+  "id": "2000-9",
+  "title": "Sturm–Hurwitz bounds on plane curves",
+  "statement": "Extend the oscillation theorem and associated caustic constraints from the circle to algebraic plane curves of prescribed genus, including singular rational examples.",
+  "topics": [
+    "singularity theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 134,
+    "comments": [
+      {
+        "page": 618,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1996-5",
+      "2002-13"
+    ],
+    "status": "partial",
+    "note": "Sevryuk credits Natanzon with extensions of Sturm–Hurwitz to higher genus and tensors. Further constraints on caustics are addressed in 2002-13."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

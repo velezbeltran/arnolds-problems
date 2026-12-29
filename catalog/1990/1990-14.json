@@ -1,0 +1,33 @@
+{
+  "id": "1990-14",
+  "title": "A Floer complex for contact structures",
+  "statement": "Use a contact analogue of the Hopf invariant to seek a Morse–Floer complex giving contact invariants in higher dimensions or without simple connectivity.",
+  "topics": [
+    "contact topology"
+  ],
+  "book": {
+    "page": 75,
+    "comments": [
+      {
+        "page": 511,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Khesin suggests interpreting symplectic field theory as a contact Floer complex without specifying a full construction from the proposed Hopf invariant."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1981-6",
+  "title": "Thom spaces over Lagrangian Grassmannians",
+  "statement": "Compute the stable graded homotopy rings of the tautological Thom spaces over U(n)/O(n) and U(n)/SO(n).",
+  "topics": [
+    "algebraic topology",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 394,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Vassiliev gives the unoriented ring and reports rational and low-degree integral computations in the oriented case."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1983-7",
+  "title": "Cycles of trigonometric circle maps",
+  "statement": "Bound nondegenerate cycles of degree-n trigonometric circle diffeomorphisms and investigate smooth surjections and rational trigonometric maps.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 51,
+    "comments": [
+      {
+        "page": 424,
+        "authors": [
+          "A.A. Glutsyuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Glutsyuk credits Yakobson and Herman with a sharp bound of 2n for trigonometric diffeomorphisms and reports further rational bounds of uncertain sharpness."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

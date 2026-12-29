@@ -1,15 +1,26 @@
 {
   "id": "1971-4",
-  "title": "Lyapunov instability away from a potential minimum",
-  "statement": "For the Newton equation with a real analytic potential in finite-dimensional Euclidean space, prove that an isolated critical point which is not a local minimum gives a Lyapunov-unstable equilibrium. Consider also isolation after complexification.",
+  "title": "Instability away from potential minima",
+  "statement": "Prove instability for an analytic Newtonian system at an isolated critical point of the potential that is not a minimum, accounting for possible complex isolation.",
   "topics": [
-    "dynamical systems",
-    "classical mechanics"
+    "classical mechanics",
+    "dynamical systems"
   ],
   "book": {
     "page": 10,
-    "status": "unchecked",
-    "note": "Yuan §1.1 cites p. 10 and discusses the optional stronger isolation hypothesis. The commentary has not been checked directly."
+    "comments": [
+      {
+        "page": 250,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1976-29"
+    ],
+    "status": "partial",
+    "note": "Sevryuk distinguishes Palamodov’s proof for two degrees of freedom from his announcement with a proof sketch in arbitrary dimension."
   },
   "review": {
     "status": "solved",

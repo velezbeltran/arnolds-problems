@@ -1,0 +1,32 @@
+{
+  "id": "1993-38",
+  "title": "Deformations of locally hyperbolic surfaces",
+  "statement": "Is the space of closed connected nonconvex locally hyperbolic surfaces in ℝP³ connected, and does every member have a convex plane section?",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 95,
+    "comments": [
+      {
+        "page": 550,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

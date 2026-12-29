@@ -1,0 +1,48 @@
+{
+  "id": "1958-1",
+  "title": "Typical interval exchanges",
+  "statement": "Are mixing rates and other ergodic properties constant for almost all interval lengths for the reversed three-piece exchange and more general permutations with possible flips?",
+  "topics": [
+    "ergodic theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 2,
+    "comments": [
+      {
+        "page": 182,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 183,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      },
+      {
+        "page": 183,
+        "authors": [
+          "A.V. Zorich"
+        ]
+      }
+    ],
+    "related": [
+      "2002-8"
+    ],
+    "status": "partial",
+    "note": "Zorich reviews almost-everywhere unique ergodicity for irreducible interval exchanges and quantitative deviations. The printed program also includes changes of orientation."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

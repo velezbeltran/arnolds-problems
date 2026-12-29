@@ -1,0 +1,43 @@
+{
+  "id": "1989-10",
+  "title": "Rays at a singular characteristic surface",
+  "statement": "Describe rays and wavefronts of hyperbolic variational problems near generic singularities of the symbol’s zero set in two and three spatial dimensions.",
+  "topics": [
+    "partial differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 70,
+    "comments": [
+      {
+        "page": 491,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 492,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [
+      "1978-17",
+      "1988-3"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky describes front and ray singularities in two spatial dimensions and remaining questions involving parabolic degeneracies."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

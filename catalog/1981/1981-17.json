@@ -1,0 +1,27 @@
+{
+  "id": "1981-17",
+  "title": "Complex rotation numbers",
+  "statement": "Relate circle rotation numbers to limiting moduli of elliptic orbit spaces and describe singularities of the continuation in the translation parameter.",
+  "topics": [
+    "dynamical systems",
+    "complex analysis"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

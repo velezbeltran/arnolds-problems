@@ -1,22 +1,31 @@
 {
   "id": "1974-5",
   "title": "Complex reflection groups in singularity theory",
-  "statement": "Exhibit an application of the complex reflection groups in the Shephard–Todd classification to singularity theory.",
+  "statement": "Find uses for the Shephard–Todd complex reflection groups in studying singularities.",
   "topics": [
-    "singularity theory",
-    "reflection groups"
+    "reflection groups",
+    "singularity theory"
   ],
   "book": {
     "page": 20,
-    "status": "unchecked",
-    "note": "Sekiguchi, Remark 5, quotes the question on p. 20 and points to Goryunov’s commentary. The book was not inspected directly."
+    "comments": [
+      {
+        "page": 305,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Goryunov reports that many finite unitary reflection groups occur as monodromy groups of equivariant simple singularities."
   },
   "review": {
     "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "Applications exist. Sekiguchi identifies discriminants associated with families of E₆ and E₇ deformations with the discriminants of the complex reflection groups ST33 and ST34, up to multiplication by constants. Remark 5 explicitly connects this to Arnold’s request and cites earlier work, including Goryunov in 2001. The 2023 example is therefore not dated as the first answer.",
+    "finding": "Goryunov reports realizations of finite unitary reflection groups as monodromy groups of equivariant simple singularities, citing his 1999 paper among the examples. Sekiguchi later identifies discriminants of families of E₆ and E₇ deformations with those of ST33 and ST34 up to constant factors. Earlier applications make a first date uncertain.",
     "first_resolution_year": null,
-    "known_by_year": 2001,
+    "known_by_year": 1999,
     "resolution_evidence": "indirect",
     "sources": [
       {
@@ -28,6 +37,11 @@
         "citation": "V. V. Goryunov, Unitary reflection groups and automorphisms of simple hypersurface singularities, New Developments in Singularity Theory (2001)",
         "url": "https://doi.org/10.1007/978-94-010-0834-1_13",
         "locator": "Chapter pp. 305–328. Identified as an earlier treatment by Sekiguchi, Remark 5 and reference [9]."
+      },
+      {
+        "citation": "V. V. Goryunov, comment on 1974-5, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 305 and reference [2], V. V. Goryunov, Unitary reflection groups associated with singularities of functions with cyclic symmetry, Russian Mathematical Surveys 54 (1999), 873–893."
       }
     ]
   },

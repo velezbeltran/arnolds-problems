@@ -1,0 +1,35 @@
+{
+  "id": "1994-21",
+  "title": "Legendrian lifts of plane immersions",
+  "statement": "Can every knot type in the unit cotangent bundle of the plane be obtained as the Legendrian lift of an immersed circle?",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [
+      {
+        "page": 561,
+        "authors": [
+          "S.V. Chmutov",
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Chmutov and Ferrand credit Shumakovich and independently Goryunov with the plane case and report an extension to arbitrary surfaces."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

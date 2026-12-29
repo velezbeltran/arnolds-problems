@@ -1,0 +1,30 @@
+{
+  "id": "1993-9",
+  "title": "A front deformation with two cusps",
+  "statement": "Can the two illustrated figure-eight fronts be joined through projections of Legendrian immersions into the unit cotangent bundle of the plane with exactly or at most two cusps?",
+  "topics": [
+    "contact geometry",
+    "plane curves"
+  ],
+  "book": {
+    "page": 86,
+    "comments": [],
+    "related": [
+      "1995-9",
+      "1996-6"
+    ],
+    "status": "unclear",
+    "note": "Aicardi’s comment on 1995-9 cites a four-cusp obstruction for reversing a circle’s coorientation while avoiding direct tangencies, leaving the precise illustrated immersion question to be matched."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

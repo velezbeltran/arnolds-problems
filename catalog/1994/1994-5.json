@@ -1,0 +1,34 @@
+{
+  "id": "1994-5",
+  "title": "Projecting and lifting convex curves",
+  "statement": "Does every convex curve in ℝ²ⁿ admit a convex projection two dimensions lower or a convex lift two dimensions higher, and what holds projectively?",
+  "topics": [
+    "convex geometry",
+    "projective geometry"
+  ],
+  "book": {
+    "page": 99,
+    "comments": [
+      {
+        "page": 553,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Sedykh reports that Anisov gave affirmative answers to the projection and lifting questions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1988-26",
+  "title": "High-dimensional covering and packing radii",
+  "statement": "For N equal balls covering or packed inside a unit Euclidean ball, does the limiting ratio of optimal radii as N grows approach √2 in high dimensions?",
+  "topics": [
+    "metric geometry",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 67,
+    "comments": [
+      {
+        "page": 485,
+        "authors": [
+          "A.M. Leontovich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Leontovich derives bounds from packing and covering densities that rule out the suggested limit √2 while leaving the exact asymptotic undetermined."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

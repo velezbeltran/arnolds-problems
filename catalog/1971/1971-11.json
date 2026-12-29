@@ -1,0 +1,39 @@
+{
+  "id": "1971-11",
+  "title": "Dimension of Navier–Stokes attractors",
+  "statement": "Bound the Hausdorff dimension of Navier–Stokes attractors as a function of Reynolds number.",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 11,
+    "comments": [
+      {
+        "page": 254,
+        "authors": [
+          "A.M. Lukatskii"
+        ]
+      }
+    ],
+    "related": [
+      "1989-19",
+      "1992-11",
+      "1994-26",
+      "1994-27"
+    ],
+    "status": "partial",
+    "note": "Lukatskii surveys upper bounds for maximal attractors of two-dimensional flows, leaving the requested range of lower bounds unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

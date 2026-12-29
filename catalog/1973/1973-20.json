@@ -1,0 +1,33 @@
+{
+  "id": "1973-20",
+  "title": "Symmetries of a Rayleigh quotient",
+  "statement": "Find all transformations of functions preserving the ratio of the squared L² norms of a function and its derivative.",
+  "topics": [
+    "functional analysis"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [
+      {
+        "page": 300,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1986-12"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

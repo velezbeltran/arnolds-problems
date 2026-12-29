@@ -1,0 +1,27 @@
+{
+  "id": "1996-1",
+  "title": "Localizing characteristic invariants",
+  "statement": "Can characteristic classes, numbers and other global invariants be recovered from the local algebra of a singularity as in the Eisenbud–Levine index formula?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 112,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

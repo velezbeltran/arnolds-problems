@@ -1,0 +1,27 @@
+{
+  "id": "1993-18",
+  "title": "High-frequency control of inverted pendulums",
+  "statement": "Assess what the differential-algebra approach of Fliess and collaborators adds to the stabilization of inverted single and double pendulums by rapid vibration.",
+  "topics": [
+    "control theory",
+    "mechanics"
+  ],
+  "book": {
+    "page": 88,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

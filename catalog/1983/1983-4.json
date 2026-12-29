@@ -1,15 +1,26 @@
 {
   "id": "1983-4",
-  "title": "Checkerboard imbalance in a line arrangement",
-  "statement": "Draw N distinct straight lines in the real plane and color the complementary regions alternately across every edge. What is the largest possible absolute difference between the two color counts?",
+  "title": "Checkerboard imbalance in line arrangements",
+  "statement": "How large can the difference between the two region counts be in a checkerboard coloring cut out by N affine lines in the real plane?",
   "topics": [
-    "discrete geometry",
-    "combinatorics"
+    "combinatorics",
+    "discrete geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Parpalak and Utkin quote 1983-4 from the English edition on p. 1 of their paper. The wording does not impose general position."
+    "page": 50,
+    "comments": [
+      {
+        "page": 423,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unclear",
+    "note": "Tabachnikov points to Chekanov’s 1986 asymptotic study of maxima of products of linear forms. The note gives no extremal formula."
   },
   "review": {
     "status": "partial",

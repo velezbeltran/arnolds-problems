@@ -1,0 +1,34 @@
+{
+  "id": "1992-11",
+  "title": "Attractor dimensions at low viscosity",
+  "statement": "For Navier–Stokes flow forced proportionally to viscosity, can minimal attractors have unbounded dimension as viscosity falls, and must the least attractor dimension diverge?",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 83,
+    "comments": [
+      {
+        "page": 522,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-11"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

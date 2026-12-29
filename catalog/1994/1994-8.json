@@ -1,0 +1,34 @@
+{
+  "id": "1994-8",
+  "title": "Bennequin inequality in cotangent bundles",
+  "statement": "Find a Bennequin-type inequality for Legendrian curves in the unit cotangent bundle of a surface.",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 99,
+    "comments": [
+      {
+        "page": 554,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Tabachnikov reports upper bounds in terms of HOMFLY and Kauffman polynomials for links in the plane’s contact-element space."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

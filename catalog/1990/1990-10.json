@@ -1,0 +1,34 @@
+{
+  "id": "1990-10",
+  "title": "Diffusion across basin boundaries",
+  "statement": "Justify Fock’s error-function profile for slowly decaying eigenfunctions across basin boundaries in small-diffusion gradient flows with several attractors.",
+  "topics": [
+    "partial differential equations",
+    "asymptotic analysis"
+  ],
+  "book": {
+    "page": 74,
+    "comments": [
+      {
+        "page": 503,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-14"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

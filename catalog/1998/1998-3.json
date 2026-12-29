@@ -1,0 +1,34 @@
+{
+  "id": "1998-3",
+  "title": "Splitting multiple parabolic curves",
+  "statement": "How many simple parabolic curves emerge when a parabolic curve of constant multiplicity is perturbed, particularly near the line at infinity of an affine graph?",
+  "topics": [
+    "projective geometry",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 123,
+    "comments": [
+      {
+        "page": 596,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold reports the respective three- and two-curve conclusions for small parameters in generic one-parameter deformations of the two specified examples."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

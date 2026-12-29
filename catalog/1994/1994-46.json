@@ -1,0 +1,34 @@
+{
+  "id": "1994-46",
+  "title": "Periodic orbits of polynomial fields on a ball",
+  "statement": "Is the number of periodic orbits of period at most T for a polynomial vector field on a compact ball bounded exponentially in T?",
+  "topics": [
+    "polynomial dynamics"
+  ],
+  "book": {
+    "page": 107,
+    "comments": [
+      {
+        "page": 569,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

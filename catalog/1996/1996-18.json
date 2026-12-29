@@ -1,20 +1,36 @@
 {
   "id": "1996-18",
-  "title": "Multiplicity of periodic magnetic trajectories on S²",
-  "statement": "The version cited jointly with 1994-35 asks whether two distinct periodic magnetic trajectories occur at every positive energy on an arbitrary Riemannian two-sphere with positive field strength.",
+  "title": "Closed magnetic orbits in the fiber class",
+  "statement": "Must a generic positive magnetic field on the round sphere yield two closed unit-speed trajectories in the fiber homotopy class, and what holds for divergence-free Legendrian fields?",
   "topics": [
+    "Hamiltonian dynamics",
+    "contact geometry",
     "differential geometry",
     "magnetic flows"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Schneider cites 1994-35 and 1996-18 together for the stated conjecture. The exact division between the two entries has not been checked. Count this as one line of research."
+    "page": 116,
+    "comments": [
+      {
+        "page": 587,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-9",
+      "1982-24",
+      "1984-4",
+      "1994-14",
+      "1994-35",
+      "1996-17"
+    ],
+    "status": "partial",
+    "note": "The statement records existence in sufficiently strong positive magnetic fields, leaving unrestricted strengths and general Legendrian fields for study."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Schneider proves this multiplicity conclusion for nonnegatively curved metrics, including trajectories that bound immersed disks. With stricter curvature pinching he obtains embedded orbits. The cited results leave the unrestricted metric case unverified. See 1994-35 for the distinction between closed and embedded trajectories.",
+    "finding": "For positive field strength on the round sphere, Schneider’s pinching result gives two simple closed magnetic geodesics. Their tangent lifts are in the fiber class, as a simple closed curve on the sphere bounds a disk and its tangent winds once in a trivialization over that disk. The question about arbitrary nonsingular divergence-free Legendrian fields goes beyond magnetic flows.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -37,5 +53,5 @@
     ]
   },
   "priority": "low",
-  "interest": "First check the two printed formulations side by side, especially the required regularity and embeddedness of the trajectories."
+  "interest": "The homotopy class is central here. Embedded curves provide it directly, while a count of immersed periodic orbits alone requires an additional check."
 }

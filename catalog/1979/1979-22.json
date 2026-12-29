@@ -1,0 +1,39 @@
+{
+  "id": "1979-22",
+  "title": "Ovals of fewnomial curves",
+  "statement": "Bound the number of ovals of a real algebraic curve in terms of the number of monomials in its equation.",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 40,
+    "comments": [
+      {
+        "page": 376,
+        "authors": []
+      },
+      {
+        "page": 376,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "solved",
+    "note": "Yakovenko identifies Khovanskii’s fewnomial bounds in Chapter 2, Theorems 4 and 5, as answering the oval-count question."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

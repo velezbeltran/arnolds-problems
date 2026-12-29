@@ -1,0 +1,29 @@
+{
+  "id": "2003-1",
+  "title": "Fermat–Euler statistics and turbulence",
+  "statement": "Arnold discusses irregular periods of modular geometric progressions and their proposed average growth laws.",
+  "topics": [
+    "number theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 150,
+    "comments": [],
+    "related": [
+      "2003-2"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

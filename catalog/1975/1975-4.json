@@ -1,0 +1,26 @@
+{
+  "id": "1975-4",
+  "title": "Upper bases for Newton normal forms",
+  "statement": "Can a Newton-nondegenerate germ be put in normal form using a suitable upper basis, possibly one valid for all higher terms with the same principal part?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 21,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

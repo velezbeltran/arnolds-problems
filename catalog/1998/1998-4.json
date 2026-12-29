@@ -1,0 +1,34 @@
+{
+  "id": "1998-4",
+  "title": "Odd hyperbolic functions on a sphere",
+  "statement": "Can an odd function on S² with hyperbolic spherical second differential off isolated singularities have fewer than six logarithmic poles or yield fewer than eight parabolic curves after smoothing?",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 123,
+    "comments": [
+      {
+        "page": 596,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold proves the six-pole bound for odd generalized first-degree spherical functions and reports the smoothing question open even for rational examples."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

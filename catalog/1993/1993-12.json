@@ -1,16 +1,26 @@
 {
   "id": "1993-12",
-  "title": "Braid action on integral homology of regular orbits",
-  "statement": "Determine the action of the braid group on the integral homology of a regular orbit identified with the cotangent bundle of the full flag manifold. Include restrictions to subgroups from non-isolated singularities of the fibers.",
+  "title": "Braid action on homology of regular orbits",
+  "statement": "Compute how braids and the subgroups associated with singular fibers act on homology of regular SL(n+1, ℂ) coadjoint orbits in the characteristic-polynomial fibration.",
   "topics": [
-    "Lie groups",
     "braid groups",
+    "Lie theory",
+    "Lie groups",
     "algebraic topology"
   ],
   "book": {
     "page": 87,
-    "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 87. The commentary has not been checked."
+    "comments": [
+      {
+        "page": 532,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold proposes using Siersma’s construction for monodromy at infinity but gives no computation of the braid action."
   },
   "review": {
     "status": "solved",

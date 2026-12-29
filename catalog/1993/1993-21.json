@@ -1,0 +1,27 @@
+{
+  "id": "1993-21",
+  "title": "Classifying maps of pairs",
+  "statement": "Determine how Dax’s classification of maps carrying one specified subspace into another relates to classification of diagrams of maps.",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 89,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

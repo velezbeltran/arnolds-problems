@@ -1,0 +1,35 @@
+{
+  "id": "1972-21",
+  "title": "Floquet theory on tori",
+  "statement": "Develop an analogue of Floquet theory for linear systems over a torus.",
+  "topics": [
+    "differential equations"
+  ],
+  "book": {
+    "page": 14,
+    "comments": [
+      {
+        "page": 273,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1963-5"
+    ],
+    "status": "partial",
+    "note": "Sevryuk gives reducibility results for scalar Diophantine systems and examples of both reducible and irreducible quasiperiodic matrix systems."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

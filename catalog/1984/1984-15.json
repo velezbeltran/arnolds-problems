@@ -1,0 +1,35 @@
+{
+  "id": "1984-15",
+  "title": "Invariants of hypersurface complement groups",
+  "statement": "Extract invariants from successive punctured-line bundle presentations of hypersurface complement groups that are independent of the generating loops.",
+  "topics": [
+    "algebraic topology",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [
+      {
+        "page": 434,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-27",
+      "1998-9"
+    ],
+    "status": "solved",
+    "note": "Napolitano’s comment on 1993-27 gives pseudo-homology groups depending only on the isotopy class and independent of projections and base points."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

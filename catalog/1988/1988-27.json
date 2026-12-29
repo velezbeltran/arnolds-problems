@@ -1,0 +1,32 @@
+{
+  "id": "1988-27",
+  "title": "Magnetic return maps near a flat torus",
+  "statement": "Show that the Poincaré map of positive magnetic motion on a nearly flat torus remains homologous to the identity.",
+  "topics": [
+    "magnetic flows",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 67,
+    "comments": [
+      {
+        "page": 489,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "1988-24",
+  "title": "Sums of squares for the eigenvalue discriminant",
+  "statement": "Can the real symmetric eigenvalue discriminant be written as two polynomial or power-series squares, and do analogous codimension bounds hold in the Hermitian cases?",
+  "topics": [
+    "linear algebra",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 67,
+    "comments": [
+      {
+        "page": 483,
+        "authors": [
+          "S.V. Duzhin"
+        ]
+      },
+      {
+        "page": 483,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1997-9",
+      "1998-16",
+      "1999-15"
+    ],
+    "status": "partial",
+    "note": "Duzhin reports Ilyushechkin’s sum-of-squares formulas with many terms, leaving the proposed small numbers of squares unsettled."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

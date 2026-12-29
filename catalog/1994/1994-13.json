@@ -1,20 +1,31 @@
 {
   "id": "1994-13",
-  "title": "Periodic orbits of divergence-free Legendrian fields",
-  "statement": "Study closed orbits of incompressible Legendrian fields on unit cotangent bundles of surfaces. On S³, can a nonsingular divergence-free field tangent to a contact structure have no periodic orbits?",
+  "title": "Periodic orbits of volume-preserving Legendrian fields",
+  "statement": "Study periodic orbits of divergence-free Legendrian fields on unit cotangent bundles of surfaces and on S³, including whether a nonsingular example can have fewer than two.",
   "topics": [
     "contact geometry",
     "dynamical systems"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Bode and Peralta-Salas, p. 3, restate 1994-13 including the surface case and the Seifert question on S³."
+    "page": 100,
+    "comments": [
+      {
+        "page": 557,
+        "authors": [
+          "V.L. Ginzburg"
+        ]
+      }
+    ],
+    "related": [
+      "1981-9"
+    ],
+    "status": "open",
+    "note": "Ginzburg surveys counterexamples to variants of the Seifert conjecture and states that their compatibility with the Legendrian condition is unknown."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For the standard contact structure on S³, Bode and Peralta-Salas prove a vanishing rotation-number condition on periodic orbits. They also construct nonvanishing divergence-free Legendrian fields realizing prescribed Legendrian links whose components have rotation number zero. These constructions with periodic orbits leave the aperiodic case undecided.",
+    "finding": "For the standard contact structure on S³, Bode and Peralta-Salas prove that periodic orbits have zero rotation number. They construct nonvanishing divergence-free Legendrian fields realizing prescribed Legendrian links whose components satisfy this condition. This leaves undecided whether a field with fewer than two closed orbits exists.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -27,5 +38,5 @@
     ]
   },
   "priority": "high",
-  "interest": "The topology restricts exactly which links can be prescribed. A global existence obstruction for a periodic orbit would require a different argument."
+  "interest": "The link realization theorem constrains which periodic orbits can be prescribed. The book asks for a lower bound applying to all fields in the class."
 }

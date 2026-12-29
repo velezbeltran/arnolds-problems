@@ -1,0 +1,34 @@
+{
+  "id": "1994-30",
+  "title": "Least Dirichlet energy under rearrangement",
+  "statement": "Find the infimum of the Dirichlet energy of a given smooth disk function under smooth area-preserving changes of variables.",
+  "topics": [
+    "calculus of variations",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 103,
+    "comments": [
+      {
+        "page": 564,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1986-12"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

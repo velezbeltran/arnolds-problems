@@ -1,0 +1,37 @@
+{
+  "id": "1981-18",
+  "title": "Dynamos in a ball",
+  "statement": "Can a kinematic magnetic dynamo exist in a domain with the topology of a three-ball?",
+  "topics": [
+    "fluid dynamics"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [
+      {
+        "page": 404,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1993-31",
+      "1994-28",
+      "1994-29"
+    ],
+    "status": "solved",
+    "note": "Khesin reports Kozlovskii’s construction of a steady Euler flow in a ball giving exponential magnetic energy growth even with diffusion."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1970-3",
+  "title": "Rotation numbers and Hamiltonian periods",
+  "statement": "How do the rotation numbers of a system reflect whether its Hamiltonian is single-valued?",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 8,
+    "comments": [
+      {
+        "page": 232,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Arnold gives the Kähler case and credits Thurston with showing that the relevant cohomology map can fail to be an isomorphism in general."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1994-33",
+  "title": "Diffusion between nearly integrable tori",
+  "statement": "For n > 2, generic analytic H₀(p) and generic analytic periodic H₁(p,q,ε), can an orbit of H₀ + εH₁ visit any two prescribed neighborhoods of tori on one connected H₀ level component for every sufficiently small nonzero ε?",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 104,
+    "comments": [
+      {
+        "page": 565,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1963-1",
+      "1966-3"
+    ],
+    "status": "open",
+    "note": "The joint discussion under 1963-1, p. 195, explicitly describes this generic diffusion conjecture as unsettled."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Gulkanov’s December 2026 preprint claims the conjecture for n ≥ 3 on bounded action domains with fixed complex neighborhoods and supremum norms. For an open dense set of integrable parts, without convexity, a dense Gδ set of analytic perturbation families is chosen before the tori. For each pair on one level component and each pair of neighborhoods, an orbit joins them for every sufficiently small nonzero ε of either sign. The threshold may depend on those choices. The proof remains provisional. The earlier smooth convex theorem of Cheng and Xue has weaker amplitude quantifiers.",
+    "first_resolution_year": null,
+    "known_by_year": 2026,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "A. Gulkanov, The Arnold Diffusion Conjecture for Generic Analytic Hamiltonian Systems with Three or More Degrees of Freedom, preprint (22 December 2026)",
+        "url": "https://arxiv.org/abs/2612.36634v1",
+        "locator": "§§1.3–1.4, pp. 4–5, compare Arnold’s formulation and previous results. Definitions 3.1 and 3.3, Theorems A and C, and Remarks 3.4–3.5, pp. 27–29, specify the analytic topology, order of choices, parameter dependence and joint genericity."
+      },
+      {
+        "citation": "C.-Q. Cheng and J. Xue, Arnold diffusion for nearly integrable Hamiltonian systems, Science China Mathematics 66 (2023), 1649–1712, doi:10.1007/s11425-022-2118-1",
+        "url": "https://arxiv.org/pdf/1503.04153v5#page=3",
+        "locator": "Preprint version (2019), pp. 2–3, (1.1), Definition 1.2 and Theorem 1.3. For n ≥ 3, positive definite Hessian and Cʳ data (7 ≤ r ≤ ∞), fix finitely many balls centered on an unperturbed energy level above the minimum. The theorem allows any visiting order for a cusp-residual set of perturbations depending on the targets. This means open dense directions and a residual set of small amplitudes for each such direction."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

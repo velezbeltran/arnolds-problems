@@ -1,23 +1,35 @@
 {
   "id": "1996-8",
-  "title": "Counting complex polynomials with given ramification",
-  "statement": "Count monic complex polynomials of degree n with zero coefficient of z^(n−1) and prescribed distinct finite branch values and ramification partitions over them.",
+  "title": "Stratified multiplicities of critical-value maps",
+  "statement": "Compute ordinary and transverse multiplicities of Lyashko–Looijenga maps for polynomials and rational functions with two or three poles along strata and pairs of strata.",
   "topics": [
+    "singularity theory",
+    "algebraic geometry",
     "enumerative geometry",
     "combinatorics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Itenberg and Zvonkine, §1.1, explicitly attribute the complex counting problem to 1996-8."
+    "page": 114,
+    "comments": [
+      {
+        "page": 585,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1970-15",
+      "1991-2"
+    ],
+    "status": "partial",
+    "note": "The printed entry credits Zvonkine with the polynomial case and states that the transverse multiplicities agree across the different families."
   },
   "review": {
-    "status": "solved",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Itenberg and Zvonkine identify the count with minimal factorizations of an n-cycle having prescribed cycle types and describe the complex problem as fully solved. They credit the 1992 combinatorial work of Goulden and Jackson and the 1997–99 Lyashko–Looijenga work of Zvonkine and Lando. The result predates the English edition. Priority among the equivalent formulations has not been adjudicated.",
+    "finding": "Itenberg and Zvonkine explain the polynomial count via factorizations of an n-cycle with prescribed cycle types, crediting Goulden and Jackson and the work of Zvonkine and Lando. The printed problem reports the polynomial case and common transverse multiplicities. The cited polynomial counts alone leave the full analysis of ordinary multiplicities for two and three poles unverified.",
     "first_resolution_year": null,
-    "known_by_year": 1999,
-    "resolution_evidence": "indirect",
+    "known_by_year": null,
+    "resolution_evidence": null,
     "sources": [
       {
         "citation": "I. Itenberg and D. Zvonkine, Hurwitz numbers for real polynomials, revised preprint (2018)",

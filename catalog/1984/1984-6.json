@@ -1,0 +1,34 @@
+{
+  "id": "1984-6",
+  "title": "Generic Poisson germs in three dimensions",
+  "statement": "Define a suitable notion of genericity for the space of Poisson structures on ℝ³ and classify the resulting germs.",
+  "topics": [
+    "Poisson geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 53,
+    "comments": [
+      {
+        "page": 426,
+        "authors": [
+          "B.S. Kruglikov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Kruglikov describes formal normal forms and special linearization results, with degeneracy along subvarieties still requiring classification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

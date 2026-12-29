@@ -1,0 +1,29 @@
+{
+  "id": "1999-5",
+  "title": "Resolution graphs and moduli of curves",
+  "statement": "List resolution graphs for simple curve singularities, relate them to semigroup classification and test whether moduli arise exactly when the resolutions acquire moduli.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 128,
+    "comments": [],
+    "related": [
+      "1999-2"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

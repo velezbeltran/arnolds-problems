@@ -1,0 +1,34 @@
+{
+  "id": "1982-11",
+  "title": "Gravity and caustic transitions",
+  "statement": "Show that gravity preserves the topological types of caustic transitions in dust with generic potential initial flow.",
+  "topics": [
+    "fluid dynamics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 48,
+    "comments": [
+      {
+        "page": 417,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-14"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky’s comment on 1981-14 establishes the same caustic birth with gravity for generic analytic data in one spatial dimension."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

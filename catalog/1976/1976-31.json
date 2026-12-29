@@ -1,0 +1,34 @@
+{
+  "id": "1976-31",
+  "title": "Algorithmic decidability of polynomial stability",
+  "statement": "Is equilibrium stability undecidable for rational polynomial systems, and how does this relate to existence of planar limit cycles and positivity of Abelian integrals?",
+  "topics": [
+    "dynamical systems",
+    "computability"
+  ],
+  "book": {
+    "page": 30,
+    "comments": [
+      {
+        "page": 339,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-4"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

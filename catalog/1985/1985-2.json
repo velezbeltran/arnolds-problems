@@ -1,0 +1,34 @@
+{
+  "id": "1985-2",
+  "title": "Chebyshev boundary singularities",
+  "statement": "Describe how the set of Chebyshev systems of functions becomes singular at its boundary.",
+  "topics": [
+    "singularity theory",
+    "analysis"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 436,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1984-1"
+    ],
+    "status": "solved",
+    "note": "Shapiro’s comment on 1984-1 identifies generic boundary singularities for disconjugate equations with sections of a real flag variety’s nontransversality locus."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

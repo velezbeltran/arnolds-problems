@@ -1,0 +1,34 @@
+{
+  "id": "1973-5",
+  "title": "Implicit differential equations",
+  "statement": "Find normal forms and bifurcations for differential equations that cannot be solved explicitly for the derivatives.",
+  "topics": [
+    "differential equations",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 295,
+        "authors": [
+          "A.A. Davydov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Davydov describes normal forms for generic first-order equations near folds and explains why pleated singularities require moduli."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

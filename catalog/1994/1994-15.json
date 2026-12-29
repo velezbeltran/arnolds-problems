@@ -1,0 +1,48 @@
+{
+  "id": "1994-15",
+  "title": "Convexity and osculating hyperplanes",
+  "statement": "Does avoiding any further intersections with each osculating hyperplane imply convexity, and what are the components and boundary strata of the space of convex projective curves?",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 100,
+    "comments": [
+      {
+        "page": 559,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      },
+      {
+        "page": 559,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      },
+      {
+        "page": 559,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [
+      "1984-1"
+    ],
+    "status": "partial",
+    "note": "Anisov and Uribe-Vargas disprove the proposed convexity criterion above dimension two, and Shapiro reports homotopy and component results for the space of convex curves."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

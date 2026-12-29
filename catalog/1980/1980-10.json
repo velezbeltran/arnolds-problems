@@ -1,0 +1,32 @@
+{
+  "id": "1980-10",
+  "title": "Hodge methods for superpositions",
+  "statement": "Use information about the dimensions of cycles encoded in mixed Hodge structures to study superpositions of functions.",
+  "topics": [
+    "Hodge theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [],
+    "related": [
+      "1972-27",
+      "1976-34",
+      "1979-10",
+      "1985-18"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

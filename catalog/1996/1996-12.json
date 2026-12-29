@@ -1,0 +1,27 @@
+{
+  "id": "1996-12",
+  "title": "Cohomology of braid subgroups from coverings",
+  "statement": "Compute group cohomology for the subgroups arising from polynomial and Laurent-polynomial critical-value coverings of the swallowtail complement.",
+  "topics": [
+    "braid groups",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 115,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

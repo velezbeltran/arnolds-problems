@@ -1,0 +1,40 @@
+{
+  "id": "1984-16",
+  "title": "Newton polygons and torus limit cycles",
+  "statement": "For angular x and y, bound the limit cycles of dy/dx = f(x,y) using the Newton polygon of the trigonometric polynomial f.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [
+      {
+        "page": 434,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      },
+      {
+        "page": 434,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1980-2",
+      "1982-5"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s comment on 1980-2 reports at most two cycles in trigonometric degree one and examples with at least six in degree two."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

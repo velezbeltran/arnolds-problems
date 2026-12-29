@@ -1,0 +1,34 @@
+{
+  "id": "1984-23",
+  "title": "A graded theory of reversible systems",
+  "statement": "Construct a graded framework with reversible systems in even degree and Hamiltonian systems in odd degree.",
+  "topics": [
+    "dynamical systems",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 435,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-3"
+    ],
+    "status": "open",
+    "note": "Sevryuk explicitly calls the unified graded theory unsolved in his comment on 1983-3."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

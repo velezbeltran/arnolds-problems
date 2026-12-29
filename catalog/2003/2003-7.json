@@ -1,0 +1,29 @@
+{
+  "id": "2003-7",
+  "title": "Near-maximal dimensions and Young diagram limits",
+  "statement": "Count diagrams whose representation dimensions are close to maximal, and seek analogues of limit shapes and dimension statistics for other Coxeter groups and Lie algebras.",
+  "topics": [
+    "representation theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 165,
+    "comments": [],
+    "related": [
+      "2003-5"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

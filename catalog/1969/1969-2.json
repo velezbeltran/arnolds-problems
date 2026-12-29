@@ -1,0 +1,34 @@
+{
+  "id": "1969-2",
+  "title": "Prescribing Gaussian curvature locally",
+  "statement": "Which planar function germs arise as Gaussian curvature of a graph, either directly or after a smooth change of coordinates?",
+  "topics": [
+    "differential geometry",
+    "partial differential equations"
+  ],
+  "book": {
+    "page": 8,
+    "comments": [
+      {
+        "page": 226,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1998-5"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

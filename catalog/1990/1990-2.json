@@ -1,0 +1,27 @@
+{
+  "id": "1990-2",
+  "title": "Topologically necessary umbilics",
+  "statement": "Reformulate the classification of umbilics as Lagrangian singularities and conjecture when topology forces their occurrence.",
+  "topics": [
+    "symplectic topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 73,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

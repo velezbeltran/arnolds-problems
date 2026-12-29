@@ -1,0 +1,35 @@
+{
+  "id": "1981-23",
+  "title": "Inflections of projective surfaces",
+  "statement": "Count inflections of each kind on degree-d surfaces in complex projective three-space.",
+  "topics": [
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [
+      {
+        "page": 407,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "solved",
+    "note": "Vassiliev credits Kulikov with a solution and notes that the answer had appeared in classical work."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1982-23",
+  "title": "Obstacles of higher codimension",
+  "statement": "Analyze singularities of paths around obstacles of codimension greater than one.",
+  "topics": [
+    "singularity theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 50,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

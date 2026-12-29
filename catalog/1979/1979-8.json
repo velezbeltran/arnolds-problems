@@ -1,0 +1,33 @@
+{
+  "id": "1979-8",
+  "title": "Irreducibility of caustics",
+  "statement": "Explain irreducibility of caustics and determine the number of irreducible components of their singular loci.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [
+      {
+        "page": 372,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Vassiliev derives irreducibility from degenerate quadratic forms and describes one to three singular-locus components using the quadratic and cubic terms."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

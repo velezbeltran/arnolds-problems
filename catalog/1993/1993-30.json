@@ -1,0 +1,34 @@
+{
+  "id": "1993-30",
+  "title": "Normal forms of Stokes surfaces",
+  "statement": "Compare the normal forms for Stokes surfaces obtained by Neishtadt and Lando.",
+  "topics": [
+    "asymptotic analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 93,
+    "comments": [
+      {
+        "page": 546,
+        "authors": [
+          "Yu.M. Baryshnikov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Baryshnikov describes contractible chambers and polyhedral links in a polynomial model of Stokes sets without directly comparing the proposed normal forms."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

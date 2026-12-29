@@ -1,0 +1,27 @@
+{
+  "id": "1972-25",
+  "title": "Milnor monodromy and central loops",
+  "statement": "Relate Milnor monodromy to the local group of the bifurcation complement for linear perturbations and test whether a central N-fold loop acts trivially on vanishing cycles.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 14,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

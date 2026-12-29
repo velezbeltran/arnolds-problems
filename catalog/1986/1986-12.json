@@ -1,0 +1,39 @@
+{
+  "id": "1986-12",
+  "title": "Zero-level singularities of steady Euler flows",
+  "statement": "Classify generic zero-level singularities of planar solutions of Δu = f(u) and their bifurcations of codimension one and two.",
+  "topics": [
+    "partial differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 60,
+    "comments": [
+      {
+        "page": 456,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1973-20",
+      "1973-26",
+      "1987-11",
+      "1994-30"
+    ],
+    "status": "unclear",
+    "note": "Khesin cites numerical work and topological restrictions on stationary Euler flows without reporting the requested bifurcation classification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

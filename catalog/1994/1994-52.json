@@ -1,15 +1,26 @@
 {
   "id": "1994-52",
-  "title": "An explicit uniform bound for zeros of Abelian integrals",
-  "statement": "Bound the isolated real zeros of the integral of P dx + Q dy over regular real ovals of H(x,y) = h as h varies, for prescribed polynomial degrees of H, P and Q.",
+  "title": "Real zeros of complete Abelian integrals",
+  "statement": "Bound the real zeros of integrals of polynomial one-forms of fixed degree over ovals in a polynomial Hamiltonian’s level sets.",
   "topics": [
     "dynamical systems",
+    "algebraic geometry",
     "real algebraic geometry"
   ],
   "book": {
-    "page": null,
+    "page": 108,
+    "comments": [
+      {
+        "page": 571,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6",
+      "1979-16"
+    ],
     "status": "unchecked",
-    "note": "Bravo and coauthors, p. 6, quote 1994-52 as the polynomial Hamiltonian case. The date here tracks the first explicit uniform bound."
+    "note": ""
   },
   "review": {
     "status": "solved",

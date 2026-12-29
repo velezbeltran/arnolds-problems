@@ -1,0 +1,34 @@
+{
+  "id": "1985-20",
+  "title": "Components of homogeneous vector fields",
+  "statement": "Classify nondegenerate homogeneous fields of fixed degree up to homotopy and determine the largest index for cubic fields in ℝ³.",
+  "topics": [
+    "differential topology",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [
+      {
+        "page": 442,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Khesin reports Kharlamov’s low-degree classification, including eight cubic classes, while higher degrees remain unsettled."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

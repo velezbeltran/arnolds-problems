@@ -1,0 +1,32 @@
+{
+  "id": "1976-26",
+  "title": "Bifurcation diagrams from automorphic forms",
+  "statement": "Find the construction for surface singularities from automorphic forms corresponding to bifurcation diagrams of simple singularities from regular polyhedra.",
+  "topics": [
+    "singularity theory",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 29,
+    "comments": [
+      {
+        "page": 337,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

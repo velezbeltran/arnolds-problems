@@ -1,0 +1,37 @@
+{
+  "id": "1972-17",
+  "title": "Torus fixed points with zero mean displacement",
+  "statement": "Prove lower bounds of four fixed points with multiplicity and three distinct ones for an area- and center-preserving two-torus diffeomorphism homotopic to the identity.",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 268,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-3",
+      "1972-33",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "solved",
+    "note": "Sevryuk’s comment on 1972-33 credits Conley and Zehnder with both multiplicity and distinct-point bounds for standard symplectic tori."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

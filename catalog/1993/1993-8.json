@@ -1,0 +1,29 @@
+{
+  "id": "1993-8",
+  "title": "Vanishing Chern classes in the local ring",
+  "statement": "Encode the strata induced by singularities of a dual hypersurface in the original singularity’s local ring and compute their discrete invariants.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 86,
+    "comments": [],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

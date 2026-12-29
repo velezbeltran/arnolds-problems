@@ -1,0 +1,39 @@
+{
+  "id": "1990-22",
+  "title": "Positive rational curves in complex surfaces",
+  "statement": "Describe neighborhoods of embedded Riemann spheres of positive self-intersection in complex surfaces.",
+  "topics": [
+    "complex geometry"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 513,
+        "authors": []
+      },
+      {
+        "page": 513,
+        "authors": [
+          "M.B. Mishustin"
+        ]
+      }
+    ],
+    "related": [
+      "1989-11"
+    ],
+    "status": "solved",
+    "note": "Mishustin attributes the classification of positive sphere neighborhoods to his 1993 paper."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

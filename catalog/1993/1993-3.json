@@ -1,20 +1,29 @@
 {
   "id": "1993-3",
-  "title": "Vertex bifurcations and vanishing flattenings",
-  "statement": "Study the bifurcation of vertices near a generic umbilic in a two-parameter deformation, especially the transition between four and six vertices, and its relation to disappearing flattenings of space curves.",
+  "title": "The transition from four to six vertices",
+  "statement": "Describe the bifurcation surface and possible moduli for the change from four to six curvature extrema on plane level curves near a minimum with isotropic Hessian.",
   "topics": [
     "differential geometry",
     "singularity theory"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Capitanio and Diatta, pp. 2 and 6, connect this question to 1993-3 and Uribe-Vargas’s commentary. The precise scope of the printed problem needs verification."
+    "page": 84,
+    "comments": [
+      {
+        "page": 529,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Uribe-Vargas obtains six-cusp sections and at most one modulus for the related flattening diagram in smooth and formal categories, leaving its exact modality undecided."
   },
   "review": {
-    "status": "unclear",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Capitanio and Diatta credit Uribe-Vargas with proving that the four-to-six transition is described by a hypocycloidal cup. Their paper distinguishes this vertex bifurcation from a related flattening problem. It is unclear whether this resolves every part of the numbered entry.",
+    "finding": "Capitanio and Diatta credit Uribe-Vargas with the six-cusped cup description of the vertex transition. The commentary on pp. 529–530 reduces the problem to circle functions and proves an at-most-one-modulus result for the related flattening diagram in smooth and formal categories. It leaves the exact modality undecided.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -27,5 +36,5 @@
     ]
   },
   "priority": "medium",
-  "interest": "An explicit two-parameter family allows the bifurcation to be visualized. Confirm which singularity is central in the book before assigning a resolution date."
+  "interest": "The shape of horizontal slices can be compared directly with a six-cusped hypocycloid. Classifying the entire surface under smooth coordinate changes requires finer invariants."
 }

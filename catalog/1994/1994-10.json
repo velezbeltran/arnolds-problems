@@ -1,0 +1,40 @@
+{
+  "id": "1994-10",
+  "title": "Counting curve types by crossings and index",
+  "statement": "Determine the growth in isotopy classes of immersed plane or spherical circles with n double points and test whether the index distribution becomes Gaussian.",
+  "topics": [
+    "plane curves",
+    "enumerative combinatorics"
+  ],
+  "book": {
+    "page": 99,
+    "comments": [
+      {
+        "page": 555,
+        "authors": [
+          "S.V. Duzhin"
+        ]
+      },
+      {
+        "page": 556,
+        "authors": [
+          "S.K. Lando"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Duzhin describes finite enumerations and Lando gives an exponential upper bound, leaving precise asymptotics and index statistics unsettled."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

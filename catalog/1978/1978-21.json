@@ -1,0 +1,26 @@
+{
+  "id": "1978-21",
+  "title": "Sweeping a D₄ bicaustic",
+  "statement": "Classify triples of generic plane curves with common nonzero initial velocity under shared coordinate and time changes, also restricting time changes to translations.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 37,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

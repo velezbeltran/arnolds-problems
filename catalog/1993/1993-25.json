@@ -1,15 +1,28 @@
 {
   "id": "1993-25",
-  "title": "Normal forms for neighborhoods of pseudoholomorphic elliptic curves",
-  "statement": "How far does the Floquet-type theory of neighborhoods of elliptic curves extend to nonintegrable almost complex structures? In particular, can a neighborhood be modeled by the normal bundle?",
+  "title": "Bifurcations of almost complex elliptic curves",
+  "statement": "Extend the bifurcation theory of elliptic curves to almost complex surfaces, including normal bundles, resonances and neighborhoods of each self-intersection type.",
   "topics": [
+    "complex geometry",
+    "bifurcation theory",
     "almost complex geometry",
     "normal forms"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Kruglikov’s introduction, p. 2, cites 1993-25 and the 2004 edition. Proposition 23 addresses one precise version."
+    "page": 90,
+    "comments": [
+      {
+        "page": 537,
+        "authors": [
+          "B.S. Kruglikov"
+        ]
+      }
+    ],
+    "related": [
+      "1993-1"
+    ],
+    "status": "partial",
+    "note": "Kruglikov identifies first-order obstructions from the Nijenhuis tensor to carrying the holomorphic normal-bundle model over to an almost complex torus."
   },
   "review": {
     "status": "partial",

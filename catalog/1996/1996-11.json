@@ -1,0 +1,27 @@
+{
+  "id": "1996-11",
+  "title": "Exterior lines of a convex curve",
+  "statement": "Determine existence and topology of lines in ℝP²ⁿ through each point of which pass 2n tangent hyperplanes to a given convex curve.",
+  "topics": [
+    "projective geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 114,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The printed entry credits Anisov and Gusein-Zade with an affirmative solution without giving the topology explicitly."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

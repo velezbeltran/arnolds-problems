@@ -1,0 +1,34 @@
+{
+  "id": "1993-43",
+  "title": "Cusp removal under the optical constraint",
+  "statement": "Can an immersed or embedded Lagrangian cylinder in the unit cotangent bundle retain the prescribed ends of a convex curve’s normal cylinder and project without cusps?",
+  "topics": [
+    "symplectic geometry",
+    "caustics"
+  ],
+  "book": {
+    "page": 96,
+    "comments": [
+      {
+        "page": 551,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-41"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

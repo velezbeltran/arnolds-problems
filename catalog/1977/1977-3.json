@@ -1,0 +1,33 @@
+{
+  "id": "1977-3",
+  "title": "Unimodal boundary singularities",
+  "statement": "Classify singularities with one modulus in the presence of a boundary.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 32,
+    "comments": [
+      {
+        "page": 346,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Goryunov credits Matov with classifications of both unimodal and bimodal boundary singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

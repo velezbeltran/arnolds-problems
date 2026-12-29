@@ -1,0 +1,27 @@
+{
+  "id": "1995-4",
+  "title": "Higher inflections near algebraic ovals",
+  "statement": "Count points of unusually high contact with quartics near circles and cubic or quartic ovals, and investigate changing bounds and convexity for arbitrary contact degrees.",
+  "topics": [
+    "differential geometry",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 110,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

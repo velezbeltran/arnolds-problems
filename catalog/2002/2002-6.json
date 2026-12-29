@@ -1,0 +1,34 @@
+{
+  "id": "2002-6",
+  "title": "Transitions in optimized spatial averages",
+  "statement": "Classify generic changes in the optimum of a spatial average on a compact Riemannian manifold as the data and bounds on the density vary.",
+  "topics": [
+    "optimization",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 143,
+    "comments": [
+      {
+        "page": 624,
+        "authors": []
+      }
+    ],
+    "related": [
+      "2000-11"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

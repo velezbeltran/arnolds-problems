@@ -1,0 +1,41 @@
+{
+  "id": "1985-7",
+  "title": "Stabilization of singularity invariants",
+  "statement": "Prove stability results for bifurcation complement cohomology, adjacency multiplicities, growth rates, hyperbolicity boundaries and Vassiliev’s complex of strata.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [
+      {
+        "page": 436,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-19",
+      "1975-24",
+      "1976-28",
+      "1980-15",
+      "1985-22",
+      "1998-8"
+    ],
+    "status": "partial",
+    "note": "Vassiliev reports stabilization of cohomology for discriminant and caustic complements, among other cases."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

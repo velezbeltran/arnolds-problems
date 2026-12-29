@@ -1,0 +1,35 @@
+{
+  "id": "1990-20",
+  "title": "Multiplicity of iterated fixed points",
+  "statement": "If a fixed point of a smooth real map germ has finite multiplicity for every iterate, must these multiplicities grow at most exponentially?",
+  "topics": [
+    "dynamical systems",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 513,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

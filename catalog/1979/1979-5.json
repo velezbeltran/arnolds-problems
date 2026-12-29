@@ -1,0 +1,27 @@
+{
+  "id": "1979-5",
+  "title": "Characteristic classes from caustic complements",
+  "statement": "Use stable cohomology of caustic complements to construct characteristic classes of Lagrangian singularities.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,32 @@
+{
+  "id": "1994-32",
+  "title": "Asymptotics of oscillation indices",
+  "statement": "Determine how the maximal oscillation indices of generic families of oscillatory integrals grow with the number of parameters.",
+  "topics": [
+    "asymptotic analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 103,
+    "comments": [
+      {
+        "page": 565,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

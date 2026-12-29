@@ -1,0 +1,32 @@
+{
+  "id": "1989-15",
+  "title": "Nodal domains and peaks on the sphere",
+  "statement": "Determine the largest numbers of nodal domains and maxima of a degree-n spherical harmonic.",
+  "topics": [
+    "spectral theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 71,
+    "comments": [
+      {
+        "page": 500,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

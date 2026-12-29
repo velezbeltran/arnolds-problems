@@ -1,0 +1,34 @@
+{
+  "id": "1978-7",
+  "title": "Strong resonances in three frequencies",
+  "statement": "Identify the three-frequency resonances playing the role of strong resonances in two-frequency Hamiltonian systems.",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [
+      {
+        "page": 363,
+        "authors": [
+          "A.I. Neishtadt",
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Neishtadt and Sevryuk interpret strong resonances through minimal orders changing the bifurcation type and identify the three-frequency case as open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

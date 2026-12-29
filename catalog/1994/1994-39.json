@@ -1,0 +1,35 @@
+{
+  "id": "1994-39",
+  "title": "Analytic tests for polynomial integrability",
+  "statement": "Is integrability of nonlinear polynomial vector fields in dimension above one undecidable by the analytic operations of 1994-38?",
+  "topics": [
+    "dynamical systems",
+    "real analysis"
+  ],
+  "book": {
+    "page": 105,
+    "comments": [
+      {
+        "page": 567,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1994-41",
+      "1994-42"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1972-28",
+  "title": "A characteristic class of polynomial foliations",
+  "statement": "Compute the degree-three class of foliations defined by polynomial levels or polynomial one-forms off their singularities in the complex projective plane.",
+  "topics": [
+    "foliation theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 15,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

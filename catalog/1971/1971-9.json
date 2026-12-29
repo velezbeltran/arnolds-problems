@@ -1,0 +1,48 @@
+{
+  "id": "1971-9",
+  "title": "Limit cycles in discrete time",
+  "statement": "Formulate a discrete-time version of Hilbert’s question about numbers of limit cycles.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 11,
+    "comments": [
+      {
+        "page": 252,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1988-7",
+      "1989-2",
+      "1990-1",
+      "1990-20",
+      "1990-21",
+      "1992-12",
+      "1992-13",
+      "1992-14",
+      "1994-45",
+      "1994-46",
+      "1994-47",
+      "1994-48",
+      "1994-49",
+      "1994-50"
+    ],
+    "status": "partial",
+    "note": "Yakovenko proposes bounding finite residence on algebraic sets and reports a solution by Novikov and Yakovenko for dimension-preserving polynomial maps."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

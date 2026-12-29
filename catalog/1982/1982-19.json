@@ -1,0 +1,27 @@
+{
+  "id": "1982-19",
+  "title": "Germs of symplectic correspondences",
+  "statement": "Classify germs of multivalued symplectic transformations viewed as correspondences in product spaces.",
+  "topics": [
+    "symplectic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 49,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

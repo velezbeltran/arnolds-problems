@@ -1,0 +1,39 @@
+{
+  "id": "1975-17",
+  "title": "Defining a series of singularities",
+  "statement": "Give an intrinsic criterion for singularities to belong to a common series.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 312,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      },
+      {
+        "page": 312,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Goryunov and Gusein-Zade describe Siersma’s approach via limits with nonisolated singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

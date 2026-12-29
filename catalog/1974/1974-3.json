@@ -1,0 +1,27 @@
+{
+  "id": "1974-3",
+  "title": "Exceptional moduli of parabolic singularities",
+  "statement": "Find moduli where the allowed splittings of a parabolic critical point change type and identify special features of the corresponding elliptic curves.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 19,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

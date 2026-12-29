@@ -1,15 +1,25 @@
 {
   "id": "1974-6",
-  "title": "Which topological theories have symplectic counterparts?",
-  "statement": "Identify constructions or theories from topology with meaningful counterparts in symplectic geometry.",
+  "title": "Symplectic analogues of topological theories",
+  "statement": "Which topological theories have symplectic counterparts analogous to the passage from index theory to symplectic fixed-point questions?",
   "topics": [
-    "symplectic topology",
-    "dynamical systems"
+    "symplectic geometry",
+    "topology"
   ],
   "book": {
     "page": 20,
-    "status": "unchecked",
-    "note": "Gong, Wang and Xue report p. 20. Their brief description supports the general question, with any further prompts in the book still to be checked."
+    "comments": [
+      {
+        "page": 306,
+        "authors": [
+          "V.I. Arnold",
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold and Khesin give eight references on symplectic topology without a verdict on the full program."
   },
   "review": {
     "status": "partial",

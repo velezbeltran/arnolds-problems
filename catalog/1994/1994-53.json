@@ -1,0 +1,33 @@
+{
+  "id": "1994-53",
+  "title": "Periodic orbits near a rotation domain",
+  "statement": "Does every boundary point of a maximal holomorphic annulus of irrational rotation admit arbitrarily close periodic points whose whole orbits stay near the boundary, at least generically?",
+  "topics": [
+    "complex dynamics"
+  ],
+  "book": {
+    "page": 109,
+    "comments": [
+      {
+        "page": 571,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-20"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

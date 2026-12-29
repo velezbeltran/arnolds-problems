@@ -1,0 +1,32 @@
+{
+  "id": "1988-28",
+  "title": "Strong magnetic fields on an arbitrary torus",
+  "statement": "Prove that sufficiently large prescribed geodesic curvature makes the torus return map homologous to the identity for any Riemannian metric.",
+  "topics": [
+    "magnetic flows",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 68,
+    "comments": [
+      {
+        "page": 489,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

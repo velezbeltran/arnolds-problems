@@ -1,0 +1,36 @@
+{
+  "id": "1996-9",
+  "title": "Barner’s strongly convex curves",
+  "statement": "Describe components, boundary singularities, duality, projections and suspensions for projective curves where any n−1 points in ℝPⁿ lie on a hyperplane avoiding the remaining curve.",
+  "topics": [
+    "projective geometry",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 114,
+    "comments": [
+      {
+        "page": 586,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [
+      "1998-7"
+    ],
+    "status": "partial",
+    "note": "Sedykh finds open sets of strongly convex curves with no convex projection and characterizes the possible sets of projection centers."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,20 +1,29 @@
 {
   "id": "1996-2",
-  "title": "Topology of plane immersions avoiding fourfold points",
-  "statement": "Calculate the topology of the space of immersed plane circles with no fourfold self-intersections. One target is its first cohomology in each component of the space of immersions.",
+  "title": "Complements of strata of plane immersions",
+  "statement": "Compute fundamental groups and cohomology after deleting strata of codimension at least two from plane immersions and compare with stabilized versal deformations.",
   "topics": [
     "algebraic topology",
     "plane curves"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Vassiliev, p. 4, footnote 1, attributes this calculation to 1996-2 in the forthcoming Phasis collection. Verify numbering and wording in the English edition."
+    "page": 112,
+    "comments": [
+      {
+        "page": 578,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Vassiliev describes a discriminant resolution and low-order cohomology for plane immersions avoiding quadruple points."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Vassiliev uses a resolution of the discriminant to compute the start of the order filtration on the first cohomology of the complement. Theorem 3 reaches order five with integer and finite coefficients. This finite-order calculation does not give the whole group.",
+    "finding": "For immersions avoiding fourfold points, Vassiliev uses a resolution of the discriminant to compute the first cohomology through order five with integer and finite coefficients. This treats one excluded locus and part of one cohomology group. The other strata, fundamental groups and stabilization question require separate analysis.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

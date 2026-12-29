@@ -1,0 +1,35 @@
+{
+  "id": "1988-16",
+  "title": "Iterated discriminants and higher braids",
+  "statement": "For successive projections of the universal centered polynomial hypersurface, determine asphericity and fundamental groups of discriminant complements and interpret higher Zariski relations.",
+  "topics": [
+    "algebraic topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 64,
+    "comments": [
+      {
+        "page": 482,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-27",
+      "1998-9"
+    ],
+    "status": "partial",
+    "note": "Arnold’s comment on 1998-9 identifies the first two discriminants and explains why coordinate and generic projections differ starting at the third."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

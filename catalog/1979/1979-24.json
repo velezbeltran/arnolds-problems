@@ -1,0 +1,40 @@
+{
+  "id": "1979-24",
+  "title": "Complex orientations and rigid isotopy",
+  "statement": "Does the isotopy type of a plane M-curve with its complex orientation determine its component in the smooth projective real curve space of fixed degree?",
+  "topics": [
+    "real algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 40,
+    "comments": [
+      {
+        "page": 377,
+        "authors": []
+      },
+      {
+        "page": 377,
+        "authors": [
+          "V.M. Kharlamov"
+        ]
+      }
+    ],
+    "related": [
+      "1979-17"
+    ],
+    "status": "disproved",
+    "note": "Kharlamov reports Marin’s counterexamples using the positions of ovals relative to specially chosen real lines."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

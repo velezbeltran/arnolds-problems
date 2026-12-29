@@ -1,0 +1,44 @@
+{
+  "id": "1998-25",
+  "title": "Affine representatives for conjugacy classes",
+  "statement": "Can one select exactly one matrix per complex similarity class of a fixed size so that the selected matrices form a collection of affine subspaces?",
+  "topics": [
+    "linear algebra",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 127,
+    "comments": [
+      {
+        "page": 613,
+        "authors": []
+      },
+      {
+        "page": 613,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 613,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold describes an affine choice in size two and reports low-dimensional progress, while Kontsevich explains the cyclic-matrix case."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

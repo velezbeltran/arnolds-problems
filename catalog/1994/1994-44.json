@@ -1,0 +1,32 @@
+{
+  "id": "1994-44",
+  "title": "Unbounded components of pseudoperiodic curves",
+  "statement": "Must a nonperiodic curve in ℝⁿ defined as a fiber of a rank-(n−1) linear map plus a periodic term have just one noncompact component?",
+  "topics": [
+    "topology",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 106,
+    "comments": [
+      {
+        "page": 568,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "The printed entry attributes a counterexample to uniqueness of the noncompact component to Panov."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

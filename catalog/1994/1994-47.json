@@ -1,15 +1,26 @@
 {
   "id": "1994-47",
-  "title": "Almost-everywhere exponential bound for smooth periodic point counts",
-  "statement": "In a typical family of C∞ maps depending on sufficiently many parameters, is the number of periodic points bounded by an exponential function of the period for Lebesgue-almost all parameter values?",
+  "title": "Periodic points in typical smooth families",
+  "statement": "Is periodic-point growth at most exponential for Lebesgue-almost every parameter in each typical smooth family with sufficiently many parameters?",
   "topics": [
     "dynamical systems",
     "smooth dynamics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Berger and Turaev give the wording of 1994-47 in Conjecture 1.10 and distinguish the related 1992-13."
+    "page": 107,
+    "comments": [
+      {
+        "page": 569,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6",
+      "1992-13"
+    ],
+    "status": "partial",
+    "note": "Kaloshin’s joint comment on 1992-13 gives a near-exponential estimate under a probability model for analytic perturbations, leaving the finite-dimensional family formulation distinct."
   },
   "review": {
     "status": "partial",

@@ -1,15 +1,28 @@
 {
   "id": "1999-8",
-  "title": "Typical growth of the conductor of a numerical semigroup",
-  "statement": "For a large primitive vector of m positive generators, study the conductor C, the least integer from which every integer is representable. In particular, test the proposed weak asymptotic C ∼ ((m−1)! d₁⋯dₘ)^(1/(m−1)).",
+  "title": "Statistics of the Frobenius conductor",
+  "statement": "For large primitive n-tuples of positive generators, find the typical conductor K and test whether Kⁿ⁻¹ is close to (n−1)! times the product of the generators.",
   "topics": [
     "number theory",
     "numerical semigroups"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+    "page": 129,
+    "comments": [
+      {
+        "page": 614,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1981-26",
+      "1999-9",
+      "1999-10"
+    ],
+    "status": "unclear",
+    "note": "Sevryuk proves the two-generator conductor formula and existence for general primitive tuples, leaving the statistical conjecture for three or more generators unsettled."
   },
   "review": {
     "status": "partial",

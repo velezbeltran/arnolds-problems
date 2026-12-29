@@ -1,0 +1,27 @@
+{
+  "id": "1988-14",
+  "title": "Coordinate-free integrability",
+  "statement": "Define integrability of vector fields invariantly under diffeomorphisms and prove generic nonintegrability near a generic integrable Hamiltonian.",
+  "topics": [
+    "dynamical systems",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 64,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

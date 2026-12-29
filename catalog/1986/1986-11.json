@@ -1,0 +1,27 @@
+{
+  "id": "1986-11",
+  "title": "Fluid motion observed on a submanifold",
+  "statement": "Identify common equations of motion for hydrodynamic models observed only on a lower-dimensional submanifold of the ambient fluid.",
+  "topics": [
+    "fluid dynamics",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 60,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

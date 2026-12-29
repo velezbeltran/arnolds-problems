@@ -1,0 +1,32 @@
+{
+  "id": "1976-24",
+  "title": "A unified ADE classification",
+  "statement": "Find one classification theorem explaining recurring ADE diagrams across singularities, geometric optics, polytopes, reflection groups, Lie theory and representation theory.",
+  "topics": [
+    "singularity theory",
+    "Lie theory"
+  ],
+  "book": {
+    "page": 28,
+    "comments": [
+      {
+        "page": 336,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

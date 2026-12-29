@@ -1,0 +1,45 @@
+{
+  "id": "1997-9",
+  "title": "Natural triples across mathematics",
+  "statement": "Can triples such as the real, complex and quaternionic systems be related systematically through commuting diagrams whose arrows form further natural triples?",
+  "topics": [
+    "mathematical structures",
+    "geometry"
+  ],
+  "book": {
+    "page": 121,
+    "comments": [
+      {
+        "page": 591,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 594,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1979-4",
+      "1988-24",
+      "1998-16",
+      "1999-15"
+    ],
+    "status": "partial",
+    "note": "Arnold links several triples and Khesin describes a complex counterpart of curvature via meromorphic forms and polar homology."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

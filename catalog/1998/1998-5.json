@@ -1,0 +1,36 @@
+{
+  "id": "1998-5",
+  "title": "Prescribing curvature near flattenings",
+  "statement": "Which local Gaussian curvatures or Hessian determinants can smooth graphs realize, and how can their parabolic curves be singular at a flattening?",
+  "topics": [
+    "differential geometry",
+    "partial differential equations"
+  ],
+  "book": {
+    "page": 124,
+    "comments": [
+      {
+        "page": 597,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1969-2"
+    ],
+    "status": "partial",
+    "note": "Arnold gives local existence for analytic and nonvanishing data, existence up to coordinate change at finite-multiplicity critical zeros and restrictions on flattening singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

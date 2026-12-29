@@ -1,0 +1,27 @@
+{
+  "id": "2003-4",
+  "title": "Trace congruences for integer matrices",
+  "statement": "Investigate the integer polynomials associated with the matrix version of Fermat’s little theorem and possible extensions to other symmetric functions.",
+  "topics": [
+    "linear algebra",
+    "symmetric functions"
+  ],
+  "book": {
+    "page": 157,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

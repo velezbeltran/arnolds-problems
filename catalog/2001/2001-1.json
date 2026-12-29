@@ -1,20 +1,31 @@
 {
   "id": "2001-1",
-  "title": "Maximum number of ovals of a polynomial Hessian",
-  "statement": "Given degree d, how many compact components can a smooth plane curve det Hess f = 0 have for f in R[x,y] of degree d? These components correspond to parabolic curves on the graph of f. The wider question includes their relative positions.",
+  "title": "Extrema and arrangements of Hessian components",
+  "statement": "A. Ortiz-Rodríguez asks for maximum counts of compact and total Hessian components, and their arrangements, for real polynomial graphs of fixed degree and related algebraic functions.",
   "topics": [
     "real algebraic geometry",
     "Hessian topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Ortiz-Rodríguez and Sottile explicitly identify 2001-1 and credit A. Ortiz-Rodríguez. Bertrand and Brugallé distinguish this graph case from 2001-2."
+    "page": 137,
+    "comments": [
+      {
+        "page": 621,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26",
+      "2000-1",
+      "2002-1"
+    ],
+    "status": "partial",
+    "note": "The statement discusses known estimates and highlights the quartic case. See the later review for the four-oval construction."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For d ≥ 4, Bertrand and Brugallé attain (d−2)² compact components. Harnack’s bound for degree 2d−4 gives at most (2d−5)(d−3)+1. The quartic case is sharp at four, with an explicit polynomial from Ortiz-Rodríguez and Sottile. For d = 5 these bounds leave 9 through 11. Gómez-Gutiérrez and Ortiz-Rodríguez report in 2026 that no quintic attaining eleven is known to them.",
+    "finding": "For d ≥ 4, Bertrand and Brugallé attain (d−2)² compact components. Harnack’s bound for degree 2d−4 gives at most (2d−5)(d−3)+1. The quartic case is sharp at four, with an explicit polynomial from Ortiz-Rodríguez and Sottile. For d = 5 these bounds leave 9 through 11. Gómez-Gutiérrez and Ortiz-Rodríguez report in 2026 that no quintic attaining eleven is known to them. These bounds concern the smooth oval problem. Counts of all components, arrangements and other algebraic graphs require separate analysis.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

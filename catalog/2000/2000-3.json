@@ -1,0 +1,47 @@
+{
+  "id": "2000-3",
+  "title": "Components of hyperbolic binary forms",
+  "statement": "Count connected components of degree D real binary forms with indefinite Hessian off the origin and test the suggested linear growth.",
+  "topics": [
+    "real algebraic geometry",
+    "Hessian topology"
+  ],
+  "book": {
+    "page": 133,
+    "comments": [],
+    "related": [
+      "2001-3",
+      "2002-3",
+      "2002-4"
+    ],
+    "status": "partial",
+    "note": "Arnold records connectedness in degrees three and four and at least two components for degree six."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gómez-Gutiérrez and Ortiz-Rodríguez report exactly (D−1)/2 components for odd D ≥ 3 and D/2 for even D ≥ 6. Distinct indices separate components, giving a lower bound. The converse in the cited preprint requires review. On p. 7 the authors project a homotopy of triples (F,F′,F″) onto its first coordinate. The text does not show that intermediate triples are derivative triples of that coordinate, or that it stays the restriction of a degree-D polynomial. This observation concerns the preprint argument and does not refute the count. Check the published proof before accepting the classification.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "heineken11, Four entries from Arnold’s seminar, GitHub manuscript, commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-problems.tex#L137-L252",
+        "locator": "Theorem 3, the inverse-phase interpolation, the low-degree cases and the source note. The final note distinguishes the polynomial question."
+      },
+      {
+        "citation": "V. A. Gómez-Gutiérrez and A. Ortiz-Rodríguez, On an Arnold’s Conjecture Concerning the Space of Hyperbolic Homogeneous Polynomials (2025 preprint, revised 2026)",
+        "url": "https://arxiv.org/pdf/2503.12219v3",
+        "locator": "Introduction, pp. 2–3, identifies the growth question on p. 139 of the book. Theorems 2.1–2.3 and the projection step on p. 7 concern polynomial components."
+      },
+      {
+        "citation": "V. A. Gómez-Gutiérrez and A. Ortiz-Rodríguez, On an Arnold’s Conjecture Concerning the Space of Hyperbolic Homogeneous Polynomials, Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales, Serie A, Matemáticas (2026)",
+        "url": "https://doi.org/10.1007/s13398-026-01897-3",
+        "locator": "Published article corresponding to the cited preprint. The proof observation above is limited to arXiv v3."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1981-7",
+  "title": "Critical points of quasifunctions",
+  "statement": "Must an exact Lagrangian isotopic through exact embeddings to the zero section meet it at least as often as the minimum critical point count for a function on the base?",
+  "topics": [
+    "symplectic topology"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 394,
+        "authors": [
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Ferrand reports weaker lower bounds and Damian’s proof of the full bound under restrictions on the fundamental group."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

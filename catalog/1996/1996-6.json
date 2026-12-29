@@ -1,0 +1,37 @@
+{
+  "id": "1996-6",
+  "title": "Ellipsoid offsets and quadraticoids",
+  "statement": "Explain matching bifurcations of ellipsoid offsets and fronts with quadratic support functions, extend the correspondence to higher dimensions and test which moves front eversion forces.",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 113,
+    "comments": [
+      {
+        "page": 582,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [
+      "1993-9",
+      "1995-3"
+    ],
+    "status": "partial",
+    "note": "Aicardi gives a parameter correspondence for discriminants in dimension three and formulates conjectures on singularities forced during eversion."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

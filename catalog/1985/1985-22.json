@@ -1,0 +1,46 @@
+{
+  "id": "1985-22",
+  "title": "Topology of Maxwell sets",
+  "statement": "Determine the topology of Maxwell sets for simple real and complex singularities and whether the cohomology rings of their complements stabilize.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [
+      {
+        "page": 443,
+        "authors": [
+          "F. Napolitano"
+        ]
+      },
+      {
+        "page": 443,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-19",
+      "1975-24",
+      "1980-15",
+      "1985-7",
+      "1998-8"
+    ],
+    "status": "partial",
+    "note": "Napolitano and Vassiliev give stabilization results for complex Maxwell complements while explicit cohomology calculations remain incomplete."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

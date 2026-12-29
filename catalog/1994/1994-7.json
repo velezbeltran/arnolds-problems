@@ -1,0 +1,27 @@
+{
+  "id": "1994-7",
+  "title": "Contact invariance of self-linking numbers",
+  "statement": "Do contactomorphisms of the unit cotangent bundle of the plane preserving circle orientation and plane coorientation preserve all the Legendrian self-linking numbers?",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 99,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The statement credits Giroux with invariance and distinguishes the separate question of connectedness of the contactomorphism group."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

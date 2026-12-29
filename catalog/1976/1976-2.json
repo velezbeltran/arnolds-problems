@@ -1,0 +1,33 @@
+{
+  "id": "1976-2",
+  "title": "Intersections of limit cycles",
+  "statement": "Find a sharp bound in terms of two polynomial degrees for intersections of limit cycles of the corresponding planar vector fields.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [
+      {
+        "page": 327,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s discussion of 1978-6 derives explicit intersection bounds using Pfaffian methods without identifying a sharp attainable value."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

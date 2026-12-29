@@ -1,0 +1,36 @@
+{
+  "id": "1994-41",
+  "title": "Geometric unsolvability after reparametrization",
+  "statement": "Do the stability and integrability problems of 1994-38 through 1994-40 remain analytically unsolvable under every diffeomorphic change of parameters?",
+  "topics": [
+    "dynamical systems",
+    "differential topology"
+  ],
+  "book": {
+    "page": 106,
+    "comments": [
+      {
+        "page": 567,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1994-38",
+      "1994-39",
+      "1994-40"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1972-32",
+  "title": "Topological invariance of Boardman classes",
+  "statement": "Are the Boardman classes Σᴵ preserved by topological equivalence?",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 15,
+    "comments": [
+      {
+        "page": 284,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-14"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev reports no results known to him on this invariance question."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1984-3",
+  "title": "Topology of caustics with positive eikonal",
+  "statement": "Identify global restrictions on caustic topology imposed by positive definiteness of the eikonal.",
+  "topics": [
+    "optics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 425,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-10"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

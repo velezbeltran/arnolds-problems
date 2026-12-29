@@ -1,0 +1,33 @@
+{
+  "id": "1981-8",
+  "title": "Extending functions across a ball",
+  "statement": "Characterize the functions on a boundary collar that extend over the ball with no critical points.",
+  "topics": [
+    "differential topology"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 395,
+        "authors": [
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Ferrand attributes the extension criterion to Pushkar’s 1999 preprint on relative Morse theory."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

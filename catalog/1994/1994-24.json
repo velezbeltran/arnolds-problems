@@ -1,15 +1,23 @@
 {
   "id": "1994-24",
-  "title": "Rationality of the Poincaré function for local moduli",
-  "statement": "Determine when the Poincaré series counting independent local moduli of differential-geometric structures by order is rational.",
+  "title": "Rationality of Poincaré series of moduli",
+  "statement": "Are generating functions counting jet moduli generically rational for local metrics, vector fields, maps, differential equations and hyper-Kähler structures?",
   "topics": [
     "differential geometry",
+    "singularity theory",
     "invariant theory"
   ],
   "book": {
-    "page": null,
+    "page": 102,
+    "comments": [
+      {
+        "page": 562,
+        "authors": []
+      }
+    ],
+    "related": [],
     "status": "unchecked",
-    "note": "Kruglikov, p. 3, identifies the rationality conjecture as 1994-24 and specifies the scope of his result."
+    "note": ""
   },
   "review": {
     "status": "partial",

@@ -1,15 +1,20 @@
 {
   "id": "2003-2",
-  "title": "Mean squared gaps of modular progressions",
-  "statement": "Take a and n coprime. Sort the T points 0,a,…,(T−1)a modulo n around a circle of circumference n. For successive gaps δᵢ, study the mean of (T/n²) Σ δᵢ². Consider a random length up to n/2 and lengths given by convergent denominators of a/n.",
+  "title": "Spacing statistics of arithmetic progressions",
+  "statement": "Study the normalized gap statistic (T/n²) Σ δᵢ² for T successive multiples of a modulo n with gcd(a,n) = 1. Compare random lengths with lengths from the continued-fraction convergents of a/n.",
   "topics": [
-    "discrete geometry",
-    "continued fractions"
+    "number theory",
+    "continued fractions",
+    "discrete geometry"
   ],
   "book": {
-    "page": null,
+    "page": 151,
+    "comments": [],
+    "related": [
+      "2003-1"
+    ],
     "status": "unchecked",
-    "note": "Cesaratto, Plagne and Vallée explicitly identify 2003-2 and give the two sampling rules in §1.3. Their shift of the origin leaves all circular gaps unchanged."
+    "note": ""
   },
   "review": {
     "status": "partial",

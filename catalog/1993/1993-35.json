@@ -1,0 +1,32 @@
+{
+  "id": "1993-35",
+  "title": "Gradient trajectory counts on cyclic covers",
+  "statement": "For Novikov’s generic Morse function increasing by one per deck translation, do trajectory counts between consecutive-index critical points displaced by n sheets grow at most exponentially?",
+  "topics": [
+    "Morse theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 95,
+    "comments": [
+      {
+        "page": 549,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1993-24",
+  "title": "Caustics and Maxwell strata",
+  "statement": "Explain the duality between a family’s caustic and the locus where competing critical values coincide.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 90,
+    "comments": [
+      {
+        "page": 535,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1985-24",
+      "1996-4"
+    ],
+    "status": "partial",
+    "note": "Arnold describes Givental’s equivalence for the A series and Napolitano’s results for even B and C types."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

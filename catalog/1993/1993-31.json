@@ -1,0 +1,34 @@
+{
+  "id": "1993-31",
+  "title": "Herman’s disk map and a fast ideal dynamo",
+  "statement": "Can Herman’s area-preserving disk construction produce a volume-preserving ball map whose iterates amplify the energy of a divergence-free field exponentially?",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 93,
+    "comments": [
+      {
+        "page": 548,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-18"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1993-4",
+  "title": "Vanishing flattenings of complex curves",
+  "statement": "Count flattenings that disappear in the curve fibers of generic maps ℂⁿ → ℂⁿ⁻¹ and determine their bifurcation diagrams.",
+  "topics": [
+    "singularity theory",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 85,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1973-23",
+  "title": "Topological invariance of helicity",
+  "statement": "Do volume-preserving homeomorphisms of the three-sphere preserve the helicity of divergence-free fields?",
+  "topics": [
+    "fluid dynamics",
+    "topology"
+  ],
+  "book": {
+    "page": 18,
+    "comments": [
+      {
+        "page": 300,
+        "authors": [
+          "V.I. Arnold",
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1984-12"
+    ],
+    "status": "open",
+    "note": "Arnold and Khesin call the three-sphere question open and cite Gambaudo and Ghys for a class of fields on a solid torus."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

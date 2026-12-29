@@ -1,41 +1,57 @@
 {
   "id": "1984-7",
-  "title": "Isomonodromy classes and coalescing singularities",
-  "statement": "Study isomonodromy classes of complex linear differential systems as singularities coalesce. In particular, can a Fuchsian isomonodromic family limit to a system with an irregular singularity?",
+  "title": "Confluence and versal Fuchsian deformations",
+  "statement": "Construct versal Fuchsian deformations, test isomonodromic confluence to regular singularities and identify monodromy elements tending to Stokes matrices in irregular limits.",
   "topics": [
-    "complex differential equations",
-    "monodromy"
+    "differential equations",
+    "complex analysis"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Witte and Bibilo–Filipuk discuss 1984-7 and 1987-12 together. This is a shared topic summary pending direct comparison of the two printed questions."
+    "page": 53,
+    "comments": [
+      {
+        "page": 427,
+        "authors": [
+          "A.A. Bolibruch"
+        ]
+      },
+      {
+        "page": 428,
+        "authors": [
+          "A.A. Glutsyuk",
+          "V.P. Kostov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Bolibruch proves regular systems arise by isomonodromic confluence, while Glutsyuk and Kostov distinguish convergent transition matrices from ordinary monodromy elements."
   },
   "review": {
-    "status": "unclear",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Bibilo and Filipuk credit Bolibrukh with a negative answer to the Fuchsian-to-irregular limit question. In a different setting Bibilo allows source singularities of minimal Poincaré rank and obtains irregular limits. Both the survey and the book review group this entry with 1987-12. They do not assign all questions about limits, deformations and bifurcation diagrams to individual IDs, so this review cannot certify either entire entry as resolved.",
+    "finding": "Bolibruch proves that systems with regular singularities on the Riemann sphere arise by isomonodromic confluence of Fuchsian systems. The book directs the versal part to Kostov. For generic splittings of an irregular pole, normalized transition matrices recover Stokes data. Glutsyuk and Kostov explain why ordinary monodromy elements can fail to converge to Stokes operators even in rank two. A full classification of the possible limits is not established by these sources.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
       {
-        "citation": "Y. Bibilo and G. Filipuk, Non-Schlesinger Isomonodromic Deformations of Fuchsian Systems and Middle Convolution, SIGMA 11 (2015), 023",
-        "url": "https://arxiv.org/abs/1503.03959v1",
-        "locator": "Introduction, p. 2, explicitly groups both IDs. Reference [7] identifies Bolibrukh’s 1998 paper on confluences."
+        "citation": "A. A. Bolibruch, Regular singular points as isomonodromic confluences of Fuchsian singular points, Russian Mathematical Surveys 56 (2001), 745–746",
+        "url": "https://doi.org/10.1070/RM2001v056n04ABEH000420",
+        "locator": "Theorem as summarized by Bolibruch on p. 428 of the book."
       },
       {
-        "citation": "N. Witte, Review of Arnold’s Problems, Gazette of the Australian Mathematical Society 33 (2006)",
-        "url": "https://austms.org.au/wp-content/uploads/Gazette/2006/Sep06/bookreviews.pdf#page=3",
-        "locator": "Printed p. 284, on the two problems and the additional deformation and bifurcation questions."
+        "citation": "A. A. Bolibruch, A. A. Glutsyuk and V. P. Kostov, comments on 1984-7, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 427–429, especially the theorem on p. 428 and Remark 2 on p. 429. The latter attributes the obstruction to unpublished work."
       },
       {
-        "citation": "Y. P. Bibilo, Isomonodromic confluence of singular points, Mathematical Notes (2010)",
-        "url": "https://doi.org/10.1134/S0001434610030028",
-        "locator": "Abstract specifies the distinct minimal-Poincaré-rank hypothesis."
+        "citation": "A. Glutsyuk, Stokes Operators via Limit Monodromy of Generic Perturbation, Journal of Dynamical and Control Systems 5 (1999), 101–135",
+        "url": "https://doi.org/10.1023/A:1021744801409",
+        "locator": "Generic deformation result summarized under the third question on pp. 428–429 of the book."
       }
     ]
   },
   "priority": "medium",
-  "interest": "Determine the exact restrictions on the moving poles and gauge transformations. A change of hypotheses changes which limits are possible."
+  "interest": "Check the difference between actual monodromy elements and transitions between normalized bases in the rank-two example."
 }

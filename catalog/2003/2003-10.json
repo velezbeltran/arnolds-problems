@@ -1,15 +1,18 @@
 {
   "id": "2003-10",
-  "title": "A Courant theorem for systems of eigenfunctions",
-  "statement": "Extend the study of nodal domains to systems and sections of bundles of rank greater than one. In particular, study the topology of the common zero set of m Laplace eigenfunctions on an n-dimensional manifold, for m ≤ n.",
+  "title": "Courant-type bounds for vector-valued eigenfunctions",
+  "statement": "Extend Courant’s nodal theorem to elliptic systems and bundle sections by relating topology of zero sets, complements and normalized sections to spectral order.",
   "topics": [
-    "spectral geometry",
-    "topology"
+    "spectral theory",
+    "topology",
+    "spectral geometry"
   ],
   "book": {
     "page": 174,
+    "comments": [],
+    "related": [],
     "status": "unchecked",
-    "note": "Akhiezer and Kazarnovskii, p. 2, identify 2003-10 on p. 174 of the book. Buhovsky et al., p. 4, quote the vector-bundle formulation."
+    "note": ""
   },
   "review": {
     "status": "partial",

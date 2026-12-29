@@ -1,20 +1,29 @@
 {
   "id": "1983-11",
-  "title": "Chebyshev bounds for complete Abelian integrals",
-  "statement": "For a family of ovals H = h, do integrals of polynomial one-forms of bounded degree over those ovals form a Chebyshev system? If strict Chebyshev behavior fails, how far can the number of zeros exceed the dimension bound?",
+  "title": "Chebyshev bounds for Abelian integrals",
+  "statement": "Test Chebyshev or near-Chebyshev zero bounds for polynomial one-form integrals over Hamiltonian ovals, including the cubic y²+x³−x and analogues for Lotka–Volterra systems.",
   "topics": [
     "dynamical systems",
-    "real algebraic geometry"
+    "analysis"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Bravo and coauthors reproduce 1983-11 on p. 6, including the weaker fallback question."
+    "page": 51,
+    "comments": [
+      {
+        "page": 424,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s comment on 1978-6 gives Petrov’s positive elliptic case and a negative answer to the general Chebyshev claim."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Rousseau and Żołądek gave counterexamples to the unrestricted strict Chebyshev property in 1991, before the English edition. The weaker request for a near-sharp bound has no precise tolerance in the quoted question. The later zero-cycle results concern a different class of integrals.",
+    "finding": "Petrov proves the Chebyshev property for the standard cubic y²+x³−x, as Yakovenko records on p. 354. Rousseau and Żołądek gave counterexamples to the unrestricted claim in 1991. Yakovenko also describes a failure for generic cubics and bounds linear in the degree of the one-form for cubic Hamiltonians. These results leave the broader near-sharp bound and Lotka–Volterra variant unresolved in the cited sources.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -28,6 +37,11 @@
         "citation": "C. Rousseau and H. Żołądek, Zeroes of complete elliptic integrals for 1:2 resonance, Journal of Differential Equations 94 (1991), 41–54",
         "url": "https://doi.org/10.1016/0022-0396(91)90101-E",
         "locator": "Counterexample as attributed by Bravo et al., p. 6. The original reference is bibliographic here."
+      },
+      {
+        "citation": "S. Yu. Yakovenko, comment on 1978-6 and 1983-11, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Page 354 and references [31]–[32] for Petrov’s elliptic result, p. 356 and reference [12] for Horozov and Iliev’s cubic bounds and counterexample."
       }
     ]
   },

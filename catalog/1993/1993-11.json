@@ -1,0 +1,43 @@
+{
+  "id": "1993-11",
+  "title": "Gauss statistics of continued fractions",
+  "statement": "Find limiting digit and period statistics for continued fractions from integral matrices, quadratic equations and rational slopes, testing Gauss’s law and dependence on the sampling region.",
+  "topics": [
+    "number theory",
+    "ergodic theory"
+  ],
+  "book": {
+    "page": 86,
+    "comments": [
+      {
+        "page": 532,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      },
+      {
+        "page": 532,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "2000-12",
+      "2002-15"
+    ],
+    "status": "partial",
+    "note": "Arnold credits Avdeeva and Bykovskii with the rational case C, while Sevryuk points to related multidimensional results by Kontsevich and Sukhov."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

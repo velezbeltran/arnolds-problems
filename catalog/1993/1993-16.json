@@ -1,0 +1,27 @@
+{
+  "id": "1993-16",
+  "title": "Origins of viscosity solutions",
+  "statement": "Compare Lions’s Hamilton–Jacobi–Bellman results on viscosity solutions and shock limits with earlier work including Kruzhkov’s.",
+  "topics": [
+    "partial differential equations",
+    "history of mathematics"
+  ],
+  "book": {
+    "page": 88,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

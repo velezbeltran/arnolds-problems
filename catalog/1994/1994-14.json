@@ -1,0 +1,56 @@
+{
+  "id": "1994-14",
+  "title": "Periodic trajectories in strong magnetic fields",
+  "statement": "Use averaging to propose topological lower bounds for periodic magnetic trajectories in arbitrary dimensions extending the genus-dependent surface bound.",
+  "topics": [
+    "Hamiltonian dynamics",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 100,
+    "comments": [
+      {
+        "page": 559,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-9",
+      "1982-24",
+      "1984-4",
+      "1988-30",
+      "1994-35",
+      "1996-17",
+      "1996-18"
+    ],
+    "status": "partial",
+    "note": "The problem cites the known surface bound for large geodesic curvature as the model for the higher-dimensional estimate."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a compact symplectic magnetic manifold of dimension 2m, Ginzburg proposes at least cup-length plus one, possibly cup-length plus m, on every sufficiently low positive level, and the sum of Betti numbers for nondegenerate orbits. The latter recovers 2g + 2 on surfaces. Kerman proves the cup-length plus m bound for compatible metrics using a perturbation of the limiting flow. These proposals require a symplectic field. For any nonzero closed two-form on a closed manifold, the 2026 preprint of Assenza, Benedetti and Macarini gives one contractible orbit on each sufficiently low positive level. This leaves the requested topological multiplicity estimate for general fields and arbitrary dimensions unaccounted for.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. L. Ginzburg, comment on 1981-9, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Section 3, pp. 396–397, interprets Moser’s method as averaging and states the conjectural bounds and their hypotheses."
+      },
+      {
+        "citation": "E. Kerman, Periodic orbits of Hamiltonian flows near symplectic critical submanifolds, International Mathematics Research Notices (1999)",
+        "url": "https://arxiv.org/abs/math/9903100v2",
+        "locator": "Theorem 2.4 gives a bound under global resonance conditions. Corollary 2.6 treats compatible metrics, and §3 gives the perturbation argument."
+      },
+      {
+        "citation": "V. Assenza, G. Benedetti and L. Macarini, Periodic Magnetic Geodesics with Every Low Energy: Existence and Localization, preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.21931v1",
+        "locator": "Section 3.2, Theorem A and Corollary B, p. 5, allow fields that vanish on part of the manifold."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

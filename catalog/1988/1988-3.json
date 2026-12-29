@@ -1,0 +1,37 @@
+{
+  "id": "1988-3",
+  "title": "Contact normal forms of quadratic cones",
+  "statement": "Classify quadratic cone germs at their vertices in contact ℝ³ and ℝ⁵ under smooth and analytic contactomorphisms.",
+  "topics": [
+    "contact geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 63,
+    "comments": [
+      {
+        "page": 464,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [
+      "1978-17",
+      "1989-10"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky describes formal contact normal forms and the remaining difficulty of smooth normalization in higher dimensions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

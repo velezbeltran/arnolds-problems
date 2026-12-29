@@ -1,0 +1,27 @@
+{
+  "id": "1987-16",
+  "title": "Boundary of zero interlacing",
+  "statement": "Describe the boundary of second-order linear equations whose solutions have interlacing zeros and generalize to Lagrangian interlacing in Hamiltonian systems.",
+  "topics": [
+    "differential equations",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 62,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

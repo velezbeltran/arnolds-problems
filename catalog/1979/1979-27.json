@@ -1,0 +1,40 @@
+{
+  "id": "1979-27",
+  "title": "Generic local cyclicity of planar fields",
+  "statement": "For almost every pair of leading homogeneous terms of degree n, does n alone bound the limit cycles arising near the origin under small perturbations?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 40,
+    "comments": [
+      {
+        "page": 379,
+        "authors": []
+      },
+      {
+        "page": 379,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1979-16",
+      "1983-16"
+    ],
+    "status": "partial",
+    "note": "Yakovenko reports cyclicity estimates for elementary singularities and certain low-codimension polycycles, leaving the general degenerate case unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

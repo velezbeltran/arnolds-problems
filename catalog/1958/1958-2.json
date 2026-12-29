@@ -1,0 +1,45 @@
+{
+  "id": "1958-2",
+  "title": "Equal-area faces of a tetrahedron",
+  "statement": "Show that equal face areas force opposite edges to have equal lengths and hence all four faces to be congruent.",
+  "topics": [
+    "geometry"
+  ],
+  "book": {
+    "page": 2,
+    "comments": [
+      {
+        "page": 188,
+        "authors": [
+          "S.A. Bogatyi"
+        ]
+      },
+      {
+        "page": 191,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      },
+      {
+        "page": 191,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Bogatyi surveys the equihedral tetrahedron theorem and its history. The statement itself suggests a development of the faces."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

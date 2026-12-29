@@ -1,15 +1,28 @@
 {
   "id": "2002-4",
-  "title": "Indices and components of hyperbolic binary forms",
-  "statement": "Study the connected components of homogeneous real polynomials of degree D in two variables whose Hessian determinant is negative away from the origin. In particular, does the associated index distinguish components within this polynomial space?",
+  "title": "Growth of the number of hyperbolic polynomial components",
+  "statement": "Count connected components of homogeneous degree D real binary forms with indefinite Hessian off the origin and determine whether this count grows linearly.",
   "topics": [
-    "real algebraic geometry",
-    "Hessian topology"
+    "Hessian topology",
+    "real algebraic geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The source note in the pinned manuscript identifies the polynomial question in Gómez-Gutiérrez and Ortiz-Rodríguez with 2002-4. The article itself dates a related growth question to p. 139. The scope of 2002-4 needs a direct check."
+    "page": 142,
+    "comments": [
+      {
+        "page": 624,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26",
+      "2000-3",
+      "2001-3",
+      "2002-1",
+      "2002-3"
+    ],
+    "status": "partial",
+    "note": "The closely related 2001-3(b) records a lower bound in degree six and describes the growth law as conjectural."
   },
   "review": {
     "status": "partial",

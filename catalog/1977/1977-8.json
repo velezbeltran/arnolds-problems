@@ -1,0 +1,40 @@
+{
+  "id": "1977-8",
+  "title": "Torsion in singularity theory",
+  "statement": "Determine how Reidemeister and Ray–Singer torsions arise in the study of singularities.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [
+      {
+        "page": 347,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      },
+      {
+        "page": 348,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-24"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev suggests refining Morse complex invariants of morsifications with Whitehead torsion without establishing the proposed construction."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

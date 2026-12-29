@@ -1,0 +1,34 @@
+{
+  "id": "1981-11",
+  "title": "The H₄ group and Lagrangian singularities",
+  "statement": "Identify a Lagrangian singularity associated with the reflection group H₄.",
+  "topics": [
+    "singularity theory",
+    "reflection groups"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 401,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Chmutov credits Shcherbak with identifying the Lagrangian singularity associated with H₄."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1963-3",
+  "title": "Bounded celestial motions and torus breakup",
+  "statement": "Do bounded motions with comparable separations have positive measure for arbitrary masses in the n-body problem, and is there a breakup threshold for a specified Diophantine torus?",
+  "topics": [
+    "celestial mechanics",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 3,
+    "comments": [
+      {
+        "page": 202,
+        "authors": []
+      },
+      {
+        "page": 202,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Sevryuk surveys quantitative KAM estimates and the difficulties in reaching the full mass and distance regimes asked for here."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

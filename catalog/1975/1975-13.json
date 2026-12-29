@@ -1,0 +1,34 @@
+{
+  "id": "1975-13",
+  "title": "Fewest critical values in a morsification",
+  "statement": "When a critical point of multiplicity μ splits into μ Morse points, is the least number of distinct critical values one more than the dimension or corank?",
+  "topics": [
+    "singularity theory",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 311,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Chmutov reports that two critical values force simplicity and discusses a separate polynomial version solved in two variables."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

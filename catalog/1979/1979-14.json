@@ -1,0 +1,36 @@
+{
+  "id": "1979-14",
+  "title": "Singularities of minimum time",
+  "statement": "Inside a reachable region, does the minimum-time function exhibit the same singularities as minima of generic function families?",
+  "topics": [
+    "optimal control",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [
+      {
+        "page": 372,
+        "authors": [
+          "A.A. Davydov"
+        ]
+      }
+    ],
+    "related": [
+      "1981-21"
+    ],
+    "status": "disproved",
+    "note": "Davydov describes robust discontinuities of minimum time even inside the reachable set, incompatible with the continuity of generic minimum functions under consideration."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

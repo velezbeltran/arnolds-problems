@@ -1,0 +1,34 @@
+{
+  "id": "1988-15",
+  "title": "Forced umbilics in symplectic topology",
+  "statement": "Extend the four-umbilic theorem to Lagrangian and Legendrian singularities by establishing unavoidable D₄ points.",
+  "topics": [
+    "symplectic topology",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 64,
+    "comments": [
+      {
+        "page": 480,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Uribe-Vargas gives a four-point bound for generic pseudo-optical Lagrangians isotopic to the standard cylinder."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

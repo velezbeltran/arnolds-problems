@@ -1,0 +1,29 @@
+{
+  "id": "1997-1",
+  "title": "Bifurcations beyond real critical points",
+  "statement": "Describe the combinatorics of the bifurcation diagram for real trigonometric polynomials when some critical points are nonreal.",
+  "topics": [
+    "singularity theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 117,
+    "comments": [],
+    "related": [
+      "1995-1"
+    ],
+    "status": "open",
+    "note": "Shapiro’s comment on 1995-1 describes the count outside the maximal real critical-value case as open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

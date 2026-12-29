@@ -1,0 +1,34 @@
+{
+  "id": "1977-4",
+  "title": "Simple singularities relative to a fixed variety",
+  "statement": "Classify simple singularities when a singular hypersurface or another algebraic subvariety is held fixed.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [
+      {
+        "page": 347,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Gusein-Zade attributes the classification in the presence of a singular boundary to Lyashko."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

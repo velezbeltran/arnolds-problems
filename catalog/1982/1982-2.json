@@ -1,0 +1,34 @@
+{
+  "id": "1982-2",
+  "title": "A Morse–Darboux super-lemma",
+  "statement": "Formulate and establish an enhanced Morse–Darboux normal form lemma.",
+  "topics": [
+    "symplectic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 47,
+    "comments": [
+      {
+        "page": 415,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Khesin refers to Vaintrob’s Darboux theorem and equivariant Morse lemma. The short printed prompt leaves the intended scope ambiguous."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

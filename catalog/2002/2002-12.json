@@ -1,0 +1,49 @@
+{
+  "id": "2002-12",
+  "title": "Caustics on the cotangent cylinder",
+  "statement": "Extend cusp bounds and Sturm–Hurwitz zero estimates for periodic functions to exact Lagrangian curves in the cotangent cylinder, allowing multivalued potentials.",
+  "topics": [
+    "symplectic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 145,
+    "comments": [
+      {
+        "page": 628,
+        "authors": []
+      },
+      {
+        "page": 628,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-2",
+      "1965-3",
+      "1966-4",
+      "1966-5",
+      "1972-17",
+      "1972-33",
+      "1976-39",
+      "2001-4",
+      "2002-13"
+    ],
+    "status": "unclear",
+    "note": "Arnold discusses the Chekanov–Pushkar wave front result and leaves its applicability to these Lagrangian caustics undecided."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

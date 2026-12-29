@@ -1,0 +1,27 @@
+{
+  "id": "2003-11",
+  "title": "Coulomb fields from eigenline curvature",
+  "statement": "Generalize inverse-square fields through curvature of eigenline bundles over Hermitian matrices with simple spectrum and study higher-dimensional and quaternionic cases.",
+  "topics": [
+    "mathematical physics",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 175,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

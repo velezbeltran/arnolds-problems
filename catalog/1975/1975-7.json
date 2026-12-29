@@ -1,0 +1,34 @@
+{
+  "id": "1975-7",
+  "title": "Topological type across μ-constant strata",
+  "statement": "Can topologically equivalent complex singularities lie on different constant-Milnor-number strata?",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 21,
+    "comments": [
+      {
+        "page": 310,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Vassiliev describes two distinct strata of complex three-variable germs interchanged by conjugation, giving topologically equivalent examples."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

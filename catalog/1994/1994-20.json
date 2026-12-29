@@ -1,0 +1,34 @@
+{
+  "id": "1994-20",
+  "title": "Inevitable singularities of caustics",
+  "statement": "Determine the caustic singularities of ellipsoids in dimension four and higher and test whether their counts give lower bounds for other hypersurfaces and Lagrangian collapses.",
+  "topics": [
+    "singularity theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [
+      {
+        "page": 561,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Aicardi cites Joets and Ribotta’s analysis in dimension four and higher-dimensional observations, leaving the proposed universal minimality unconfirmed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

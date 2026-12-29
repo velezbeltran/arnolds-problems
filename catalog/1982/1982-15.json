@@ -1,0 +1,27 @@
+{
+  "id": "1982-15",
+  "title": "Monotonicity of weighted spectral counts",
+  "statement": "For the polynomial ∏ₖ₌₁³ (z^N − z^(Aₖ))/(z^(Aₖ) − 1) with nonnegative coefficients, prove that the coefficient sum over aN < r < (a+1)N cannot decrease as the ratios N/Aₖ increase.",
+  "topics": [
+    "singularity theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 48,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1980-3",
+  "title": "Lotka–Volterra limit cycles",
+  "statement": "Count cycles bifurcating near vanishing linear growth rates in a Lotka–Volterra family, including the role of integrals along levels of xᵖyᑫ(1−x−y)ʳ.",
+  "topics": [
+    "dynamical systems",
+    "Abelian integrals"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 383,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "unclear",
+    "note": "Yakovenko credits Żołądek with a two-zero bound for quadratic perturbations, while Arnold’s postscript to 1979-26 calls this infinitesimal case open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

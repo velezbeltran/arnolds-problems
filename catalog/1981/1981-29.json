@@ -1,0 +1,27 @@
+{
+  "id": "1981-29",
+  "title": "Elliptic coordinates beyond finite dimensions",
+  "statement": "Extend Ivory’s theorem to forms and Jacobi’s elliptic coordinates to infinite dimensions, investigating the Hilbert transform and applications to integrable equations.",
+  "topics": [
+    "integrable systems",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

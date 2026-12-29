@@ -1,0 +1,34 @@
+{
+  "id": "1973-19",
+  "title": "Distinct critical values after morsification",
+  "statement": "Can a morsification realize every count of distinct critical values from one to the Milnor number, and what is the real minimum?",
+  "topics": [
+    "singularity theory",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [
+      {
+        "page": 300,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Vassiliev cites A’Campo’s obstruction to two critical values for nonsimple complex singularities and gives a real obstruction even for a simple type."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

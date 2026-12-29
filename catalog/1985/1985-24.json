@@ -1,0 +1,35 @@
+{
+  "id": "1985-24",
+  "title": "Extending symplectic structures from swallowtails",
+  "statement": "Classify extensions to a full discriminant of symplectic structures making an open swallowtail inside it Lagrangian.",
+  "topics": [
+    "symplectic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 58,
+    "comments": [
+      {
+        "page": 444,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-24",
+      "1996-4"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

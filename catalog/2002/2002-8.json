@@ -1,0 +1,36 @@
+{
+  "id": "2002-8",
+  "title": "Cycle statistics for permuted blocks",
+  "statement": "Find limiting proportions of cyclic and transitive cyclic permutations from three reversed blocks, and study cycle-length statistics for general permutations of random blocks.",
+  "topics": [
+    "combinatorics",
+    "interval exchanges"
+  ],
+  "book": {
+    "page": 144,
+    "comments": [
+      {
+        "page": 626,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1958-1"
+    ],
+    "status": "partial",
+    "note": "Arnold gives finite counts and examples that fail rotation equivalence. The asymptotic frequencies are the target."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

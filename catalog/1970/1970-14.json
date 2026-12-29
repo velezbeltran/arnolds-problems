@@ -1,15 +1,30 @@
 {
   "id": "1970-14",
-  "title": "Fundamental groups of knot spaces in a solid torus",
-  "statement": "Given a smooth knot f in the solid torus S¹ × D², compute the fundamental group of the component of f in the space of parametrized embeddings of S¹ into the solid torus.",
+  "title": "Loops of knots in a solid torus",
+  "statement": "Determine the fundamental group based at a given knot in the space of circle embeddings into a solid torus.",
   "topics": [
-    "geometric topology",
-    "knot theory"
+    "knot theory",
+    "algebraic topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 9,
+    "comments": [
+      {
+        "page": 239,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      },
+      {
+        "page": 240,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Kontsevich and Vassiliev discuss knot-space results including knots in the three-sphere. The requested calculation concerns embeddings in a solid torus."
   },
   "review": {
     "status": "solved",

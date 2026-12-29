@@ -1,0 +1,39 @@
+{
+  "id": "1972-20",
+  "title": "Obstructions to analytic linearization",
+  "statement": "Examine smooth linearization for typical circle rotation numbers and whether nearby periodic orbits prevent analytic linearization or extension of a rotation annulus or Siegel disk.",
+  "topics": [
+    "complex dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 268,
+        "authors": [
+          "A.A. Glutsyuk",
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1959-1",
+      "1963-4",
+      "1994-53"
+    ],
+    "status": "partial",
+    "note": "Glutsyuk and Sevryuk report Herman’s linearization result and Pérez-Marco’s counterexamples to universal periodic-orbit obstructions, with genericity questions remaining."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

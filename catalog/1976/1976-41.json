@@ -1,0 +1,32 @@
+{
+  "id": "1976-41",
+  "title": "Physical systems with unstable attractor dynamics",
+  "statement": "Identify natural systems exhibiting exponential separation of trajectories and instability within attracting regimes.",
+  "topics": [
+    "dynamical systems",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 32,
+    "comments": [
+      {
+        "page": 346,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1983-5",
+  "title": "Maxima of real polynomials",
+  "statement": "Bound the number of maxima of a degree-d polynomial in several variables, especially for plane polynomials with all (d−1)² critical points real.",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 50,
+    "comments": [
+      {
+        "page": 423,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "partial",
+    "note": "Chmutov points to a nontrivial upper bound, examples and results for the case where every critical point is real."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

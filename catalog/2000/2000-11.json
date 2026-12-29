@@ -1,0 +1,35 @@
+{
+  "id": "2000-11",
+  "title": "Extremal averages under density constraints",
+  "statement": "Study phase transitions in the largest normalized mean of a smooth function when the density varies between prescribed positive smooth bounds.",
+  "topics": [
+    "optimization",
+    "analysis"
+  ],
+  "book": {
+    "page": 136,
+    "comments": [
+      {
+        "page": 620,
+        "authors": []
+      }
+    ],
+    "related": [
+      "2000-10",
+      "2002-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

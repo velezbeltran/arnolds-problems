@@ -1,0 +1,35 @@
+{
+  "id": "1958-3",
+  "title": "Hilbert’s limit cycle problem in higher dimensions",
+  "statement": "Formulate a higher-dimensional version of Hilbert’s counting problem, possibly by counting suitable trajectories between algebraic or invariant manifolds.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 2,
+    "comments": [
+      {
+        "page": 191,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko describes intersection bounds when the starting variety is a point. The formulation for more general varieties is wider."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

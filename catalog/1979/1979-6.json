@@ -1,0 +1,38 @@
+{
+  "id": "1979-6",
+  "title": "Modality at a critical point",
+  "statement": "Is the number of real moduli at a critical point always equal to the number of complex moduli?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [
+      {
+        "page": 371,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-23",
+      "1976-14",
+      "1980-8",
+      "1980-16"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev and Serganova’s codimension discrepancy implies a disjunction involving modality, the real Gabrielov theorem and the Zariski conjecture."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

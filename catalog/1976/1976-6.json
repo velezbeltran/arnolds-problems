@@ -1,0 +1,35 @@
+{
+  "id": "1976-6",
+  "title": "Neighborhoods of rational curves",
+  "statement": "Develop a theory of neighborhoods of embedded complex projective lines in complex manifolds.",
+  "topics": [
+    "complex geometry"
+  ],
+  "book": {
+    "page": 25,
+    "comments": [
+      {
+        "page": 328,
+        "authors": [
+          "M.B. Mishustin"
+        ]
+      }
+    ],
+    "related": [
+      "1989-11"
+    ],
+    "status": "partial",
+    "note": "Mishustin reports a solution for projective lines in complex surfaces."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

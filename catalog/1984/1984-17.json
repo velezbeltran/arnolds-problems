@@ -1,0 +1,33 @@
+{
+  "id": "1984-17",
+  "title": "Excluding exact Lagrangian tori",
+  "statement": "Prove that an embedded Lagrangian torus in standard symplectic ℝ⁴ cannot be exact.",
+  "topics": [
+    "symplectic topology"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [
+      {
+        "page": 435,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-4"
+    ],
+    "status": "solved",
+    "note": "Ferrand’s comment on 1981-4 credits Gromov with the required nonexistence theorem."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

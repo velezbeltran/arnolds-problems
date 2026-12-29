@@ -1,20 +1,42 @@
 {
   "id": "1978-6",
-  "title": "Limit cycles near integrable planar systems",
-  "statement": "Study bounds on the number of limit cycles created by small polynomial perturbations of integrable planar vector fields, in particular the zeros of the associated first-order Abelian integrals.",
+  "title": "The relaxed sixteenth problem of Hilbert",
+  "statement": "Bound the zeros of first-order Poincaré integrals for perturbations of integrable planar systems, including Abelian integrals over Hamiltonian ovals.",
   "topics": [
-    "dynamical systems",
-    "Abelian integrals"
+    "dynamical systems"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Binyamini, Novikov and Yakovenko cite 1978-6 and commentary pp. 352–363. Confirm the printed subparts before assigning a complete resolution."
+    "page": 35,
+    "comments": [
+      {
+        "page": 352,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1958-3",
+      "1976-2",
+      "1979-16",
+      "1979-26",
+      "1980-1",
+      "1980-3",
+      "1981-16",
+      "1983-11",
+      "1989-17",
+      "1990-24",
+      "1990-25",
+      "1994-51",
+      "1994-52"
+    ],
+    "status": "partial",
+    "note": "Yakovenko reports Khovanskii and Varchenko’s uniform finiteness theorem for Abelian integrals and distinguishes effective bounds and non-Hamiltonian perturbations."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Binyamini, Novikov and Yakovenko give an explicit doubly exponential degree bound in the infinitesimal Hamiltonian case for nonconservative perturbations at regular ovals. The estimate excludes singular levels and does not apply directly when the first-order integral vanishes identically. The broader near-integrable question is kept separate from this solved subproblem.",
+    "finding": "Yakovenko frames the relaxed question in terms of zeros of first variations of the return map. Binyamini, Novikov and Yakovenko give a doubly exponential degree bound for Abelian integrals over regular ovals of polynomial Hamiltonians. More general Poincaré integrals for non-Hamiltonian integrable systems lie outside that estimate.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -23,6 +45,11 @@
         "citation": "G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of Abelian integrals: A constructive solution of the infinitesimal Hilbert sixteenth problem (2010)",
         "url": "https://arxiv.org/abs/0808.2952v3",
         "locator": "§1.1 links 1978-6 to the book discussion. Theorems 1–2 and §1.3, Remarks 3–5, delimit the estimate."
+      },
+      {
+        "citation": "S. Yu. Yakovenko, comment on 1978-6, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 352–354, first variation of the return map, the distinction between Poincaré and Abelian integrals, and previous finiteness results."
       }
     ]
   },

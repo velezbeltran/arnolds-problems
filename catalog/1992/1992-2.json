@@ -1,16 +1,18 @@
 {
   "id": "1992-2",
-  "title": "Flag monodromy and variation for non-isolated singularities",
-  "statement": "Describe the braid action coming from the coadjoint representation of SLₙ(C) on the full flag manifold and its tangent bundle. Seek a theory of variation for non-isolated singularities, including boundary conditions along strata, applicable to the characteristic-polynomial map.",
+  "title": "Braid monodromy for nonisolated singularities",
+  "statement": "Develop monodromy and variation with boundary conditions along strata, recovering the braid action on flags and their cotangent bundles and extending the ADE construction.",
   "topics": [
-    "Lie groups",
+    "singularity theory",
     "braid groups",
-    "singularity theory"
+    "Lie groups"
   ],
   "book": {
     "page": 81,
+    "comments": [],
+    "related": [],
     "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 81. The commentary has not been checked."
+    "note": ""
   },
   "review": {
     "status": "partial",

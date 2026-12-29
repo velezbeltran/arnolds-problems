@@ -1,0 +1,32 @@
+{
+  "id": "1976-21",
+  "title": "Multivariable Chebyshev polynomials",
+  "statement": "Which classical Chebyshev properties extend to morsifications with the fewest possible critical values in several variables?",
+  "topics": [
+    "singularity theory",
+    "approximation theory"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 334,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

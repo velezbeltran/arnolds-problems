@@ -1,0 +1,40 @@
+{
+  "id": "1998-22",
+  "title": "Triangulation cost of polygonal knots",
+  "statement": "How does the worst-case minimum triangulation size grow with the edge count of a polygonal knot required to lie in the one-skeleton in ℝ³ or S³?",
+  "topics": [
+    "knot theory",
+    "computational topology"
+  ],
+  "book": {
+    "page": 127,
+    "comments": [
+      {
+        "page": 609,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 610,
+        "authors": [
+          "J.C. Lagarias"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Lagarias describes a quadratic upper bound for general fixed polygonal knots and a linear one for unknots when curved simplices are allowed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

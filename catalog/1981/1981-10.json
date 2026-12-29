@@ -1,0 +1,36 @@
+{
+  "id": "1981-10",
+  "title": "Bifurcations of optical caustics",
+  "statement": "Classify transitions of optical caustics and rule out the proposed flying saucer configuration.",
+  "topics": [
+    "singularity theory",
+    "optics"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 401,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [
+      "1984-3"
+    ],
+    "status": "unclear",
+    "note": "Tabachnikov points to Chekanov’s paper on optical caustics without stating which bifurcations it covers."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

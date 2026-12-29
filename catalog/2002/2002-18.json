@@ -1,0 +1,27 @@
+{
+  "id": "2002-18",
+  "title": "When do values of a quadratic form multiply?",
+  "statement": "Estimate the frequency of integral binary quadratic forms whose represented values are closed under products and describe the resulting semigroups.",
+  "topics": [
+    "number theory",
+    "quadratic forms"
+  ],
+  "book": {
+    "page": 148,
+    "comments": [],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold records closure for products of three represented values. The frequency question concerns closure for pairs."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

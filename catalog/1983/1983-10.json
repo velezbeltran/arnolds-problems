@@ -1,0 +1,27 @@
+{
+  "id": "1983-10",
+  "title": "Linking with lattice fibers",
+  "statement": "Relate inflections of a (k−1)-manifold to changes under dilation in its linking number with fibers above lattice points of ℝᵏ.",
+  "topics": [
+    "topology",
+    "number theory"
+  ],
+  "book": {
+    "page": 51,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

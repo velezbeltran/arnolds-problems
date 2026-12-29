@@ -1,0 +1,33 @@
+{
+  "id": "1983-16",
+  "title": "Local cyclicity of analytic singularities",
+  "statement": "Is the number of limit cycles bifurcating from an analytic singularity bounded outside an exceptional set of infinite codimension or even just outside integrable systems?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 425,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-27"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s comment on 1979-27 gives finite cyclicity bounds for generic polycycles with elementary singularities and explains the difficulty of removing that hypothesis."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1985-26",
+  "title": "Ball’s conjecture on paths inside a swallowtail",
+  "statement": "Bound intrinsic distance by a constant times Euclidean distance for centered monic real-rooted polynomials with coefficients of magnitude at most one and characterize semialgebraic sets with this property.",
+  "topics": [
+    "real algebraic geometry",
+    "metric geometry"
+  ],
+  "book": {
+    "page": 58,
+    "comments": [
+      {
+        "page": 445,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1985-19"
+    ],
+    "status": "partial",
+    "note": "Kostov’s comment on 1985-19 confirms Ball’s path bound for the hyperbolicity domain without classifying all semialgebraic sets with this property."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

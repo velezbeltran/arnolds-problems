@@ -1,0 +1,43 @@
+{
+  "id": "1979-4",
+  "title": "Complex analogues of boundary and orientation",
+  "statement": "Develop a complex counterpart of homology using double branched coverings as boundaries and determine the analogue of orientation.",
+  "topics": [
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 38,
+    "comments": [
+      {
+        "page": 370,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      },
+      {
+        "page": 371,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1980-12",
+      "1985-11",
+      "1997-9"
+    ],
+    "status": "partial",
+    "note": "Khesin describes polar homology with meromorphic forms and residue boundaries, while Vassiliev proposes vanishing of the first Chern class as an orientation analogue."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

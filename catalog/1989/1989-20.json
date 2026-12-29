@@ -1,0 +1,34 @@
+{
+  "id": "1989-20",
+  "title": "Kostov’s pseudo-Stokes locus",
+  "statement": "In Kostov’s problem, classify singularities of the parameter locus where two roots in a generic family of complex polynomials have the same real part.",
+  "topics": [
+    "singularity theory",
+    "complex analysis"
+  ],
+  "book": {
+    "page": 72,
+    "comments": [
+      {
+        "page": 502,
+        "authors": [
+          "V.P. Kostov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Kostov reports a description for generic polynomial families with one or two parameters."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

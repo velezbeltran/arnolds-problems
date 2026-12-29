@@ -1,0 +1,32 @@
+{
+  "id": "1976-19",
+  "title": "Jordan form of Newton monodromy",
+  "statement": "Recover the Jordan form of the monodromy of a Newton-nondegenerate function from its Newton diagram.",
+  "topics": [
+    "singularity theory",
+    "linear algebra"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 333,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

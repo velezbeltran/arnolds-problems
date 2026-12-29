@@ -1,0 +1,38 @@
+{
+  "id": "2002-7",
+  "title": "Dirichlet minimizers under incompressible rearrangement",
+  "statement": "Describe singularities of minimizers of Dirichlet energy among area-preserving rearrangements of a generic initial function, even on a disk.",
+  "topics": [
+    "calculus of variations",
+    "fluid dynamics"
+  ],
+  "book": {
+    "page": 143,
+    "comments": [
+      {
+        "page": 625,
+        "authors": []
+      },
+      {
+        "page": 625,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold identifies the same Euler equations in a hydrodynamic variational problem, without classifying the generic endpoint singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2002-11",
+  "title": "A quaternionic analogue of the tetrahedron",
+  "statement": "Define quaternionization of symmetry groups in a way that explains the proposed transition from tetrahedral to icosahedral symmetry and its planar analogue.",
+  "topics": [
+    "reflection groups",
+    "quaternions"
+  ],
+  "book": {
+    "page": 145,
+    "comments": [
+      {
+        "page": 627,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

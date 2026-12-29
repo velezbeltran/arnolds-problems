@@ -1,15 +1,27 @@
 {
   "id": "1994-48",
-  "title": "Topological growth in iterated intersections",
-  "statement": "Given compact submanifolds X and Y of a compact manifold and a differentiable self-map f, how fast can the complexity of fⁿ(X) ∩ Y grow? For smooth data, is the sum of the Betti numbers almost always bounded above exponentially?",
+  "title": "Topological complexity of iterated intersections",
+  "statement": "How quickly do invariants of Aⁿ(X) ∩ Y grow for compact submanifolds and smooth maps, and do exponential bounds hold almost always?",
   "topics": [
     "dynamical systems",
+    "algebraic topology",
     "symplectic topology"
   ],
   "book": {
     "page": 107,
+    "comments": [
+      {
+        "page": 570,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6",
+      "1992-13"
+    ],
     "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 107. The commentary has not been checked."
+    "note": ""
   },
   "review": {
     "status": "partial",

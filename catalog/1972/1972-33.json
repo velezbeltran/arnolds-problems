@@ -1,28 +1,51 @@
 {
   "id": "1972-33",
-  "title": "Fixed points of Hamiltonian diffeomorphisms",
-  "statement": "How many fixed points must a Hamiltonian diffeomorphism of a closed symplectic manifold have? Compare topological lower bounds with the minimum number of critical points of a function, distinguishing nondegenerate fixed points from the unrestricted case.",
+  "title": "Fixed points versus critical points",
+  "statement": "Must a Hamiltonian diffeomorphism of a closed symplectic manifold have at least the minimum number of critical points of a smooth function on that manifold?",
   "topics": [
-    "symplectic topology",
-    "Floer homology"
+    "symplectic geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The ID comes from a secondary index. The exact nondegeneracy hypothesis and chosen lower bound need verification in the English edition."
+    "page": 15,
+    "comments": [
+      {
+        "page": 284,
+        "authors": []
+      },
+      {
+        "page": 284,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-2",
+      "1965-3",
+      "1966-4",
+      "1966-5",
+      "1970-10",
+      "1972-17",
+      "1976-39",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "partial",
+    "note": "Sevryuk explains the Hamiltonian hypothesis and reports both bounds for standard tori, the geometric bound under symplectic asphericity and a weaker Betti bound for general nondegenerate maps."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For nondegenerate Hamiltonians, Bai and Xu’s Theorem A gives a lower bound consisting of the total rational Betti number plus twice a count of torsion invariant factors in the appropriately graded integral homology. Their introduction distinguishes this homological bound from the stronger minimum over Morse functions. Neither the unrestricted degenerate case nor the full Morse-number comparison follows from this theorem. Which variant appears under this ID still requires direct checking.",
+    "finding": "Sevryuk explains that Arnold uses “homologous to the identity” for a Hamiltonian time-one map and discusses both distinct and multiplicity counts. For nondegenerate fixed points, Bai and Xu’s Theorem A bounds the count below by the total rational Betti number plus twice a count of torsion invariant factors in graded integral homology. This does not give the general minimum critical-point bound for possibly degenerate maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
       {
-        "citation": "Arnold’s Problems, Wikipedia, revision 1353754513",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1353754513",
-        "locator": "The entry for 1972–33 identifies the Hamiltonian fixed-point question. Used only for the provisional ID mapping."
+        "citation": "M. B. Sevryuk, comment on 1972-33, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 284–286, especially footnote 1 defining the Hamiltonian hypothesis and the distinction between geometric and algebraic forms."
       },
       {
         "citation": "S. Bai and G. Xu, Arnold conjecture over integers, preprint (2022)",

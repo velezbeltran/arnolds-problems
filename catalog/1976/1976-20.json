@@ -1,0 +1,32 @@
+{
+  "id": "1976-20",
+  "title": "Components of real levels after morsification",
+  "statement": "For a fixed real singularity, what is the largest number of connected components in a local level of a morsification?",
+  "topics": [
+    "singularity theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 334,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

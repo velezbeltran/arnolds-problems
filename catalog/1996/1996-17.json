@@ -1,0 +1,55 @@
+{
+  "id": "1996-17",
+  "title": "Magnetic drift across a zero field",
+  "statement": "Determine low-energy drift near the zero set of a sign-changing magnetic field on a flat torus and test whether four closed trajectories in the fiber class must persist.",
+  "topics": [
+    "Hamiltonian dynamics",
+    "asymptotic analysis"
+  ],
+  "book": {
+    "page": 116,
+    "comments": [
+      {
+        "page": 587,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-9",
+      "1982-24",
+      "1984-4",
+      "1994-14",
+      "1994-35",
+      "1996-18"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Asselle and Benedetti establish trapping near the zero set and infinitely many periodic orbits at every sufficiently low speed, without prescribing the fiber class. A separate consequence of Enciso, Fernández and Peralta-Salas applies to Morse F with zero a regular value. Near each critical point p apply their local theorem to |F| with r = ε/|F(p)|. This gives a small embedded circle of curvature |F|/ε. Orienting it to match the sign of F gives a tangent lift winding once around the fiber, with either orientation possible across the collection. Morse inequalities give at least four such circles on T² for all sufficiently small ε, counting both orientations of the fiber class together. This argument takes place away from the zeros. Taimanov integrates the special field F = cos x, but these sources do not give generic crossing asymptotics or drift direction at F = 0.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "L. Asselle and G. Benedetti, Non-resonant circles for strong magnetic fields on surfaces, Annales Henri Lebesgue (2022)",
+        "url": "https://arxiv.org/abs/2104.06733v1",
+        "locator": "Theorems 1.4–1.5(i), Corollary 1.8 and the discussion following it describe trapping and free homotopy. The normal form (4.1) requires a nonvanishing field on its domain."
+      },
+      {
+        "citation": "A. Enciso, A. J. Fernández and D. Peralta-Salas, Small spheres with prescribed nonconstant mean curvature in Riemannian manifolds, Journal of Functional Analysis (2024)",
+        "url": "https://arxiv.org/abs/2302.09809v2",
+        "locator": "Theorems 1.2 and 3.4 with n = 1 give curvature f/(r f(p)) near any nondegenerate critical point of a positive function. The torus count is a deduction from this local result."
+      },
+      {
+        "citation": "I. A. Taimanov, On an integrable magnetic geodesic flow on the two-torus, Regular and Chaotic Dynamics (2015)",
+        "url": "https://arxiv.org/abs/1508.03745v2",
+        "locator": "Equation (2) and Theorem 1 describe the flow by quadratures. Theorem 4(2)–(3) classifies low-energy contractible orbits and excludes their intersection with the zero lines."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

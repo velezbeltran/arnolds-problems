@@ -1,20 +1,30 @@
 {
   "id": "1998-21",
-  "title": "Causal relations and linking of light rays",
-  "statement": "Can the causal relation between two events be read from how their skies are linked in the space of light rays? A sky consists of the null geodesics through one event. Distinguish smooth linking from Legendrian linking.",
+  "title": "Causal relations and Legendrian linking",
+  "statement": "How does the existence of a timelike path between two events relate to linking of their Legendrian families of light rays?",
   "topics": [
+    "contact geometry",
     "Lorentzian geometry",
     "contact topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Chernov and Nemirovski, p. 1, identify the linking question as 1998-21, communicated by Roger Penrose."
+    "page": 126,
+    "comments": [
+      {
+        "page": 609,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold highlights the possibility of linking despite a vanishing homological linking number and identifies conjugate points as a source of difficulty."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For globally hyperbolic spacetimes, Chernov and Nemirovski prove ordinary linking in dimension 2+1 when the Cauchy surface has universal cover the plane. They establish Legendrian linking under a Euclidean cover hypothesis and describe counterexamples for round spherical quotients. Chernov further treats compact universal covers whose integral cohomology ring differs from that of every compact rank-one symmetric space. The conclusion depends on topology and the kind of linking.",
+    "finding": "Chernov and Nemirovski prove linking results for skies of causally related events in globally hyperbolic spacetimes. Ordinary linking holds in dimension 2+1 with planar universal cover of the Cauchy surface, and Legendrian linking holds under a Euclidean cover hypothesis. Round spherical quotients provide counterexamples. Chernov extends the analysis to certain compact universal covers. These results require geometric hypotheses beyond a Lorentzian metric with spacelike time slices.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

@@ -1,0 +1,37 @@
+{
+  "id": "2001-4",
+  "title": "Which curves are caustics of periodic functions?",
+  "statement": "Characterize plane curves arising as the non-Morse parameters of first-harmonic perturbations of a periodic function and examine higher harmonics and geometric generalizations.",
+  "topics": [
+    "singularity theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 139,
+    "comments": [
+      {
+        "page": 622,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "2002-12",
+      "2002-13"
+    ],
+    "status": "partial",
+    "note": "Arnold identifies necessary conditions and relates the four-cusp constraint to wave front reversal. A sufficiency criterion is still sought."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

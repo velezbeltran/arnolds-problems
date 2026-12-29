@@ -1,0 +1,35 @@
+{
+  "id": "1982-5",
+  "title": "Resonances of perturbed torus translations",
+  "statement": "Describe resonance regions for torus translations perturbed by trigonometric polynomials.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 47,
+    "comments": [
+      {
+        "page": 415,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1984-16"
+    ],
+    "status": "unclear",
+    "note": "Sevryuk directs the reader to Arnold and Galkin on resonances and to 1984-16 without specifying a complete classification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

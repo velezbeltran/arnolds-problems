@@ -1,0 +1,34 @@
+{
+  "id": "1994-23",
+  "title": "Tangent fronts of convex curves",
+  "statement": "Determine the topology and complementary regions of the family of tangent hyperplanes to a convex projective curve and whether its homeomorphism or diffeomorphism type varies.",
+  "topics": [
+    "projective geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [
+      {
+        "page": 562,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Although the statement calls it open, Shapiro’s later comment reports homeomorphism of all such fronts and an unpublished diffeomorphism proof by Zakalyukin."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

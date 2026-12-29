@@ -1,0 +1,32 @@
+{
+  "id": "1976-33",
+  "title": "Typical singularities of weak solutions",
+  "statement": "Describe surface, curve and point singularities responsible for loss of smoothness in solutions of generic partial differential equations with smooth data.",
+  "topics": [
+    "partial differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 31,
+    "comments": [
+      {
+        "page": 340,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

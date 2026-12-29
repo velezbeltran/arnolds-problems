@@ -1,0 +1,34 @@
+{
+  "id": "1993-42",
+  "title": "Removing cusps by Lagrangian immersion",
+  "statement": "Can a Lagrangian immersion of the normal cylinder of a convex plane curve eliminate all projection cusps while preserving both ends?",
+  "topics": [
+    "symplectic geometry",
+    "caustics"
+  ],
+  "book": {
+    "page": 96,
+    "comments": [
+      {
+        "page": 551,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-41"
+    ],
+    "status": "solved",
+    "note": "Entov’s embedding result for 1993-41 also provides the requested immersion."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

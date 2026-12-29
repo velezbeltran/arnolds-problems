@@ -1,0 +1,35 @@
+{
+  "id": "1973-2",
+  "title": "Typical convex hull singularities",
+  "statement": "Determine which singularities occur generically on convex hulls.",
+  "topics": [
+    "convex geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 15,
+    "comments": [
+      {
+        "page": 294,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-12",
+      "1981-28"
+    ],
+    "status": "partial",
+    "note": "Sedykh’s linked discussion of 1972-12 classifies generic convex hull singularities in three-space and describes moduli in higher dimensions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

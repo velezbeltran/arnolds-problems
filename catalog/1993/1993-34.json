@@ -1,0 +1,29 @@
+{
+  "id": "1993-34",
+  "title": "Morse models for spectral sequences",
+  "statement": "Interpret bundle spectral sequence differentials as singularities and find the least unavoidable worst critical multiplicity along fibers of the Hopf fibration over ℂPⁿ.",
+  "topics": [
+    "algebraic topology",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 94,
+    "comments": [],
+    "related": [
+      "1993-46"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

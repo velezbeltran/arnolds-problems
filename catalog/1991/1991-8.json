@@ -1,0 +1,34 @@
+{
+  "id": "1991-8",
+  "title": "Repeated intersections of linear subspaces",
+  "statement": "Give explicit conditions on a complex linear operator A and complementary-dimensional planes X and Y ensuring AⁿX meets Y nontrivially for infinitely many n.",
+  "topics": [
+    "linear algebra",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 79,
+    "comments": [
+      {
+        "page": 516,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Sevryuk cites Rosales-González for the existence of an arithmetic progression of intersection times whenever infinitely many such times occur."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

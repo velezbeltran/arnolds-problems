@@ -1,0 +1,41 @@
+{
+  "id": "1975-19",
+  "title": "Stable cohomology of bifurcation complements",
+  "statement": "Compute stable cohomology rings of function bifurcation complements for fixed variable count and in the limit of increasing dimension.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 313,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-24",
+      "1976-28",
+      "1980-15",
+      "1985-7",
+      "1985-22",
+      "1998-8"
+    ],
+    "status": "partial",
+    "note": "Vassiliev reports stabilization and degreewise finite generation but says the full rings had not been computed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

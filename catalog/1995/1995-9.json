@@ -1,0 +1,42 @@
+{
+  "id": "1995-9",
+  "title": "Framed knots versus Legendrian equivalence",
+  "statement": "Find minimal plane curves or fronts with matching framed knot types and test whether their lifts are Legendrian inequivalent.",
+  "topics": [
+    "contact geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 111,
+    "comments": [
+      {
+        "page": 574,
+        "authors": [
+          "F. Aicardi"
+        ]
+      },
+      {
+        "page": 575,
+        "authors": [
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [
+      "1993-9"
+    ],
+    "status": "solved",
+    "note": "Ferrand credits Chekanov with a 1995 solution and Aicardi describes examples distinguishing framed and Legendrian equivalence."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1981-24",
+  "title": "Bruce’s problem on Morse points",
+  "statement": "Use mixed structures and singularity spectra to bound the number of Morse singularities of a degree-d hypersurface.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [
+      {
+        "page": 407,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [
+      "1980-11"
+    ],
+    "status": "partial",
+    "note": "Chmutov reports that Varchenko used mixed Hodge structures and spectra to improve the asymptotic upper bound and lists some exact low-degree counts."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

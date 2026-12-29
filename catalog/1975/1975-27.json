@@ -1,0 +1,43 @@
+{
+  "id": "1975-27",
+  "title": "Uniform asymptotics near caustics",
+  "statement": "Bound oscillatory integrals uniformly near caustics, find maximal unavoidable singularity indices by parameter count and extend the estimates to saddle-point integrals.",
+  "topics": [
+    "harmonic analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [
+      {
+        "page": 320,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 320,
+        "authors": [
+          "V.N. Karpushkin"
+        ]
+      }
+    ],
+    "related": [
+      "1972-5",
+      "1976-22"
+    ],
+    "status": "partial",
+    "note": "Arnold credits Varchenko and Karpushkin with progress on oscillatory integrals and Vassiliev and Baryshnikov with saddle-point results."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

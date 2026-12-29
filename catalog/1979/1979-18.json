@@ -1,0 +1,33 @@
+{
+  "id": "1979-18",
+  "title": "Sharpness of Petrovskii–Oleinik",
+  "statement": "Can equality occur in the Petrovskii–Oleinik inequality?",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [
+      {
+        "page": 375,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

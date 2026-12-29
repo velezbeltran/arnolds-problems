@@ -1,0 +1,34 @@
+{
+  "id": "1988-30",
+  "title": "Closed magnetic trajectories on surfaces",
+  "statement": "Establish the expected lower bound on closed magnetic orbits on surfaces, particularly for strong fields or metrics near constant curvature.",
+  "topics": [
+    "magnetic flows",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 68,
+    "comments": [
+      {
+        "page": 490,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1994-14"
+    ],
+    "status": "partial",
+    "note": "The statement records a lower bound of 2g+2 in strong fields, and Ginzburg’s comment on 1981-9 specifies nondegeneracy for this count."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

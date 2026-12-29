@@ -1,0 +1,34 @@
+{
+  "id": "1998-18",
+  "title": "Contact potentials for magnetic flows",
+  "statement": "When does a surface magnetic flow on the unit tangent bundle span the kernel of the exterior derivative of a contact form, particularly on the round sphere?",
+  "topics": [
+    "contact geometry",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 126,
+    "comments": [
+      {
+        "page": 606,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold explains how a contact potential could imply periodic orbits via Hofer’s theorem but gives no criterion for magnetic flows."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

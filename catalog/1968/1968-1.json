@@ -1,0 +1,27 @@
+{
+  "id": "1968-1",
+  "title": "Morse numbers of polynomials",
+  "statement": "Which alternating partial sums of counts of critical points by Morse index occur for polynomials of fixed degree and number of variables?",
+  "topics": [
+    "Morse theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 7,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

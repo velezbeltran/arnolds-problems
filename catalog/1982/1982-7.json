@@ -1,0 +1,43 @@
+{
+  "id": "1982-7",
+  "title": "Boundary singularities of polynomial classes",
+  "statement": "Classify boundary singularities in the parameter spaces of elliptic and hyperbolic polynomials.",
+  "topics": [
+    "real algebraic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 47,
+    "comments": [
+      {
+        "page": 416,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      },
+      {
+        "page": 416,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1983-15",
+      "1985-10"
+    ],
+    "status": "partial",
+    "note": "Shapiro reports stabilization at fixed parameter count and a classification of simple boundary multisingularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

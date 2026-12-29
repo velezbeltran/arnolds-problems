@@ -1,24 +1,45 @@
 {
   "id": "1986-7",
-  "title": "Asymptotics of planar meanders",
-  "statement": "Find the asymptotic number M(N) of isotopy classes of simple closed planar curves crossing a fixed oriented line transversely in exactly 2N points, with isotopies preserving the line.",
+  "title": "Asymptotic enumeration of meanders",
+  "statement": "Determine the leading asymptotic count of meanders as the number of bridges tends to infinity.",
   "topics": [
-    "enumerative combinatorics",
-    "topology"
+    "combinatorics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 59,
+    "comments": [
+      {
+        "page": 452,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      },
+      {
+        "page": 453,
+        "authors": [
+          "S.K. Lando"
+        ]
+      }
+    ],
+    "related": [
+      "1989-18"
+    ],
+    "status": "open",
+    "note": "Kontsevich reports a predicted critical exponent, while Lando says even the leading asymptotic term remains unknown."
   },
   "review": {
     "status": "open",
     "as_of": "2026-12-29",
-    "finding": "Delecroix and collaborators explicitly describe the precise asymptotic count as conjectural. Exponential upper and lower bounds are known. Their polynomial asymptotic with a fixed number of complementary bigons counts a restricted class of pairs of curves on a surface. It does not give the unrestricted planar asymptotic.",
+    "finding": "Delecroix and collaborators explicitly describe the precise asymptotic count as conjectural. Exponential upper and lower bounds are known. Their polynomial asymptotic with a fixed number of complementary bigons counts a restricted class of pairs of curves on a surface. It does not give the unrestricted planar asymptotic. Kontsevich uses closed roads with 2n bridges, while Lando refers to the permutation convention in 1989-18. The precise asymptotic is conjectural in the cited accounts.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
+      {
+        "citation": "M. L. Kontsevich and S. K. Lando, comments on 1986-7 and 1989-18, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 452–453 discuss the two conventions and the conjectured leading exponent."
+      },
       {
         "citation": "V. Delecroix, É. Goujard, P. Zograf and A. Zorich, Higher genus meanders and Masur–Veech volumes, Annales de l’Institut Fourier (2026), DOI 10.5802/aif.3759",
         "url": "https://aif.centre-mersenne.org/item/10.5802/aif.3759.pdf",

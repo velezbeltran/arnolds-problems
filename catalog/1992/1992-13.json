@@ -1,15 +1,31 @@
 {
   "id": "1992-13",
-  "title": "Periodic point growth for typical families of self-maps",
-  "statement": "For a smooth self-map of a compact manifold chosen at almost every parameter in a generic smooth finite-dimensional family, does the number of fixed points of its nth iterate grow at most exponentially?",
+  "title": "Typical growth of periodic orbits",
+  "statement": "Establish an almost-sure exponential bound in n on the number of period-n orbits of a typical diffeomorphism or smooth self-map.",
   "topics": [
     "dynamical systems",
     "smooth dynamics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Berger identifies this question as 1992-13 in Problem 0.3 of the paper cited below."
+    "page": 84,
+    "comments": [
+      {
+        "page": 522,
+        "authors": [
+          "V. Yu. Kaloshin"
+        ]
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6",
+      "1989-2",
+      "1992-12",
+      "1994-47",
+      "1994-48"
+    ],
+    "status": "partial",
+    "note": "Kaloshin reports almost-sure bounds of the form exp(Cn¹⁺ᵟ) for each δ > 0 in a model of random analytic perturbations and distinguishes Baire genericity from probability."
   },
   "review": {
     "status": "partial",

@@ -1,0 +1,33 @@
+{
+  "id": "1976-15",
+  "title": "Weights for nondegenerate quasihomogeneous functions",
+  "statement": "Which rational weight systems admit a nondegenerate quasihomogeneous function of weighted degree one?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 332,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-11"
+    ],
+    "status": "partial",
+    "note": "In the linked comment on 1973-11 Arnold reports Ivlev’s counterexample to a proposed criterion based on Poincaré coefficients."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

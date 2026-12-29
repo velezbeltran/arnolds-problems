@@ -1,0 +1,27 @@
+{
+  "id": "1984-13",
+  "title": "One cusp on the real projective plane",
+  "statement": "Can a map from ℝP² to the plane have exactly one Whitney cusp?",
+  "topics": [
+    "singularity theory",
+    "differential topology"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The statement credits Chekanov with establishing existence of a map with exactly one Whitney cusp in 1984."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

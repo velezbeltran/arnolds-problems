@@ -1,0 +1,34 @@
+{
+  "id": "1979-2",
+  "title": "Topological Morse minima",
+  "statement": "Prove that minimizing a generic F(x,y) over y produces a topologically Morse function of x.",
+  "topics": [
+    "Morse theory",
+    "optimization"
+  ],
+  "book": {
+    "page": 37,
+    "comments": [
+      {
+        "page": 370,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-3"
+    ],
+    "status": "partial",
+    "note": "Sedykh’s linked comment on 1972-3 reports the generic smoothing result without explicitly addressing the stronger Morse requirement."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

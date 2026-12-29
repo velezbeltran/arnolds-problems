@@ -1,0 +1,34 @@
+{
+  "id": "1974-8",
+  "title": "Transitions of moving wave fronts",
+  "statement": "Classify generic changes of a time-dependent wave front and the corresponding Legendrian map.",
+  "topics": [
+    "singularity theory",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 20,
+    "comments": [
+      {
+        "page": 308,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Bogaevsky reports finite classifications in low dimensions and unresolved questions about functional moduli in dimension six."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,20 +1,29 @@
 {
   "id": "1975-14",
-  "title": "Is Hessian corank a topological invariant?",
-  "statement": "For reduced holomorphic germs f and g at the origin of ℂⁿ, suppose an ambient homeomorphism germ carries the zero set of f to that of g. Must the Hessians at the origin have the same nullity?",
+  "title": "Topological invariance of corank",
+  "statement": "Does topological equivalence of function singularities preserve the dimension of the Hessian kernel?",
   "topics": [
     "singularity theory",
-    "complex geometry"
+    "topology"
   ],
   "book": {
     "page": 22,
-    "status": "unchecked",
-    "note": "Fernandes, Jelonek and Sampaio, p. 2, locate the question on p. 22 and report that Vassiliev knew of no result in the comment on p. 284. This is an indirect citation."
+    "comments": [
+      {
+        "page": 311,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-32"
+    ],
+    "status": "unclear",
+    "note": "The linked comment by Vassiliev on 1972-32 reports no results known to him."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Fernandes, Jelonek and Sampaio give a positive answer for ambient bi-Lipschitz maps at singular points in all dimensions and for ambient homeomorphisms in three variables. Sampaio also proves topological invariance modulo two at critical points and constancy in continuous families with fixed positive finite Milnor number. These preprint results leave the general topological question beyond three variables unsettled in this review.",
+    "finding": "For reduced holomorphic germs, Fernandes, Jelonek and Sampaio give a positive answer for ambient bi-Lipschitz maps at singular points in all dimensions and for ambient homeomorphisms in three variables. Sampaio also proves topological invariance modulo two at critical points and constancy in continuous families with fixed positive finite Milnor number. These preprint results leave the general topological question beyond three variables unsettled in this review.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

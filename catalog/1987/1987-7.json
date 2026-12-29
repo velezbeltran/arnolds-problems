@@ -1,0 +1,37 @@
+{
+  "id": "1987-7",
+  "title": "Local chambers of a flag complement",
+  "statement": "How many local components remain near a complete real flag after removing its trail?",
+  "topics": [
+    "topology",
+    "geometry"
+  ],
+  "book": {
+    "page": 61,
+    "comments": [
+      {
+        "page": 460,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      }
+    ],
+    "related": [
+      "1984-1",
+      "1990-26"
+    ],
+    "status": "solved",
+    "note": "Shapiro reports 2, 6, 20 and 52 components for dimensions two through five, then 3·2^(n−1) for n ≥ 6."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

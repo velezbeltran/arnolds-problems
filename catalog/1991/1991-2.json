@@ -1,24 +1,43 @@
 {
   "id": "1991-2",
-  "title": "Real polynomials with prescribed branching",
-  "statement": "Investigate the real version of counting normalized polynomials with prescribed branch values and multiplicities of the roots over those values.",
+  "title": "Complexifying the Bernoulli–Euler count",
+  "statement": "Find a geometric complex analogue of the count of real Aₙ morsifications, possibly through the Lyashko–Looijenga covering.",
   "topics": [
-    "enumerative geometry",
-    "real algebraic geometry"
+    "singularity theory",
+    "combinatorics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Itenberg and Zvonkine, §1.1, associate 1991-2 with the real version and 1996-8 with complex polynomials. The full scope of the real problem needs checking."
+    "page": 78,
+    "comments": [
+      {
+        "page": 515,
+        "authors": [
+          "D.A. Zvonkine"
+        ]
+      }
+    ],
+    "related": [
+      "1995-1",
+      "1995-2",
+      "1996-8",
+      "1996-13"
+    ],
+    "status": "solved",
+    "note": "Zvonkine proposes counting centered monic complex polynomials with n specified simple critical values, giving the covering degree (n+1)^(n−1)."
   },
   "review": {
-    "status": "partial",
+    "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "When the branch points are real, the ordinary real count can depend on their order. A signed count introduced by Itenberg and Zvonkine is invariant under rearranging them. They describe generating series, vanishing criteria and asymptotics for the signed counts. Those results do not identify every unsigned count.",
+    "finding": "Zvonkine supplies a complexification via the Lyashko–Looijenga map. For n prescribed distinct critical values, the number of centered monic complex polynomials of degree n+1 is (n+1)^(n−1). This answers the request for a complex analogue of the Bernoulli–Euler count. Itenberg and Zvonkine’s signed real counts with general ramification concern a further variant.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
     "sources": [
+      {
+        "citation": "D. A. Zvonkine, comment on 1991-2, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Page 515 gives the proposed complexification and the degree of the covering, then discusses extensions to nonsimple critical values."
+      },
       {
         "citation": "I. Itenberg and D. Zvonkine, Hurwitz numbers for real polynomials, revised preprint (2018)",
         "url": "https://arxiv.org/abs/1609.05219v2",
@@ -27,5 +46,5 @@
     ]
   },
   "priority": "high",
-  "interest": "Small degrees permit direct comparison of real counts before and after swapping two branch values. That offers a practical check of the sign rule."
+  "interest": "For small degrees, compare the real chamber count with the sheets of the complex covering and the braid action on them."
 }

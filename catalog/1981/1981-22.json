@@ -1,0 +1,34 @@
+{
+  "id": "1981-22",
+  "title": "Versal families of weighted forms",
+  "statement": "Construct versal deformations of one-variable differential expressions of the form f(x)(dx)ᵅ.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [
+      {
+        "page": 406,
+        "authors": [
+          "V.P. Kostov",
+          "S.K. Lando"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Kostov and Lando describe a versality theorem extending from coefficient germs to weighted forms, including the resonant powers."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

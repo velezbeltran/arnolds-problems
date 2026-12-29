@@ -1,0 +1,34 @@
+{
+  "id": "1972-16",
+  "title": "Self-consistent gravity in one dimension",
+  "statement": "Classify gravitational potentials on the line arising from stationary Poisson–Vlasov solutions, allowing generalized solutions.",
+  "topics": [
+    "kinetic theory",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 267,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold specifies a phase curve and cites Roytvarf’s studies of self-gravitating media without spelling out a completeness argument."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

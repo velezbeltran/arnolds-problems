@@ -1,0 +1,35 @@
+{
+  "id": "1986-8",
+  "title": "Singularities of convex silhouettes",
+  "statement": "Classify singularities of apparent contours of convex bodies.",
+  "topics": [
+    "convex geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 59,
+    "comments": [
+      {
+        "page": 454,
+        "authors": [
+          "I.A. Bogaevsky",
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Bogaevsky and Sedykh give sharp regularity estimates for apparent contours and normal forms for certain boundary projections."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1987-1",
+  "title": "Discrete Gibbs distributions on the circle",
+  "statement": "Develop the small-diffusion theory of near-identity circle maps and identify spectral modes associated with point attractors.",
+  "topics": [
+    "dynamical systems",
+    "spectral theory"
+  ],
+  "book": {
+    "page": 60,
+    "comments": [
+      {
+        "page": 456,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-14"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

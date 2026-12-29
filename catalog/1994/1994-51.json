@@ -1,15 +1,25 @@
 {
   "id": "1994-51",
-  "title": "Uniform zero counts for first variations of integrable planar flows",
-  "statement": "For a planar integrable vector field with an annulus of closed orbits, perturb by polynomial terms. Is the number of isolated zeros of the first-order Poincaré integral along the unperturbed orbits bounded in terms of the perturbation degree?",
+  "title": "Infinitesimal Hilbert problem for integrable fields",
+  "statement": "Does the perturbation degree bound the zeros of the first-order Poincaré integral on a period annulus of an integrable polynomial plane field?",
   "topics": [
     "dynamical systems",
+    "polynomial dynamics",
     "ordinary differential equations"
   ],
   "book": {
-    "page": null,
+    "page": 108,
+    "comments": [
+      {
+        "page": 570,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
     "status": "unchecked",
-    "note": "Bravo and coauthors, p. 6, give 1994-51 and explicitly distinguish its Hamiltonian special case 1994-52."
+    "note": ""
   },
   "review": {
     "status": "partial",

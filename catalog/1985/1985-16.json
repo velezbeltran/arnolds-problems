@@ -1,0 +1,26 @@
+{
+  "id": "1985-16",
+  "title": "Jacobi formulas in infinite dimensions",
+  "statement": "Extend Jacobi’s elliptic coordinate formulas to discrete infinite spectra with axis lengths ensuring convergence.",
+  "topics": [
+    "integrable systems"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

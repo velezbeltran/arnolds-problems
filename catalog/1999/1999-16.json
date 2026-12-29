@@ -1,0 +1,27 @@
+{
+  "id": "1999-16",
+  "title": "Straightening arrangements of plane curves",
+  "statement": "Which arrangements of plane lines deformed into smooth curves with at most one transverse crossing per pair can be straightened, and at what size do obstructions first appear?",
+  "topics": [
+    "discrete geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 132,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

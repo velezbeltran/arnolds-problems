@@ -1,0 +1,32 @@
+{
+  "id": "1984-5",
+  "title": "Circle cycles from parabolic involutions",
+  "statement": "Uniformly bound periodic orbits, if possible, for circle maps formed by composing two orientation-reversing intersection involutions as a parabola parameter varies.",
+  "topics": [
+    "dynamical systems",
+    "geometry"
+  ],
+  "book": {
+    "page": 53,
+    "comments": [
+      {
+        "page": 426,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "The editorial calculation locates cubic tangency but gives no uniform cycle bound."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

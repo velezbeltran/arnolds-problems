@@ -1,0 +1,38 @@
+{
+  "id": "1966-5",
+  "title": "Two fixed-point bounds for a toroidal annulus",
+  "statement": "Prove bounds of k+1 distinct and 2ᵏ total fixed points for a canonical map of Tᵏ × Bᵏ homotopic to the identity with linked lifted boundary spheres.",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 7,
+    "comments": [
+      {
+        "page": 224,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-2",
+      "1965-3",
+      "1972-33",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

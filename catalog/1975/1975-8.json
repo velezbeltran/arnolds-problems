@@ -1,0 +1,36 @@
+{
+  "id": "1975-8",
+  "title": "Variation of the singularity index",
+  "statement": "Does the singularity index satisfy a semicontinuity property under deformation?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 310,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [
+      "1979-3",
+      "1980-11"
+    ],
+    "status": "solved",
+    "note": "Chmutov credits Varchenko with semicontinuity for the complex singularity index, distinguished from the real oscillatory setting of 1972-5."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

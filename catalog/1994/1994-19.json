@@ -1,0 +1,27 @@
+{
+  "id": "1994-19",
+  "title": "Boundary of the tennis immersion component",
+  "statement": "Describe the boundary of the component of area-bisecting spherical immersions with at least four inflections that contains near-equatorial loops.",
+  "topics": [
+    "spherical curves",
+    "differential topology"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

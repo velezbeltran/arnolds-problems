@@ -1,0 +1,49 @@
+{
+  "id": "1982-12",
+  "title": "Milnor numbers of adjacent strata",
+  "statement": "For a fixed constant-Milnor-number stratum, determine the largest Milnor number among singularities reached by adjacency.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 48,
+    "comments": [
+      {
+        "page": 417,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1975-15"
+    ],
+    "status": "partial",
+    "note": "The comment on 1975-15 reports Gusein-Zade’s sufficient conditions for splitting off an A-type singularity in two variables."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For every X₉ singularity the largest strictly smaller Milnor number reached by deformation is 7, since μ = 9 and the least positive drop is 2. For the particular germ xᵈ + yᵈ it is (d − 1)² − ⌊d/2⌋, but for generic homogeneous plane curves of degree d ≥ 5 it is strictly smaller. This distinction matters when passing from a germ to a whole stratum. The results checked give no general rule for arbitrary strata. Selyanin’s preprint switches from 1982-16 to 1982-12 while discussing Newton monotonicity. The book places monotonicity under 1982-16 on p. 48.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "S. Brzostowski and T. Krasiński, The jump of the Milnor number in the X₉ singularity class, Central European Journal of Mathematics 12 (2014), 429–435",
+        "url": "https://arxiv.org/abs/1301.1168v1",
+        "locator": "§1 defines the least positive drop and reports Gusein-Zade’s irreducible plane curve result. Theorem 5 treats every X₉ germ. Proposition 3 and Corollary 2 compare special and generic members of W₁,₀."
+      },
+      {
+        "citation": "S. Brzostowski, T. Krasiński and J. Walewska, Milnor numbers in deformations of homogeneous singularities, Bulletin des Sciences Mathématiques 168 (2021), 102973",
+        "url": "https://arxiv.org/abs/1404.7704v2",
+        "locator": "§1, pp. 1–3, relates the deformation sequences to 1975-15 and 1982-12. Theorem 1 restricts the deformations to Newton-nondegenerate ones. Theorems 3–4 treat the first drop without that restriction."
+      },
+      {
+        "citation": "F. Selyanin, Arnold’s monotonicity problem, revised arXiv preprint (2024)",
+        "url": "https://arxiv.org/abs/2006.11795v3",
+        "locator": "§1, p. 2, quotes 1982-16. The reference to 1982-12 on p. 3 just before Problem 2 continues the same Newton-number discussion."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

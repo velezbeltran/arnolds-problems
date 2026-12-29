@@ -1,0 +1,40 @@
+{
+  "id": "1998-11",
+  "title": "Maximum Milnor number in two variables",
+  "statement": "How does the largest critical-point multiplicity of a generic family of holomorphic functions in two variables grow with the parameter count?",
+  "topics": [
+    "singularity theory",
+    "complex analysis"
+  ],
+  "book": {
+    "page": 125,
+    "comments": [
+      {
+        "page": 600,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 600,
+        "authors": [
+          "A.M. Gabrielov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Gabrielov explains how his bound with Khovanskii for generic maps applies to functions, while the leading asymptotic remains undetermined."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

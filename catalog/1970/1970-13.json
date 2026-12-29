@@ -1,20 +1,32 @@
 {
   "id": "1970-13",
-  "title": "Topology of spaces of nonsingular cubics",
-  "statement": "Investigate the topology of the parameter space of nonsingular cubics, viewed as the complement of the discriminant.",
+  "title": "Topology of smooth plane cubics",
+  "statement": "Compute topological invariants of the parameter space of nonsingular complex projective plane cubics.",
   "topics": [
-    "algebraic topology",
-    "algebraic geometry"
+    "algebraic geometry",
+    "algebraic topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Vassiliev §1 cites 1970-13 in an earlier PHASIS list, reference [3]. Check the English edition for the precise parameter space and scope before inferring a complete answer."
+    "page": 9,
+    "comments": [
+      {
+        "page": 238,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1981-13",
+      "1989-14"
+    ],
+    "status": "partial",
+    "note": "Vassiliev identifies the rational cohomology of the parameter space with that of the projective linear group. The question allows other invariants."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Vassiliev’s 1999 paper, posted online in 2014, computes real cohomology for nonsingular cubic plane curves and cubic surfaces. In the projective parameter spaces the Poincaré polynomials are (1+t³)(1+t⁵) and (1+t³)(1+t⁵)(1+t⁷), respectively. These are the cases of projective planes and projective three-space. The review does not establish a full topological classification.",
+    "finding": "Vassiliev’s 1999 paper, posted online in 2014, computes the real cohomology of the projective parameter space of nonsingular plane cubics. Its Poincaré polynomial is (1+t³)(1+t⁵), matching the projective linear group. This answers the cohomological part of the request for topological invariants.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -22,7 +34,7 @@
       {
         "citation": "V. A. Vassiliev, How to calculate homology groups of spaces of nonsingular algebraic projective hypersurfaces, arXiv posting (2014)",
         "url": "https://arxiv.org/abs/1407.7229v1",
-        "locator": "§1 links this question to 1970-13 in reference [3]. §4, Theorem 1, and §6, Theorem 4, compute the stated groups."
+        "locator": "§1 links this question to 1970-13 in reference [3]. §4, Theorem 1 computes the groups for plane cubics."
       }
     ]
   },

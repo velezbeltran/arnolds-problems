@@ -1,0 +1,27 @@
+{
+  "id": "1975-10",
+  "title": "Finiteness of quasihomogeneous patterns",
+  "statement": "For fixed dimension, are there finitely many combinatorial or affine types of convex hulls of weight-one monomial exponents?",
+  "topics": [
+    "singularity theory",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

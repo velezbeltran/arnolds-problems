@@ -1,0 +1,34 @@
+{
+  "id": "2000-7",
+  "title": "Scaling of island species and cell diversity",
+  "statement": "Explain observed power laws relating island area to species counts and gene counts to cell types, and compare them with Kolmogorov’s scaling for computing networks.",
+  "topics": [
+    "mathematical biology",
+    "scaling laws"
+  ],
+  "book": {
+    "page": 134,
+    "comments": [
+      {
+        "page": 617,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold gives references for the species–area relation. The short comment supplies no common derivation of the exponents."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

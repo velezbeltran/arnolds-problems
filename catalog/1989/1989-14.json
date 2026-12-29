@@ -1,0 +1,37 @@
+{
+  "id": "1989-14",
+  "title": "Degree and winding around triple roots",
+  "statement": "Find the least polynomial degree realizing a prescribed winding of a coefficient curve around the triple-root locus with fixed end conditions.",
+  "topics": [
+    "real algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 71,
+    "comments": [
+      {
+        "page": 499,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1970-13",
+      "1990-12"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev reports degree bounds for the related polynomial knot problem without a general minimum for prescribed winding."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

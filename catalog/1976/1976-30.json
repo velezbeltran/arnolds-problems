@@ -1,0 +1,34 @@
+{
+  "id": "1976-30",
+  "title": "Tangency for polynomial gradient trajectories",
+  "statement": "Prove that a polynomial gradient system has at least one trajectory approaching the specified critical point with a limiting tangent line.",
+  "topics": [
+    "dynamical systems",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 30,
+    "comments": [
+      {
+        "page": 338,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-23"
+    ],
+    "status": "solved",
+    "note": "Glutsyuk and Novikov’s linked comments on 1972-23 credit Kurdyka, Mostowski and Parusiński with convergence of secant directions for analytic gradients, including polynomial ones."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

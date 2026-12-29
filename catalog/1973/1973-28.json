@@ -1,0 +1,27 @@
+{
+  "id": "1973-28",
+  "title": "Betti densities of random neighborhoods",
+  "statement": "Determine how normalized Betti numbers of neighborhoods of a random point set in expanding balls depend on radius and point density.",
+  "topics": [
+    "stochastic geometry",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 18,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

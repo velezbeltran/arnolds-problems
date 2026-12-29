@@ -1,0 +1,27 @@
+{
+  "id": "1975-11",
+  "title": "Real and complex bifurcation complements",
+  "statement": "Are complex function bifurcation complements aspherical, and are the connected components of their real counterparts contractible?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1981-14",
+  "title": "Density singularities in gravitating dust",
+  "statement": "Describe how density becomes singular in gravitational dust flows starting from a generic potential velocity field, including in one dimension.",
+  "topics": [
+    "fluid dynamics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [
+      {
+        "page": 402,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [
+      "1975-25",
+      "1982-11",
+      "1994-31"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky reports a detailed treatment of the formation of a first caustic for generic analytic data in one spatial dimension."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

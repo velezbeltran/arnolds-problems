@@ -1,0 +1,34 @@
+{
+  "id": "1971-2",
+  "title": "Bifurcations of local invariant manifolds",
+  "statement": "Examine Arnold’s 1969 conjecture on how invariant manifolds bifurcate near singular points of complex systems.",
+  "topics": [
+    "complex dynamics",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 10,
+    "comments": [
+      {
+        "page": 249,
+        "authors": [
+          "M.B. Mishustin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "Mishustin reports Bruno’s counterexamples to the general conjecture and Pyartli’s proof under restrictive resonance hypotheses."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

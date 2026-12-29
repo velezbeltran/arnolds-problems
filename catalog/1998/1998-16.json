@@ -1,0 +1,38 @@
+{
+  "id": "1998-16",
+  "title": "Complexifying line bundles and curvature",
+  "statement": "Seek complex analogues of holomorphic line bundles, connections and curvature and trace their implications for the quantum Hall effect and Berry phase.",
+  "topics": [
+    "complex geometry",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 126,
+    "comments": [
+      {
+        "page": 604,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1988-24",
+      "1997-9",
+      "1999-15"
+    ],
+    "status": "unclear",
+    "note": "Arnold proposes quaternionic structures and a curvature four-form for the second complexification, without deriving the physical applications."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

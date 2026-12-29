@@ -1,0 +1,33 @@
+{
+  "id": "1975-18",
+  "title": "Splittings of simple singularities",
+  "statement": "Classify all ways a simple singularity can decompose.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 313,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Vassiliev credits Lyashko’s 1976 classification of decompositions of simple function singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

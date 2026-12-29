@@ -1,20 +1,21 @@
 {
   "id": "1975-1",
-  "title": "Recovering invariants from Newton polyhedra",
-  "statement": "For generic singularities with a prescribed Newton polyhedron, express discrete invariants directly in terms of its geometry and combinatorics.",
+  "title": "Discrete invariants from Newton polyhedra",
+  "statement": "For a generic singularity, recover signature, modality, singularity index, integral monodromy, variation, Bernstein polynomial and sectional Milnor numbers from its Newton polyhedron.",
   "topics": [
-    "singularity theory",
-    "Newton polyhedra"
+    "singularity theory"
   ],
   "book": {
-    "page": null,
+    "page": 21,
+    "comments": [],
+    "related": [],
     "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "note": ""
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Brzostowski, Krasiński and Oleksik compute the gradient Łojasiewicz exponent of a Newton-nondegenerate isolated surface singularity in three complex variables from its Newton diagram. Their formula uses intercepts of the nonexceptional faces, with the exceptional case handled separately. This gives one instance of the broader program.",
+    "finding": "Brzostowski, Krasiński and Oleksik compute the gradient Łojasiewicz exponent of a Newton-nondegenerate isolated surface singularity in three complex variables from its Newton diagram. Their formula uses intercepts of the nonexceptional faces, with the exceptional case handled separately. This adds an example to the program of recovering discrete invariants. It leaves Arnold’s specific list, including integral monodromy and Bernstein polynomials, outside this review.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

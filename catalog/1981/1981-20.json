@@ -1,0 +1,27 @@
+{
+  "id": "1981-20",
+  "title": "Normal forms for spectral growth rates",
+  "statement": "Determine whether growth-rate singularities in generic matrix or polynomial families admit topological models built from convex polyhedral and Morse functions.",
+  "topics": [
+    "singularity theory",
+    "linear algebra"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

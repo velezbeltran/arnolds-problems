@@ -1,0 +1,38 @@
+{
+  "id": "1976-39",
+  "title": "A fixed point on the symplectic torus",
+  "statement": "Must a Hamiltonian diffeomorphism of the two-torus have a fixed point?",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 32,
+    "comments": [
+      {
+        "page": 345,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-2",
+      "1965-3",
+      "1972-33",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "solved",
+    "note": "Sevryuk’s comment on 1972-33 identifies the hypothesis as Hamiltonian and credits Conley and Zehnder with stronger fixed-point bounds on standard tori."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

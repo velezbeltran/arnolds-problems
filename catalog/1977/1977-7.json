@@ -1,0 +1,34 @@
+{
+  "id": "1977-7",
+  "title": "Indices of one-forms on singular spaces",
+  "statement": "Define and analyze local indices at singular points of one-forms on singular varieties.",
+  "topics": [
+    "singularity theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [
+      {
+        "page": 347,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Gusein-Zade reports work with Ebeling defining indices of one-forms for isolated complete intersection singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "1991-3",
+  "title": "Zeros of a linear recurrence",
+  "statement": "When a linear recurrence has only finitely many zero terms, can their number be bounded solely by its order?",
+  "topics": [
+    "number theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 78,
+    "comments": [
+      {
+        "page": 515,
+        "authors": []
+      },
+      {
+        "page": 515,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 516,
+        "authors": [
+          "S.V. Duzhin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Duzhin credits Beukers with the order-three bound of six zeros, leaving the general order question unassessed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

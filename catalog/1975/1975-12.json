@@ -1,0 +1,34 @@
+{
+  "id": "1975-12",
+  "title": "Fully real morsifications",
+  "statement": "Can every real function germ of Milnor number μ be perturbed to produce μ real Morse critical points?",
+  "topics": [
+    "singularity theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 311,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Gusein-Zade and A’Campo obtain real morsifications for plane germs whose zero curve has no conjugate pairs of nonreal branches."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

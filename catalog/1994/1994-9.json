@@ -1,15 +1,25 @@
 {
   "id": "1994-9",
-  "title": "Flat symplectic transport in the A₂ surface family",
-  "statement": "Over the discriminant complement 4u³ + 27v² ≠ 0, does the complex surface family x³ + ux + v + y² + z² = 0 admit a flat symplectic connection?",
+  "title": "Flat symplectic transport for A₂ surfaces",
+  "statement": "Does the universal Milnor fibration of the A₂ surface singularity in ℂ³ admit a flat symplectic connection?",
   "topics": [
-    "symplectic topology",
-    "singularity theory"
+    "singularity theory",
+    "symplectic geometry",
+    "symplectic topology"
   ],
   "book": {
     "page": 99,
-    "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 99. The commentary has not been checked."
+    "comments": [
+      {
+        "page": 555,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold sketches a construction with branched double covers and identifies extension to the discriminant as an unresolved step."
   },
   "review": {
     "status": "partial",

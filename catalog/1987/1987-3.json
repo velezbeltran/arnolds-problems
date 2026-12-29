@@ -1,0 +1,40 @@
+{
+  "id": "1987-3",
+  "title": "Power maps of oscillator orbits",
+  "statement": "Describe the trajectories obtained by applying z ↦ zᵅ to small oscillations, generalizing the squaring map to Kepler ellipses.",
+  "topics": [
+    "mechanics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 60,
+    "comments": [
+      {
+        "page": 456,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      },
+      {
+        "page": 457,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Tabachnikov and Arnold cite work on Bohlin’s theorem in curved spaces and on quantum analogues without assessing the full question."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

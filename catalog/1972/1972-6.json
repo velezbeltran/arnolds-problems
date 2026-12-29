@@ -1,0 +1,33 @@
+{
+  "id": "1972-6",
+  "title": "Definite intersection forms and ADE types",
+  "statement": "Does definiteness of the intersection form characterize singularities of types A, D and E?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 258,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Gusein-Zade cites Arnold’s attribution of the definite-form characterization to Tyurina."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

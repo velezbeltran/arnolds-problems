@@ -1,0 +1,34 @@
+{
+  "id": "1984-11",
+  "title": "Symplectic relative Morse theory",
+  "statement": "Express relative Morse theory in terms of Lagrangian intersections or Legendrian links.",
+  "topics": [
+    "symplectic topology",
+    "differential topology"
+  ],
+  "book": {
+    "page": 53,
+    "comments": [
+      {
+        "page": 434,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-15"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

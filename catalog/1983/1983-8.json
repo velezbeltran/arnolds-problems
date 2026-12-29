@@ -1,0 +1,26 @@
+{
+  "id": "1983-8",
+  "title": "Real forms of reflection groups",
+  "statement": "Describe the real forms that reflection groups admit.",
+  "topics": [
+    "reflection groups"
+  ],
+  "book": {
+    "page": 51,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1973-24",
+  "title": "Helicity and torsion",
+  "statement": "How is the asymptotic Hopf invariant related to Reidemeister or Ray–Singer torsion?",
+  "topics": [
+    "fluid dynamics",
+    "topology"
+  ],
+  "book": {
+    "page": 18,
+    "comments": [
+      {
+        "page": 301,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1977-8"
+    ],
+    "status": "partial",
+    "note": "Khesin points to Schwarz’s treatment of the relation between the Hopf invariant and Ray–Singer torsion."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

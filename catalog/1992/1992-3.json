@@ -1,0 +1,32 @@
+{
+  "id": "1992-3",
+  "title": "Continuation of elliptic curves in orbit spaces",
+  "statement": "How far can one analytically continue an elliptic curve in the orbit space of a holomorphic self-map of a curve, and how does continuation break down?",
+  "topics": [
+    "complex dynamics",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 81,
+    "comments": [
+      {
+        "page": 521,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

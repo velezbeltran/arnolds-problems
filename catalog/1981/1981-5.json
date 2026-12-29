@@ -1,0 +1,26 @@
+{
+  "id": "1981-5",
+  "title": "Complexification of exotic contact structures",
+  "statement": "Does every complexification preserve the nonstandard nature of an exotic contact structure on ℝ³?",
+  "topics": [
+    "contact geometry"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

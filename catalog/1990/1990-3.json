@@ -1,0 +1,27 @@
+{
+  "id": "1990-3",
+  "title": "Components of spherical caustics",
+  "statement": "Determine whether successive conjugate loci on S³ or higher spheres give infinitely many components in tangent space and how D₄ points join their sheets.",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 73,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

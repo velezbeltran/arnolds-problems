@@ -1,0 +1,27 @@
+{
+  "id": "2003-6",
+  "title": "Multiplicity laws for frequent representations",
+  "statement": "Extend maximal-orbit multiplicity laws to other representation classes and compare with the asymptotic decomposition of eigenspaces for symmetric elliptic operators.",
+  "topics": [
+    "representation theory",
+    "spectral theory"
+  ],
+  "book": {
+    "page": 163,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

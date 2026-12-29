@@ -1,0 +1,34 @@
+{
+  "id": "1996-20",
+  "title": "Hamiltonian dynamics and exact powers",
+  "statement": "What special properties follow for Hamiltonian systems when the rth exterior power of the symplectic form is the first exact power?",
+  "topics": [
+    "symplectic geometry",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 117,
+    "comments": [
+      {
+        "page": 587,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Sevryuk cites Herman’s theorem that invariant tori carrying quasiperiodic motion are isotropic in the exact case r = 1."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

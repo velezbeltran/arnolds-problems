@@ -1,0 +1,27 @@
+{
+  "id": "2000-6",
+  "title": "Metabolic rate and body mass",
+  "statement": "Explain why a three-quarter power of mass might describe metabolic rate among similar organisms.",
+  "topics": [
+    "mathematical biology",
+    "scaling laws"
+  ],
+  "book": {
+    "page": 133,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

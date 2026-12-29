@@ -1,0 +1,27 @@
+{
+  "id": "1996-7",
+  "title": "Asymptotic direction fields on graphs",
+  "statement": "What topological constraints characterize the pairs of asymptotic directions arising in the negative-Hessian-determinant region of a smooth graph?",
+  "topics": [
+    "differential geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 114,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

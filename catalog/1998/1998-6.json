@@ -1,0 +1,42 @@
+{
+  "id": "1998-6",
+  "title": "Removing six flattenings of a space curve",
+  "statement": "Can one remove all torsion zeros of (cos t, sin t, cos 3t) while keeping the curve and its dual embedded and avoiding inflections and dual-front tangencies?",
+  "topics": [
+    "differential geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 124,
+    "comments": [
+      {
+        "page": 597,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 598,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [
+      "1994-6"
+    ],
+    "status": "solved",
+    "note": "Sedykh rules out removing all flattenings by using the closed double lines of the front of tangent planes as an invariant."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

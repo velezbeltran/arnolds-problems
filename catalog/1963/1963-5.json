@@ -1,0 +1,33 @@
+{
+  "id": "1963-5",
+  "title": "Reducibility of quasiperiodic linear systems",
+  "statement": "Can analytic quasiperiodic linear systems with a Diophantine frequency vector always be reduced to constant coefficients when both dimensions exceed one?",
+  "topics": [
+    "differential equations"
+  ],
+  "book": {
+    "page": 3,
+    "comments": [
+      {
+        "page": 206,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-21"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

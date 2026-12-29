@@ -1,0 +1,32 @@
+{
+  "id": "1994-36",
+  "title": "Unbounded paths in quasiperiodic wave patterns",
+  "statement": "For a quasiperiodic sum of equal waves directed to regular polygon vertices, are level loops enclosing the origin uniformly bounded, and can an unbounded trajectory occur?",
+  "topics": [
+    "Hamiltonian dynamics",
+    "quasiperiodic functions"
+  ],
+  "book": {
+    "page": 104,
+    "comments": [
+      {
+        "page": 566,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

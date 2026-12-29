@@ -1,0 +1,27 @@
+{
+  "id": "1977-1",
+  "title": "Newton filtration and mixed Hodge structure",
+  "statement": "Relate the spectral sequence of the Newton filtration to the mixed Hodge structure of a Newton-nondegenerate singularity.",
+  "topics": [
+    "singularity theory",
+    "Hodge theory"
+  ],
+  "book": {
+    "page": 32,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

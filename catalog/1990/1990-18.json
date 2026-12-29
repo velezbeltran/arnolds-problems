@@ -1,0 +1,34 @@
+{
+  "id": "1990-18",
+  "title": "Homotopy of polynomials without triple real roots",
+  "statement": "Compute the common π₂ of the spaces of real monic centered polynomials of degrees six and eight whose real roots have multiplicity at most two.",
+  "topics": [
+    "algebraic topology",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 512,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1989-3"
+    ],
+    "status": "solved",
+    "note": "Vassiliev’s comment on 1989-3 gives the wedge S¹ ∨ S² as the homotopy model in degrees six and eight, determining the common π₂."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

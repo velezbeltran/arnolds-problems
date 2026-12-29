@@ -1,0 +1,37 @@
+{
+  "id": "1978-17",
+  "title": "Symmetric hyperbolic systems",
+  "statement": "Apply singularity theory to symmetric hyperbolic systems of partial differential equations.",
+  "topics": [
+    "partial differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 36,
+    "comments": [
+      {
+        "page": 367,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [
+      "1988-3",
+      "1989-10"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky describes light hypersurface singularities for variational systems and normal forms near conic points with generic contact structures."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

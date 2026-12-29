@@ -1,0 +1,34 @@
+{
+  "id": "1979-20",
+  "title": "Individual Betti numbers of real hypersurfaces",
+  "statement": "Find sharp degree or Hodge bounds for individual Betti numbers, especially component counts, and investigate alternating partial sums and local Morse counts.",
+  "topics": [
+    "real algebraic geometry",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [
+      {
+        "page": 376,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

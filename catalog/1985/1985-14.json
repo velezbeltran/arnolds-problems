@@ -1,0 +1,34 @@
+{
+  "id": "1985-14",
+  "title": "Uniform Laplace and oscillatory estimates",
+  "statement": "Obtain estimates uniform in generic parameter families for multidimensional oscillatory and Laplace integrals.",
+  "topics": [
+    "analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [
+      {
+        "page": 440,
+        "authors": [
+          "V.N. Karpushkin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Karpushkin gives uniform estimates for exponential integrals in dimensions one and two and explains a higher-dimensional counterexample to semicontinuity."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

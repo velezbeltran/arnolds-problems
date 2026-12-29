@@ -1,31 +1,50 @@
 {
   "id": "1996-5",
-  "title": "Multidimensional versions of Sturm and Chebyshev theory",
-  "statement": "Seek an analogue in several variables of the control on zeros of linear combinations of functions furnished by one-dimensional Chebyshev systems and Sturm theory.",
+  "title": "Zero density and a spectral gap",
+  "statement": "Prove that a real Fourier integral with no frequencies between −a and a has limiting mean zero density at least a/π.",
   "topics": [
+    "harmonic analysis",
     "analysis",
     "differential equations"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Kounchev associates multidimensional Chebyshev systems and Sturm-type results with 1996-5 on pp. 37–38. Only the direction of the question is reconstructed here."
+    "page": 113,
+    "comments": [
+      {
+        "page": 580,
+        "authors": [
+          "A.E. Eremenko",
+          "D.I. Novikov"
+        ]
+      },
+      {
+        "page": 580,
+        "authors": [
+          "S.B. Kuksin"
+        ]
+      }
+    ],
+    "related": [
+      "2000-9"
+    ],
+    "status": "solved",
+    "note": "Eremenko and Novikov report the lower-density bound under growth assumptions covering locally integrable tempered distributions, with counterexamples under broader notions of Fourier transform."
   },
   "review": {
-    "status": "unclear",
+    "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "Kounchev proposes spaces based on higher-order elliptic equations and points to a possible application to multidimensional Sturm theory. The cited discussion itself presents that application as a direction. It does not establish that these spaces satisfy the exact demands of 1996-5.",
+    "finding": "Eremenko and Novikov prove that the lower density of sign changes on intervals [0, r] is at least a/π under a weighted integrability hypothesis covering ordinary bounded Fourier integrals. For continuous functions this bounds zeros as required. Their Example 1 rules out a uniform version for arbitrarily moving long intervals. They also give limits to extensions under weaker growth assumptions.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
+    "known_by_year": 2003,
+    "resolution_evidence": "published",
     "sources": [
       {
-        "citation": "O. Kounchev, Multidimensional Chebyshev spaces, hierarchy of infinite-dimensional spaces and Kolmogorov-Gelfand widths, preprint (2011)",
-        "url": "https://arxiv.org/abs/1105.0786v2",
-        "locator": "Abstract on the construction and closing discussion on pp. 37–38, specifically reference [3]."
+        "citation": "A. Eremenko and D. Novikov, Oscillation of Fourier integrals with a spectral gap, Journal de Mathématiques Pures et Appliquées 83 (2004), 313–365, doi:10.1016/S0021-7824(03)00064-3",
+        "url": "https://arxiv.org/abs/math/0301060v1",
+        "locator": "January 2003 manuscript, Statement 1 and equation (2) on p. 1, Theorem 1 and Example 1 on p. 4. The authors also comment on problem 1996-5 on p. 580 of the book."
       }
     ]
   },
   "priority": "low",
-  "interest": "The first step is to check whether the relevant quantity in the original question is a zero count, a nodal-domain count or the topology of a zero set."
+  "interest": "A spectral gap forces oscillation in a precise lower-density sense. Moving the starting point with the observation length changes the conclusion."
 }

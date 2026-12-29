@@ -1,0 +1,27 @@
+{
+  "id": "1996-19",
+  "title": "Asymptotic lines on cubic surfaces",
+  "statement": "Determine whether asymptotic lines of real projective cubic surfaces exhibit integrability or chaos and describe their first-return map on the parabolic curve.",
+  "topics": [
+    "differential geometry",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 117,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

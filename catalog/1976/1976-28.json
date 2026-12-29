@@ -1,0 +1,37 @@
+{
+  "id": "1976-28",
+  "title": "Cohomological stability under adjacency",
+  "statement": "Do adjacency maps stabilize cohomology rings of bifurcation complements of functions and level sets as they do for braid groups, and what is the limiting ring?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 29,
+    "comments": [
+      {
+        "page": 337,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1975-19",
+      "1975-24",
+      "1980-15",
+      "1985-7"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s linked discussions of 1975-19 and 1980-15 give stabilization results with more limited information for function bifurcation diagrams."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

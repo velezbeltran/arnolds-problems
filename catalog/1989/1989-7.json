@@ -1,0 +1,36 @@
+{
+  "id": "1989-7",
+  "title": "Topological densities of pseudoperiodic hypersurfaces",
+  "statement": "Bound spatial densities of maxima, Betti numbers and Euler characteristics of incommensurate harmonic sums and their sublevel sets using harmonic counts or Newton data.",
+  "topics": [
+    "real algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 69,
+    "comments": [
+      {
+        "page": 491,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "solved",
+    "note": "Gusein-Zade reports existence results for finite sums and almost all pseudoperiodic functions together with published density bounds."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

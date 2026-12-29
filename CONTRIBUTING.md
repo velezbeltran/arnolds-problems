@@ -2,14 +2,14 @@
 
 ## One record per printed problem
 
-Use the book’s year and number as the stable identifier, written `YYYY-N` with an ASCII hyphen. Keep lettered subquestions together. Preserve their individual outcomes in the finding. If the citation gives only a group of numbers without a usable question, record it in [the leads list](catalog/LEADS.md).
+The [source scan](book/README.md) contains 772 distinct numbered statements. Use the printed year and ordinal as the stable identifier, written `YYYY-N` with an ASCII hyphen. Keep lettered subquestions together and explain which parts each result covers. Retain separate numbers for related or repeated questions.
 
-1. Check the number and page in the English edition or in a source that explicitly cites the number. Run `python3 tools/catalog.py new ID --page PAGE --title "Short descriptive title"` with the verified values. This creates `catalog/YYYY/ID.json` without overwriting a record. Omit `--page` to leave the page null if unknown. For indirect attributions, cite the source and locator, describe the mapping in `book.note` and keep `book.status` unchecked until the original commentary has been read. Identify reported pages explicitly.
-2. Write a short independent summary in `statement`. Preserve the hypotheses, quantifiers and requested conclusion. Use short subject tags in `topics`. Record who posed the problem if the book credits someone else.
-3. Check the commentary. Set `book.status` and use `book.note` for the page, contributor and assessment, or document the absence of a comment. The original statement and the comment can be decades apart.
+1. Edit the existing JSON in `catalog/YYYY/`. Verify the printed statement and its start page. The [location table](book/locations.csv) is an independent inventory. Correct it only to fix a verified discrepancy. Keep the original PDF unchanged. The creation command is available for recovering a missing file.
+2. Write a short independent synopsis in `statement`. Preserve the essential assumptions and conclusion. For long programs describe the main tasks and refer readers to the scan for the full conditions. Use short subject tags in `topics`. Record other proposers when identified.
+3. Preserve each comment heading in `book.comments` with its printed start page and list of credited authors. An unsigned heading has an empty author list. Several comments may start on one page. Keep `book.related` reciprocal. These links include selected comparisons as well as references printed in the volume. Add the book’s assessment and a short explanation in `book.note`. If a different entry supplies the result, name it. Check for answers in the statement itself.
 4. Review subsequent work separately. Record `review.as_of` as an ISO date in UTC, summarize the exact result and gaps in `review.finding`, and cite the evidence in `review.sources`. When the search is inconclusive, describe which sources or terms were checked.
 5. Explain the mathematical payoff, likely obstacle or tractable special case in `interest`. Set `priority` to `high`, `medium`, `low` or leave it `unranked`. Priority is a judgment about where to spend research time.
-6. Run `python3 tools/catalog.py index`, then both [local checks](README.md#local-checks). Commit the record and regenerated Markdown, HTML and CSV files together.
+6. Run `python3 tools/catalog.py index`, then both [local checks](README.md#local-checks). Commit the record and regenerated index, year guides, HTML and CSV files together.
 
 The [record template](templates/problem.json) shows the fields used by the creation command. Each source in the review has this shape.
 
@@ -23,11 +23,11 @@ The [record template](templates/problem.json) shows the fields used by the creat
 
 ## Evidence and status
 
-Use the same vocabulary for the book and for a later review. Assess them independently. When the book is unavailable, review the formulation identified by the sources and disclose any uncertainty about how it maps to the printed question.
+Use the same vocabulary for the book and for a later review. Assess them independently. A book assessment describes the result as presented in this edition. A literature review can cite earlier or later work. Preserve any discrepancy between them. A comment may only give a reference. An empty comment list means no separate heading was found for that ID. Neither case establishes that a question is open.
 
 | Status | Meaning |
 | --- | --- |
-| `unchecked` | No assessment yet. |
+| `unchecked` | No verdict recorded in this column. The entry may still have verified page numbers and pointers. |
 | `unclear` | Evidence is missing, conflicting or insufficient to determine the status. |
 | `open` | A dated, credible source explicitly states that the question remains open. |
 | `partial` | A weaker result, special case or subset of the requested parts is established. |

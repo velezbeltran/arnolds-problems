@@ -1,0 +1,39 @@
+{
+  "id": "1979-26",
+  "title": "Perturbing integrable quadratic fields",
+  "statement": "How many limit cycles can bifurcate from level components of a first integral when a planar quadratic system undergoes small quadratic perturbations?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 40,
+    "comments": [
+      {
+        "page": 378,
+        "authors": []
+      },
+      {
+        "page": 378,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko cites Gavrilov’s bound of two cycles for generic cubic Hamiltonians and explains the remaining gap between integral zeros and cyclicity in degenerate cases."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

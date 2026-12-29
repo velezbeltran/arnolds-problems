@@ -1,0 +1,55 @@
+{
+  "id": "1988-6",
+  "title": "Superexponential intersection growth",
+  "statement": "Can intersections of an iterated circle with a fixed circle grow faster than exponentially under a real analytic surface diffeomorphism?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 63,
+    "comments": [
+      {
+        "page": 467,
+        "authors": [
+          "O.S. Kozlovskii"
+        ]
+      },
+      {
+        "page": 469,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1988-7",
+      "1988-8",
+      "1989-2",
+      "1990-1",
+      "1990-20",
+      "1990-21",
+      "1992-12",
+      "1992-13",
+      "1992-14",
+      "1994-45",
+      "1994-46",
+      "1994-47",
+      "1994-48",
+      "1994-49",
+      "1994-50"
+    ],
+    "status": "solved",
+    "note": "Kozlovskii gives an analytic torus diffeomorphism whose circle intersections exceed any prescribed sequence along a subsequence."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

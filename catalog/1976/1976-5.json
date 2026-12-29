@@ -1,0 +1,42 @@
+{
+  "id": "1976-5",
+  "title": "Symplectic helicity and Lagrangian rotation",
+  "statement": "Construct a symplectic or contact analogue of asymptotic helicity and measure average motion of a Lagrangian tangent subspace under a Hamiltonian flow.",
+  "topics": [
+    "symplectic geometry",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 25,
+    "comments": [
+      {
+        "page": 328,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      },
+      {
+        "page": 328,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [
+      "1990-16"
+    ],
+    "status": "open",
+    "note": "Khesin calls the proposed analogue open and Tabachnikov describes a related asymptotic Bennequin invariant."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

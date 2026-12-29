@@ -1,0 +1,34 @@
+{
+  "id": "1978-1",
+  "title": "Topology of maximum functions",
+  "statement": "What topological properties does a function inherit when formed by maximizing F(x,y) over y?",
+  "topics": [
+    "optimization",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 34,
+    "comments": [
+      {
+        "page": 350,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-3"
+    ],
+    "status": "partial",
+    "note": "Sedykh’s comment on 1972-3 reports a topological smoothing theorem for generic extrema in arbitrary parameter dimension."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

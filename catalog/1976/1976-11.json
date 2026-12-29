@@ -1,0 +1,27 @@
+{
+  "id": "1976-11",
+  "title": "Homology of vanishing limit cycles",
+  "statement": "Build a complex whose homology records limit cycles collapsing into a singularity of a planar field.",
+  "topics": [
+    "dynamical systems",
+    "homological algebra"
+  ],
+  "book": {
+    "page": 25,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

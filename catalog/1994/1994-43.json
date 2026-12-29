@@ -1,0 +1,32 @@
+{
+  "id": "1994-43",
+  "title": "Explicit flows with exotic orbit spaces",
+  "statement": "Can a polynomial, trigonometric, analytic or elementary field on ℝ⁵ yield an exotic ℝ⁴ as its orbit manifold, and can one write such a field explicitly?",
+  "topics": [
+    "differential topology",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 106,
+    "comments": [
+      {
+        "page": 568,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

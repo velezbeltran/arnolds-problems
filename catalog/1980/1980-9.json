@@ -1,0 +1,40 @@
+{
+  "id": "1980-9",
+  "title": "Mixed Hodge theory for real varieties",
+  "statement": "Use mixed Hodge structures to bound topology of real morsifications and study discriminants.",
+  "topics": [
+    "Hodge theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 386,
+        "authors": []
+      },
+      {
+        "page": 386,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "partial",
+    "note": "Chmutov identifies early applications of mixed Hodge structures to real algebraic topology by Arnold and Kharlamov."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

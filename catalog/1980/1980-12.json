@@ -1,0 +1,33 @@
+{
+  "id": "1980-12",
+  "title": "A complex counterpart of homology",
+  "statement": "Develop a complex analogue of homology theory.",
+  "topics": [
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [
+      {
+        "page": 387,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-4"
+    ],
+    "status": "solved",
+    "note": "Khesin’s comment on 1979-4 presents his and Rosly’s polar homology as a holomorphic analogue built from meromorphic forms and residues."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,24 +1,47 @@
 {
   "id": "1981-9",
-  "title": "Two closed magnetic curves on a Riemannian sphere",
-  "statement": "Does every Riemannian two-sphere admit at least two distinct smooth immersed closed curves of geodesic curvature c for every prescribed constant c > 0?",
+  "title": "Contractible constant-curvature loops",
+  "statement": "Must contractible closed curves of prescribed nonzero constant geodesic curvature number at least the minimum critical point count on the surface, especially for a torus or sphere?",
   "topics": [
     "differential geometry",
     "magnetic flows"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 44,
+    "comments": [
+      {
+        "page": 395,
+        "authors": [
+          "V.L. Ginzburg"
+        ]
+      }
+    ],
+    "related": [
+      "1982-24",
+      "1984-4",
+      "1994-4",
+      "1994-13",
+      "1994-14",
+      "1994-35",
+      "1996-17",
+      "1996-18"
+    ],
+    "status": "partial",
+    "note": "Ginzburg explains the hyperbolic horocycle counterexample and records positive results for flat tori and low energies on closed orientable surfaces."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Schneider obtains two curves for every positive prescribed curvature when the sphere has nonnegative Gaussian curvature. Cheng and Zhou prove existence of one immersed curve for almost every c with no metric restriction and credit an earlier result of Asselle and Benedetti. Ketover’s 2026 preprint excludes embedded curves for one example, which still permits immersed curves. The unrestricted two-curve question remains unresolved in these sources.",
+    "finding": "Horocycles on compact hyperbolic surfaces disprove the general bound. The book singles out the sphere and torus as remaining cases. Ginzburg records the bound for flat tori and at low energies on arbitrary closed orientable surfaces. Schneider obtains two curves for all positive prescribed constants on spheres of nonnegative Gaussian curvature. Cheng and Zhou obtain one immersed curve for almost every constant on any Riemannian sphere. Ketover’s 2026 preprint excludes embedded curves in an example, leaving open the possibility of immersed ones. These results cover only part of the remaining cases.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
+      {
+        "citation": "V. L. Ginzburg, comment on 1981-9, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Sections 1 and 2, pp. 395–396, give the horocycle example and distinguish flat tori from the general low-energy results."
+      },
       {
         "citation": "D. R. Cheng and X. Zhou, Existence of curves with constant geodesic curvature in a Riemannian 2-sphere (2021)",
         "url": "https://arxiv.org/abs/2106.12374v1",

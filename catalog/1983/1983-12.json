@@ -1,0 +1,27 @@
+{
+  "id": "1983-12",
+  "title": "Uncertainty for Lagrangian projections",
+  "statement": "Extend uncertainty relations between position and momentum projections to singular Lagrangians and dual convex polytopes.",
+  "topics": [
+    "symplectic geometry",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 51,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

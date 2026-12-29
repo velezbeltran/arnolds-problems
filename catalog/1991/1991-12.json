@@ -1,25 +1,31 @@
 {
   "id": "1991-12",
-  "title": "Lifting monodromy from mapping classes to maps",
-  "statement": "For an Aₙ plane-curve singularity, does the monodromy representation lift from mapping classes to actual fiber diffeomorphisms? Consider also the higher-dimensional and symplectic versions.",
+  "title": "Lifting monodromy to diffeomorphisms",
+  "statement": "Can monodromy for Aₙ Milnor bundles and universal surface bundles be realized by actual diffeomorphisms, with analogous lifts to symplectomorphisms in higher dimensions?",
   "topics": [
-    "singularity theory",
-    "symplectic topology",
-    "braid groups"
+    "geometric topology",
+    "symplectic topology"
   ],
   "book": {
     "page": 80,
-    "status": "unchecked",
-    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 80. The commentary has not been checked."
+    "comments": [],
+    "related": [],
+    "status": "partial",
+    "note": "The statement records lifts for A₁ and the A₂ curve case and attributes an obstruction for Aₙ curves with n ≥ 4 to Fock."
   },
   "review": {
-    "status": "unclear",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Gong, Wang and Xue discuss lifts in Appendix C. Their flat transport on regular adjoint orbits and their braid relations in symplectic mapping class groups do not establish a lift on the stated Milnor fibers. The scope of known lifting obstructions requires a separate check.",
+    "finding": "For the universal family of closed curves of genus at least two, the orbifold monodromy is the full mapping class group. Chen’s Corollary 1.2 rules out a homomorphic section even into homeomorphisms. This does not decide all Milnor bundle or higher-dimensional variants. Gong, Wang and Xue obtain braid relations in symplectic mapping classes, which alone do not produce lifts to actual maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
     "sources": [
+      {
+        "citation": "L. Chen, On the nonrealizability of braid groups by homeomorphisms, Geometry & Topology 23 (2019), DOI 10.2140/gt.2019.23.3735",
+        "url": "https://arxiv.org/abs/1808.08248v2",
+        "locator": "Corollary 1.2, p. 2, applies to the closed surface mapping class group and even its hyperelliptic subgroup."
+      },
       {
         "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
         "url": "https://arxiv.org/abs/2611.39272v1",

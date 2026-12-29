@@ -1,0 +1,38 @@
+{
+  "id": "1991-14",
+  "title": "Novikov’s strip question for plane sections",
+  "statement": "In Novikov’s problem, must each unbounded component of a generic irrational planar section of a triply periodic surface in ℝ³ stay within bounded distance of a straight line?",
+  "topics": [
+    "dynamical systems",
+    "topology"
+  ],
+  "book": {
+    "page": 81,
+    "comments": [
+      {
+        "page": 518,
+        "authors": []
+      },
+      {
+        "page": 518,
+        "authors": [
+          "A.V. Zorich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Zorich reports the strip property on an open dense set of directions, with exceptional behavior for special directions and a separate measure question."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

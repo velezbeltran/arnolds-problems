@@ -1,0 +1,27 @@
+{
+  "id": "1979-1",
+  "title": "ADE quivers from singularities",
+  "statement": "Recover ADE quivers from the corresponding simple singularities and their local rings.",
+  "topics": [
+    "singularity theory",
+    "representation theory"
+  ],
+  "book": {
+    "page": 37,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

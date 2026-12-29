@@ -1,0 +1,26 @@
+{
+  "id": "1989-8",
+  "title": "A nonconvex Minkowski problem",
+  "statement": "Characterize the multivalued Jacobian data of a generic degree-one sphere map that can arise from the Gauss map of an immersed sphere in ℝ³.",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 70,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

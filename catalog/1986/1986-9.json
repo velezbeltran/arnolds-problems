@@ -1,0 +1,27 @@
+{
+  "id": "1986-9",
+  "title": "Optimal controls varying in time",
+  "statement": "Describe genericity and bifurcations of regimes where a time-dependent control beats every fixed control in long-term average performance.",
+  "topics": [
+    "control theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 59,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

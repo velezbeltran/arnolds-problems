@@ -1,0 +1,36 @@
+{
+  "id": "1975-23",
+  "title": "Real forms of complex singularities",
+  "statement": "Compare real and complex modalities and stratifications, identify real M-singularities and decide which complex stratifications arise by complexification.",
+  "topics": [
+    "singularity theory",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 316,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1979-6"
+    ],
+    "status": "partial",
+    "note": "Arnold cites Vinberg’s example separating real and complex modality for algebraic group actions and leaves questions about M-singularities unresolved."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

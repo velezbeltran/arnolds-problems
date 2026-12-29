@@ -1,0 +1,27 @@
+{
+  "id": "1987-9",
+  "title": "Kazarian’s Young diagrams",
+  "statement": "Identify an independent classification problem whose answers are exactly Kazarian’s Young diagrams for simple singularities.",
+  "topics": [
+    "singularity theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 61,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

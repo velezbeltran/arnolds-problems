@@ -1,0 +1,35 @@
+{
+  "id": "1990-1",
+  "title": "Growth of local intersection multiplicity",
+  "statement": "For a finite holomorphic germ at the origin of ℂ², are finite intersection multiplicities of iterated curve germs with a fixed curve bounded exponentially?",
+  "topics": [
+    "complex dynamics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 73,
+    "comments": [
+      {
+        "page": 502,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

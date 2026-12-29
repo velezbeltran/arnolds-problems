@@ -1,0 +1,51 @@
+{
+  "id": "1975-15",
+  "title": "Absorbing and splitting Morse points",
+  "statement": "Which singularities can absorb or shed an A₁ point, and why do chains through successive codimensions connect every μ-constant stratum to A₁?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 311,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [
+      "1982-12"
+    ],
+    "status": "partial",
+    "note": "Gusein-Zade gives sufficient conditions for splitting off a Morse point in two variables."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Splitting off one Morse point corresponds to a drop of one in the Milnor number at the remaining singularity. Gusein-Zade’s result, reported by Brzostowski and Krasiński, gives this drop for irreducible plane curves. For every X₉ germ the minimum positive drop is two, so a single Morse point cannot split off. The homogeneous plane curve calculations give further first drops. These results do not classify all possible absorptions and splittings or establish chains through every codimension. A list of attainable Milnor numbers alone gives no such chain.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "A. Bodin, Jump of Milnor numbers, Bulletin of the Brazilian Mathematical Society 38 (2007), 389–396",
+        "url": "https://arxiv.org/abs/math/0502052v2",
+        "locator": "§1, pp. 1–2, identifies Arnold’s unit-jump question. Theorem 2 treats irreducible Newton-nondegenerate plane curves and the following discussion cites Gusein-Zade’s unrestricted irreducible case."
+      },
+      {
+        "citation": "S. Brzostowski and T. Krasiński, The jump of the Milnor number in the X₉ singularity class, Central European Journal of Mathematics 12 (2014), 429–435",
+        "url": "https://arxiv.org/abs/1301.1168v1",
+        "locator": "§1 defines the least positive drop and reports Gusein-Zade’s irreducible plane curve result. Theorem 5 treats every X₉ germ. Proposition 3 and Corollary 2 compare special and generic members of W₁,₀."
+      },
+      {
+        "citation": "S. Brzostowski, T. Krasiński and J. Walewska, Milnor numbers in deformations of homogeneous singularities, Bulletin des Sciences Mathématiques 168 (2021), 102973",
+        "url": "https://arxiv.org/abs/1404.7704v2",
+        "locator": "§1, pp. 1–3, relates the deformation sequences to 1975-15 and 1982-12. Theorem 1 restricts the deformations to Newton-nondegenerate ones. Theorems 3–4 treat the first drop without that restriction."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

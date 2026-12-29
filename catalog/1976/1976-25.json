@@ -1,0 +1,32 @@
+{
+  "id": "1976-25",
+  "title": "Asphericity beyond simple singularities",
+  "statement": "Are bifurcation complements for nonsimple functions and their levels K(π,1) spaces, and what topology occurs for more general differentiable maps?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 29,
+    "comments": [
+      {
+        "page": 336,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

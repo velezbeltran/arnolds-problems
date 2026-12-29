@@ -1,0 +1,27 @@
+{
+  "id": "1999-4",
+  "title": "Filtered Artin algebras of curve germs",
+  "statement": "Classify the filtered Artin algebras of simple curves and determine how the algebra, its action, the singularity type and the semigroup determine one another.",
+  "topics": [
+    "commutative algebra",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 128,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

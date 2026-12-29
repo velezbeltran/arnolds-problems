@@ -1,0 +1,50 @@
+{
+  "id": "1966-3",
+  "title": "Generic Arnold diffusion",
+  "statement": "With more than three degrees of freedom, do generic small perturbations permit an orbit visiting prescribed neighborhoods of two tori of equal unperturbed energy?",
+  "topics": [
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 7,
+    "comments": [
+      {
+        "page": 224,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1963-1",
+      "1994-33"
+    ],
+    "status": "open",
+    "note": "The reference leads to Sevryuk on 1963-1, p. 195, which expressly identifies the general diffusion conjecture as unresolved at the time."
+  },
+  "review": {
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "As printed for k > 3, equal unperturbed energies alone do not suffice. Gulkanov’s preprint gives a double well with equal-energy tori on opposite sides of an energy barrier. Small perturbations preserve the barrier, and an open set of integrable parts still has such pairs, ruling out genericity. The usual conjecture adds a common connected component, as in 1994-33. For that version Cheng and Xue obtain smooth convex diffusion for a residual set of small amplitudes. Gulkanov’s Theorem B claims every sufficiently small nonzero amplitude for generic analytic directions.",
+    "first_resolution_year": null,
+    "known_by_year": 2026,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "A. Gulkanov, The Arnold Diffusion Conjecture for Generic Analytic Hamiltonian Systems with Three or More Degrees of Freedom, preprint (22 December 2026)",
+        "url": "https://arxiv.org/abs/2612.36634v1",
+        "locator": "Example 3.6, pp. 29–30. For H₀ = (p₁² − 1)² + ∑ⱼ₌₂ⁿ pⱼ², the tori at level 1/4 in the two wells cannot cross p₁ = 0, where H₀ ≥ 1. The argument persists on a nonempty open set. Compare Definition 3.3 and Theorem B, p. 28, for the connected version."
+      },
+      {
+        "citation": "J. Xue, Arnold diffusion and geodesic dynamics of blackholes, preprint (2020)",
+        "url": "https://arxiv.org/abs/2012.03047v1",
+        "locator": "§1.1.1, Conjecture 1.1 and the following paragraph, p. 5. The restatement groups all three IDs and adds connectedness to the wording on p. 7 of the book."
+      },
+      {
+        "citation": "C.-Q. Cheng and J. Xue, Arnold diffusion for nearly integrable Hamiltonian systems, Science China Mathematics 66 (2023), 1649–1712, doi:10.1007/s11425-022-2118-1",
+        "url": "https://arxiv.org/pdf/1503.04153v5#page=3",
+        "locator": "Preprint version (2019), pp. 2–3, (1.1), Definition 1.2 and Theorem 1.3. For n ≥ 3, positive definite Hessian and Cʳ data (7 ≤ r ≤ ∞), fix finitely many balls centered on an unperturbed energy level above the minimum. The theorem allows any visiting order for a cusp-residual set of perturbations depending on the targets. This means open dense directions and a residual set of small amplitudes for each such direction."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

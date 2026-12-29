@@ -1,0 +1,34 @@
+{
+  "id": "2002-5",
+  "title": "Singularities of time-average optimization",
+  "statement": "Classify generic singularities in the best control and optimal time average as external parameters vary, starting in low dimensions.",
+  "topics": [
+    "optimal control",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 142,
+    "comments": [
+      {
+        "page": 624,
+        "authors": []
+      }
+    ],
+    "related": [
+      "2000-10"
+    ],
+    "status": "open",
+    "note": "The statement calls the classification open even when all three manifolds have dimension one and notes individual stable singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

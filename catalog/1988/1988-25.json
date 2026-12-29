@@ -1,0 +1,33 @@
+{
+  "id": "1988-25",
+  "title": "Graded algebras of width one",
+  "statement": "Classify graded algebras with one additive generator per degree and prescribed multiplicative generator degrees, determining when continuous moduli occur.",
+  "topics": [
+    "algebra"
+  ],
+  "book": {
+    "page": 67,
+    "comments": [
+      {
+        "page": 485,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold credits Korkina with proving simplicity for three generators and Eisenbud and Sturmfels with finding four-generator families with moduli."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

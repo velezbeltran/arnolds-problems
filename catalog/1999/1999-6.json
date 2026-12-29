@@ -1,0 +1,27 @@
+{
+  "id": "1999-6",
+  "title": "Stabilization of curve singularity strata",
+  "statement": "Count local components of a simpler stratum in a versal deformation and study stabilization of its complement as ambient dimension or initial singularity complexity increases.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 128,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

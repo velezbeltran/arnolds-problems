@@ -1,0 +1,33 @@
+{
+  "id": "1969-1",
+  "title": "Isometric flexibility of embedded tori",
+  "statement": "Can a torus embedded in three-space admit nontrivial isometric or infinitesimal deformations, and how do its asymptotic lines behave near the parabolic curve?",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 8,
+    "comments": [
+      {
+        "page": 226,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Sedykh describes volume invariance under polyhedral flexure. The smooth isometric deformation question is a separate part."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

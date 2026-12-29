@@ -1,0 +1,34 @@
+{
+  "id": "1981-3",
+  "title": "Uniform stationary phase bounds",
+  "statement": "For generic k-dimensional phase families on Morse parameters, bound the oscillatory integral by a constant times h^(k/2) times the sum of inverse square roots of absolute Hessian determinants at critical points in the amplitude support.",
+  "topics": [
+    "analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 43,
+    "comments": [
+      {
+        "page": 392,
+        "authors": [
+          "D.A. Popov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "Popov explains failure of the proposed uniform bound near a caustic using the Pearcey integral and describes estimates away from it."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

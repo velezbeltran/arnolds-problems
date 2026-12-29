@@ -1,0 +1,32 @@
+{
+  "id": "1976-17",
+  "title": "Signature of the Milnor fiber",
+  "statement": "Compute the middle-dimensional intersection signature for Newton-nondegenerate functions in n variables when n is congruent to three modulo four.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 333,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

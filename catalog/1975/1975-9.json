@@ -1,0 +1,34 @@
+{
+  "id": "1975-9",
+  "title": "Counting μ-constant strata",
+  "statement": "Is the number of strata at Milnor number 32 a power of two, and what pattern governs these counts as the Milnor number varies?",
+  "topics": [
+    "singularity theory",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 22,
+    "comments": [
+      {
+        "page": 310,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold reports no result known to him on the count at 32 or the pattern in the earlier counts."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

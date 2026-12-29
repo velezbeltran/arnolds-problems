@@ -1,0 +1,27 @@
+{
+  "id": "1982-14",
+  "title": "Ideal descriptions of symplectic geometry",
+  "statement": "Reformulate symplectic and contact geometry using ideals and investigate extensions of smooth results through isolated singularities.",
+  "topics": [
+    "symplectic geometry",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 48,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

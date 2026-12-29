@@ -1,0 +1,32 @@
+{
+  "id": "2002-22",
+  "title": "The Fermat–Euler dynamical system",
+  "statement": "This entry concerns the statistical behavior of doubling orbits among the invertible residues for large odd moduli.",
+  "topics": [
+    "number theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 149,
+    "comments": [
+      {
+        "page": 633,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "The unsigned comment gives numerical tables and distinguishes empirical trends from established asymptotic results."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

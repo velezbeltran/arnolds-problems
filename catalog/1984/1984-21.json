@@ -1,0 +1,34 @@
+{
+  "id": "1984-21",
+  "title": "Non-Gaussian limits of local automata",
+  "statement": "Determine which evolution equations beyond heat diffusion can emerge from identical finite-range lattice automata with finite memory.",
+  "topics": [
+    "probability",
+    "mathematical physics"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [
+      {
+        "page": 435,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Kontsevich expects non-Gaussian behavior but emphasizes the difficulty of proving such limits."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

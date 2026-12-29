@@ -1,0 +1,39 @@
+{
+  "id": "1965-3",
+  "title": "Fixed points from linked boundary spheres",
+  "statement": "Does linking each lifted boundary fiber sphere with its image force at least 2ⁿ fixed points with multiplicity for a globally canonical map of the 2n-dimensional toroidal annulus?",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 6,
+    "comments": [
+      {
+        "page": 215,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1966-4",
+      "1966-5",
+      "1972-17",
+      "1972-33",
+      "1976-39",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

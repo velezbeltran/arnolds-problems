@@ -1,0 +1,33 @@
+{
+  "id": "1986-6",
+  "title": "Diameter of the ball’s symplectomorphism group",
+  "statement": "Determine whether symplectomorphisms of an even-dimensional ball can lie arbitrarily far from the identity.",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 59,
+    "comments": [
+      {
+        "page": 452,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Khesin credits Eliashberg and Ratiu with proving infinite diameter for the symplectomorphism group of an even-dimensional ball."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

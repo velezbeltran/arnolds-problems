@@ -1,0 +1,27 @@
+{
+  "id": "1989-9",
+  "title": "Symplectic flags and quivers",
+  "statement": "Classify flags in symplectic vector spaces and simple symplectic quivers.",
+  "topics": [
+    "symplectic geometry",
+    "representation theory"
+  ],
+  "book": {
+    "page": 70,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

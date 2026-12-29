@@ -1,0 +1,34 @@
+{
+  "id": "1994-2",
+  "title": "Four inflections of spherical pseudofunctions",
+  "statement": "Prove that every spherical pseudofunction in the sense of 1994-1 has at least four inflection points.",
+  "topics": [
+    "differential geometry",
+    "spherical curves"
+  ],
+  "book": {
+    "page": 98,
+    "comments": [
+      {
+        "page": 553,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Tabachnikov cites the four-inflection theorem for embedded spherical curves that bisect area, leaving the extra freedom of immersions to consider."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

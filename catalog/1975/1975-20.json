@@ -1,0 +1,41 @@
+{
+  "id": "1975-20",
+  "title": "Simple map singularities and ADE",
+  "statement": "Classify simple singularities of maps between manifolds of given dimensions and identify the role of the ADE classification.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 313,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 314,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      }
+    ],
+    "related": [
+      "1973-16"
+    ],
+    "status": "partial",
+    "note": "Arnold and Goryunov report classifications for curves and maps from higher to lower dimension, with only selected cases covered in the opposite direction."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,23 +1,45 @@
 {
   "id": "2002-16",
-  "title": "Lattice orbits on de Sitter space",
-  "statement": "Determine the distribution of orbits of a lattice in the isometry group of de Sitter space. In the formulation studied by Gorodnik and Nevo, average a compactly supported test function over lattice elements with log norm at most t, and determine the normalization and limit as t grows.",
+  "title": "Modular orbits inside and outside the absolute",
+  "statement": "Describe accumulation of modular orbits at the boundary of the hyperbolic disk and investigate distribution and ergodicity for exterior orbits in de Sitter space.",
   "topics": [
     "ergodic theory",
     "homogeneous dynamics"
   ],
   "book": {
     "page": 148,
-    "status": "unchecked",
-    "note": "Gorodnik and Nevo (2010), §1.2, cite 2002-16 at p. 148 jointly with 1996-15 at p. 115. Their subsequent work explicitly associates both with de Sitter space. Their numbering and scope have not been compared against the printed text."
+    "comments": [
+      {
+        "page": 632,
+        "authors": []
+      },
+      {
+        "page": 633,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1963-6",
+      "1963-7",
+      "1963-8",
+      "1963-9",
+      "1963-10",
+      "1963-11",
+      "1963-12",
+      "1996-15"
+    ],
+    "status": "unclear",
+    "note": "Arnold describes density in the exterior and asks how such orbits are distributed. Density alone gives no equidistribution law."
   },
   "review": {
-    "status": "solved",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Gorodnik and Nevo explicitly report a solution for the de Sitter orbit problem. In dimension two they prove convergence after division by t to an invariant integral for almost every initial point. In higher dimensions the normalization is exp((d−2)t), and the limiting measure depends on the initial point. The survey gives the latter limit for every dense orbit and compactly supported continuous test function. Earlier unpublished work credited to F. Maucourant leaves the first solution date uncertain.",
+    "finding": "Part (b) concerns exterior orbits. Gorodnik and Nevo explicitly report a solution for the de Sitter orbit problem. In dimension two they prove convergence after division by t to an invariant integral for almost every initial point. In higher dimensions the normalization is exp((d−2)t), and the limiting measure depends on the initial point. The survey gives the latter limit for every dense orbit and compactly supported continuous test function. Earlier unpublished work credited to F. Maucourant leaves the first solution date uncertain. This review leaves part (a), accumulation of interior orbits on the boundary, unassessed.",
     "first_resolution_year": null,
-    "known_by_year": 2012,
-    "resolution_evidence": "published",
+    "known_by_year": null,
+    "resolution_evidence": null,
     "sources": [
       {
         "citation": "A. Gorodnik and A. Nevo, On Arnol’d’s and Kazhdan’s equidistribution problems (2010 preprint)",

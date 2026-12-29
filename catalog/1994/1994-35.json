@@ -1,20 +1,35 @@
 {
   "id": "1994-35",
-  "title": "Two closed magnetic geodesics at each energy on a sphere",
-  "statement": "For a Riemannian two-sphere and a positive smooth magnetic field strength, must there be at least two closed magnetic geodesics on every positive energy level?",
+  "title": "Periodic magnetic orbits on surfaces",
+  "statement": "Does a normal magnetic field on a genus-g surface generically yield at least 2g + 2 closed trajectories of prescribed positive geodesic curvature?",
   "topics": [
+    "Hamiltonian dynamics",
     "differential geometry",
     "magnetic flows"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Schneider cites 1994-35 and 1996-18 together for the stated conjecture. The exact division between the two entries has not been checked. Count this as one line of research."
+    "page": 104,
+    "comments": [
+      {
+        "page": 565,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1981-9",
+      "1982-24",
+      "1984-4",
+      "1994-14",
+      "1996-17",
+      "1996-18"
+    ],
+    "status": "partial",
+    "note": "The statement reports the genus-dependent bound for sufficiently strong fields."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For nonnegative Gaussian curvature, Schneider obtains two oriented Alexandrov-embedded closed magnetic geodesics on every positive energy level. Under strict quarter pinching he gets two simple orbits. Ketover’s 2026 preprint rules out a simple orbit for one metric and geodesic curvature 1/2. That leaves open the possibility of immersed closed orbits in that example.",
+    "finding": "The book reports the strong-field case for every genus. For genus zero and nonnegative Gaussian curvature, Schneider gives two oriented Alexandrov-embedded closed magnetic geodesics for positive field strength at every positive energy. His pinching hypothesis gives simple orbits. Ketover rules out simple orbits in one metric at geodesic curvature 1/2, which leaves immersed trajectories possible. These results do not settle the general 2g + 2 bound.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

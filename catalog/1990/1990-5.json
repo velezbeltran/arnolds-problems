@@ -1,0 +1,29 @@
+{
+  "id": "1990-5",
+  "title": "Topology controlled by total absolute curvature",
+  "statement": "Identify which invariants of Euclidean submanifolds total absolute curvature bounds and when bounded curvature allows infinitely many homotopy types.",
+  "topics": [
+    "differential geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 74,
+    "comments": [],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

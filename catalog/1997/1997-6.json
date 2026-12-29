@@ -1,20 +1,33 @@
 {
   "id": "1997-6",
-  "title": "Panov’s count of special parabolic points",
-  "statement": "For a generic smooth function on the plane, consider a region of positive Hessian determinant bounded by a smooth connected curve. On the corresponding parabolic curve of the graph, can the asymptotic direction have a single special point of index +1? Must the number of index −1 points be at least the number of index +1 points?",
+  "title": "Special points along a parabolic boundary",
+  "statement": "Can the connected parabolic boundary of a positive-Hessian-determinant region have just one elliptic special point, and must hyperbolic special points be at least as numerous?",
   "topics": [
     "differential geometry",
+    "singularity theory",
     "real algebraic geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Guadarrama-García, §1, states both questions and attributes 1997-6 to D. A. Panov."
+    "page": 119,
+    "comments": [
+      {
+        "page": 589,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [
+      "1995-3",
+      "1998-2"
+    ],
+    "status": "partial",
+    "note": "Aicardi describes a parabolic boundary with two elliptic and one hyperbolic special point, contradicting the proposed inequality while leaving the single-elliptic-point question separate."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For polynomial graphs, Corollary 1 rules out a single positive special point under hypotheses including simple real factors in the leading form, a connected compact parabolic curve and unbounded hyperbolic locus. Theorem 2 proves the count inequality with transversality and Euler characteristic conditions. The unrestricted smooth case does not follow from these results.",
+    "finding": "Aicardi’s comment on p. 589 describes a smooth example with two elliptic and one hyperbolic special point on one boundary component. Guadarrama-García’s polynomial results have extra hypotheses. Corollary 1 rules out a single positive special point for certain leading forms with a connected compact parabolic curve and unbounded hyperbolic locus. Theorem 2 proves the inequality under transversality and Euler characteristic conditions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -27,5 +40,5 @@
     ]
   },
   "priority": "high",
-  "interest": "The gap between polynomial and smooth graphs is explicit. Investigate whether one can preserve the special points and their indices under polynomial approximation while controlling the topology at infinity."
+  "interest": "A single connected boundary component and a connected full parabolic locus impose different restrictions. This distinction matters when comparing the smooth construction with the polynomial estimates."
 }

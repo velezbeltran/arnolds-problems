@@ -1,0 +1,44 @@
+{
+  "id": "1980-15",
+  "title": "Canonical maps on bifurcation cohomology",
+  "statement": "Do embeddings of versal bases induce canonical maps on cohomology of bifurcation complements, and can one define a stable ring?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 42,
+    "comments": [
+      {
+        "page": 388,
+        "authors": []
+      },
+      {
+        "page": 388,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1975-19",
+      "1975-24",
+      "1976-28",
+      "1985-7",
+      "1985-22"
+    ],
+    "status": "partial",
+    "note": "Vassiliev describes canonical isomorphisms in the stable range and the resulting stable ring, leaving the homomorphisms outside that range unsettled."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

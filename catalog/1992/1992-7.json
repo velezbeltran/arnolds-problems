@@ -1,0 +1,32 @@
+{
+  "id": "1992-7",
+  "title": "An exotic four-space of trajectories",
+  "statement": "Exhibit a nonsingular analytic vector field on ℝ⁵ whose smooth orbit space is an exotic ℝ⁴.",
+  "topics": [
+    "differential topology",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 82,
+    "comments": [
+      {
+        "page": 522,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

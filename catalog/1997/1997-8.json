@@ -1,0 +1,47 @@
+{
+  "id": "1997-8",
+  "title": "Stability of pyramid singularities",
+  "statement": "When cusped sections of a caustic or bifurcation surface shrink to a vertex, do smooth or analytic normalizations persist in a conical region with continuous extension at the vertex?",
+  "topics": [
+    "singularity theory",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 120,
+    "comments": [
+      {
+        "page": 590,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 590,
+        "authors": [
+          "Yu.M. Baryshnikov",
+          "M. Garay"
+        ]
+      },
+      {
+        "page": 591,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Baryshnikov and Garay report stability for Example 4, while Uribe-Vargas cites a modulus at the vertex in the simplest Agrachev example."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

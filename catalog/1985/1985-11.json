@@ -1,0 +1,33 @@
+{
+  "id": "1985-11",
+  "title": "Complex orientations and spinors",
+  "statement": "Clarify how complexifying orientation is related to spin structures.",
+  "topics": [
+    "differential topology"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [
+      {
+        "page": 439,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-4"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s comment on 1979-4 explains that vanishing first Chern class implies existence of a spin structure, while the converse fails."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

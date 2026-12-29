@@ -1,0 +1,34 @@
+{
+  "id": "1990-26",
+  "title": "Local chambers of transverse flags",
+  "statement": "Count the components of flags transverse to a fixed complete flag in a small neighborhood of that flag in the real flag manifold.",
+  "topics": [
+    "topology",
+    "geometry"
+  ],
+  "book": {
+    "page": 77,
+    "comments": [
+      {
+        "page": 514,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1987-7"
+    ],
+    "status": "solved",
+    "note": "Shapiro’s comment on 1987-7 gives 2, 6, 20 and 52 chambers for dimensions two through five, then 3·2^(n−1) from dimension six."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

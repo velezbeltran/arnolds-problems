@@ -1,0 +1,46 @@
+{
+  "id": "1963-6",
+  "title": "Ergodic theorems for noncommutative time",
+  "statement": "Do pointwise and mean ergodic theorems hold for averages over word spheres of a finitely generated group acting through a compact Lie group on a homogeneous space?",
+  "topics": [
+    "ergodic theory",
+    "group theory"
+  ],
+  "book": {
+    "page": 3,
+    "comments": [
+      {
+        "page": 206,
+        "authors": []
+      },
+      {
+        "page": 207,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 210,
+        "authors": [
+          "R.I. Grigorchuk"
+        ]
+      }
+    ],
+    "related": [
+      "2002-16"
+    ],
+    "status": "disproved",
+    "note": "Grigorchuk reports failure of the proposed averaging theorems. Cesàro averages recover results for some groups under additional growth hypotheses."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

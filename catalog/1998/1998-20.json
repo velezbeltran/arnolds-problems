@@ -1,0 +1,34 @@
+{
+  "id": "1998-20",
+  "title": "Simple singularities of curves in contact space",
+  "statement": "Classify germs of curves in contact manifolds that have simple singularities.",
+  "topics": [
+    "contact geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 126,
+    "comments": [
+      {
+        "page": 608,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold discusses the related symplectic classification and the role of stabilization without giving a complete contact classification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

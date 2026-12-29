@@ -1,0 +1,37 @@
+{
+  "id": "1963-2",
+  "title": "Hyperbolic points near an elliptic point",
+  "statement": "Show that a generic analytic area-preserving plane map has nondegenerate hyperbolic points and separatrix splitting arbitrarily near an elliptic fixed point.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 3,
+    "comments": [
+      {
+        "page": 200,
+        "authors": []
+      },
+      {
+        "page": 200,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Sevryuk credits Zehnder with the residual set result on transverse homoclinic intersections accumulating near an elliptic point, including the analytic case."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

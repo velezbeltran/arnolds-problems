@@ -1,0 +1,34 @@
+{
+  "id": "1993-20",
+  "title": "Casson invariants beyond homology spheres",
+  "statement": "Compute the generalized Casson invariant of singularity links, especially Brieskorn links outside the homology-sphere case, and recover the Milnor fiber signature.",
+  "topics": [
+    "low-dimensional topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 89,
+    "comments": [
+      {
+        "page": 534,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold tabulates Fintushel–Stern examples and describes the obstacle to extracting analogous numbers from Lescop’s formula."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

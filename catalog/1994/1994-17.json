@@ -1,16 +1,31 @@
 {
   "id": "1994-17",
-  "title": "Projective curves equivalent to their duals",
-  "statement": "Classify projective curves carried to their osculating duals by a projective transformation, including the case of curves in the real projective plane.",
+  "title": "Self-dual projective curves",
+  "statement": "Classify curves in real projective space that are projectively equivalent to their dual curves.",
   "topics": [
     "projective geometry",
     "differential geometry",
     "algebraic geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Fuchs and Tabachnikov quote 1994-17 in their introduction. Fedorov distinguishes real differential geometry from the algebraic interpretation."
+    "page": 101,
+    "comments": [
+      {
+        "page": 560,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      },
+      {
+        "page": 561,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Tabachnikov cites Wilczynski’s conic characterization under the extra assumptions of convexity and projective realization of the point-to-tangent correspondence."
   },
   "review": {
     "status": "partial",

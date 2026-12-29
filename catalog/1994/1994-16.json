@@ -1,0 +1,33 @@
+{
+  "id": "1994-16",
+  "title": "Projective duality preserves convexity",
+  "statement": "Show that the curve of osculating hyperplanes of a convex projective curve is itself convex.",
+  "topics": [
+    "projective geometry"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [
+      {
+        "page": 560,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "The statement credits Khesin and Ovsienko with the proof and Kazarian with a simplification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

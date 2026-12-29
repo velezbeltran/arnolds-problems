@@ -1,0 +1,34 @@
+{
+  "id": "1982-6",
+  "title": "Heat flow with transport on forms",
+  "statement": "Analyze long-time behavior of advected differential forms under diffusion and uniqueness of equilibria in each homology class.",
+  "topics": [
+    "partial differential equations",
+    "fluid dynamics"
+  ],
+  "book": {
+    "page": 47,
+    "comments": [
+      {
+        "page": 415,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Khesin cites the antidynamo paper and a hydrodynamics survey without settling the requested asymptotics and uniqueness in the comment."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

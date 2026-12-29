@@ -1,0 +1,33 @@
+{
+  "id": "1990-7",
+  "title": "Multiplicity near circle rotations",
+  "statement": "For analytic periodic f, bound the multiplicity of periodic points of x ↦ x+a+bf(x) emerging as b tends to zero, uniformly in a.",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 74,
+    "comments": [
+      {
+        "page": 502,
+        "authors": [
+          "O.S. Kozlovskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Kozlovskii finds unbounded orbit counts and first-order multiplicities but explicitly leaves the actual multiplicity problem open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

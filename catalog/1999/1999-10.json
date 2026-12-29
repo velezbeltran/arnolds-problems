@@ -1,20 +1,32 @@
 {
   "id": "1999-10",
-  "title": "Density profile within a numerical semigroup’s initial segment",
-  "statement": "For a numerical semigroup with m large generators, study the local density of representable integers at a fraction t of the conductor C. Is the typical profile t^(m−1) on 0 ≤ t < 1?",
+  "title": "Local density below the Frobenius conductor",
+  "statement": "For a typical large primitive n-tuple with conductor K, does the density of representable integers near N below K follow (N/K)ⁿ⁻¹?",
   "topics": [
     "number theory",
     "numerical semigroups"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+    "page": 130,
+    "comments": [
+      {
+        "page": 616,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1999-8",
+      "1999-11"
+    ],
+    "status": "unclear",
+    "note": "Arnold specifies an average of atomic measures over primitive tuples in expanding domains after scaling each sum by the conductor and states a conjectural limit."
   },
   "review": {
     "status": "unclear",
     "as_of": "2026-12-29",
-    "finding": "Fel observes that integrating the proposed profile yields the fraction 1/m of 1999-9 and relies on the claimed disproof of that prediction for triples. The argument needs a matching sampling convention and a justified averaging limit. No independent verification of that step has been made here.",
+    "finding": "The printed commentary on p. 616 averages atomic measures of conductor-scaled sums over primitive generators in expanding domains. Fel relates the conjectured profile to the claimed disproof of the 1/m fraction for triples. Applying that argument here requires matching the averaging scheme and justifying passage from the averaged profile to the fraction in 1999-9. These steps have not been verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -27,5 +39,5 @@
     ]
   },
   "priority": "medium",
-  "interest": "Checking the implication from the local profile to its integral requires a precise choice of window size and probability distribution. This makes 1999-9 the natural prerequisite."
+  "interest": "Averaging raw atomic masses weights large conductors more heavily than averaging represented fractions. This matters when comparing with 1999-9."
 }

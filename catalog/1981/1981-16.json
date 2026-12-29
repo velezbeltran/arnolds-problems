@@ -1,0 +1,35 @@
+{
+  "id": "1981-16",
+  "title": "Finiteness of polynomial limit cycles",
+  "statement": "Does every polynomial vector field in the plane have finitely many limit cycles?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [
+      {
+        "page": 404,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "solved",
+    "note": "Yakovenko credits independent proofs by Il’yashenko and Écalle using nonaccumulation of limit cycles on polycycles."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

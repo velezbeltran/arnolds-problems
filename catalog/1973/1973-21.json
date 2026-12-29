@@ -1,0 +1,27 @@
+{
+  "id": "1973-21",
+  "title": "Dynkin diagrams from local rings",
+  "statement": "Construct the Dynkin diagram of each simple singularity, including E₇, as a quiver derived from subspaces of its local ring.",
+  "topics": [
+    "singularity theory",
+    "representation theory"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

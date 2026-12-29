@@ -1,0 +1,36 @@
+{
+  "id": "1972-5",
+  "title": "Uniform oscillatory integral bounds",
+  "statement": "Derive uniform estimates near a degenerate phase and compute the neighborhood’s decay index from that phase.",
+  "topics": [
+    "harmonic analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 256,
+        "authors": [
+          "V.N. Karpushkin"
+        ]
+      }
+    ],
+    "related": [
+      "1975-27"
+    ],
+    "status": "partial",
+    "note": "Karpushkin reports uniform bounds for analytic phases in two variables and special singularities, with obstacles to a general formula from the individual index."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

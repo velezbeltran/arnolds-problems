@@ -1,0 +1,32 @@
+{
+  "id": "1982-17",
+  "title": "A real harmonic analogue of mixed Hodge theory",
+  "statement": "Find growth conditions or filtrations selecting canonical harmonic representatives of relative homology classes for domains bounded by algebraic hypersurfaces.",
+  "topics": [
+    "analysis",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 49,
+    "comments": [
+      {
+        "page": 417,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "The editors point to Vainshtein and Shapiro for quadrics, leaving the general algebraic hypersurface problem unassessed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

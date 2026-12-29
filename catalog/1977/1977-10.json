@@ -1,0 +1,34 @@
+{
+  "id": "1977-10",
+  "title": "Lyashko’s Poincaré polynomial formulas",
+  "statement": "Prove the weight formulas for quasihomogeneous maps and compare their Poincaré polynomials to those of the Hamm–Gruel filtration across dimension gaps.",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [
+      {
+        "page": 348,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Goryunov credits Aleksandrov with proving Lyashko’s conjectures for isolated complete intersection singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

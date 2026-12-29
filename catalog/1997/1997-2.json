@@ -1,0 +1,34 @@
+{
+  "id": "1997-2",
+  "title": "Counting and recognizing Matov selectors",
+  "statement": "Count piecewise linear coordinate selectors and those built from nested minima and maxima using each argument once, recognize the latter and test whether others preserve generic Morse type.",
+  "topics": [
+    "combinatorics",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 117,
+    "comments": [
+      {
+        "page": 589,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Aicardi counts unrestricted chamber choices and presents numerical evidence that Matov selectors become rare."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

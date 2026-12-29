@@ -1,0 +1,27 @@
+{
+  "id": "1973-6",
+  "title": "Three-parameter local bifurcations",
+  "statement": "Describe topological changes near a vector field singularity in three-parameter families, including the case of zero and two purely imaginary eigenvalues.",
+  "topics": [
+    "bifurcation theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

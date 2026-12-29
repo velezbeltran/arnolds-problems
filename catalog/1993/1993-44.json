@@ -1,0 +1,32 @@
+{
+  "id": "1993-44",
+  "title": "Function spaces and smooth structures",
+  "statement": "Can homotopy types of spaces of Morse functions or functions with prescribed mild singularities distinguish smooth structures on the same topological manifold?",
+  "topics": [
+    "differential topology",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 96,
+    "comments": [
+      {
+        "page": 551,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

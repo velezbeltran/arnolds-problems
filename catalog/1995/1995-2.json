@@ -1,0 +1,35 @@
+{
+  "id": "1995-2",
+  "title": "Critical-value maps for rational functions",
+  "statement": "Compute multiplicities of Lyashko–Looijenga maps on discriminant strata for rational functions, particularly those with two or three poles.",
+  "topics": [
+    "algebraic geometry",
+    "enumerative combinatorics"
+  ],
+  "book": {
+    "page": 109,
+    "comments": [
+      {
+        "page": 572,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1970-15",
+      "1991-2"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

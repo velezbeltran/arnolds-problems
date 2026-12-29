@@ -1,0 +1,42 @@
+{
+  "id": "1981-26",
+  "title": "Inflections and lattice point estimates",
+  "statement": "Determine how geometric singularities affect asymptotic lattice counts on submanifolds and in domains, as well as Diophantine approximation.",
+  "topics": [
+    "number theory",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [
+      {
+        "page": 409,
+        "authors": [
+          "D.A. Popov"
+        ]
+      },
+      {
+        "page": 411,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1999-8"
+    ],
+    "status": "partial",
+    "note": "Popov and Sevryuk describe lattice discrepancy estimates for domains depending on curvature and arithmetic, with the submanifold and approximation questions less understood."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

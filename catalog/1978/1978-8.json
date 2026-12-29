@@ -1,0 +1,27 @@
+{
+  "id": "1978-8",
+  "title": "Boundary singularities in obstacle avoidance",
+  "statement": "Describe how boundary singularities of types Bμ and Cμ arise in paths around an obstacle.",
+  "topics": [
+    "singularity theory",
+    "calculus of variations"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

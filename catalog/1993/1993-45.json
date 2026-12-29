@@ -1,0 +1,32 @@
+{
+  "id": "1993-45",
+  "title": "Reconstruction from a Lagrangian collar",
+  "statement": "Does the differential near the boundary of a ball containing all critical points determine the manifold, and when can two manifolds share identical functions on such balls?",
+  "topics": [
+    "symplectic geometry",
+    "Morse theory"
+  ],
+  "book": {
+    "page": 97,
+    "comments": [
+      {
+        "page": 551,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

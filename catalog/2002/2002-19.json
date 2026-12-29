@@ -1,0 +1,26 @@
+{
+  "id": "2002-19",
+  "title": "Divisibility in Euler’s congruence",
+  "statement": "This entry concerns possible exponents in variants of Euler’s congruence for coprime integers.",
+  "topics": [
+    "number theory"
+  ],
+  "book": {
+    "page": 149,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

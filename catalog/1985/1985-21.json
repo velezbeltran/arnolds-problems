@@ -1,0 +1,27 @@
+{
+  "id": "1985-21",
+  "title": "Complex nodal sets and Courant’s theorem",
+  "statement": "Find a version of Courant’s nodal bound for complex Laplacian eigenfunctions whose zeros need not disconnect the domain.",
+  "topics": [
+    "spectral theory",
+    "topology"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

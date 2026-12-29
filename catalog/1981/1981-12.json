@@ -1,0 +1,35 @@
+{
+  "id": "1981-12",
+  "title": "Higher relations for swallowtails",
+  "statement": "Determine dependencies among Zariski relations for swallowtails and extend the construction to hypersurface complements via successive generic projections.",
+  "topics": [
+    "algebraic topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 44,
+    "comments": [
+      {
+        "page": 402,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-27",
+      "1998-9"
+    ],
+    "status": "partial",
+    "note": "Napolitano’s comment on 1993-27 constructs pseudo-homology from higher relations, while the specific swallowtail calculation is not given."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

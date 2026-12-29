@@ -1,0 +1,40 @@
+{
+  "id": "1998-19",
+  "title": "Empty balls and dual wave vectors",
+  "statement": "Does a radius-r ball disjoint from a closed cocompact subgroup of ℝⁿ force a nonzero dual wave vector of length at most C(n)/r?",
+  "topics": [
+    "geometry of numbers",
+    "harmonic analysis"
+  ],
+  "book": {
+    "page": 126,
+    "comments": [
+      {
+        "page": 607,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 607,
+        "authors": [
+          "N.P. Dolbilin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold and Dolbilin report related transference estimates for lattices, without discussing every closed cocompact subgroup."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

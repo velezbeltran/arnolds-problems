@@ -1,0 +1,42 @@
+{
+  "id": "1993-28",
+  "title": "Singular differential systems in jet spaces",
+  "statement": "Develop a theory of singularities for Cartan’s description of differential systems as submanifolds of finite jet spaces or modules of differential consequences.",
+  "topics": [
+    "partial differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 92,
+    "comments": [
+      {
+        "page": 541,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 542,
+        "authors": [
+          "B.S. Kruglikov"
+        ]
+      }
+    ],
+    "related": [
+      "1998-1"
+    ],
+    "status": "partial",
+    "note": "Kruglikov explains how prolongations and the Spencer complex handle some singularities and why a general classification encounters moduli."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

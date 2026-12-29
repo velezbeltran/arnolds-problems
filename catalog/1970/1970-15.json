@@ -1,0 +1,57 @@
+{
+  "id": "1970-15",
+  "title": "Strata of meromorphic functions",
+  "statement": "Describe the topology of the stratification of meromorphic functions on a Riemann surface, including rational functions on the sphere.",
+  "topics": [
+    "complex analysis",
+    "topology"
+  ],
+  "book": {
+    "page": 10,
+    "comments": [
+      {
+        "page": 241,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      },
+      {
+        "page": 242,
+        "authors": [
+          "S.K. Lando"
+        ]
+      },
+      {
+        "page": 245,
+        "authors": [
+          "S.M. Natanzon"
+        ]
+      },
+      {
+        "page": 247,
+        "authors": [
+          "D.A. Zvonkine"
+        ]
+      }
+    ],
+    "related": [
+      "1995-1",
+      "1995-2",
+      "1996-8",
+      "1996-13"
+    ],
+    "status": "partial",
+    "note": "The contributors discuss Hurwitz spaces, connected components, braid actions and stratum multiplicities for meromorphic functions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

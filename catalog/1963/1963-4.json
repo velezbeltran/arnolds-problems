@@ -1,0 +1,33 @@
+{
+  "id": "1963-4",
+  "title": "Analytic linearization on the circle",
+  "statement": "Is every orientation-preserving analytic circle diffeomorphism with Diophantine rotation number analytically conjugate to the corresponding rotation?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 3,
+    "comments": [
+      {
+        "page": 206,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-20"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

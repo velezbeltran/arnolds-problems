@@ -1,0 +1,34 @@
+{
+  "id": "1994-37",
+  "title": "Decidability of equilibrium stability",
+  "statement": "Can an algorithm decide stability of an equilibrium of a vector field given by polynomials with integer coefficients?",
+  "topics": [
+    "dynamical systems",
+    "computability"
+  ],
+  "book": {
+    "page": 104,
+    "comments": [
+      {
+        "page": 566,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1973-4"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

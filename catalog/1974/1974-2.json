@@ -1,0 +1,32 @@
+{
+  "id": "1974-2",
+  "title": "Singular Lagrangians and generalized symplectomorphisms",
+  "statement": "Develop singular Lagrangian correspondences for nonsmooth Hamiltonians and polyhedral duality, including intersection and fixed-point bounds in the exact case.",
+  "topics": [
+    "symplectic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 19,
+    "comments": [
+      {
+        "page": 304,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

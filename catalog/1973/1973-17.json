@@ -1,0 +1,39 @@
+{
+  "id": "1973-17",
+  "title": "Strata of bivariate functions",
+  "statement": "Give a complete account of the stratification of the space of functions of two variables.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [
+      {
+        "page": 299,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      },
+      {
+        "page": 299,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Gusein-Zade and Vassiliev explain why the smooth pieces of fixed Milnor number fail to provide the requested stratification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,39 @@
+{
+  "id": "1970-10",
+  "title": "Two zeros or fixed points on the sphere",
+  "statement": "Prove the two-zero bound for divergence-free sphere fields and its fixed-point analogue for oriented-area-preserving maps, including the local planar index bound.",
+  "topics": [
+    "dynamical systems",
+    "topology"
+  ],
+  "book": {
+    "page": 9,
+    "comments": [
+      {
+        "page": 237,
+        "authors": [
+          "V.I. Arnold",
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1972-18",
+      "1972-33",
+      "1983-3"
+    ],
+    "status": "solved",
+    "note": "Arnold and Khesin give the extrema argument for vector fields and cite the independent fixed-point results of Nikishin and Simon for maps."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

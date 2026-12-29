@@ -1,0 +1,34 @@
+{
+  "id": "1998-7",
+  "title": "Boundary of curves admitting convex projections",
+  "statement": "Describe boundary strata, transverse singularities and incidences for projective curves with a convex projection and for convex and strongly convex curves.",
+  "topics": [
+    "projective geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 124,
+    "comments": [
+      {
+        "page": 598,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1996-9"
+    ],
+    "status": "partial",
+    "note": "Sedykh’s joint comment on 1996-9 characterizes projection centers via osculating hyperplanes and gives strongly convex curves without convex projections."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

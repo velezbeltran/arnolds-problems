@@ -1,0 +1,38 @@
+{
+  "id": "1981-28",
+  "title": "Convex hulls of three-manifolds",
+  "statement": "Describe the singularities and their moduli for convex hulls of three-manifolds in ℝ⁴.",
+  "topics": [
+    "singularity theory",
+    "convex geometry"
+  ],
+  "book": {
+    "page": 46,
+    "comments": [
+      {
+        "page": 412,
+        "authors": [
+          "I.A. Bogaevsky"
+        ]
+      }
+    ],
+    "related": [
+      "1972-12",
+      "1973-2",
+      "1976-32"
+    ],
+    "status": "partial",
+    "note": "Bogaevsky lists the generic singularities in four dimensions but leaves the exact number of numerical moduli for one type undetermined."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

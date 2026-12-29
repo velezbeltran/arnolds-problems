@@ -1,0 +1,26 @@
+{
+  "id": "1978-12",
+  "title": "Geometry of p-real submanifolds",
+  "statement": "Study submanifolds of complex Euclidean or Kähler spaces subject to a dimension bound on intersections of tangent planes with their complex rotations.",
+  "topics": [
+    "complex geometry"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

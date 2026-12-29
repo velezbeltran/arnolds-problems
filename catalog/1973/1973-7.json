@@ -1,0 +1,37 @@
+{
+  "id": "1973-7",
+  "title": "Smoothness of the μ-constant stratum",
+  "statement": "Is the locus on which the Milnor number stays constant smooth?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 297,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [
+      "1975-6",
+      "1975-24",
+      "1976-13"
+    ],
+    "status": "disproved",
+    "note": "Gusein-Zade contrasts Wahl’s smoothness theorem in two variables with Luengo’s counterexample in higher dimension."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

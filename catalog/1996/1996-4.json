@@ -1,0 +1,35 @@
+{
+  "id": "1996-4",
+  "title": "Caustic and Maxwell duality for Bₖ",
+  "statement": "Construct a diffeomorphism between the B₄ caustic and Maxwell stratum and extend it to higher Bₖ singularities respecting symplectic or contact structures.",
+  "topics": [
+    "singularity theory",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 113,
+    "comments": [
+      {
+        "page": 579,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1985-24",
+      "1993-24"
+    ],
+    "status": "partial",
+    "note": "The statement cites Napolitano’s symplectic duality for even B and C types, including B₄."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

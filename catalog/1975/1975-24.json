@@ -1,0 +1,41 @@
+{
+  "id": "1975-24",
+  "title": "Strata of fixed orbit codimension",
+  "statement": "Are fixed-codimension strata smooth, can they become irreducible in larger complex versal deformations, and does cohomology of their complements stabilize?",
+  "topics": [
+    "singularity theory",
+    "group actions"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 316,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1973-7",
+      "1975-19",
+      "1976-28",
+      "1980-15",
+      "1985-7",
+      "1985-22"
+    ],
+    "status": "partial",
+    "note": "Vassiliev reports failure of smoothness, irreducibility in suitable larger deformations and cohomological stabilization for invariant closed semialgebraic jet conditions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

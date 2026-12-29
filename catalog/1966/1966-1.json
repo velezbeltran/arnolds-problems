@@ -1,0 +1,35 @@
+{
+  "id": "1966-1",
+  "title": "Averaging over slow time",
+  "statement": "Compare slow variables in a perturbed multifrequency system with the angle-averaged evolution from the same initial data up to time 1/ε.",
+  "topics": [
+    "differential equations",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 6,
+    "comments": [
+      {
+        "page": 215,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-9",
+      "1972-10"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

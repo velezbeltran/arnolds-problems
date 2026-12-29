@@ -1,0 +1,41 @@
+{
+  "id": "1963-7",
+  "title": "Equidistribution on connected orbit closures",
+  "statement": "For arbitrary finitely generated groups in the compact homogeneous setting, do word-sphere averages converge to the uniform average on a connected orbit closure?",
+  "topics": [
+    "ergodic theory",
+    "group theory"
+  ],
+  "book": {
+    "page": 4,
+    "comments": [
+      {
+        "page": 211,
+        "authors": []
+      },
+      {
+        "page": 211,
+        "authors": [
+          "R.I. Grigorchuk"
+        ]
+      }
+    ],
+    "related": [
+      "1963-9",
+      "2002-16"
+    ],
+    "status": "partial",
+    "note": "Grigorchuk reports results under growth conditions on hyperbolic groups and identifies the general finitely generated case as unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1974-7",
+  "title": "Equivariant simple singularities",
+  "statement": "Classify simple function singularities on manifolds with a group action under changes of coordinates commuting with that action.",
+  "topics": [
+    "singularity theory",
+    "group actions"
+  ],
+  "book": {
+    "page": 20,
+    "comments": [
+      {
+        "page": 307,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Chmutov reports classifications for several cyclic and dihedral actions without a general list for arbitrary groups."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

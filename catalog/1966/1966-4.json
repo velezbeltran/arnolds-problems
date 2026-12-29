@@ -1,0 +1,39 @@
+{
+  "id": "1966-4",
+  "title": "Fixed points on the area-preserving torus",
+  "statement": "Prove that an area-preserving diffeomorphism of the two-torus with zero mean displacement has at least three distinct fixed points and four counting multiplicity.",
+  "topics": [
+    "symplectic geometry",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 7,
+    "comments": [
+      {
+        "page": 224,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1965-1",
+      "1965-2",
+      "1965-3",
+      "1972-33",
+      "1983-3",
+      "2002-12"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

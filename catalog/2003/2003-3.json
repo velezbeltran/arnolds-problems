@@ -1,0 +1,27 @@
+{
+  "id": "2003-3",
+  "title": "Squaring graphs and Kepler cubes",
+  "statement": "Describe the graph of squaring on finite two-dimensional special linear groups and seek analogues of the Kepler cube construction for other primes and complex residues.",
+  "topics": [
+    "finite groups",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 154,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

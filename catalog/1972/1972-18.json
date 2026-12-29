@@ -1,0 +1,34 @@
+{
+  "id": "1972-18",
+  "title": "Distinct fixed points on the sphere",
+  "statement": "Show that a diffeomorphism preserving area and orientation on the two-sphere fixes at least two distinct points.",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 13,
+    "comments": [
+      {
+        "page": 268,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1970-10",
+      "1983-3"
+    ],
+    "status": "solved",
+    "note": "In the linked discussion of 1970-10, Arnold and Khesin credit independent proofs by Nikishin and Simon using a planar index bound."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

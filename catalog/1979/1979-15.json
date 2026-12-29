@@ -1,0 +1,27 @@
+{
+  "id": "1979-15",
+  "title": "Bifurcations preserving one or two lines",
+  "statement": "Classify phase portrait changes in generic two-parameter planar families tangent to one line or two intersecting lines.",
+  "topics": [
+    "bifurcation theory",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

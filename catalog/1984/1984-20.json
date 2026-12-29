@@ -1,0 +1,34 @@
+{
+  "id": "1984-20",
+  "title": "Vanishing inflections at a cusp",
+  "statement": "Count type Aₙ inflections vanishing at an A₂ hypersurface singularity in ℂⁿ after a generic change of coordinates.",
+  "topics": [
+    "singularity theory",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 54,
+    "comments": [
+      {
+        "page": 435,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1983-1"
+    ],
+    "status": "unclear",
+    "note": "The comment on 1983-1 treats generic Morse singularities and does not establish the requested A₂ count in all dimensions."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

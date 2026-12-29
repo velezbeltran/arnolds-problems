@@ -1,0 +1,33 @@
+{
+  "id": "1978-5",
+  "title": "Fragility of desirable properties",
+  "statement": "Give precise mathematical content to the idea that desirable properties are fragile.",
+  "topics": [
+    "mathematical philosophy"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [
+      {
+        "page": 352,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Gusein-Zade illustrates the principle by a deformation region with vanishing relative volume near the origin."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1976-36",
+  "title": "Arrangements of ovals on maximal curves",
+  "statement": "Which configurations of ovals occur for real projective plane curves of degree d attaining the Harnack bound?",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 31,
+    "comments": [
+      {
+        "page": 342,
+        "authors": []
+      },
+      {
+        "page": 342,
+        "authors": [
+          "V.M. Kharlamov"
+        ]
+      },
+      {
+        "page": 344,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "partial",
+    "note": "Kharlamov reports complete classification through degree seven and a few unresolved arrangements in degree eight."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,41 @@
+{
+  "id": "1979-19",
+  "title": "Ragsdale’s conjecture and Hodge bounds",
+  "statement": "Test Ragsdale’s conjecture in the form of mixed Hodge bounds on component counts of local levels of even-degree ternary forms suspended by a signed square.",
+  "topics": [
+    "real algebraic geometry",
+    "Hodge theory"
+  ],
+  "book": {
+    "page": 39,
+    "comments": [
+      {
+        "page": 375,
+        "authors": []
+      },
+      {
+        "page": 375,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [
+      "1972-26",
+      "1985-6"
+    ],
+    "status": "disproved",
+    "note": "Tabachnikov cites Itenberg and Viro’s patchworking counterexamples to Ragsdale’s conjecture."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

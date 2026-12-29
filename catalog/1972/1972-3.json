@@ -1,0 +1,38 @@
+{
+  "id": "1972-3",
+  "title": "Smoothing a minimum function",
+  "statement": "Is the minimum of F(x,y) over y topologically equivalent to a smooth function for generic F or for every F?",
+  "topics": [
+    "singularity theory",
+    "optimization"
+  ],
+  "book": {
+    "page": 12,
+    "comments": [
+      {
+        "page": 255,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [
+      "1978-1",
+      "1979-2",
+      "1980-17"
+    ],
+    "status": "partial",
+    "note": "Sedykh credits Bryzgalova and Matov with the generic case in all parameter dimensions and gives no answer for arbitrary families."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

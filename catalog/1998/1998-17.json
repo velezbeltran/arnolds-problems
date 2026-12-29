@@ -1,0 +1,42 @@
+{
+  "id": "1998-17",
+  "title": "Liouville theorem for contact systems",
+  "statement": "Formulate a contact counterpart of Liouville’s theorem for completely integrable Hamiltonian systems.",
+  "topics": [
+    "contact geometry",
+    "integrable systems"
+  ],
+  "book": {
+    "page": 126,
+    "comments": [
+      {
+        "page": 605,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 605,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1995-12"
+    ],
+    "status": "partial",
+    "note": "Khesin suggests Yudovich’s cosymmetries and Frobenius integrability as a route to a contact version of Liouville’s theorem."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

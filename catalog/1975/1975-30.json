@@ -1,0 +1,34 @@
+{
+  "id": "1975-30",
+  "title": "Singularities of implicit equations",
+  "statement": "Analyze singularities in implicit ordinary and partial differential equations.",
+  "topics": [
+    "differential equations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [
+      {
+        "page": 326,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold describes Davydov’s substantial solution for ordinary equations and more limited progress for partial differential equations."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

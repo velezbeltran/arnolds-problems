@@ -1,0 +1,37 @@
+{
+  "id": "2000-10",
+  "title": "Phase transitions in optimal control",
+  "statement": "Determine how the optimal long-time average of a smooth objective can lose smoothness as a compact control system varies, with the initial point fixed or optimized.",
+  "topics": [
+    "optimal control",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 135,
+    "comments": [
+      {
+        "page": 620,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "2000-11",
+      "2002-5"
+    ],
+    "status": "unclear",
+    "note": "Sevryuk points to Arnold’s work on mean optimization and the example that motivated it. The comment does not give a classification."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1998-13",
+  "title": "Additional conservation laws for ideal fluids",
+  "statement": "Does the Euler equation admit further conserved quantities, either globally or on particular coadjoint orbits of volume-preserving diffeomorphisms?",
+  "topics": [
+    "fluid dynamics",
+    "Lie theory"
+  ],
+  "book": {
+    "page": 125,
+    "comments": [
+      {
+        "page": 601,
+        "authors": [
+          "V.I. Arnold",
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Arnold and Khesin conjecture that classical integrals exhaust conserved local densities for generic Riemannian manifolds and note extra invariants in symmetric cases."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

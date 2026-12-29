@@ -1,0 +1,31 @@
+{
+  "id": "1998-12",
+  "title": "Closed asymptotic lines on graphs",
+  "statement": "Can a graph in three-space with negative Gaussian curvature everywhere carry a closed asymptotic line?",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 125,
+    "comments": [
+      {
+        "page": 601,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "The comment cites Arnold’s 1999 affirmative answer for a closed asymptotic line on an everywhere hyperbolic graph."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1973-16",
+  "title": "Critical points of complex maps",
+  "statement": "Extend critical point theory from scalar functions to smooth complex maps with higher-dimensional targets.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 17,
+    "comments": [
+      {
+        "page": 299,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1975-20"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

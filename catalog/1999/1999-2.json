@@ -1,0 +1,29 @@
+{
+  "id": "1999-2",
+  "title": "Semigroups and adjacencies of curves",
+  "statement": "List value semigroups of simple curve singularities, test whether they classify the germs and identify exactly which pairs permit adjacency.",
+  "topics": [
+    "singularity theory",
+    "commutative algebra"
+  ],
+  "book": {
+    "page": 128,
+    "comments": [],
+    "related": [
+      "1999-5"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

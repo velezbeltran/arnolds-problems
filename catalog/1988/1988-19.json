@@ -1,0 +1,27 @@
+{
+  "id": "1988-19",
+  "title": "Parametric Morse inequalities for cusps",
+  "statement": "Use bundle topology to bound unavoidable degeneracies of generic fiberwise functions, especially the number of A₃ cusps over a surface.",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 65,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

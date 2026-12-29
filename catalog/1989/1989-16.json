@@ -1,0 +1,32 @@
+{
+  "id": "1989-16",
+  "title": "Components of quadratic vector fields",
+  "statement": "Count deformation classes of homogeneous quadratic vector fields on ℝⁿ whose only zero is the origin.",
+  "topics": [
+    "real algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 71,
+    "comments": [
+      {
+        "page": 500,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

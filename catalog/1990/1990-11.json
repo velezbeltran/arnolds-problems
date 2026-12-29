@@ -1,0 +1,46 @@
+{
+  "id": "1990-11",
+  "title": "Mean face counts of hyperplane cells",
+  "statement": "Formalize the four-vertex average for regions cut by many planar lines and test whether higher-dimensional mean face counts agree with those of the cube.",
+  "topics": [
+    "stochastic geometry",
+    "combinatorics"
+  ],
+  "book": {
+    "page": 75,
+    "comments": [
+      {
+        "page": 503,
+        "authors": [
+          "F. Aicardi"
+        ]
+      },
+      {
+        "page": 503,
+        "authors": [
+          "A.M. Leontovich"
+        ]
+      },
+      {
+        "page": 510,
+        "authors": [
+          "B.T. Polyak"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Polyak attributes the arbitrary-dimensional result to Schläfli, while Aicardi notes that the random bounded-domain formulation needs precise averaging hypotheses."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

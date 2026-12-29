@@ -1,0 +1,36 @@
+{
+  "id": "1998-8",
+  "title": "Cohomology of bifurcation complements",
+  "statement": "Are complements of bifurcation diagrams of holomorphic functions aspherical, and what are their stable Betti numbers and cohomology rings?",
+  "topics": [
+    "singularity theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 124,
+    "comments": [
+      {
+        "page": 598,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1975-19",
+      "1985-7",
+      "1985-22"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

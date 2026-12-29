@@ -1,20 +1,29 @@
 {
   "id": "1996-21",
-  "title": "An irreversible flow with reversible time maps",
-  "statement": "Can a smooth autonomous vector field on Euclidean space fail to admit a time reverser even though its time-one map is reversible? Can the same happen along positive times tending to zero?",
+  "title": "Reversible maps of an irreversible flow",
+  "statement": "Can a smooth Euclidean vector field admitting no reversing involution have a reversible time-one map, or reversible time maps for arbitrarily small positive times?",
   "topics": [
     "dynamical systems",
     "reversibility"
   ],
   "book": {
     "page": 117,
-    "status": "unchecked",
-    "note": "The repository manuscript attributes this to M. B. Sevryuk and cites pp. 117 and 588. It describes an earlier time-one example on a disconnected space. The printed entry still needs checking."
+    "comments": [
+      {
+        "page": 588,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Sevryuk gives a time-one example on two disjoint planes and reports no example for arbitrarily small times on any phase space."
   },
   "review": {
     "status": "unclear",
     "as_of": "2026-12-29",
-    "finding": "A 2026 repository reports both properties for a real-analytic flow on ℝ × ℂ with x fixed and ż = (−cos(πx) + 2πix)z. Reflecting x about q/2 reverses the time-1/q map for odd positive q. The manuscript rules out a single homeomorphism reversing the flow. We have not replayed the Lean development or checked the original equivalence conventions.",
+    "finding": "A 2026 repository reports both properties for a real-analytic flow on ℝ × ℂ with x fixed and ż = (−cos(πx) + 2πix)z. Reflecting x about q/2 reverses the time-1/q map for odd positive q. The manuscript argues that no homeomorphism reverses the entire flow. This would address the Euclidean question beyond Sevryuk’s disconnected example on p. 588. The Lean development has not been replayed here.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

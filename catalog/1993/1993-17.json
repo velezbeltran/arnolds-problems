@@ -1,0 +1,33 @@
+{
+  "id": "1993-17",
+  "title": "Binomial coefficients modulo a prime power",
+  "statement": "Locate an elementary reference representing the binomial coefficient n choose k modulo pᵖ by an integer-coefficient polynomial of degree k in n for odd primes p > k.",
+  "topics": [
+    "number theory"
+  ],
+  "book": {
+    "page": 88,
+    "comments": [
+      {
+        "page": 533,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold proves the congruence by inverting the factorial modulo the prime power but gives no earlier elementary reference for it."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

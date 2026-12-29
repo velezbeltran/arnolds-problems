@@ -1,0 +1,27 @@
+{
+  "id": "1996-10",
+  "title": "Interior planes of a convex curve",
+  "statement": "Determine existence and topology of codimension-two planes in ℝP²ⁿ for which every containing hyperplane meets a given convex curve in 2n points.",
+  "topics": [
+    "projective geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 114,
+    "comments": [],
+    "related": [],
+    "status": "solved",
+    "note": "The printed entry reports an affirmative solution by Anisov and Gusein-Zade without listing the topological invariants."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

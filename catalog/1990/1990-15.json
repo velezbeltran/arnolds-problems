@@ -1,0 +1,27 @@
+{
+  "id": "1990-15",
+  "title": "Milnor signature from the singularity link",
+  "statement": "Can the signature of a Milnor fiber in ℂ³ be recovered by an integral on its three-dimensional link, perhaps using contact geometry and the first Pontryagin class?",
+  "topics": [
+    "singularity theory",
+    "topology"
+  ],
+  "book": {
+    "page": 75,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

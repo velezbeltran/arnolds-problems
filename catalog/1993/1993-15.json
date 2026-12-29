@@ -1,0 +1,27 @@
+{
+  "id": "1993-15",
+  "title": "Limit cycles in Mourtada’s four-parameter family",
+  "statement": "Count limit cycles and describe their bifurcations in Mourtada’s unfolding of quadratic planar fields with vanishing linear part.",
+  "topics": [
+    "dynamical systems",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 88,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

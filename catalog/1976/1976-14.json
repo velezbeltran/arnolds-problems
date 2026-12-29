@@ -1,0 +1,33 @@
+{
+  "id": "1976-14",
+  "title": "Comparing real and complex modality",
+  "statement": "Must a real function and its complexification have the same modality?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 331,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1979-6"
+    ],
+    "status": "unclear",
+    "note": "Vassiliev’s discussion of 1979-6 gives a codimension discrepancy whose implication for modality depends on additional conjectures."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

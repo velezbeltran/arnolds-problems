@@ -1,0 +1,27 @@
+{
+  "id": "2000-5",
+  "title": "A scaling law for volcanic eruptions",
+  "statement": "Can one justify the reported inverse three-halves power law relating eruption counts and volume at Piton de la Fournaise?",
+  "topics": [
+    "mathematical physics",
+    "scaling laws"
+  ],
+  "book": {
+    "page": 133,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,15 +1,28 @@
 {
   "id": "1987-14",
-  "title": "Algebraic cut volumes beyond quadrics",
-  "statement": "Does a smooth nonquadric hypersurface bound a body whose volumes cut off by arbitrary affine hyperplanes satisfy an algebraic relation in the plane parameters and volume?",
+  "title": "Algebraic volumes of hyperplane cuts",
+  "statement": "Apart from quadrics in odd-dimensional spaces, do any smooth hypersurfaces bound a body whose cut-off volume depends algebraically on the cutting hyperplane?",
   "topics": [
     "integral geometry",
+    "algebraic geometry",
     "real algebraic geometry"
   ],
   "book": {
     "page": 62,
-    "status": "unchecked",
-    "note": "Vassiliev identifies the question in his abstract. The 2026 manuscript reports p. 62 and commentary on pp. 463–464. These locators are indirect."
+    "comments": [
+      {
+        "page": 463,
+        "authors": [
+          "V.A. Vassiliev"
+        ]
+      }
+    ],
+    "related": [
+      "1988-13",
+      "1990-27"
+    ],
+    "status": "partial",
+    "note": "Vassiliev excludes convex smooth algebraic boundaries in even dimensions and gives restrictions on possible odd-dimensional examples."
   },
   "review": {
     "status": "partial",

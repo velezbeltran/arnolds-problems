@@ -1,0 +1,31 @@
+{
+  "id": "1975-22",
+  "title": "Stabilizing by quadratic variables",
+  "statement": "Determine how adding squares of extra variables changes the main invariants of a singularity.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 315,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "The editors regard stabilization as largely understood through the structure of double branched coverings."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

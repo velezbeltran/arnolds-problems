@@ -1,0 +1,32 @@
+{
+  "id": "1979-25",
+  "title": "Monodromy of smooth projective hypersurfaces",
+  "statement": "Compute the fundamental group of the parameter space of nonsingular complex projective hypersurfaces of fixed degree and its monodromy on homology.",
+  "topics": [
+    "algebraic geometry",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 40,
+    "comments": [
+      {
+        "page": 377,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

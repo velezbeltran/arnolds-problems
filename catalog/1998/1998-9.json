@@ -1,0 +1,40 @@
+{
+  "id": "1998-9",
+  "title": "Higher braids of algebraic functions",
+  "statement": "Determine successive discriminants under projection, fundamental group presentations, complement cohomology and monodromy, beginning with the roots of a general polynomial.",
+  "topics": [
+    "braid groups",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 124,
+    "comments": [
+      {
+        "page": 598,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1980-14",
+      "1981-12",
+      "1984-15",
+      "1988-16",
+      "1993-27"
+    ],
+    "status": "partial",
+    "note": "Arnold identifies the first two discriminants and points out that generic and coordinate-forgetting projections diverge from the third stage onward."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

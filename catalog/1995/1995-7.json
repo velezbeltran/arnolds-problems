@@ -1,0 +1,27 @@
+{
+  "id": "1995-7",
+  "title": "Projective curves splitting into real lines",
+  "statement": "Study singularities of the locus of products of real linear forms and seek other pairs of projective subsets with the Maxwell–Sylvester unique joining-line property.",
+  "topics": [
+    "real algebraic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 111,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

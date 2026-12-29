@@ -1,0 +1,34 @@
+{
+  "id": "1999-17",
+  "title": "Anticircles, astroids and ellipse offsets",
+  "statement": "Can an ellipse offset be an astroid, what higher-dimensional counterparts of the anticircle and astroid exist, and what dual curve arises by shifting ellipse tangents along normals?",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 132,
+    "comments": [
+      {
+        "page": 617,
+        "authors": [
+          "F. Aicardi"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Kazarian and Uribe rule out projective and affine astroids among ellipse offsets, and Aicardi describes higher-dimensional duals and a cusp-free shifted-tangent curve."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

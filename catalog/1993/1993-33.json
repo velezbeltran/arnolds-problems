@@ -1,0 +1,42 @@
+{
+  "id": "1993-33",
+  "title": "Gauss statistics for integer planes",
+  "statement": "Determine whether random integer planes have an asymptotic distribution analogous to the Gauss law for continued fractions.",
+  "topics": [
+    "continued fractions",
+    "geometry of numbers"
+  ],
+  "book": {
+    "page": 94,
+    "comments": [
+      {
+        "page": 548,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 549,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "2000-12"
+    ],
+    "status": "partial",
+    "note": "Sevryuk credits Kontsevich and Sukhov with work on Klein polyhedra and higher-dimensional continued fractions relevant to the proposed statistics."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

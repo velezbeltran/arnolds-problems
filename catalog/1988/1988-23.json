@@ -1,0 +1,34 @@
+{
+  "id": "1988-23",
+  "title": "Pontryagin–Thom theory for real algebraic functions",
+  "statement": "Generalize the correspondence between homotopy of function spaces and cobordism of geometric loci to real algebraic functions with restricted singularities.",
+  "topics": [
+    "algebraic topology",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 66,
+    "comments": [
+      {
+        "page": 482,
+        "authors": [
+          "P.M. Akhmet'ev"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Akhmet’ev describes classifying spaces and cobordism constructions for immersions and maps with prescribed singularities."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

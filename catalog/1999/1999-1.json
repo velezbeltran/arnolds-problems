@@ -1,0 +1,26 @@
+{
+  "id": "1999-1",
+  "title": "Adjacency of simple curve germs",
+  "statement": "Determine all possible specializations among simple singularities of parametrized complex curves in arbitrary ambient dimensions.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 127,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

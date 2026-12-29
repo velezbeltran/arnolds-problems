@@ -1,0 +1,27 @@
+{
+  "id": "1988-21",
+  "title": "Invariant plane fields on the three-sphere",
+  "statement": "Can a given direction field on S³ be included in a plane distribution invariant under flow along that field?",
+  "topics": [
+    "foliations",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 66,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

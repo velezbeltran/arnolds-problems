@@ -1,0 +1,34 @@
+{
+  "id": "1963-11",
+  "title": "Distribution of solution surfaces",
+  "statement": "For bounded monodromy on a thrice-punctured sphere, is a solution surface equidistributed on a level of the invariant Hermitian form with the indicated hyperbolic base metric?",
+  "topics": [
+    "ergodic theory",
+    "complex analysis"
+  ],
+  "book": {
+    "page": 4,
+    "comments": [
+      {
+        "page": 214,
+        "authors": []
+      }
+    ],
+    "related": [
+      "2002-16"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

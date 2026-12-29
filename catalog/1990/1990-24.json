@@ -1,0 +1,50 @@
+{
+  "id": "1990-24",
+  "title": "Isolated zeros of complete Abelian integrals",
+  "statement": "Maximize the isolated zeros of ∮(P dx+Q dy) over closed level components of H when the polynomial degrees of P, Q and H are fixed.",
+  "topics": [
+    "dynamical systems",
+    "analysis"
+  ],
+  "book": {
+    "page": 77,
+    "comments": [
+      {
+        "page": 514,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s comment on 1978-6 cites Khovanskii and Varchenko for uniform finiteness at fixed degrees and discusses sharper special cases."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The number is uniformly finite at fixed degrees. With n at least max(deg H − 1, deg P, deg Q), Theorem 2 of Binyamini, Novikov and Yakovenko gives a doubly exponential bound even after summing the multiplicities over all regular real ovals. Dong, Liu and Sun’s 2026 preprint proposes a polynomial improvement. Neither estimate determines the sharp maximum along one continuous family of closed components. The exact counts of Bravo and coauthors concern zero-cycles.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of Abelian integrals, Inventiones Mathematicae 181 (2010), 227–289, doi:10.1007/s00222-010-0244-0",
+        "url": "https://arxiv.org/abs/0808.2952v3",
+        "locator": "§1.2, equation (5), Theorem 2 and Remark 2, pp. 5–6, give the uniform bound and discuss sharpness. See also §1.3, Remark 4, on other integrable systems and §1.4 on finiteness."
+      },
+      {
+        "citation": "G. Dong, C. Liu and Y. Sun, A polynomial bound for the zeros of Abelian integrals, preprint (2026)",
+        "url": "https://arxiv.org/abs/2612.22725v1",
+        "locator": "§1.1, pp. 1–2, distinguishes finiteness, the first explicit uniform bound and lower bounds. Theorem 1.1 on p. 3 proposes a polynomial estimate."
+      },
+      {
+        "citation": "J. L. Bravo, P. Mardešić, D. Novikov and J. Pontigo-Herrera, Infinitesimal and tangential 16-th Hilbert problem on zero-cycles, preprint (2023)",
+        "url": "https://arxiv.org/abs/2312.03081v1",
+        "locator": "Pages 4 and 6 distinguish optimal counts for zero-cycles from the related questions about one-cycles in Arnold’s list."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

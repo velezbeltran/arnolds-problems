@@ -1,20 +1,31 @@
 {
   "id": "2001-2",
-  "title": "Parabolic curves of real projective surfaces",
-  "statement": "For a smooth real algebraic surface of degree d in real projective three-space with smooth parabolic curve, determine the maximum number of connected components of that curve, or its asymptotics.",
+  "title": "Parabolic loci on smooth real projective surfaces",
+  "statement": "A. Ortiz-Rodríguez asks for maxima and arrangements of circular and all parabolic components on smooth surfaces in real projective three-space, and the asymptotics of the circular count.",
   "topics": [
     "real algebraic geometry",
     "differential geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Bertrand and Brugallé, p. 1, explicitly identify this extremal question as part of 2001-2 and refer to 2000-2 for related work. Other parts need a check against the book."
+    "page": 138,
+    "comments": [
+      {
+        "page": 622,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26",
+      "2000-2",
+      "2002-2"
+    ],
+    "status": "partial",
+    "note": "The problem gives lower and upper estimates of cubic order and asks for sharper asymptotics and possible arrangements."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "For d ≥ 4, Bertrand and Brugallé construct a surface with d(d−2)² components. Their introduction gives the Harnack upper bound 2d(d−2)(5d−12)+2. This determines cubic growth but leaves a gap in the leading constant and the exact maximum.",
+    "finding": "For d ≥ 4, Bertrand and Brugallé construct a surface with d(d−2)² components. Their introduction gives the Harnack upper bound 2d(d−2)(5d−12)+2. This determines cubic growth but leaves a gap in the leading constant and the exact maximum. The published construction has a smooth parabolic curve. The arrangement question and possible singular parabolic loci require separate treatment.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

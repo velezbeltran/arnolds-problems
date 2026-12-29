@@ -1,0 +1,34 @@
+{
+  "id": "1993-39",
+  "title": "Four cusps on spherical conjugate loci",
+  "statement": "For any metric on S², must the generic locus of rth conjugate points along geodesics from one point have at least four cusps?",
+  "topics": [
+    "Riemannian geometry",
+    "caustics"
+  ],
+  "book": {
+    "page": 95,
+    "comments": [
+      {
+        "page": 550,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1995-13"
+    ],
+    "status": "partial",
+    "note": "Arnold’s comment on 1995-13 gives the first-caustic lower bound on convex surfaces and the rth bound sufficiently near a sphere for each fixed r."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

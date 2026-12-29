@@ -1,0 +1,26 @@
+{
+  "id": "1989-6",
+  "title": "Relative symplectic stability",
+  "statement": "Establish a relative Moser theorem with a submanifold and a two-form on it held fixed.",
+  "topics": [
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 69,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1973-8",
+  "title": "Semicontinuity of modality",
+  "statement": "Determine whether the number of moduli of a singularity varies semicontinuously under deformation.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 298,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Gusein-Zade attributes semicontinuity of proper modality to Gabrielov."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

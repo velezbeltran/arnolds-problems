@@ -1,0 +1,32 @@
+{
+  "id": "2001-6",
+  "title": "Smooth envelopes near a semicubical cusp",
+  "statement": "When do tangent parabolas with prescribed dependence of their vertex curvature radius on that of a cusped curve have a smooth envelope at the cusp, and what changes for other tangent families?",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 141,
+    "comments": [
+      {
+        "page": 622,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "The question gives the astroid with radius rule h(R) = 3R as a smooth-envelope example."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

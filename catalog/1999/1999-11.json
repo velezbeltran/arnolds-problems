@@ -1,0 +1,34 @@
+{
+  "id": "1999-11",
+  "title": "Density with representation multiplicities",
+  "statement": "Find the typical density of sums counting every nonnegative representation, including above the conductor, and compare it with the density counting each sum once.",
+  "topics": [
+    "number theory",
+    "numerical semigroups"
+  ],
+  "book": {
+    "page": 130,
+    "comments": [
+      {
+        "page": 616,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1999-10"
+    ],
+    "status": "unclear",
+    "note": "Arnold’s joint comment on 1999-10 formulates the multiplicity-weighted version by counting each representation in the averaged measure."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

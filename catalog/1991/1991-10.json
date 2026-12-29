@@ -1,0 +1,32 @@
+{
+  "id": "1991-10",
+  "title": "Unbounded components of pseudoperiodic curves",
+  "statement": "Must a smooth fiber of a linear plus lattice-periodic map ℝ³ → ℝ² with irrational one-dimensional linear kernel have exactly one unbounded component?",
+  "topics": [
+    "topology",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 79,
+    "comments": [
+      {
+        "page": 516,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "The statement attributes a counterexample to the uniqueness of the unbounded component to Panov."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

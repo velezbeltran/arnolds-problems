@@ -1,0 +1,27 @@
+{
+  "id": "1990-8",
+  "title": "Electrostatic attraction near contact",
+  "statement": "Express the asymptotic force between approaching conductors at unit potential difference through the singularities of their limiting tangency.",
+  "topics": [
+    "mathematical physics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 74,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

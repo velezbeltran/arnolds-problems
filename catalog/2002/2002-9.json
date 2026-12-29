@@ -1,0 +1,41 @@
+{
+  "id": "2002-9",
+  "title": "Pseudocomplex transformations",
+  "statement": "Which homeomorphisms or bijections preserve complex subspaces in the vector, affine and projective settings beyond standard maps and their conjugates?",
+  "topics": [
+    "projective geometry",
+    "affine geometry"
+  ],
+  "book": {
+    "page": 144,
+    "comments": [
+      {
+        "page": 627,
+        "authors": []
+      },
+      {
+        "page": 627,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "2000-8",
+      "2002-10"
+    ],
+    "status": "partial",
+    "note": "Arnold singles out real smooth cases. The question extends to homeomorphisms and arbitrary bijections."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

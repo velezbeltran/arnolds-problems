@@ -1,0 +1,40 @@
+{
+  "id": "1976-22",
+  "title": "Universal oscillatory integral indices",
+  "statement": "Compute uniform decay indices for individual phases and generic parameter families, including the stabilized extremal index for codimension 1000.",
+  "topics": [
+    "harmonic analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 27,
+    "comments": [
+      {
+        "page": 334,
+        "authors": []
+      },
+      {
+        "page": 335,
+        "authors": [
+          "V.N. Karpushkin"
+        ]
+      }
+    ],
+    "related": [
+      "1975-27"
+    ],
+    "status": "partial",
+    "note": "Karpushkin tabulates uniform indices in small dimensions and parameter counts without a general formula."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

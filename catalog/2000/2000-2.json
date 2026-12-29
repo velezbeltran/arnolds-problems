@@ -1,0 +1,36 @@
+{
+  "id": "2000-2",
+  "title": "Parabolic curves on projective surfaces",
+  "statement": "A. Ortiz-Rodríguez asks how many parabolic curves a degree D surface in real projective three-space can carry and how this maximum grows with D.",
+  "topics": [
+    "real algebraic geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 133,
+    "comments": [],
+    "related": [
+      "2001-2",
+      "2002-2"
+    ],
+    "status": "partial",
+    "note": "The question reports a factor of about twenty between known constructions and an upper bound at the leading cubic order."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For smooth parabolic curves, Bertrand and Brugallé construct d(d−2)² components and report the upper bound 2d(d−2)(5d−12)+2. The construction gives a cubic lower bound for the printed maximum. The precise leading constant and the maximum in the full question remain unsettled by this argument.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "B. Bertrand and E. Brugallé, On the number of connected components of the parabolic curve (2009 preprint, published 2010)",
+        "url": "https://arxiv.org/pdf/0904.4652",
+        "locator": "Introduction, p. 1, for the ID and upper bound. Corollary 1.2, p. 2, for the lower bound using Theorem 1.1."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

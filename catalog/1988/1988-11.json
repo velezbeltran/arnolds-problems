@@ -1,0 +1,41 @@
+{
+  "id": "1988-11",
+  "title": "Four vertices on a sphere",
+  "statement": "Extend the planar four-vertex theorem to spherical curves.",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 64,
+    "comments": [
+      {
+        "page": 473,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      },
+      {
+        "page": 478,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [
+      "1994-6"
+    ],
+    "status": "solved",
+    "note": "Sedykh explains Kneser’s stereographic argument giving four flattenings on every smooth simple closed spherical curve."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

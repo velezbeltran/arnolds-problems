@@ -1,0 +1,27 @@
+{
+  "id": "1982-20",
+  "title": "Rationality of moduli series",
+  "statement": "Decide when Poincaré series counting analytic classification invariants are rational, especially for map germs with functional moduli and second-order equations.",
+  "topics": [
+    "singularity theory",
+    "differential equations"
+  ],
+  "book": {
+    "page": 49,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

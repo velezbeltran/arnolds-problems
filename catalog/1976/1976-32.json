@@ -1,0 +1,35 @@
+{
+  "id": "1976-32",
+  "title": "Generic regularity in variational problems",
+  "statement": "Can genericity exclude pathological singularities in obstacle, minimum-time and reachability problems, and which singularities remain on convex hulls of generic submanifolds?",
+  "topics": [
+    "calculus of variations",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 30,
+    "comments": [
+      {
+        "page": 339,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-12",
+      "1981-28"
+    ],
+    "status": "partial",
+    "note": "Sedykh’s comment on 1972-12 gives a low-dimensional classification for the convex hull subproblem and examples with functional moduli."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

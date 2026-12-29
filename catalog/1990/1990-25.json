@@ -1,0 +1,50 @@
+{
+  "id": "1990-25",
+  "title": "A hyperelliptic Chebyshev bound",
+  "statement": "For g ≥ 2, deg U = 2g+2 and deg P < g, must ∮P(x)dx/y over ovals of y²+U(x) = h have at most g−1 isolated zeros?",
+  "topics": [
+    "analysis",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 77,
+    "comments": [
+      {
+        "page": 514,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "open",
+    "note": "Yakovenko’s comment on 1978-6 explicitly leaves the hyperelliptic nonoscillation conjecture open."
+  },
+  "review": {
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Gavrilov and Iliev construct an integral with ⌊3g/2⌋ − 1 simple positive zeros on one family of ovals around a center, exceeding g − 1 for every g ≥ 2. Although their abstract highlights odd degrees, Proposition 2 takes g = ⌊(n − 1)/2⌋ and allows n = 2g + 2 with numerator degree below g. Their preprint appeared in 2002, before the English edition whose commentary still lists the conjecture as open.",
+    "first_resolution_year": null,
+    "known_by_year": 2002,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "L. Gavrilov and I. D. Iliev, Complete hyperelliptic integrals of the first kind and their non-oscillation, preprint (2002)",
+        "url": "https://arxiv.org/abs/math/0211386v1",
+        "locator": "§2, pp. 4–6, definition of Hₙ, equation (2), Proposition 2 and its proof. The authors fix the even-indexed coefficients, allowing a nonzero leading term for n = 2g + 2."
+      },
+      {
+        "citation": "L. Gavrilov and I. D. Iliev, Complete hyperelliptic integrals of the first kind and their non-oscillation, Transactions of the American Mathematical Society 356 (2004), 1185–1207",
+        "url": "https://doi.org/10.1090/S0002-9947-03-03432-9",
+        "locator": "The counterexample appears in §2 of the 2002 preprint. The journal published the paper online in September 2003 and in its March 2004 issue."
+      },
+      {
+        "citation": "S. Yu. Yakovenko, comment on 1978-6, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 356 explicitly describes the conjecture in 1990-25 as open."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

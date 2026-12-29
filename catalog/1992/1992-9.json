@@ -1,0 +1,27 @@
+{
+  "id": "1992-9",
+  "title": "Perverse sheaves with constraints everywhere",
+  "statement": "Develop an analogue of perverse sheaves imposing rank conditions on chains throughout a distribution or symplectic manifold and justify the choice of conditions.",
+  "topics": [
+    "algebraic topology",
+    "contact geometry"
+  ],
+  "book": {
+    "page": 83,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

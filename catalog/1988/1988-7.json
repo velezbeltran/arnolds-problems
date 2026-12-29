@@ -1,0 +1,34 @@
+{
+  "id": "1988-7",
+  "title": "Superexponential periodic orbit growth",
+  "statement": "Can the periodic orbit count of a real analytic surface self-map grow faster than every exponential in the period?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 63,
+    "comments": [
+      {
+        "page": 471,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "open",
+    "note": "Kozlovskii’s comment on 1988-6 distinguishes analytic intersection examples from the unanswered question about periodic orbits of analytic diffeomorphisms."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

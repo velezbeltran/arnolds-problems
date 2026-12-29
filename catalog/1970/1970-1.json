@@ -1,20 +1,29 @@
 {
   "id": "1970-1",
-  "title": "Versal deformations of matrices",
-  "statement": "Study normal forms for parameter-dependent matrices and how the notion of a versal family extends to related group actions.",
+  "title": "Versal unfoldings of endomorphisms",
+  "statement": "Construct versal families for deformations of endomorphisms of vector spaces and of groups.",
   "topics": [
     "linear algebra",
     "singularity theory"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Indirect topic attribution via Zusmanovich’s reference [S], M. B. Sevryuk’s comments on 1970-1, pp. 226–231. Confirm the scope against the printed statement."
+    "page": 8,
+    "comments": [
+      {
+        "page": 226,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Sevryuk reviews versal deformations for matrices under group actions. The question also asks about group endomorphisms."
   },
   "review": {
-    "status": "unclear",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Zusmanovich reviews Arnold’s 1971 normal forms for complex matrices and cites extensions to real and symmetric matrices. The link to 1970-1 is through Sevryuk’s commentary on the broader group-action setting. This does not identify which actions or classification conditions the printed problem specifies, so no resolution is assigned.",
+    "finding": "Arnold constructed versal unfoldings for complex matrices under conjugation in 1971. Sevryuk also reports Galin’s solution for real matrices, and Zusmanovich discusses related matrix classes. These results address the linear case and leave the general group endomorphism question outside this review.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
@@ -27,10 +36,15 @@
       {
         "citation": "V. I. Arnold, On matrices depending on parameters, Russian Mathematical Surveys 26 (1971)",
         "url": "https://doi.org/10.1070/RM1971v026n02ABEH003827",
-        "locator": "Original theory of parametrized complex matrices, discussed in §1 of Zusmanovich. This reference supplies background only."
+        "locator": "Construction of versal families of complex matrices under similarity, identified in Sevryuk’s commentary on p. 226."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1970-1, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 226, first two paragraphs and references [1] and [10], on general complex and real matrices."
       }
     ]
   },
   "priority": "low",
-  "interest": "Small Jordan blocks allow exact dimension and transversality checks for proposed versal families. The group action needs to be specified first."
+  "interest": "Small Jordan blocks provide exact tests for dimension and transversality before extending a construction to structured matrices."
 }

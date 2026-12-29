@@ -1,0 +1,36 @@
+{
+  "id": "1992-12",
+  "title": "Iterated intersections under smooth maps",
+  "statement": "Prove almost-sure exponential upper bounds for topological invariants of Aⁿ(X) ∩ Y when the smooth map A need not be invertible.",
+  "topics": [
+    "dynamical systems",
+    "topology"
+  ],
+  "book": {
+    "page": 83,
+    "comments": [
+      {
+        "page": 522,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6",
+      "1992-13"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

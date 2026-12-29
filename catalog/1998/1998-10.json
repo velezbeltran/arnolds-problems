@@ -1,20 +1,45 @@
 {
   "id": "1998-10",
-  "title": "A complex analogue of finite-type knot invariants",
-  "statement": "Find a complex counterpart of the theory of Vassiliev invariants of knots.",
+  "title": "Complex analogues of topological invariants",
+  "statement": "Develop complex counterparts of braid theory, the Maslov index and Vassiliev knot invariants.",
   "topics": [
+    "braid groups",
     "knot theory",
     "algebraic topology"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Vassiliev’s introduction explicitly identifies this question with 1998-10 and notes another possible interpretation."
+    "page": 125,
+    "comments": [
+      {
+        "page": 599,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      },
+      {
+        "page": 599,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      },
+      {
+        "page": 600,
+        "authors": [
+          "M.L. Kontsevich"
+        ]
+      }
+    ],
+    "related": [
+      "1998-14",
+      "1999-12"
+    ],
+    "status": "partial",
+    "note": "Arnold sketches braid and Maslov analogues, Khesin cites complex linking constructions and Kontsevich proposes algebraic curves in a Calabi–Yau threefold."
   },
   "review": {
     "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Vassiliev models complex knots by polynomial embeddings of the complex line into complex affine k-space for k ≥ 3. He establishes stabilization of cohomology in a fixed range as degree increases and calculates low-dimensional groups. This provides one precise extension of the theory. The question allows other notions of complexification.",
+    "finding": "For the knot-invariant part, Vassiliev models complex knots by polynomial embeddings of the complex line into complex affine k-space for k ≥ 3. He proves stabilization of cohomology in a fixed range as degree increases and calculates low-dimensional groups. The braid and Maslov-index parts are separate.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,

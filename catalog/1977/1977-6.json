@@ -1,0 +1,26 @@
+{
+  "id": "1977-6",
+  "title": "Axioms for convolution of invariants",
+  "statement": "Formulate axioms for both full and linearized convolution of invariants.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 33,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

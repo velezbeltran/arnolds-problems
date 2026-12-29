@@ -1,0 +1,35 @@
+{
+  "id": "1973-11",
+  "title": "Admissible quasihomogeneous weights",
+  "statement": "Classify possible quasihomogeneity types of nondegenerately quasihomogeneous critical points in more than three variables.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 298,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1976-15"
+    ],
+    "status": "partial",
+    "note": "Arnold reports Ivlev’s counterexample to the proposed sufficiency of nonnegative Poincaré coefficients for realizability of weights."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

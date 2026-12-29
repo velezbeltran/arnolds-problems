@@ -1,0 +1,36 @@
+{
+  "id": "1973-26",
+  "title": "Relaxation of nonintegrable fields",
+  "statement": "Can a nonintegrable field relax to a curl eigenfield, develop singularities in the limit or fail to converge?",
+  "topics": [
+    "fluid dynamics"
+  ],
+  "book": {
+    "page": 18,
+    "comments": [
+      {
+        "page": 303,
+        "authors": [
+          "B.A. Khesin",
+          "A.M. Lukatskii"
+        ]
+      }
+    ],
+    "related": [
+      "1986-12"
+    ],
+    "status": "partial",
+    "note": "Khesin and Lukatskii describe limits with invariant tori or curl eigenfields and question whether generic relaxation has such a limit."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1981-21",
+  "title": "Generic control singularities",
+  "statement": "Describe which singularities occur generically in controlled dynamical systems.",
+  "topics": [
+    "control theory",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [
+      {
+        "page": 405,
+        "authors": [
+          "A.A. Davydov"
+        ]
+      }
+    ],
+    "related": [
+      "1975-29",
+      "1976-9",
+      "1978-2",
+      "1979-11",
+      "1979-12",
+      "1979-13",
+      "1979-14"
+    ],
+    "status": "partial",
+    "note": "Davydov explains why generic reachable-set singularities on the torus differ between circle-valued and two-valued controls."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

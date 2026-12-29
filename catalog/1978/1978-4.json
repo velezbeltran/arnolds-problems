@@ -1,0 +1,27 @@
+{
+  "id": "1978-4",
+  "title": "Linearizing brackets of first integrals",
+  "statement": "Can a family of first integrals closed under Poisson brackets be replaced by one with linear brackets, and which deformations obstruct this?",
+  "topics": [
+    "Poisson geometry",
+    "Hamiltonian dynamics"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

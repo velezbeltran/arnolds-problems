@@ -1,0 +1,39 @@
+{
+  "id": "1976-12",
+  "title": "Fewnomial topology bounds",
+  "statement": "Bound the topology of real polynomial zero sets in terms of expression complexity such as monomial count, extending Descartes’ rule to several variables.",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 25,
+    "comments": [
+      {
+        "page": 330,
+        "authors": []
+      },
+      {
+        "page": 331,
+        "authors": [
+          "S.L. Tabachnikov"
+        ]
+      }
+    ],
+    "related": [
+      "1968-2"
+    ],
+    "status": "partial",
+    "note": "The comments point to Khovanskii’s fewnomial bounds and Tabachnikov notes a counterexample to Itenberg and Roy’s proposed multivariate rule."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

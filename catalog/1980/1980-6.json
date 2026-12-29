@@ -1,0 +1,34 @@
+{
+  "id": "1980-6",
+  "title": "Mixed Hodge theory and the Jacobian problem",
+  "statement": "Apply mixed Hodge structures to the Jacobian problem, attending to the distinction between analytic and algebraic settings.",
+  "topics": [
+    "Hodge theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 386,
+        "authors": [
+          "A.G. Khovanskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Khovanskii describes the Jacobian problem as open and reports no progress through mixed Hodge structures."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

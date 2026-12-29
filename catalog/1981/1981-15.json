@@ -1,0 +1,26 @@
+{
+  "id": "1981-15",
+  "title": "Barycenter of a convex surface patch",
+  "statement": "Can a convex portion of a closed convex surface have the same barycenter as the entire surface?",
+  "topics": [
+    "convex geometry"
+  ],
+  "book": {
+    "page": 45,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

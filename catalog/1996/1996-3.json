@@ -1,0 +1,34 @@
+{
+  "id": "1996-3",
+  "title": "Symmetric powers of the projective plane",
+  "statement": "Identify unordered n-tuples of points of the real projective plane, allowing repetitions, with ℝP²ⁿ.",
+  "topics": [
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 112,
+    "comments": [
+      {
+        "page": 579,
+        "authors": [
+          "S.V. Duzhin",
+          "Ya.G. Mostovoy"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Duzhin and Mostovoy credit Dupont and Lusztig with the homeomorphism and sketch a proof via meromorphic functions on the sphere."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

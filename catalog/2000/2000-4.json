@@ -1,0 +1,27 @@
+{
+  "id": "2000-4",
+  "title": "Lines and embedded circles in the projective plane",
+  "statement": "Compare numbers of arrangement types for generic lines and noncontractible circles in the projective plane, then consider affine and spatial versions with controlled intersections or knotting.",
+  "topics": [
+    "combinatorics",
+    "topology"
+  ],
+  "book": {
+    "page": 133,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

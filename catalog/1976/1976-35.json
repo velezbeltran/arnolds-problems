@@ -1,0 +1,44 @@
+{
+  "id": "1976-35",
+  "title": "Regions cut out by projective hypersurfaces",
+  "statement": "How many connected regions can a degree-n hypersurface separate real projective k-space into?",
+  "topics": [
+    "real algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 31,
+    "comments": [
+      {
+        "page": 340,
+        "authors": []
+      },
+      {
+        "page": 341,
+        "authors": [
+          "V.M. Kharlamov"
+        ]
+      },
+      {
+        "page": 342,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26"
+    ],
+    "status": "partial",
+    "note": "Kharlamov gives general Morse bounds and a sharp plane bound realized by a general arrangement of lines."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

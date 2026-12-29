@@ -1,0 +1,34 @@
+{
+  "id": "1984-22",
+  "title": "Four-parameter gradient bifurcations",
+  "statement": "Are there finitely many bifurcation germs of phase portraits in generic four-parameter families of gradient flows?",
+  "topics": [
+    "dynamical systems",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 435,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Khesin reports seven types for three parameters and says finiteness with four parameters is unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

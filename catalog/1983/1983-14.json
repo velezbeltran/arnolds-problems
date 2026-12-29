@@ -1,0 +1,38 @@
+{
+  "id": "1983-14",
+  "title": "Small diffusion with multivalued potentials",
+  "statement": "Describe the limiting Gibbs density and its approach as diffusion vanishes for gradient drift with a generic multivalued potential.",
+  "topics": [
+    "partial differential equations",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 424,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1985-4",
+      "1987-1",
+      "1990-10"
+    ],
+    "status": "unclear",
+    "note": "Khesin points to a discussion of Fock’s eigenvalue and eigenfunction asymptotics and comments by Shubin and King."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

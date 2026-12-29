@@ -1,0 +1,41 @@
+{
+  "id": "2002-15",
+  "title": "Comparing periodic continued-fraction digits",
+  "statement": "Compare limiting digit frequencies in periods of random quadratic irrationalities and real eigenvalues of random integral unimodular two-by-two matrices under the stated size cutoffs.",
+  "topics": [
+    "continued fractions",
+    "number theory"
+  ],
+  "book": {
+    "page": 147,
+    "comments": [
+      {
+        "page": 631,
+        "authors": []
+      },
+      {
+        "page": 631,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1993-11",
+      "2002-14"
+    ],
+    "status": "unclear",
+    "note": "Arnold conjectures agreement of the two statistics and proposes numerical comparisons."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

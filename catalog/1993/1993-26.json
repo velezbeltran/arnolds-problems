@@ -1,0 +1,27 @@
+{
+  "id": "1993-26",
+  "title": "Singularities of two parameter spaces",
+  "statement": "Describe singularities of the normal-matrix locus and stratify the coefficient boundary for univalent functions on the disk, especially in low codimension.",
+  "topics": [
+    "singularity theory",
+    "complex analysis"
+  ],
+  "book": {
+    "page": 91,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1993-46",
+  "title": "Topological lower bounds on fiberwise degeneracies",
+  "statement": "Use bundle topology to bound below the number of degenerate critical points of each type arising when a smooth function is restricted to the fibers.",
+  "topics": [
+    "Morse theory",
+    "fiber bundles"
+  ],
+  "book": {
+    "page": 97,
+    "comments": [
+      {
+        "page": 551,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-34"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

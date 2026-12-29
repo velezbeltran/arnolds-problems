@@ -1,0 +1,40 @@
+{
+  "id": "1993-10",
+  "title": "Complexity of deformations avoiding direct tangencies",
+  "statement": "Decide equivalence under deformations avoiding direct self-tangencies and bound the fewest other moves by the original crossing counts, also for related curve and front classes.",
+  "topics": [
+    "plane curves",
+    "computational topology"
+  ],
+  "book": {
+    "page": 86,
+    "comments": [
+      {
+        "page": 531,
+        "authors": [
+          "F. Aicardi"
+        ]
+      },
+      {
+        "page": 532,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Chmutov reports an unpublished algorithm with a linear bound for St classes with Tabachnikov and describes the J⁺ question as open."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

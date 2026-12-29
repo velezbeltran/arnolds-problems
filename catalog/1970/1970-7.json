@@ -1,0 +1,34 @@
+{
+  "id": "1970-7",
+  "title": "Curvature of volume-preserving diffeomorphism groups",
+  "statement": "Compute curvature for the groups of volume-preserving diffeomorphisms of the two-sphere and three-torus.",
+  "topics": [
+    "differential geometry",
+    "fluid dynamics"
+  ],
+  "book": {
+    "page": 9,
+    "comments": [
+      {
+        "page": 236,
+        "authors": [
+          "A.M. Lukatskii"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Lukatskii presents sectional curvature calculations for selected flows, including rotations and generalized trade winds on the sphere."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

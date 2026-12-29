@@ -1,24 +1,44 @@
 {
   "id": "1989-2",
-  "title": "Arbitrarily fast growth of periodic-point counts",
-  "statement": "For a prescribed positive sequence, can the number of fixed points of the nth iterate of a topologically generic smooth self-map of a compact manifold exceed that sequence along a subsequence?",
+  "title": "Arbitrarily fast fixed point growth",
+  "statement": "For each prescribed sequence, can fixed point counts of iterates of a C∞ self-map of a compact manifold outgrow it along a subsequence?",
   "topics": [
-    "dynamical systems",
-    "genericity"
+    "dynamical systems"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 69,
+    "comments": [
+      {
+        "page": 490,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6",
+      "1992-13"
+    ],
+    "status": "solved",
+    "note": "Sevryuk’s comment on 1988-6 cites Rosales-González for smooth examples with arbitrarily fast growth and nondegenerate periodic points."
   },
   "review": {
     "status": "solved",
     "as_of": "2026-12-29",
-    "finding": "Berger’s Theorem A gives a dimension-dependent answer. In dimension at least two there is a nonempty open set of diffeomorphisms in which, for any prescribed sequence, a residual subset exhibits the requested growth. The residual subset can depend on the sequence. In dimension one an exponential bound holds on an open dense set. Berger credits previous cases and supplies the remaining smooth higher-dimensional case in the 2017 preprint.",
-    "first_resolution_year": 2017,
-    "known_by_year": null,
-    "resolution_evidence": "published",
+    "finding": "Sevryuk traces examples with arbitrarily fast growth and nondegenerate periodic points to Rosales-González in 1991. This already answers the existence question on p. 69. Berger’s Problem 0.1 adds a genericity requirement. His Theorem A gives the stronger result on a residual subset of a nonempty open family in dimension at least two, for each prescribed sequence. In dimension one he reports an open dense set satisfying an exponential bound.",
+    "first_resolution_year": null,
+    "known_by_year": 1991,
+    "resolution_evidence": "indirect",
     "sources": [
+      {
+        "citation": "E. Rosales-González, Growth of periodic orbits of dynamical systems, Functional Analysis and Its Applications 25 (1991), 254–262",
+        "url": "https://doi.org/10.1007/BF01080077",
+        "locator": "Original paper identified in Sevryuk’s comment, reference [10]. The result here is reported through that commentary."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1988-6 and 1989-2, in V. I. Arnold (ed.), Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/3-540-26866-9_2",
+        "locator": "Pages 469–471, especially the description of nondegenerate examples on p. 470 and reference [10] on p. 471."
+      },
       {
         "citation": "P. Berger, Generic family displaying robustly a fast growth of the number of periodic points, Acta Mathematica (2021), DOI 10.4310/ACTA.2021.v227.n2.a1",
         "url": "https://arxiv.org/abs/1701.02393",
@@ -32,5 +52,5 @@
     ]
   },
   "priority": "medium",
-  "interest": "A good example for testing quantifier order in formal statements. The sequence is fixed before choosing the residual subset, and genericity holds within an open set."
+  "interest": "The existence of one example and genericity in an open set have different timelines. Compare how the constructions depend on the prescribed sequence."
 }

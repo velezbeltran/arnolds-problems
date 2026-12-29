@@ -1,0 +1,33 @@
+{
+  "id": "1976-16",
+  "title": "Modality from Newton diagrams",
+  "statement": "Compute modality from a nondegenerate germ’s Newton diagram and test the count of local basis monomials on or above it for semiquasihomogeneous germs.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 26,
+    "comments": [
+      {
+        "page": 332,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1975-6"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s comment on 1972-13 gives the semiquasihomogeneous formula and the two-variable Newton result."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

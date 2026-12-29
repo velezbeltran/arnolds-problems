@@ -1,0 +1,27 @@
+{
+  "id": "1990-13",
+  "title": "Degenerate contact structures and forms",
+  "statement": "Classify singularities at the boundary of the space of contact structures and of the space of forms defining one fixed structure.",
+  "topics": [
+    "contact geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 75,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

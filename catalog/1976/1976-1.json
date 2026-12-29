@@ -1,0 +1,26 @@
+{
+  "id": "1976-1",
+  "title": "Real roots for prescribed Newton polyhedra",
+  "statement": "Can real polynomial systems with prescribed Newton polyhedra attain the generic complex root count using only real solutions?",
+  "topics": [
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

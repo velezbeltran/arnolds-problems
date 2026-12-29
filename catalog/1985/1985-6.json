@@ -1,0 +1,35 @@
+{
+  "id": "1985-6",
+  "title": "Local Ragsdale inequalities",
+  "statement": "Derive bounds of Ragsdale type for morsifications using intrinsic invariants of the singularity.",
+  "topics": [
+    "real algebraic geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 55,
+    "comments": [
+      {
+        "page": 436,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1972-26",
+      "1979-19"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

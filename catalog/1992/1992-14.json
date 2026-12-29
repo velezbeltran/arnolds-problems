@@ -1,0 +1,50 @@
+{
+  "id": "1992-14",
+  "title": "Rapid proliferation of periodic orbits",
+  "statement": "Can a polynomial flow pointing inward on all spheres of radius above one have only nondegenerate periodic orbits yet exceed any prescribed counts below a subsequence of period bounds?",
+  "topics": [
+    "polynomial dynamics"
+  ],
+  "book": {
+    "page": 84,
+    "comments": [
+      {
+        "page": 528,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Berger lists 1992-14 as related to 1992-13. His Theorem B counts periodic points of iterated maps in finitely differentiable families. Sevryuk reports that Rosales-González obtained arbitrarily fast growth for nondegenerate closed orbits of smooth flows on compact manifolds. Neither result supplies a polynomial vector field on Euclidean space pointing inward on every sphere of radius greater than one. A search for bounded periods and periodic orbit growth in polynomial vector fields found no resolution of these requirements.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. Berger, Generic family displaying robustly a fast growth of the number of periodic points, Acta Mathematica 227 (2021), 205–262",
+        "url": "https://arxiv.org/abs/1701.02393v2",
+        "locator": "Page 2, immediately after Problem 0.3, lists 1992-14. Theorem B on p. 5 concerns families of self-maps."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1988-6, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 469–471, especially p. 470 on nondegenerate closed trajectories for smooth fields and references [10–11]. The comment on 1992-14 on p. 528 points here."
+      },
+      {
+        "citation": "E. Rosales-González, On the growth of the number of long periodic solutions of differential equations, Functional Analysis and Its Applications 26 (1992), 99–105",
+        "url": "https://doi.org/10.1007/BF01075269",
+        "locator": "Smooth flow result as reported by Sevryuk on p. 470, reference [11]."
+      }
+    ]
+  },
+  "priority": "unranked",
+  "interest": ""
+}

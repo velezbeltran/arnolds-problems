@@ -1,0 +1,43 @@
+{
+  "id": "1998-2",
+  "title": "Lower bounds for special parabolic points",
+  "statement": "Can a generic surface in ℝP³ have fewer than six tangencies of asymptotic directions to its parabolic curves, and simultaneously fewer than four such curves?",
+  "topics": [
+    "projective geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 123,
+    "comments": [
+      {
+        "page": 595,
+        "authors": [
+          "F. Aicardi"
+        ]
+      },
+      {
+        "page": 596,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1995-3",
+      "1997-6"
+    ],
+    "status": "partial",
+    "note": "Arnold compares Segre’s cubic count with Panov’s single-curve example, and Aicardi derives an index restriction on the types of special points."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

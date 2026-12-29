@@ -1,0 +1,35 @@
+{
+  "id": "1970-5",
+  "title": "Diophantine approximation on submanifolds",
+  "statement": "Describe approximation properties of generic submanifolds and their bifurcations in multiparameter families.",
+  "topics": [
+    "Diophantine approximation"
+  ],
+  "book": {
+    "page": 8,
+    "comments": [
+      {
+        "page": 232,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1972-10"
+    ],
+    "status": "partial",
+    "note": "Sevryuk surveys metric approximation on generic submanifolds and distinguishes the additional question about bifurcations in families."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

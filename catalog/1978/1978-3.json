@@ -1,0 +1,36 @@
+{
+  "id": "1978-3",
+  "title": "Nekhoroshev steepness indices",
+  "statement": "Stratify Hamiltonians by their steepness indices and compute these at every point for generic systems with up to three degrees of freedom.",
+  "topics": [
+    "Hamiltonian dynamics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 34,
+    "comments": [
+      {
+        "page": 351,
+        "authors": [
+          "M.B. Sevryuk"
+        ]
+      }
+    ],
+    "related": [
+      "1966-2"
+    ],
+    "status": "partial",
+    "note": "Sevryuk credits Landis with computing the indices for typical integrable systems of up to three degrees of freedom."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

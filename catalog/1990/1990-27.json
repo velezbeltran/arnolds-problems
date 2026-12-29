@@ -1,15 +1,24 @@
 {
   "id": "1990-27",
-  "title": "Do algebraic cut volumes characterize convex ellipsoids?",
-  "statement": "In odd dimension at least three, must a convex body with C∞ boundary be an ellipsoid if its cutoff volumes obey a single polynomial relation in the hyperplane parameters and the volume?",
+  "title": "Algebraically integrable ovaloids",
+  "statement": "In odd dimensions, can a smooth convex body other than an ellipsoid have cut-off volume algebraic in the cutting hyperplane?",
   "topics": [
-    "convex geometry",
-    "integral geometry"
+    "integral geometry",
+    "convex geometry"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The 2022 survey singles out 1990-27 as the convex case. Shan identifies the same number and gives a precise joint-algebraicity definition."
+    "page": 77,
+    "comments": [
+      {
+        "page": 514,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1987-14"
+    ],
+    "status": "partial",
+    "note": "Vassiliev’s comment on 1987-14 gives obstructions involving complexification and parabolic points while leaving the general odd-dimensional characterization conjectural."
   },
   "review": {
     "status": "solved",

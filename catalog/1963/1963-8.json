@@ -1,0 +1,39 @@
+{
+  "id": "1963-8",
+  "title": "Equidistribution in noncompact spaces",
+  "statement": "Does the orbit equidistribution in 1963-7 extend to noncompact spaces such as the Euclidean and hyperbolic planes?",
+  "topics": [
+    "ergodic theory"
+  ],
+  "book": {
+    "page": 4,
+    "comments": [
+      {
+        "page": 212,
+        "authors": []
+      },
+      {
+        "page": 212,
+        "authors": [
+          "R.I. Grigorchuk"
+        ]
+      }
+    ],
+    "related": [
+      "2002-16"
+    ],
+    "status": "partial",
+    "note": "Grigorchuk mentions preliminary Euclidean results and treats the general noncompact extension as conjectural."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

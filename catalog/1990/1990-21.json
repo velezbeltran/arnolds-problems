@@ -1,0 +1,34 @@
+{
+  "id": "1990-21",
+  "title": "Counting isolated cycles of analytic flows",
+  "statement": "For an analytic vector field on a compact manifold, is the number of isolated cycles of period below T bounded exponentially in T?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 76,
+    "comments": [
+      {
+        "page": 513,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1971-9",
+      "1988-6"
+    ],
+    "status": "unclear",
+    "note": "Sevryuk’s comment on 1988-6 reports smooth vector fields with arbitrarily fast growth, leaving the analytic restriction unaddressed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

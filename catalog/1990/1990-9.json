@@ -1,0 +1,26 @@
+{
+  "id": "1990-9",
+  "title": "Error-function transitions in oscillatory integrals",
+  "statement": "Make Berry’s proposed universal error-function profile for exponentially small transitions beyond the power expansion of oscillatory integrals rigorous.",
+  "topics": [
+    "asymptotic analysis"
+  ],
+  "book": {
+    "page": 74,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

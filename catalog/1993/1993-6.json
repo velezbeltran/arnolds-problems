@@ -1,0 +1,34 @@
+{
+  "id": "1993-6",
+  "title": "Newton polyhedra and Floer numbers",
+  "statement": "Express Fintushel–Stern’s Floer numbers for quasihomogeneous links that are homology three-spheres via Newton polyhedra in a way extensible to higher dimensions.",
+  "topics": [
+    "singularity theory",
+    "low-dimensional topology"
+  ],
+  "book": {
+    "page": 85,
+    "comments": [
+      {
+        "page": 531,
+        "authors": [
+          "S.V. Chmutov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Chmutov adds a reference on instanton homology of Seifert fibred homology spheres. The note does not resolve the proposed correspondence."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

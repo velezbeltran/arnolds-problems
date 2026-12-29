@@ -1,0 +1,26 @@
+{
+  "id": "1999-7",
+  "title": "Moduli on constant-codimension strata",
+  "statement": "Study smoothness and irreducibility of the constant orbit-codimension stratum for a curve germ and relate its dimension and semicontinuity to modality.",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 129,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1994-3",
+  "title": "Half-area loops on a cylinder",
+  "statement": "For half-area immersions deformable to a disk boundary without proper half-area subloops, prove equator intersection and test four-inflection bounds under two spherical projections.",
+  "topics": [
+    "symplectic geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 98,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

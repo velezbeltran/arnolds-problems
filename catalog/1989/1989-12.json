@@ -1,0 +1,27 @@
+{
+  "id": "1989-12",
+  "title": "Perturbing periodic algebraic correspondences",
+  "statement": "Bound period-n orbits born near a finite-order oval diffeomorphism under perturbations preserving bigenus and bidegree, possibly uniformly in n.",
+  "topics": [
+    "dynamical systems",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": 70,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

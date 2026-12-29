@@ -1,0 +1,33 @@
+{
+  "id": "1986-1",
+  "title": "Lagrangian tori in the cotangent torus",
+  "statement": "Count connected components of Lagrangian tori in T*𝕋² that are smoothly isotopic to the zero section.",
+  "topics": [
+    "symplectic topology"
+  ],
+  "book": {
+    "page": 58,
+    "comments": [
+      {
+        "page": 445,
+        "authors": [
+          "E. Ferrand"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "open",
+    "note": "Ferrand reports that the connected component count for Lagrangian tori is still unknown."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1978-10",
+  "title": "Linear elements of generic surfaces",
+  "statement": "Describe the local stratification of the space of linear elements of generic surfaces around each of its ten strata.",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [
+      {
+        "page": 367,
+        "authors": [
+          "V.V. Goryunov"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Goryunov credits Landis and Platonova with the local stratification results for generic surfaces."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

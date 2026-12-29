@@ -1,0 +1,26 @@
+{
+  "id": "1976-3",
+  "title": "Convergence of second-order normal forms",
+  "statement": "When do normal forms for the scalar equation y″ = f(x,y,y′) converge?",
+  "topics": [
+    "differential equations"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

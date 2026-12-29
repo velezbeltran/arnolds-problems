@@ -1,0 +1,27 @@
+{
+  "id": "1983-2",
+  "title": "Courant bounds for systems",
+  "statement": "Find an analogue of Courant’s nodal domain theorem for systems whose zero sets have higher codimension.",
+  "topics": [
+    "spectral theory",
+    "partial differential equations"
+  ],
+  "book": {
+    "page": 50,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

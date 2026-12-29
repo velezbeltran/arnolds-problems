@@ -1,0 +1,35 @@
+{
+  "id": "1973-4",
+  "title": "Undecidability of qualitative dynamics",
+  "statement": "Prove algorithmic undecidability results for equilibrium stability and limit cycle problems.",
+  "topics": [
+    "dynamical systems",
+    "computability"
+  ],
+  "book": {
+    "page": 16,
+    "comments": [
+      {
+        "page": 295,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1976-31",
+      "1994-37"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

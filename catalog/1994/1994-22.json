@@ -1,0 +1,33 @@
+{
+  "id": "1994-22",
+  "title": "An affine chart for convex curves",
+  "statement": "Show that every convex curve in even-dimensional real projective space avoids some hyperplane.",
+  "topics": [
+    "projective geometry"
+  ],
+  "book": {
+    "page": 101,
+    "comments": [
+      {
+        "page": 561,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Sedykh points to Anisov’s 1997 proof that every such curve lies in an affine chart."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

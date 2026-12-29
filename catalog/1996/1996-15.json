@@ -1,23 +1,35 @@
 {
   "id": "1996-15",
-  "title": "Distribution of lattice orbits on de Sitter space",
-  "statement": "Describe how orbits of a lattice in the Lorentz group distribute on the one-sheeted hyperboloid. In particular, seek an ergodic theorem for the orbit averages on de Sitter space.",
+  "title": "Dense orbits in de Sitter space",
+  "statement": "How are dense de Sitter orbits of discrete hyperbolic isometry groups such as the modular group distributed, and what might replace Voronoi fundamental domains?",
   "topics": [
     "ergodic theory",
+    "hyperbolic geometry",
     "homogeneous spaces"
   ],
   "book": {
     "page": 115,
-    "status": "unchecked",
-    "note": "Gorodnik and Nevo (2010), §1.2, cite 1996-15 on p. 115 together with 2002-16 on p. 148. Their later paper associates both with this orbit problem."
+    "comments": [
+      {
+        "page": 586,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "2002-16"
+    ],
+    "status": "unclear",
+    "note": "Arnold explains the Lorentzian metric and points to 2002-16 without deriving orbit statistics or constructing fundamental domains."
   },
   "review": {
-    "status": "solved",
+    "status": "partial",
     "as_of": "2026-12-29",
-    "finding": "Gorodnik and Nevo identify this problem as solved by their theorems on lattice averages. With a matrix norm cutoff exp(t), almost every starting point in dimension two gives an invariant limit after dividing the sum by t. In higher dimensions the limit after exponential normalization depends on the starting point. This is an almost-everywhere statement. Their account also credits earlier unpublished work of F. Maucourant, so the earliest year remains uncertain.",
+    "finding": "Gorodnik and Nevo settle the lattice averaging version of the distribution question. In dimension two, for almost every starting point, dividing the sum over elements of matrix norm at most exp(t) by t gives an invariant limit. The printed problem also asks about general discrete groups and analogues of fundamental domains. These further questions are outside the cited result. See 2002-16(b) for the overlap.",
     "first_resolution_year": null,
-    "known_by_year": 2012,
-    "resolution_evidence": "published",
+    "known_by_year": null,
+    "resolution_evidence": null,
     "sources": [
       {
         "citation": "A. Gorodnik and A. Nevo, On Arnold’s and Kazhdan’s equidistribution problems, preprint (2010)",
@@ -32,5 +44,5 @@
     ]
   },
   "priority": "medium",
-  "interest": "The normalization and dependence on the base point change with dimension. Explicit formulas permit a direct comparison of these regimes."
+  "interest": "An almost-everywhere orbit average and a geometric replacement for a Voronoi cell impose different requirements on the group action."
 }

@@ -1,0 +1,29 @@
+{
+  "id": "1991-7",
+  "title": "Petrovskii equality for bivariate polynomials",
+  "statement": "Compare total Betti numbers of the real and complex complements of degree-n bivariate polynomials having fewer than (n−1)² distinct critical values.",
+  "topics": [
+    "real algebraic geometry",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": 79,
+    "comments": [],
+    "related": [
+      "1972-26"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

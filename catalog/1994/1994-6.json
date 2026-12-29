@@ -1,0 +1,43 @@
+{
+  "id": "1994-6",
+  "title": "Persistence of four flattening points",
+  "statement": "How far can a convex plane curve deform in space while retaining four flattenings, and does keeping both curve and dual embedded and unknotted suffice?",
+  "topics": [
+    "differential geometry",
+    "knot theory"
+  ],
+  "book": {
+    "page": 99,
+    "comments": [
+      {
+        "page": 553,
+        "authors": [
+          "V.D. Sedykh"
+        ]
+      },
+      {
+        "page": 553,
+        "authors": [
+          "R. Uribe-Vargas"
+        ]
+      }
+    ],
+    "related": [
+      "1988-11",
+      "1998-6"
+    ],
+    "status": "partial",
+    "note": "Sedykh cites Arnold’s admissible homotopies and invariants, while Uribe-Vargas proposes preserving the knot of Frenet frames as a more general sufficient condition."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

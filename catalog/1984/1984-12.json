@@ -1,15 +1,27 @@
 {
   "id": "1984-12",
-  "title": "Higher analogues of asymptotic helicity",
-  "statement": "Extend the asymptotic ergodic description of the Hopf invariant for divergence-free vector fields to Novikov’s theory generalizing Whitehead products of homotopy groups of spheres.",
+  "title": "Ergodic formulas for higher linking",
+  "statement": "Extend the asymptotic Hopf invariant construction for divergence-free fields to Novikov’s generalizations of the Whitehead product.",
   "topics": [
     "topology",
+    "ergodic theory",
     "hydrodynamics"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 54,
+    "comments": [
+      {
+        "page": 434,
+        "authors": [
+          "B.A. Khesin"
+        ]
+      }
+    ],
+    "related": [
+      "1973-23"
+    ],
+    "status": "partial",
+    "note": "Khesin cites partial results on higher invariants and Rivière’s use of leafwise Brownian averages for certain two-dimensional foliations."
   },
   "review": {
     "status": "partial",

@@ -1,0 +1,39 @@
+{
+  "id": "1992-1",
+  "title": "Removing a critical point of index zero",
+  "statement": "Can a local perturbation erase an index-zero critical point of a real function, and can a versal deformation do so in the finite-multiplicity case?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 81,
+    "comments": [
+      {
+        "page": 521,
+        "authors": []
+      },
+      {
+        "page": 521,
+        "authors": [
+          "S.M. Gusein-Zade"
+        ]
+      }
+    ],
+    "related": [
+      "1993-47"
+    ],
+    "status": "disproved",
+    "note": "Gusein-Zade explains why index zero is insufficient in three or more variables and gives a positive result for plane germs of finite multiplicity."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,15 +1,25 @@
 {
   "id": "1989-17",
-  "title": "Counting cycles bifurcating from an integrable field",
-  "statement": "As a function of n, how many limit cycles can emerge from a family of closed orbits of an integrable planar polynomial vector field when both the field and the perturbation have degree at most n?",
+  "title": "Cycles near integrable polynomial systems",
+  "statement": "How many limit cycles can a small degree-n polynomial perturbation of a degree-n integrable polynomial vector field produce?",
   "topics": [
     "dynamical systems",
+    "differential equations",
     "limit cycles"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+    "page": 71,
+    "comments": [
+      {
+        "page": 500,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1978-6"
+    ],
+    "status": "partial",
+    "note": "Yakovenko’s comment on 1978-6 describes finite bounds for polynomial Hamiltonian integral zeros and difficulties extending them to general integrable systems."
   },
   "review": {
     "status": "partial",

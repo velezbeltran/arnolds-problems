@@ -1,0 +1,39 @@
+{
+  "id": "1984-1",
+  "title": "Degenerating Chebyshev systems",
+  "statement": "Determine which singularities occur at the boundary of the set of Chebyshev systems.",
+  "topics": [
+    "analysis",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 52,
+    "comments": [
+      {
+        "page": 425,
+        "authors": [
+          "B.Z. Shapiro"
+        ]
+      }
+    ],
+    "related": [
+      "1985-1",
+      "1985-2",
+      "1987-7",
+      "1994-15"
+    ],
+    "status": "solved",
+    "note": "Shapiro identifies the generic singularities for disconjugate equations on an interval with sections of the nontransversality locus of complete flags."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

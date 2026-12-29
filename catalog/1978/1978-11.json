@@ -1,0 +1,27 @@
+{
+  "id": "1978-11",
+  "title": "Quotients by finite unitary groups",
+  "statement": "Relate singularity theory to quotients of complex two-space by finite subgroups of U(2) outside the special unitary case.",
+  "topics": [
+    "singularity theory",
+    "group actions"
+  ],
+  "book": {
+    "page": 35,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1975-26",
+  "title": "Versal deformations of structured matrices",
+  "statement": "Find normal forms, bifurcation diagrams and cohomology rings for deformations of matrix classes such as symmetric and unitary matrices.",
+  "topics": [
+    "linear algebra",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 318,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "partial",
+    "note": "Arnold reports work on the spectral sequence for Hermitian eigenvalue multiplicity strata and rings of curvature forms."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

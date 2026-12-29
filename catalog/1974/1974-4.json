@@ -1,0 +1,34 @@
+{
+  "id": "1974-4",
+  "title": "Coxeter groups and Lagrangian singularities",
+  "statement": "Find a classification of Lagrangian or Legendrian singularities naturally indexed by Coxeter reflection groups.",
+  "topics": [
+    "singularity theory",
+    "reflection groups"
+  ],
+  "book": {
+    "page": 20,
+    "comments": [
+      {
+        "page": 305,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Arnold identifies Givental’s classification of simple singularities of projections of singular Lagrangian manifolds as the requested correspondence."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

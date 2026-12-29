@@ -1,0 +1,34 @@
+{
+  "id": "1993-1",
+  "title": "Pseudoholomorphic neighborhoods of elliptic curves",
+  "statement": "Extend the local theory of embedded elliptic curves to pseudoholomorphic surfaces, including normal forms, resonances, divergent series and bifurcations.",
+  "topics": [
+    "complex geometry",
+    "bifurcation theory"
+  ],
+  "book": {
+    "page": 84,
+    "comments": [
+      {
+        "page": 528,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1993-25"
+    ],
+    "status": "partial",
+    "note": "Kruglikov’s joint comment on 1993-25 explains why the Nijenhuis tensor obstructs the usual holomorphic neighborhood model."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

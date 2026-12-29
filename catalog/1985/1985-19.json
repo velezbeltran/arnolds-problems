@@ -1,0 +1,36 @@
+{
+  "id": "1985-19",
+  "title": "Invertibility of the point-mass moment map",
+  "statement": "For n ordered real points allowing coincidences, with fixed positive masses, is the map to the first n power moments a homeomorphism onto its image?",
+  "topics": [
+    "analysis",
+    "topology"
+  ],
+  "book": {
+    "page": 57,
+    "comments": [
+      {
+        "page": 441,
+        "authors": [
+          "V.P. Kostov"
+        ]
+      }
+    ],
+    "related": [
+      "1985-26"
+    ],
+    "status": "solved",
+    "note": "Kostov cites his 1989 proof that the weighted moment map is a homeomorphism onto its image."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1980-2",
+  "title": "Counting periodic boundary solutions",
+  "statement": "How many solutions of dx/dt = P(x,exp(it)) satisfy the boundary condition x(2π) = x(0)?",
+  "topics": [
+    "differential equations"
+  ],
+  "book": {
+    "page": 41,
+    "comments": [
+      {
+        "page": 381,
+        "authors": [
+          "S. Yu. Yakovenko"
+        ]
+      }
+    ],
+    "related": [
+      "1984-16"
+    ],
+    "status": "partial",
+    "note": "Yakovenko reports a coefficient-dependent doubly exponential upper bound by Ilyashenko for the periodic Abel equation."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

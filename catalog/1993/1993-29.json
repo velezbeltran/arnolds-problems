@@ -1,0 +1,33 @@
+{
+  "id": "1993-29",
+  "title": "Global attraction under pointwise stability",
+  "statement": "If a vector field on ℝⁿ has an equilibrium and all Jacobian eigenvalues have negative real part everywhere, must every trajectory approach that equilibrium?",
+  "topics": [
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 93,
+    "comments": [
+      {
+        "page": 543,
+        "authors": [
+          "A.A. Glutsyuk"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "disproved",
+    "note": "Glutsyuk reports the planar Markus–Yamabe theorem and counterexamples in every dimension from three onward."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

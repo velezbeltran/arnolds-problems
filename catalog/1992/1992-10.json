@@ -1,0 +1,26 @@
+{
+  "id": "1992-10",
+  "title": "Moduli of hyper-Kähler germs",
+  "statement": "Compute moduli of local hyper-Kähler structures and determine whether their Poincaré series are rational outside infinite-codimension exceptions.",
+  "topics": [
+    "differential geometry"
+  ],
+  "book": {
+    "page": 83,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

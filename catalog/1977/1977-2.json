@@ -1,0 +1,27 @@
+{
+  "id": "1977-2",
+  "title": "Petrovskii inequalities for singular curves",
+  "statement": "Use mixed Hodge structures to extend Petrovskii’s inequalities to singular curves and higher-dimensional hypersurfaces.",
+  "topics": [
+    "real algebraic geometry",
+    "Hodge theory"
+  ],
+  "book": {
+    "page": 32,
+    "comments": [],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

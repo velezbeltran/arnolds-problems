@@ -1,0 +1,39 @@
+{
+  "id": "1972-27",
+  "title": "Hilbert’s thirteenth problem for a septic",
+  "statement": "Can a root of z⁷+az³+bz²+cz+1 be obtained by composing bivariate algebraic functions, and what topological obstructions persist for pseudoalgebraic maps?",
+  "topics": [
+    "algebraic geometry",
+    "topology"
+  ],
+  "book": {
+    "page": 14,
+    "comments": [
+      {
+        "page": 283,
+        "authors": [
+          "F. Napolitano"
+        ]
+      }
+    ],
+    "related": [
+      "1976-34",
+      "1979-10",
+      "1980-10",
+      "1985-18"
+    ],
+    "status": "partial",
+    "note": "Napolitano gives cohomological obstructions to complete superpositions for universal algebraic functions, leaving the specific septic and broader pseudoalgebraic case unaddressed."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

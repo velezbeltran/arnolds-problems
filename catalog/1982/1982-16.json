@@ -1,15 +1,25 @@
 {
   "id": "1982-16",
   "title": "Monotonicity of the Newton number",
-  "statement": "Show that the alternating sum of normalized volumes of a bounded region under a convenient integral Newton polyhedron and its coordinate sections cannot decrease as that region enlarges. Seek an elementary proof.",
+  "statement": "Prove directly that enlarging the lattice region under a Newton polyhedron cannot decrease its alternating sum of factorial-weighted coordinate volumes.",
   "topics": [
-    "Newton polyhedra",
-    "singularity theory"
+    "singularity theory",
+    "convex geometry",
+    "Newton polyhedra"
   ],
   "book": {
-    "page": null,
-    "status": "unchecked",
-    "note": "Brzostowski et al., p. 1, cite the printed ID and summarize Lando’s comment. Selyanin gives 1982-16 at the quotation on p. 2 but writes 1982-12 on p. 3. The former agrees with the independent identification."
+    "page": 48,
+    "comments": [
+      {
+        "page": 417,
+        "authors": [
+          "S.K. Lando"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "solved",
+    "note": "Lando cites Varchenko and Steenbrink for stronger semicontinuity results and leaves the availability of an elementary proof in all dimensions uncertain."
   },
   "review": {
     "status": "solved",

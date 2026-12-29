@@ -1,0 +1,35 @@
+{
+  "id": "1993-37",
+  "title": "Quasiconvexity in projective three-space",
+  "statement": "Must every closed connected nonconvex locally hyperbolic surface in ℝP³ separate two projective subspaces and cross every line joining them exactly twice?",
+  "topics": [
+    "projective geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": 95,
+    "comments": [
+      {
+        "page": 549,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1987-4",
+      "1990-4"
+    ],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

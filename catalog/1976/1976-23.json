@@ -1,0 +1,32 @@
+{
+  "id": "1976-23",
+  "title": "Geometry of shrinking preimages",
+  "statement": "Describe merging branches by estimating projected volumes with multiplicities and other geometric quantities for preimages of shrinking balls under a map germ.",
+  "topics": [
+    "singularity theory",
+    "integral geometry"
+  ],
+  "book": {
+    "page": 27,
+    "comments": [
+      {
+        "page": 335,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

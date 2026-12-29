@@ -1,0 +1,31 @@
+{
+  "id": "1976-38",
+  "title": "Thermodynamic singularities from interactions",
+  "statement": "Derive the analytic properties and singularities of thermodynamic functions from a specified interaction potential.",
+  "topics": [
+    "statistical mechanics"
+  ],
+  "book": {
+    "page": 31,
+    "comments": [
+      {
+        "page": 345,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,32 @@
+{
+  "id": "1994-25",
+  "title": "Sufficient jets with logarithmic terms",
+  "statement": "Develop criteria for finite truncations to determine the equivalence class of expansions containing logarithms.",
+  "topics": [
+    "singularity theory",
+    "asymptotic analysis"
+  ],
+  "book": {
+    "page": 102,
+    "comments": [
+      {
+        "page": 562,
+        "authors": []
+      }
+    ],
+    "related": [],
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

@@ -1,0 +1,34 @@
+{
+  "id": "1975-28",
+  "title": "Singularities of envelopes",
+  "statement": "Use Lagrangian and Legendrian maps to analyze envelopes of generic families of submanifolds.",
+  "topics": [
+    "singularity theory",
+    "symplectic geometry"
+  ],
+  "book": {
+    "page": 24,
+    "comments": [
+      {
+        "page": 320,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [],
+    "status": "unclear",
+    "note": "Arnold lists twelve sources on envelopes and wave fronts. These pointers alone leave the breadth of the classification unclear."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

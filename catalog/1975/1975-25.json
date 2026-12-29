@@ -1,0 +1,36 @@
+{
+  "id": "1975-25",
+  "title": "Caustics in Zeldovich’s pancake model",
+  "statement": "Study Lagrangian singularities of evolving cosmological caustics, including effects of gravity, particle fusion and nonpotential flows.",
+  "topics": [
+    "singularity theory",
+    "cosmology"
+  ],
+  "book": {
+    "page": 23,
+    "comments": [
+      {
+        "page": 317,
+        "authors": [
+          "V.I. Arnold"
+        ]
+      }
+    ],
+    "related": [
+      "1981-14"
+    ],
+    "status": "partial",
+    "note": "Arnold regards the basic caustic analysis as largely complete and reports limited results on the additional physical effects."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}

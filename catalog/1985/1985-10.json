@@ -1,0 +1,33 @@
+{
+  "id": "1985-10",
+  "title": "Comparing ellipticity and hyperbolicity boundaries",
+  "statement": "Does every singularity of an ellipticity boundary also occur on a hyperbolicity boundary, at least after stabilization?",
+  "topics": [
+    "singularity theory"
+  ],
+  "book": {
+    "page": 56,
+    "comments": [
+      {
+        "page": 439,
+        "authors": []
+      }
+    ],
+    "related": [
+      "1982-7"
+    ],
+    "status": "unclear",
+    "note": "Shapiro’s comment on 1982-7 discusses stabilization of both lists but does not state the proposed inclusion."
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}
