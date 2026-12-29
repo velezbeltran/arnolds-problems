@@ -2,6 +2,7 @@
 /private/
 /scratch/
 *.pdf
+!/book/arnolds-problems.pdf
 *.djvu
 *.epub
 
