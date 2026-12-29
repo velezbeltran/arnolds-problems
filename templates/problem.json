@@ -1,0 +1,20 @@
+{
+  "id": "",
+  "title": "",
+  "statement": "",
+  "topics": [],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": ""
+  },
+  "review": {
+    "status": "unchecked",
+    "as_of": null,
+    "finding": "",
+    "first_resolution_year": null,
+    "sources": []
+  },
+  "priority": "unranked",
+  "interest": ""
+}
