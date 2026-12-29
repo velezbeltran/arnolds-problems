@@ -1,0 +1,28 @@
+# [1970-6](../../../catalog/1970/1970-6.json) · 2026-12-29 · Nonorthogonal waves and proper covers
+
+**Verdict.** Independent check passed for [18-angle](../attempts/18-angle.md) efd13d7a and [18-cover](../attempts/18-cover.md) faaa33ab, using SHA-256 prefixes. I also checked the needed reduction in [16-low-frequency](../attempts/16-low-frequency.md) 1e28cfa0 and the fixed-origin argument of [the paper](../paper.tex) 8553dfcd. The primitive orthogonal equal-amplitude case and general steady flows remain outside these proofs.
+
+## Index and quantifiers
+
+[Le Brigant–Preston, Proposition 1, p. 6](https://arxiv.org/pdf/2304.05674v3#page=6) applies on the physical torus to a smooth stream with zero temporal endpoints. Cyclic integration changes the bracket term to $-\lambda\int h\{\psi,g\}$. Spatial means can be kept, since constants leave the variation and index unchanged. Rescaling time by $A\det(p,q)$ leaves a strictly positive overall multiplier, with interval orientation reversed if needed. $D$ is the physical Dirichlet integral divided by $\lambda$. Real and imaginary tests add to the Hermitian calculation. In the harmonic test the extra potential term and gradient cross term integrate against $aa'$. For $g=ab+a'f$ with $Lb=0$, the remaining cross term integrates against $a'a''$, giving exactly the two coefficients of 18-cover.
+
+A translated compact negative test on an arbitrary long interval gives a conjugate time **to zero** inside that interval. I checked [Ebin–Misiołek–Preston, Theorem 1 and §2, pp. 2, 4](https://userhome.brooklyn.cuny.edu/Stephen.Preston/Singularities.pdf#page=2) for the closed physical surface. If the solution operator $F$ with $F(0)=0,F'(0)=1$ were injective throughout the interval, it would be invertible in each fixed Sobolev space in question. For $Y=FZ$ the vanishing Wronskian reduces the integrated index to $\int\|FZ'\|^2$, because $Z$ has compact support. No inverse at a singular time outside the interval or in the weak norm is needed. Closed nested nonempty conjugate sets on a compact subinterval and nested subspaces of the finite-dimensional lowest-order kernel give smooth conjugacy as in the paper.
+
+## Angle check
+
+In the rescaled local chart $L(x,y)=\Omega(y,-x)$ and $Lr^2=0$. Dividing $(i\omega+L)f$ by $-i\delta$ gives the displayed **positive** $ib$ coefficient. The ratio of the Dirichlet scale to $\epsilon^2\delta$ is $\delta/\epsilon^2=1/8$. On the disk, $-\Delta P-2\alpha P_{xy}=8z+4i\alpha\bar z$. Pairing with $P$ and $S$ gives $8M$ and $4\alpha M$. Swapping the real and imaginary parts takes $P$ to $S$ and preserves the norm. The potential contributes $-M$ independently of $b$ by angular integration. Hence the normalized minimum is $-\pi\alpha^2/24$.
+
+The cutoff annulus has area $O(\eta)$ and the limiting output gradient stays bounded there. The finite-$\delta$ gradient error contributes $O(\delta+\delta^2/\eta)$ by integrating its cross and square separately. Thus $\delta=\eta=c_0\alpha^2$ works for an absolute small $c_0$, giving duration $O(|\alpha|^{-4}/|A\det(p,q)|)$. This bound concerns unrestricted support. A prescribed smaller neighborhood may require reducing $\epsilon$ again after fixing the cutoff. Each small phase disk lifts to individual disks, and $r^2$ is invariant, so material support stays in the chosen disk.
+
+[Preston, Theorem 6, p. 6](https://arxiv.org/pdf/2206.09537#page=6) and [its proof, p. 26](https://arxiv.org/pdf/2206.09537#page=26) concern the functional derived using [the rotating ansatz (60), p. 18](https://arxiv.org/pdf/2206.09537#page=18). The two rotations here are outside that restriction. The restricted inequality survives. An exclusion of every single-cell variation for unequal $m,n$ would conflict with this calculation.
+
+## Density and periodicity
+
+In regular annuli averaging and periodic integration preserve compact radial support. Thus an $H^{-1}$ annihilator of the sum of range and smooth invariants lives on critical levels. On each open separatrix edge it sees only traces by the transverse strip estimate, and annihilating all time derivatives forces a constant times time measure. Near a saddle one branch alone admits disjoint dilates of one bump with uniformly bounded $H^1$ norm and positive time mass bounded away from zero. Boundedness of the annihilator on their sum forces that coefficient to vanish. Logarithmic cutoffs then exclude all point support, including centers. This proof is local and unaffected by which cells are identified on the cover. For unequal amplitudes the primitive in 16-low-frequency is smooth since its cutoff is constant on neighborhoods of both seams. Approximation in phase $H^1$ controls physical $D$ by the upper eigenvalue $1+|\alpha|$.
+
+The phase periods have covolume $(2\pi)^2N$. In $(r,s)$ they have covolume $2\pi^2N$ and every period in units of $\pi$ has even coordinate sum. The two excluded characters therefore descend and there are others for $N>1$. At adjacent tile edges $-i e^{i\rho/2}=e^{i\rho}(-i e^{-i\rho/2})$, and likewise in $s$, so the glued test lies in $H^1$. Orbit reflections kill each sine term in the average. Subtracting the two displayed tile integrals gives
+\[
+ -\tfrac12[(1-\gamma)a_\rho^2 b_\sigma^2+
+             \gamma b_\rho^2 a_\sigma^2],
+\]
+strictly negative for every allowed character. Although its invariant projection can jump, the approximation $Lf_j+b_j\to h$ in $H^1$ only needs $b_j=\Pi(Lf_j+b_j)\to\Pi h$ in $L^2$. Coarea gives the time-average projection and its contraction directly. Fix one smooth approximation before dilation, so no bound on the primitives is needed.

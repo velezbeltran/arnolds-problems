@@ -1,0 +1,63 @@
+# [1983-5](../../../catalog/1983/1983-5.json) · An escaping last coordinate
+
+29 December 2026. Candidate further improvement of [15-pairs](15-pairs.md) using [11-block](11-block.md) with [14-block](14-block.md). In odd dimensions $N\ge5$ replace the final pair and unpaired variable of the graph construction by one terminal triple. This preserves the full proper-test recurrence while improving the full identity. This note concerns iteration in earlier dimensions as well as the last step.
+
+## Relaxed neighborhoods
+
+For tests with nonempty tail keep exactly the previous requirements. For every test with empty tail prescribe a neighborhood of zero and any number $J>0$. Each selected point must either lie in the neighborhood or have its last free coordinate of magnitude greater than $J$ times one plus the sum of the magnitudes of all its earlier free coordinates. Nonzero first coordinates are still required. There is no cost for relaxing the neighborhoods on passage to actual polynomials, since every such point is still finite before projective inversion.
+
+Only the graph solving for the last coordinate uses an earlier empty-tail test. At all other graph positions the earlier test used is proper. Suppose the current graph has the following property: when the next-to-last coordinate is sufficiently large and dominates all previous ones by a sufficiently large factor, there are $m$ simple solutions for the last coordinate, each meeting the current escape condition. Then one may use all selected points of the preceding empty-tail tests by requesting sufficiently small neighborhoods and sufficiently large dominance factors there. These extra solutions are disjoint from all the earlier graph centers since the latter form a fixed finite list before calling the previous tests. Each gives the same negative normal direction, and when a first coordinate of the preceding test exists the denominator is unchanged. When the only free coordinate is the last one, solve directly as before. This justifies the induction.
+
+The terminal pair in even dimensions has this property. In the notation of 15-pairs its top in the chart $x=1$ has $m$ simple nonzero roots for $y$ with scale $\eta/\delta$, hence all exceed the prescribed bound by taking $\delta$ sufficiently small. This persists under sufficiently small earlier coordinate ratios and small reciprocal $x$ by continuity. Its ordinary selected points still lie in the requested small neighborhoods.
+
+## Terminal triple data
+
+Use $R$ of 11-block in physical variables $(z,x,y)$, with top $H$. In addition to its stated properties use:
+
+* $H(1,X,0)$ splits with $m$ simple roots and $H_y$ is nonzero there and at its $m-1$ interlacing stationary points. Indeed before smoothing the unsquared factors are $1-t^2\lambda_i^2 X$, and the planar top $P_m(X,0)$ is a positive multiple of $X^m$. At the roots after splitting, the square factor $Q$ is of order $\sqrt\tau$ with nonzero $Q_y$ in the limit. At the stationary points tending to the unsquared roots, $H_y/\tau=P_{m,y}-P_{m,x}Q_y/Q_x$ tends to a nonzero value: before smoothing $Q_y/Q_x=1/(t\lambda_i)$ dominates the fixed ratio of the height derivatives for small $t$. At the other stationary points before smoothing, $Q_X=0$ off the factors, so $\sum\lambda_i^2/(1-t^2\lambda_i^2X)=0$. Replacing the numerators by $\lambda_i$ gives a nonzero sum because the ordered terms have exactly one sign change and the weights $1/\lambda_i$ decrease strictly. This gives $Q_y\ne0$ there. Take $t$, smoothing, and $\tau$ successively small.
+* On the distant section $y=y_0$, $R$ has $(m-1)^2$ real stationary points of nonzero value, including at least fractions $3/8,1/8$ maxima and minima. Its zero curve has $m(m-1)$ regular Morse projections to $z$, half of each extremal type up to $O(m)$. All these selected points have $R_y\ne0$.
+
+To see the second assertion, use $H(z,x,1)$, whose original line factors are $z-t\lambda_i-t^2\lambda_i^2 x$. A pair intersects at $x=-1/(t(\lambda_i+\lambda_j))$, $z=t\lambda_i\lambda_j/(\lambda_i+\lambda_j)\ne0$. There the top pair coefficient is negative and the planar height $P_m(x,1)$ is positive, with nonzero $x$ derivative. The derivatives of both $z$ and $x$ in the two line coordinates are opposite in sign. The height on each line has $m$ simple roots and $m-1$ interlacing extrema away from crossings. Thus the distant-section argument of 11-block applies, with $a=m/2$. The stationary count has $(a-1)^2$ off the smoothed curve, including $\binom{a-1}2$ minima, and $a(m-1)+2\binom a2$ on the curve after normal elimination, including $a(m/2-1)+\binom a2$ maxima. Projections have $4\binom a2$ points from the paired sheets and $am$ from height roots, split equally by opposite fold types and alternating derivatives. Their $z$ values stay nonzero since line-root values have $z=t\lambda_i+O(t^2)$ and crossings have the displayed nonzero $z$. Euler gives $H_y\ne0$ at stationary points by nonzero value and at projection points by $H_y=-z H_z\ne0$. All conclusions persist for a fixed sufficiently large positive $y_0$.
+
+## Scales
+
+In ambient variables $(Z,X,Y)$ use $R$ itself as terminal part of the graph sum (in place of the constant 1), evaluated at
+$$
+ z=z_0+Z/\delta,\qquad x=x_0+X/\eta+\alpha z,\qquad y=y_0+\epsilon Y .
+$$
+Choose $\alpha$ any stationary point of $H(1,X,0)$. Choose $y_0$ as above avoiding all the finitely many physical $y$ coordinates of the full selected critical and projection points. Then choose $z_0$ sufficiently large negative, then $x_0$ sufficiently large negative. This makes the selected projections onto $Z$ and onto $X$ at $Z=0$ positive. The latter selection and also the nonzero block critical values in that section are from 11-block. The final univariate roots in $y$ at $Z=X=0$ are all simple and avoid $y_0$, by $H(0,1,y)$ split with simple nonzero roots. By increasing the shifts successively the weighted off-surface counts on the full block and these slices follow as in 11-block, using reciprocal interlacing off $y_0$ for the last line. In these applications nonzero weighted $y$ coordinate is only needed as denominator on the last line. To enforce escape on all other selected empty-tail centers we detail the extra checks below.
+
+The stationary and projection points of $R$ on the distant section $y=y_0$ have already been described. For its weighted stationary points using the $Z$ denominator use the same large $|z_0|$ approximation and retain $R_y\ne0$. At $Z=0$ on that section rescale by $z_0$ and apply the $H(1,X,0)$ assertion to get nonzero $R_y$ on all selected simple roots and stationary points. Use $|x_0|$ large for the weighted stationary version on this line. At $Z=X=0$ require $R_y\ne0$ at $y=y_0$ by an arbitrarily small generic change in $y_0$ if necessary, possible because $R$ on that line has degree $m$. All earlier strict conditions persist.
+
+For empty-tail tests the physical block points on the full block or a slice can be selected with $y\ne y_0$. For weighted or ordinary stationary points on the full block and at $Z=0$, and projection points to $Z$ or to $X$ on those respective slices, this follows also from the section checks: if on $y=y_0$ they would occur among the corresponding stationary or root lists on the section, where $R_y\ne0$. Those lists are exhausted by the degree bounds. For the weighted lists this uses projective inversion giving an ordinary polynomial of degree at most $m$; the full real list of $(m-1)^q$ Morse points in $q$ variables excludes any additional critical points by projective Bézout, or by a small generic perturbation and isolation. On the last line the ordinary stationary points and roots avoid $y_0$ as arranged. Hence each such center escapes as $\epsilon$ decreases. Additional centers obtained by solving earlier coordinates use the ordinary block stationary points. Take $\epsilon$ small enough for strict escape margins, then $\eta$ and finally $\delta$ sufficiently small, then add all preceding pairs in reverse order as before. Earlier small displacements preserve the margins. The large-input property used for the lifted last graphs follows from the $m$ simple nonzero roots of $H(0,1,y)$, now at scale $1/(\epsilon\eta)$ in the chart $X=1$. Again it suffices to take earlier coordinate ratios and reciprocal $X$ sufficiently small after all scales are fixed.
+
+## Proper tests
+
+If only $Y$ is prescribed in the block, the affine section $y=y_0$ replaces the full block at leading order. With $Z,X$ free, pass to bounded physical coordinates by $\delta,\eta\to0$. The first variation in $\epsilon$ is $a(u)R_y$ at fixed physical coordinates, with the same denominator for weighted tests. All selected ordinary and weighted stationary points have the required nonzero coefficient as checked above. For a projection solving $Z$ the coefficient is $-a(u)R_y/R_z$, up to the positive physical scale. The derivative here holds at a height stationary point, so the shear in $x$ does not change it. With $Z=0$ and $X$ free, the analogous stationary coefficient works, and at a simple root solving $X$ the coefficient is $-a(u)R_y/R_x$. These limiting expansions are obtained first taking the small horizontal scales to zero, then expanding the limit in $\epsilon$, with actual choices in the reverse order. After eliminating the nonsingular physical blocks they all give Morse points of the parameter test. With $Z=X=0$ the ordinary block varies first by $\epsilon a(u)R_y$, and the weighted one first by a nonzero constant times $1/a(u)^m$.
+
+If the first tail is $X$ or $Z$, apply the pair proof to the polynomial in physical offsets at $y=y_0$, treating the variation $\epsilon\psi$ as an extra subleading term. For clarity, the two-variable top is $H(Z,X+\alpha Z,0)$, centered in $X$ at $(1,0)$ by construction and split with nonzero extreme coefficients. At a stationary point $w$ of $H(1,w+\alpha,0)$ the degree-$(m-1)$ part evaluated at $(1,w)$ is
+$$
+ m z_0 H(1,w+\alpha,0)+y_0 H_y(1,w+\alpha,0)+R_{m-1}(1,w+\alpha,0),
+$$
+nonzero by the choice of $z_0$; the $x_0$ contribution vanishes. The $X$-only subleading coefficient at $Z=0$ is nonzero by the large $x_0$ shift. Replacing $y_0$ by $y_0+\epsilon\psi$ perturbs these subleading terms smoothly by $O(\epsilon)$, so all the first corrections in 15-pairs still give the same Morse points and signs for small $\epsilon$. No leading term changes. This covers the one-free-coordinate reciprocal center as well as both zero-free cases.
+
+## Sign counts
+
+For proper tests with $k\le N-2$, the sign calculation is unchanged from 15-pairs since the terminal block behaves as the original last pair followed by an unpaired term. For $k=N-1$ the terminal section contributes exactly the same leading guarantees as that pair:
+
+* Its ordinary definite points acquire the matching auxiliary sign on one of the two test signs, with fractions $3/8$ and $1/8$ after summing. No uniform choice across different stationary points is required since the coefficient $R_y$ is fixed at each.
+* Solving $X$ gives $m$ branches at positive shifted coordinates, each retaining both test signs across the two original signs.
+* Solving $Z$ gives $m(m-1)$ centers. Each acquires a matching auxiliary sign on one of the two input signs. The projection type there has an equal split up to lower order and all solved coordinates are positive. Thus the same average of the previous two guarantees is available as in the pair proof.
+
+The same statements count guarantees for an empty auxiliary block by ignoring unused branches. Hence the entire $S_k$ recurrence survives.
+
+For odd $N\ge5$ define $u_h=(3/8)^h,v_h=(1/8)^h$ as in 15-pairs. The full coefficient is at least
+$$
+ T_N=\tfrac12 T_{N-1}+\tfrac18 S_{N-2}+\tfrac{7}{192} S_{N-3}
+ +\sum_{j=4}^{N} 2^{-j-1} S_{N-j}
+ \begin{cases}
+ U_h+V_h & l\text{ even},\\
+ (3U_h+V_h)/4 & l\text{ odd},
+ \end{cases}
+$$
+where $l=N-j+1$, $h$ is the number of complete **prefix pairs** after the pair containing $l$, and $U_h=(7/24)u_h$, $V_h=v_h/48$. Indeed the $j=2$ projection is split equally. The $j=3$ polar contributes at least $7/12$ in total definite fraction by 14-block. Reverse the ambient sign of $Z$ if necessary and take $z_0$ large of the corresponding sign to pair its more numerous height sign with the larger previous guarantee. All section tests and interlacing arguments persist with this change because they use only nonzero factors and even-degree rescalings. The remaining terms are the pair calculation with a terminal ordinary block having definite fractions $7/24$ and $1/48$. For even dimensions use 15-pairs. The usual no-tail inversion and transfer finish the construction.

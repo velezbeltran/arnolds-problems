@@ -1,0 +1,2534 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,microtype}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\A}{\mathcal A}
+\setlength{\emergencystretch}{2em}
+\title{Checkerboard imbalance for even numbers of affine lines}
+\author{Research draft for Arnold's Problem 1983-4}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(M(n)\) denote the maximum absolute difference between the two
+region counts in a checkerboard coloring of \(n\) distinct real affine
+lines. For even \(n\ge4\) we give a candidate proof of the bound
+\(M(n)\le \lfloor n(2n+1)/12\rfloor-1\), valid also with arbitrary
+concurrences and parallel families. The proof combines two exact counts
+of the same difference. A modification of the doubling construction
+of Bartholdi, Blanc and Loisel aligns half the new lines with the
+other half in parallel pairs after a projective change of chart.
+This attains the bound at \(n=2m+2\) for \(m=2^j\) or \(14\cdot2^j\),
+\(m\ge2\). A separate construction gives
+\(M(n)\ge\lceil n(n-1)/6\rceil\) for all \(n\ge2\), and at least
+\(n^2/6\) on a set of sizes of natural density \(3/8\). We give exact results at every size through
+35, and at 37, 42, 46, 54, 82, 90 and 162. Among these sizes the sole exception to
+the bound for even \(n\ge4\) is \(M(12)=23\), one below it.
+At 32 we obtain \(172\) with nine parallel pairs. We also prove
+that \(171\) at 32 and \(267\) at 40 are sharp for projectively simple arrangements
+admitting a partition into equal groups with the finite vertices of
+one group in a single open affine chamber of the other. Without this
+restriction we obtain \(267\le M(40)\le269\). The general extremal
+problem remains unresolved.
+\end{abstract}
+
+\section{Scope and notation}
+The question \cite[p.~50]{Arnold} asks for the maximum over real
+straight lines. We take the lines to be distinct. Regions are components
+of the complement. Neighbors across an open edge have different colors,
+as obtained by the sign of the product of the defining affine forms.
+Interchanging colors is the only ambiguity, since a generic segment
+between interior points crosses one line at a time. Write \(B,W\)
+for the region counts with \(B\ge W\), and \(\Delta=B-W\).
+The catalog record is \path{catalog/1983/1983-4.json}.
+This is a partial result under review.
+
+Let \(C=\binom n2\), let \(r\) count the distinct directions and set
+\(k=n-r\). For each direction write \(s\) for the number of lines
+in that parallel family, including singletons. Define
+\[
+ p=\sum_{\rm directions}\binom s2,\qquad
+ e=\#\{\text{directions with even }s\}.
+\]
+Write \(m_v\) for the multiplicity of each finite vertex \(v\) and put
+\[
+ q(m)=\binom m2+m-3=\tfrac12(m-2)(m+3),\quad
+ Q_f=\sum_v q(m_v),\qquad Q_\infty=\sum_{s\ge2}q(s),
+\]
+where the last sum runs over directions. In particular \(p\ge k\ge e\).
+We call an arrangement a pencil if its projective lines all pass
+through one point, allowing the case of all lines parallel.
+
+\begin{theorem}\label{main}
+For every nonpencil arrangement,
+\begin{equation}\label{affine}
+ 3\Delta\le C+n-3-p-Q_f.
+\end{equation}
+For even \(n\) we also have
+\begin{equation}\label{projective}
+ 3\Delta\le C-3+3e-Q_f-Q_\infty .
+\end{equation}
+Consequently, for even \(n\ge4\),
+\[
+ M(n)\le\left\lfloor\frac{n(2n+1)}{12}\right\rfloor-1.
+\]
+\end{theorem}
+
+\begin{proof}
+For the affine count let \(F=B+W\). Inserting lines one by one
+increases \(F\) by one plus the number of distinct prior crossings
+on the new line, by convexity of regions. Thus
+\(F=1+n+\sum_v(m_v-1)\). There are
+\(E_b=\sum_v m_v-n\) bounded edges since every line has a vertex.
+There are \(n\) unbounded regions of each color. Indeed a sufficiently
+large circle meets all lines in \(2n\) distinct points in alternating
+color order for the intervening arcs. Every unbounded region accounts
+for exactly one arc. To see this, choose the circle to enclose all
+vertices and an interior point of every region. A region has no whole
+line in its closure, since that would force all defining lines to be
+parallel. An unbounded convex polygon with no whole line has two
+boundary rays and a finite chain of bounded sides, possibly empty.
+Only the two rays meet the circle.
+
+Each bounded black region consumes at least three bounded edges and
+no edge can serve two black regions. Let \(D_a=E_b-3(B-n)\ge0\).
+This counts the excess sides of bounded black faces above three,
+plus the bounded sides of unbounded black faces. Substituting gives
+\begin{equation}\label{aidentity}
+ 3\Delta=n-3+\sum_v(3-m_v)-2D_a
+        =C+n-3-p-Q_f-2D_a ,
+\end{equation}
+using \(\sum_v\binom{m_v}{2}=C-p\).
+
+For even \(n\), homogenize the forms in \(\R^3\).
+Their product has the same sign at antipodes and defines the given
+coloring on \(\RP^2\). Every chamber lifts to two opposite open
+polyhedral cones with pointed closures since the forms have trivial
+common kernel. In fact, after prescribing the signs of the forms,
+the sum of the signed forms is strictly positive on every nonzero
+point of the closed cone. Its level one gives a compact convex
+polygon representing that chamber. In particular each projective
+face has at least three edges. All lines have at least two distinct
+vertices, so \(E_p=\sum_v m_v+\sum_{s\ge2}s\) projective edges.
+Euler's formula on \(\RP^2\) gives
+\(F_p=1+\sum_v(m_v-1)+\sum_{s\ge2}(s-1)\).
+Let \(B_p\) count black projective faces, and
+\(D_p=E_p-3B_p\ge0\). Therefore
+\[
+ 3(2B_p-F_p)=C-3-Q_f-Q_\infty-2D_p.
+\]
+
+The line at infinity meets the arrangement in \(r\) distinct points.
+Each intervening open interval traverses a single face, cutting it
+into two affine regions of the same color. These faces are distinct
+by convexity in the polygon model. No other face is split.
+Write \(g\) for the number of black intervals minus white intervals.
+At a point of multiplicity \(s\) the interval color changes precisely
+when \(s\) is odd, by the sign of the product. The cyclic sum of
+interval signs equals the sum over the \(r\) points of the average
+of the signs immediately before and after. Only the \(e\) even
+multiplicities contribute, giving \(|g|\le e\). Thus
+\begin{equation}\label{pidentity}
+ 3\Delta=C-3-Q_f-Q_\infty-2D_p+3g.
+\end{equation}
+Combining the identities yields
+\(3\Delta\le C-3+\min(n-k,3k)\le C-3+3n/4\).
+A finite pencil gives equal counts in its alternating sectors and
+an all-parallel family gives imbalance at most one. These obey the
+stated bound for even \(n\ge4\).
+\end{proof}
+
+\begin{corollary}\label{tight}
+For even \(n\ge4\), attaining the integer bound requires a simple
+projective arrangement. For \(4\mid n\), \(3\mid C\), attainment
+requires \(k=n/4\) parallel pairs, with every other direction single,
+\(D_a=D_p=0\), and both intervals adjacent to every pair black.
+These conditions also suffice.
+\end{corollary}
+\begin{proof}
+Take three quarters of \eqref{aidentity} and one quarter of
+\eqref{pidentity}. The slack from the real bound for \(3\Delta\) is
+\[
+ Q_f+\tfrac14 Q_\infty+\tfrac34(p-g)+\tfrac32D_a+\tfrac12D_p .
+\]
+A finite multiple vertex costs at least three. A direction of size
+\(s\ge3\) contributes at least
+\(\tfrac14 q(s)+\tfrac34(\binom s2-\mathbf{1}_{\{s\ {\rm even}\}})\ge3\),
+where \(\mathbf{1}\) denotes the indicator. The rounding loss is strictly
+less than three. Pencils never reach the bound. With no rounding loss
+both identities must be tight, forcing \(n-k=3k\) and the remaining
+equalities. Conversely substitution proves sufficiency.
+\end{proof}
+
+\subsection{Quantitative removal of multiple points}
+Bel\"ev, Parpalak and Utkin \cite[Theorems 1 and 2, pp.~4--6]{BPU}
+state the qualitative exclusions for optimal configurations.
+We give a quantitative version by straight perturbations.
+
+\begin{theorem}\label{translations}
+Fix orientations of unit normals $n_i$ in one open half-circle in the given
+affine Euclidean coordinates. Take black minus white, assigning black by the
+sign of the product of the $n$ affine forms with these normals times a
+constant sign, and denote this signed excess by $S$. Write $m_v$ for finite
+multiplicities and $s$ for each direction multiplicity. Then
+\[
+ M(n)-S\ \ge\ \tfrac12\sqrt{\sum_{v:m_v\ge3}(m_v-2)^2}
+ +\sum_{\rm directions} b_n(s)
+\]
+where $b_n(s)=\lfloor s/2\rfloor$ for odd $n$. For even $n$ use $b_n(1)=0$,
+$b_n(s)=(s-2)/2$ for even $s$, and $b_n(s)=(s+1)/2$ for odd $s\ge3$. The gain
+can be achieved by arbitrarily small straight-line perturbations. The
+square-root term alone uses equal absolute displacements of all lines with a
+choice of independent directions of displacement.
+
+If no finite multiplicity exceeds three, the first term may also
+be replaced by $\sum_i\sqrt{d_i}/(27\sqrt3)$, where $d_i$ counts
+finite triple points on line $i$.
+\end{theorem}
+
+\begin{proof}
+
+Subtract $\delta\epsilon_i$ from the $i$th form, where $\delta>0$ is
+sufficiently small and the $\epsilon_i$ are independent uniform signs. The
+signed change $F$ is a sum of local changes. Indeed, choose a generic
+vertical sweep so all lines are nonvertical and distinct old vertices have
+distinct sweep coordinates. The initial $n+1$ gap signs are unchanged. A
+crossing of multiplicity $m$ contributes the $m-1$ new gap signs strictly
+between the extreme lines of its block just to the right. All other gaps
+continue. This follows by convexity of the regions. The crossing clusters lie
+in disjoint small vertical slabs, only incident lines meet within each
+cluster, and the signs of nonincident forms there stay fixed. Thus the change
+per cluster is the signed difference for its isolated incident lines,
+multiplied by the fixed external sign. One may choose the sweep direction
+generic for the finitely many offset patterns, or group simultaneous
+independent crossings at distinct heights.
+
+Center a vertex at the origin and rescale by $\delta$. The incident lines
+become tangents $u_i\cdot x=1$, with $u_i=\epsilon_i n_i$. No three are
+concurrent, and no two are parallel. Their old pencil has signed excess zero.
+For the tangents, the region containing the origin has sign
+$P=(-1)^m\prod_{i=1}^m\epsilon_i$ before the external sign. Every other
+region is specified by a nonempty consecutive block of $u_i$ on the circle
+spanning an arc shorter than $\pi$, namely those with $u_i\cdot x>1$.
+Conversely each such block is realized. Extend its arc slightly at both ends
+without including other points and use the midpoint direction divided by the
+cosine of the half-length. A sign pattern determines one region by convexity.
+The start of a block is unique, including a singleton or the full set when
+possible, since the complementary gap has length greater than $\pi$.
+
+Let $k_i$ count the other $u_j$ strictly within the next counterclockwise
+half-turn after $u_i$. Blocks starting there have lengths $1,\ldots,k_i+1$.
+Their signs alternate, starting with $-P$. The cluster therefore contributes,
+up to external sign,
+\[
+ P\left(1-\frac m2-\frac12\sum_i(-1)^{k_i}\right)
+ =\left(1-\frac m2\right)(-1)^m\prod_i\epsilon_i
+ -\frac12\sum_i(-1)^i\epsilon_i^m .
+\]
+Here incident indices are locally ordered $1,\ldots,m$ by the original
+normals counterclockwise in the chosen half-circle. Indeed, $k_i$ counts
+later indices of the same sign and earlier indices of opposite sign, giving
+$(-1)^{k_i}=(-1)^{m-i}\epsilon_i^m\prod_j\epsilon_j$. The final sum vanishes
+for even $m$. In particular an ordinary vertex contributes zero.
+
+Thus $F$ is a linear combination of individual signs plus one product over
+each pencil of size at least three. These products are orthogonal in the
+uniform distribution on signs. Consequently $\mathbb E F=0$ and $V=\mathbb E
+F^2\ge\tfrac14\sum_{m_v\ge3}(m_v-2)^2$. Also $\mathbb E F^3=0$. No three
+nonconstant monomials present can multiply to a constant. Repeated factors
+cancel in pairs, and otherwise a pencil of at least three labels cannot be
+covered by two other factors, each sharing at most one of its labels. Three
+singleton factors alone cannot give a constant either. With $A=\max F$, we
+obtain
+\[
+ 0\le\mathbb E[(A-F)(F+\sqrt V)^2]=2V(A-\sqrt V).
+\]
+This proves the first gain, trivially also if $V=0$.
+
+If all contributing pencils are triples, $F$ is odd,
+so $\max|F|=A$. Assign the lines independently to three groups
+with equal probabilities. Keep only terms meeting all three groups.
+The resulting sum has absolute value at most $A$, by averaging $F$
+over independent global sign changes of the three groups with
+weight the product of the changes. For each line $i$ in the first
+group its coefficient is half a sum of $r_i$ independent uniform
+signs under random choices in the other groups, where $r_i$ counts
+retained triples on $i$. Indeed their other pairs are disjoint.
+Such a sum before halving has expected absolute value at least
+$\sqrt{r_i/3}$ by H\"older's inequality, since its second and fourth
+moments are $r_i$ and $3r_i^2-2r_i$. Choose the first group's
+signs to add the absolute values. Conditional on membership there,
+$\mathbb E r_i=2d_i/9$ and $\sqrt{r_i}\ge r_i/\sqrt{d_i}$ for
+$d_i>0$. Averaging proves the alternative bound.
+
+All finite vertices are now ordinary. Write each line as $y=m x+b$, orienting
+each form with positive $y$ coefficient and adjusting the overall sign
+accordingly. Tilt one member of a parallel class of size $s\ge2$ by replacing
+$m$ with $m+\eta$. The old crossing signs in the sweep persist, and the only
+new crossings have $x_j=(b_j-b_*)/\eta$ with the remaining class members in
+increasing intercept order $j=1,\ldots,s-1$. Here $b_*$ denotes the tilted
+intercept. The new signed contribution is
+\[
+ K\sum_{j=1}^{s-1}(-1)^j\operatorname{sgn}(x_j)^{n-s},
+\]
+with $K=\pm1$ independent of the tilt sign. Indeed each new gap sign equals
+minus the overall sign times the signs of all other forms there. Within the
+class these signs are given by the intercept order, and every external form
+contributes a fixed sign times $\operatorname{sgn}(x_j)$. All tilts can be
+taken sufficiently small and generic.
+
+If $n-s$ is even this gives zero for odd $s$ and at least $-1$ for even $s$.
+If $n-s$ is odd, choose an extreme intercept when $s$ is even and the second
+intercept when $s$ is odd. The absolute gain is then one or two,
+respectively, with the sign selectable by reversing the tilt. Iterate down to
+size two for even $n$ and one for odd $n$, introducing only new singleton
+directions. Summing gives the stated $b_n(s)$.
+\end{proof}
+
+\begin{theorem}\label{batches}
+If $d_i$ counts all finite vertices of multiplicity at least
+three on line $i$, the first term of Theorem~\ref{translations}
+may be replaced by $\sum_i\sqrt{d_i}/100$.
+\end{theorem}
+\begin{proof}
+We give the argument of \path{attempts/00-batches.md}
+using the sign choice of \path{attempts/04-translations.md}.
+By the tangent calculation, the signed gain for simultaneous
+equal displacements with signs $x_i$ is
+\[
+ F=\sum_i c_i x_i+\sum_{e\in\mathcal E} a_e\prod_{i\in e}x_i,
+ \qquad |a_e|=(|e|-2)/2,
+\]
+where the sets $e$ of labels through multiple points have size
+at least three and meet pairwise in at most one label.
+
+Give the labels independent uniform positions in $(0,1]$.
+Independently take $R$ of density $1/(4R)$ on $[\rho,1]$
+where $\rho=\exp(-4)$, and put $z=1-\rho$.
+Assign signs in batches $(R,1]$, then $(\rho r,r]$
+for $r=R,R\rho,R\rho^2,\ldots$ in order.
+For a set $e$ of size $m$, let $k$ be the number in its
+last occupied batch. For $1\le j<m$,
+\[
+ \Pr(k=j)=\frac14\binom mj z^j
+ \int_0^1 r^{j-1}(1-r)^{m-j}\,dr=\frac{z^j}{4j}.
+\]
+Indeed the other $m-j$ positions must exceed $r$,
+and the ranges of integration concatenate. For $j=m$
+the same expression is a lower bound since the first batch
+may also be last.
+
+Condition on all positions, $R$ and all earlier signs.
+For each set ending in the current batch retain just its fresh
+labels and absorb previous signs into its coefficient $a'_e$.
+Mark each fresh label independently with probability $p=1/6$,
+then give the unmarked labels independent uniform signs.
+For marked $i$, let $\mathcal S_i$ consist of retained sets
+$f$ of size at least three with $i$ their only mark. Choose the
+marked signs independently given the unmarked ones, with means
+\[
+ \sin\left(t_i\sum_{f\in\mathcal S_i}\operatorname{sgn}(a'_f)
+ \prod_{j\in f\setminus\{i\}} x_j\right),
+ \qquad t_i=1/(2\sqrt{d_i}),
+\]
+taking mean zero for $d_i=0$. For each $i$ these products are
+independent uniform signs by disjointness. Thus all singleton
+terms, including the original linear terms, average to zero.
+
+For a retained set of size $k\ge3$ with unique mark $i$,
+the expected contribution divided by $|a_e|$ is
+$\sin(t_i)\cos(t_i)^{|\mathcal S_i|-1}\ge2/(5\sqrt{d_i})$,
+by $\sin t\ge t-t^3/6$, $\cos t\ge1-t^2/2$ and
+$|\mathcal S_i|\le d_i$. Other non-full markings contribute
+zero, since then an unmarked sign of this set is absent from
+the means for all its marked labels.
+For a fully marked set of retained labels $e_*$ we use the following
+counting argument for every $k\ge2$. Expand each of the $k$ sines by
+taking the imaginary part of a product of exponentials. A surviving term selects an odd number of
+supports at each label $i$, contributing a factor at most $t_i$ per
+support, and every unmarked variable must occur an even number of times.
+Here the supports $f\setminus\{i\}$ in these means have size at least two, are distinct, and each variable
+appears in at most $k$ of them, once per retained label.
+
+Each surviving family partitions into minimal nonempty even collections by
+successively removing one. Each such collection has size at least three.
+For fixed first support and size $j$ there are at most $(k-1)^{j-1}$
+possibilities. At each proper prefix take the first variable of odd
+current multiplicity, and choose another support in the collection
+containing it, with at most $k-1$ choices. Minimality guarantees that this
+rule continues until the collection is complete.
+
+If all $\sqrt{d_i}\ge k-1$ on $e_*$, charge each minimal collection to a
+first support having largest $t_i$ within it. There are at most $d_i$
+possible starts at $i$. The sum of the absolute weight bounds of the
+minimal collections is therefore
+\[
+ W\le \sum_{i\in e_*}d_i\sum_{j\ge3}(k-1)^{j-1}t_i^j
+   \le \frac{(k-1)^2}{4}\sum_{i\in e_*}d_i^{-1/2}.
+\]
+Summing over all nonempty subfamilies of minimal collections gives the
+upper bound $\exp(W)-1$, even after dropping the disjointness condition.
+The expected sign product has absolute value at most
+$\min(1,\exp(W)-1)\le2W$. If some $\sqrt{d_i}<k-1$, the stated bound for
+$2W$ on the right is at least one, so is still a valid absolute bound on
+the expected sign product.
+
+Averaging over the marks thus gives the lower bound
+$|a_e| c(k)\sum_{i\in e_*}d_i^{-1/2}$ conditional on
+the priorities and earlier signs, where for $k\ge2$
+\[
+ c(k)=\mathbf1_{k\ge3}\tfrac25p(1-p)^{k-1}
+         -\tfrac12(k-1)^2p^k .
+\]
+
+Put $c(1)=0$. Averaging over priorities, an incidence $i\in e$ contributes
+at least $d_i^{-1/2}$ times
+\[
+               \frac{m-2}{2m}\,\mathbb E[k c(k)] .
+\]
+This uses only the symmetry of the last subset in the single set $e$. The
+lower bounds within each batch are uniform in the earlier signs. For
+$k\ge3$, $c(k)>0$ since the negative-to-positive ratio
+$\tfrac54(k-1)^2/5^{k-1}$ decreases from $1/5$. The first values are
+\[
+ (c(2),\ldots,c(7))=
+ (-1/72,\ 1/27,\ 91/2592,\ 121/3888,\ 275/10368,\ 779/34992).
+\]
+For $3\le m\le6$ use $\Pr(k\ge3)\ge5/8$, $\Pr(k=2)\le1/8$ and $k
+c(k)\ge1/9$ on $3\le k\le6$. Thus the factor displayed above is at least
+\[
+            \frac16\left(\frac5{72}-\frac1{288}\right)>\frac1{100}.
+\]
+For $m\ge7$, $z>49/50$ by the exponential series, so the factor is at least
+\[
+   \frac5{56}\left(\sum_{j=3}^7 (49/50)^j c(j)-1/72\right)>\frac{11}{1000}
+\]
+by direct rational substitution. Summing over incidences and taking one
+sign choice at least as good as its expectation proves the claim.
+\end{proof}
+
+\paragraph{Odd sizes.}
+For odd $n\ge3$ an optimizer must therefore have ordinary vertices
+and no parallels. The bound $3(B-n)\le n(n-2)$ from bounded edges
+then gives
+\[
+ M(n)\le 2\lfloor n(n-2)/3\rfloor+2n-1-n-C .
+\]
+
+\section{Doubling and alignment}\label{families}
+\begin{theorem}\label{alignment}
+For \(m=2^j\), \(j\ge1\), or \(m=14\cdot 2^j\), \(j\ge0\),
+put \(n=2m+2\). Then
+\[
+ M(n)=\frac{n(n-1)}6-1+\frac m2
+     =\left\lfloor\frac{n(2n+1)}{12}\right\rfloor-1 .
+\]
+In particular \(M(30)=151\) and \(M(34)=194\).
+For \(m=6\cdot 2^j\) or \(18\cdot 2^j\), \(j\ge0\), the same
+construction with different seeds gives
+\[
+ M(2m+2)\ge \left\lfloor (2m+2)(4m+5)/12\right\rfloor-2.
+\]
+In particular \(241\le M(38)\le242\).
+\end{theorem}
+We use a modification of the doubling construction of Bartholdi,
+Blanc and Loisel \cite[Proposition 3.1 and proof of Theorem 1.3]{BBL}.
+The last step puts a prescribed set of vertices on a common line
+that becomes the new infinity line. We give the signed count directly.
+
+\subsection{Sweep convention}
+For an affine product \(F=\prod_\ell f_\ell(x,Y)\) of an odd number
+of forms in general position, write \(S(F)\) for the number of positive
+regions minus negative ones. Suppose none of the lines is vertical.
+A vertical sweep gives \(S(F)\) as the sum over crossings of
+\(f_i,f_j\) of
+\begin{equation}\label{sign}
+ -\operatorname{sgn}\left(
+ (\partial_Y f_i)(\partial_Y f_j)\prod_{\ell\ne i,j}f_\ell
+ \right)
+\end{equation}
+evaluated at the crossing. Indeed the initial regions alternate and
+cancel. Each crossing creates a new gap between the two crossing
+lines, where their product has sign opposite the product of their
+vertical derivatives. Convexity ensures a region is born only once.
+Disjoint simultaneous swaps may be separated by a small tilt.
+
+We also use the horizontal version with \(x\)-derivatives when just
+one line is the axis \(Y=0\) and all others have distinct nonzero
+slopes. Omit all axis crossings in this version. Indeed for a small
+tilt the omitted contributions alternate along the axis. At the
+intercept \(x=a_i\), write \(f_\ell(x,0)=c_\ell(x-a_\ell)\) for
+the nonaxis factors. The sign in the tilted formula is a fixed factor
+times the sign of \(\prod_{\ell\ne i}(a_i-a_\ell)\) over the other
+nonaxis lines. These signs sum to zero.
+\subsection{The doubling step}
+For even \(m\ge2\) take the set of \(m\) abscissas
+\[
+ A_m=\{-h,h\}\cup\{\tan(k\pi/m):0<|k|<m/2,\ k\in\mathbb Z\}.
+\]
+Here \(h>0\) is sufficiently small, chosen once for the finitely
+many steps leading to a given size. Let \(b_a\), \(a\in A_m\), be
+nonzero distinct numbers such that
+\[
+ F_m=y\prod_{a\in A_m}(x-a-b_a y)
+\]
+defines a simple arrangement. Put \(\omega=(-1)^{m/2}\). In scaled
+coordinates \(y=\delta Y\) use the old lines \(L_a:x=a+\delta b_aY\),
+the old axis \(Y=0\), and new lines \(Y=M_i(x)\).
+Set
+\[
+ \beta_i=(i+\tfrac12)\pi/m-\pi/2,\quad
+ s_i=\sin(2\beta_i),\quad c_i=\cos(2\beta_i),\quad
+ \sigma_i=\operatorname{sgn}s_i,\qquad 0\le i<m .
+\]
+Use either the regular step or the aligned step:
+\begin{align}
+ M_i(x)+1&=(s_i+\lambda\cot\beta_i)x+c_i-\lambda ,
+       \label{regular}\\
+ M_i(x)+1&=(1+\lambda^2 c_i)((s_i+\lambda\sigma_i)x+c_i)
+                  +\lambda^3x .\label{aligned}
+\end{align}
+In each case choose \(\lambda>0\) sufficiently small and then
+\(\delta>0\) sufficiently small depending on it.
+
+\begin{lemma}\label{step}
+The enlarged arrangement is simple without parallels. With
+\(
+ G=Y\prod_{a\in A_m}(x-a-\delta b_aY)\prod_i(Y-M_i(x))
+\)
+one has
+\[
+ S(G)=S(F_m)+\omega m(m+1)/2 .
+\]
+In \eqref{regular} the new axis intercepts are exactly
+\(\tan\beta_i\), so after normalizing the \(x\)-coefficients to one
+the result has the form \(F_{2m}\) with \(S(F_{2m})=\omega S(G)\).
+\end{lemma}
+
+\begin{proof}
+For old crossings away from the axis, \(x\) is fixed and \(Y\) tends
+to positive or negative infinity as \(\delta\downarrow0\).
+All \(m\) new factors thus multiply to a positive number. For the
+mixed crossings we use the vertical sweep. At any fixed \(L_a\),
+the intersections with the axis and the \(m\) new lines have bounded
+heights as \(\delta\downarrow0\). All the other old factors therefore
+keep the same signs at these \(m+1\) intersections. Along \(L_a\)
+each factor \(Y-M_i(a+\delta b_aY)\) is increasing in \(Y\), as is
+the factor \(Y\). Their vertical derivatives in \eqref{sign} are
+all one. Hence, ordering the intersections by height, the contributions
+alternate and sum to the original single contribution at the axis.
+This uses separation of the heights, checked below.
+
+For the remaining crossings, of two new lines or one new line and
+the axis, the old factors may be evaluated at \(\delta=0\) once
+separation from the verticals \(x=a\) has been checked.
+\paragraph{Crossings of two new lines.}
+At \(\lambda=0\) their coefficient points \((s_i,c_i)\) are distinct
+on a circle. Thus no three new lines concur projectively, a property
+preserved by small perturbation. The axis intercepts tend to
+\(\tan\beta_i\), distinct and disjoint from \(A_m\), and in
+\eqref{regular} these are the exact intercepts.
+For \(i<j\) put \(u=\beta_i+\beta_j,\ v=\beta_j-\beta_i\).
+At zero perturbation the difference \(M_i-M_j\) is
+\[
+ -2\sin v\,(x\cos u-\sin u).
+\]
+If \(\cos u\ne0\), the crossing abscissa tends to \(x_*=\tan u\),
+and the height tends to
+\(
+ Y_*=\cos v/\cos u-1=2\sin\beta_i\sin\beta_j/\cos u\ne0.
+\)
+When \(x_*=0\), the crossing remains between \(-h\) and \(h\).
+Otherwise \(x_*\in A_m\) and the perturbed abscissa \(x_{ij}\)
+satisfies
+\begin{equation}\label{shift}
+ \operatorname{sgn}((x_{ij}-x_*)/x_*)=
+ \operatorname{sgn}(\cos u)\sigma_i\sigma_j .
+\end{equation}
+Indeed for \eqref{regular} the sign of the correction to \(M_i-M_j\)
+at \(x_*\) is that of
+\((\cot\beta_i-\cot\beta_j)x_*\), hence of
+\(\sigma_i\sigma_j x_*\).
+For \eqref{aligned} and opposite signs of the sines the leading
+coefficient is \((\sigma_i-\sigma_j)x_*\) of the same sign.
+For like signs the linear correction cancels and the quadratic
+coefficient is \((c_i-c_j)\cos v/\cos u\), of sign \(x_*\)
+since \(c_i-c_j=2\sin u\sin v\) and \(0<v<\pi/2\).
+Dividing by the negative of the unperturbed slope difference gives
+\eqref{shift}. For \(\cos u=0\), both sines have the same sign.
+The slope difference becomes positive in both versions, by strict
+decrease of cotangent on that half interval in \eqref{regular},
+and by \((c_i-c_j)s_i>0\) in \eqref{aligned}.
+Consequently \(x_{ij}\) escapes to infinity with sign opposite
+\(\sin u\), and \(Y_{ij}\) tends to negative infinity.
+This proves distinct slopes and separation from all vertical lines
+at fixed small \(\lambda\). No new line can meet a crossing on the
+old axis or an old pair away from the axis for sufficiently small
+\(\delta\). The slopes of the old lines tend to infinity, so the
+claimed simplicity follows.
+
+\paragraph{Signs at these crossings.}
+Write \(A(x)=\prod_{a\in A_m}(x-a)\).
+We claim each new pair contributes \(\omega\).
+For a finite limiting abscissa, the product of the remaining new
+factors has sign \((-1)^{j-i-1}\). In fact, for \(\ell\ne i,j\),
+\[
+ Y_*-M_\ell(x_*)=
+ 2\sin(\beta_\ell-\beta_i)\sin(\beta_\ell-\beta_j)/\cos u
+ \qquad(\lambda=0).
+\]
+The denominators cancel in sign since \(m-2\) is even. Write
+\(u=r\pi/m\), \(r=i+j+1-m\), so \(j-i-1\equiv r\bmod2\).
+If \(x_*\ne0\), counting positive roots of \(A\) up to
+\(|x_{ij}|\) gives
+\[
+ \operatorname{sgn} A(x_{ij})=
+ -\omega(-1)^r\operatorname{sgn}(\cos u)\sigma_i\sigma_j .
+\]
+Indeed the absolute index of the noncentral root \(x_*\) is
+congruent to \(r\) modulo two. Just inside that root the sign is
+\(\omega(-1)^r\), and just outside it is opposite, by the intervening
+root \(h\). Now apply \eqref{shift}. The same displayed sign holds
+for \(x_*=0\) since then \(r=0,\ \sigma_i\sigma_j=-1\).
+Combining with \eqref{sign} and the sign of \(Y_*\) proves the claim.
+For the escaping crossing the sign from the remaining new factors
+is still \((-1)^{j-i-1}\), by multiplying the displayed sine identity
+by \(\cos u\) and using the homogeneous direction
+\((x,z)=(\sin u,0)\) at infinity. Explicitly, at that direction
+\((s_i-s_\ell)\sin u=
+2\sin(\beta_\ell-\beta_i)\sin(\beta_\ell-\beta_j)\);
+the common reversal of sign at the actual distant crossing has
+even exponent. Here \(A\) is positive, the height negative,
+\((-1)^r=\omega\) and \(\sigma_i\sigma_j=1\), proving the claim.
+The total over new pairs is thus \(\omega\binom m2\).
+
+\paragraph{Axis crossings.}
+The \(x\)-intercepts \(t_i\) of \(M_i\) are in increasing order.
+Among the old abscissas, exactly \(i\) precede \(t_i\) for \(i<m/2\),
+and \(i+1\) otherwise. This follows from interlacing on the tangent
+grid with the two central intercepts. Hence
+\(\operatorname{sgn}A(t_i)=-\sigma_i(-1)^i\).
+Writing each \(M_j\) as its slope times \(x-t_j\) gives
+\[
+ \operatorname{sgn}\prod_{j\ne i}(-M_j(t_i))
+ =\omega\sigma_i(-1)^i .
+\]
+By \eqref{sign} the axis crossings with the new lines each contribute
+\(\omega\). Thus the change in the signed count is
+\(\omega(\binom m2+m)\), as claimed.
+Normalizing the new factors to coefficient one on \(x\) changes the
+sign by \(\prod_i(-\sigma_i)=\omega\). The regular axis intercepts
+complete the grid for \(2m\).
+\end{proof}
+
+\subsection{Seeds and change of chart}
+Set \(\eta=4/3\) for \(3\mid m\) and \(\eta=0\) otherwise.
+Call a seed of index \(m\) suitable if
+\[
+ S(F_m)=(-1)^{m/2}\left(\frac{(m+2)(m+1)}6-1-\eta\right)
+\]
+for all sufficiently small \(h>0\), allowing the other parameters
+to depend on \(h\). Index two works with \(b_{-h}=1,\ b_h=-1\)
+since the unique contributing crossing has positive height.
+The index-fourteen seed and the vertically reflected index-six seed
+come from \cite[proof of Theorem 1.3, pp.~8--10]{BBL}.
+At index eighteen we reflect all the slope centers of
+\cite[\S4, p.~5]{PU2} vertically as well. Their precise data
+and direct sign checks appear below.
+As \(m\) doubles, Lemma~\ref{step} in its regular version gives a
+suitable seed for \(2m\) because \(\eta\) is unchanged and
+\[
+ (m+2)(m+1)/6-1+m(m+1)/2=(2m+2)(2m+1)/6-1 .
+\]
+
+Finally apply the aligned step to a suitable seed and include the old
+line at infinity \(W\) among the \(2m+2\) projective lines. The
+complement is the previous affine complement with the same coloring,
+of signed excess \(\omega(\binom{2m+2}2/3-1-\eta)\).
+Use the following line as the new infinity:
+\[
+ H:\quad Y+1=\lambda^3 x .
+\]
+Each antipodal pair \(i,i+m/2\) meets on \(H\) at
+\[
+ x_i=-c_i/(s_i+\lambda\sigma_i),\qquad 0\le i<m/2 .
+\]
+The limits \(-\cot(2\beta_i)\) are distinct and finite. The old
+lines meet \(H\) at \(a+O(\delta)\), the old axis at
+\(\lambda^{-3}\), and \(W\) at infinity. Each nonzero limiting pair
+abscissa is a grid point of index congruent to \(1-m/2\) modulo two.
+Its perturbed value moves strictly toward zero. A zero limit stays
+between the central intercepts. Thus for small \(\lambda\) followed
+by small \(\delta\), the \(m/2\) pairs give all double hits and
+the remaining hits are simple.
+
+At each double hit the old factors have product sign
+\(\omega(-1)^{1-m/2}=-1\) for nonzero limit, by the inward count
+above. For a zero limit \(m/2\) is odd and the sign is again
+\(\omega=-1\). Also \(Y<0\) there. On either adjacent interval
+the two factors of every antipodal pair have opposite signs by
+\eqref{aligned}, so their total product has sign \(\omega\).
+Thus each double hit contributes \(\omega\) to the signed interval
+sum and every singleton contributes zero. The new absolute excess
+is \(\binom{2m+2}2/3-1+m/2-\eta\).
+The fractional part of \((2m+2)(4m+5)/12\) is \(1/2\) for
+\(3\nmid m\) and \(5/6\) otherwise. This proves
+Theorem~\ref{alignment} given the following seed checks.
+
+\paragraph{Exact seed checks.}
+Put \(D=10^9\), and take \(0<h<D^{-1}\). For each even index
+\(m=6,14,18\), the list \texttt{u} below gives the lower numerators
+of disjoint intervals \((u/D,(u+1)/D)\) containing the positive
+intercepts \(\tan(k\pi/m)\), \(1\le k<m/2\), in order.
+Indeed \(\operatorname{Im}(D+ix)^m/x\) changes sign between
+\(u\) and \(u+1\) in each case, exhausting its positive roots.
+Use the left endpoints and their negatives as approximations
+\(\hat a_i\) and take zero for both central approximations.
+The list \texttt{p} gives \(10^5/b_i\) for noncentral intercepts
+in increasing order, followed by \(-h,h\).
+For \(i<j\), the height \(y=(a_j-a_i)/(b_i-b_j)\) has sign
+determined by the intercept order and \(b_i-b_j\). In particular
+the two central lines meet at positive height. For \(k\ne i,j\) put
+\[
+ U_k=(\hat a_i-\hat a_k)(b_i-b_j)
+            +(b_i-b_k)(\hat a_j-\hat a_i).
+\]
+Each \(|b_i|<7\), hence \(U_k\) approximates
+\((b_i-b_j)(x-a_k-b_k y)\) at the crossing to within \(56/D\).
+The following calculation certifies the claimed horizontal sums.
+\begin{verbatim}
+from fractions import Fraction as Q
+from itertools import combinations
+from math import comb
+D = 10**9
+def check(m, u, p, target):
+    def test(x):
+        return sum((-1)**(i//2)*comb(m,i)*x**(i-1)*D**(m-i)
+                   for i in range(1,m,2))
+    assert all(test(v)*test(v+1)<0 for v in u)
+    a = [Q(x,D) for x in [-v for v in u[::-1]]+u+[0,0]]
+    b = [Q(100000,x) for x in p]
+    assert len(a)==len(b)==len(set(b))==m and max(map(abs,b))<7
+    total = 0
+    for i,j in combinations(range(m),2):
+        d = b[i]-b[j]
+        sign = -1 if (a[j]-a[i])*d>0 or i==m-2 else 1
+        for k in range(m):
+            if k in (i,j):
+                continue
+            U = (a[i]-a[k])*d + (b[i]-b[k])*(a[j]-a[i])
+            assert abs(U) > Q(56,D)
+            if U*d < 0:
+                sign = -sign
+        total += sign
+    assert total == target
+check(6,[577350269,1732050807],
+      [-300000,-100000,100000,300000,700000,-700000],-7)
+check(14,[228243474,481574618,797473388,1253960337,2076521396,4381286267],
+      [166000,440000,328000,1440000,1310000,-6500000,-5200000,-1240000,
+       -2200000,-480000,-530000,-186000,5000000,-4500000],-39)
+check(18,[176326980,363970234,577350269,839099631,1191753592,
+          1732050807,2747477419,5671281819],
+      [18006,-439005,32584,459586,25231,-290204,739905,-44393,217941,
+       -131845,2307892,-90192,279557,-64068,174521,-15548,567203,-84501],-61)
+\end{verbatim}
+
+\section{An all-size construction}\label{general}
+Define
+\[
+ R(2)=0,\qquad R(2r-1)=R(2r)=R(r)+\binom r2\quad(r\ge2).
+\]
+For even \(m\ge2\) let \(s\) be its largest odd divisor and put
+\[
+ B(m)=R(m+1)+
+  \begin{cases}4&s=7,\\2&s=9,\\0&\text{otherwise}.\end{cases}
+\]
+\begin{theorem}\label{all}
+For every even \(m\ge2\),
+\begin{align*}
+ M(m+1)&\ge B(m),\\
+ M(2m+2)&\ge B(m)+m(m+2)/2,\\
+ M(2m+4)&\ge B(m)+(m+2)^2/2 .
+\end{align*}
+In particular \(M(n)\ge R(n)\) for odd \(n\ge3\), and
+\(M(n)\ge R(n)+\lfloor n/4\rfloor\) for even \(n\ge6\).
+\end{theorem}
+For comparison put \(f(n)=1+\lfloor n(n-3)/6\rfloor\).
+For \(n\ge4\), the angular construction of F\"uredi and Pal\'asti
+\cite[Example~1 and Property~5, pp.~563, 565]{FP} has black count
+\((n^2+e)/3\), where \(e=0\) for \(3\mid n\) and \(e=2\) otherwise,
+giving excess \(f(n)-2\) or \(f(n)\), respectively. The linear
+order of the error from \(n^2/6\) appears in the historical
+account \cite[p.~1]{BPU}. Since
+\(f(2r)=f(r)+\binom r2\) and \(f(2r-1)\le f(2r)\), induction
+gives \(R(n)\ge f(n)\). Each odd step of the recursion improves
+this by \(f(2r)-f(2r-1)\) at that step. In particular
+\[
+ M(2q)\ge\lfloor q^2/2\rfloor+
+ \begin{cases}f(q+1)&q\text{ odd},\\ f(q)&q\text{ even},\end{cases}
+\]
+since \(R(q)=R(q+1)\) for odd \(q\). These two estimates are
+\(n^2/6-n/12+O(1)\) and \(n^2/6-n/4+O(1)\), respectively,
+where \(n=2q\). Likewise for \(n\equiv1\pmod4\), both \(n\)
+and \((n+1)/2\) are odd, giving \(M(n)\ge n^2/6+O(1)\).
+
+\subsection{A recursion with prescribed directions}
+We first produce a grid of directions with signed excess
+\((-1)^n R(n)\). Each line has row
+\((\cos t_k,\sin t_k,c_k)\), \(0\le k<n\), with free offset \(c_k\).
+The grid can be of either of the following forms.
+\begin{itemize}
+\item For any \(0<d<1\), take \(t_k=k\pi/(n-d)\).
+\item Take \(d=1\) in this formula except replace the first and
+last angles by \(u,\pi-u\), for any sufficiently small \(u>0\).
+\end{itemize}
+In both versions we require simple crossings and no parallels.
+For even \(n\) the projective count is the same because the intervals
+at infinity alternate. For odd \(n\) we include the infinity line
+\(W\) as an input, using the homogenizing coordinate as its factor,
+to interpret the signed count projectively.
+
+Two lines give zero. Proceed by induction with
+\(r=\lceil n/2\rceil\), \(l=\lfloor n/2\rfloor\).
+Take the \(r\) even-indexed rows as old lines.
+In the first version these directions have parameter
+\(d'=r-(n-d)/2\in(0,1)\). In the second, when \(n\) is odd
+they have the same endpoint replacements as in the smaller problem.
+For even \(n\) in the second version they have parameter \(1/2\),
+except that the first angle is \(u\) instead of zero. Choose the
+offsets at zero and tilt that one normal slightly. Simplicity and
+the signed count persist, since all ordered triple signs and all
+orders at infinity persist. Thus in each case take the old signed
+excess to be \((-1)^r R(r)\).
+
+Rotate by \(-t_0\), putting \(v_k=t_k-t_0\), and translate to make
+the first offset zero. Use row zero as temporary infinity.
+In the affine chart with homogeneous vector \((1,x,Y)\) the line
+\(W\) is \(Y=0\) and each remaining old row has positive
+\(x\)-coefficient. Normalize it to
+\[
+ x-a_j-\rho b_jY,\qquad a_j=-\cot v_{2j},\quad 1\le j<r.
+\]
+The \(b_j\) are distinct by simplicity and a shear along the axis
+makes them nonzero. We choose the positive scale \(\rho\) last.
+The product of these old factors, with \(Y\) included precisely
+when \(r\) is odd, has signed count \((-1)^rR(r)\) by the
+projective interpretation. All normalizations here are positive.
+
+\paragraph{The new group.}
+Add the factors \(Y-M_i(x)\), where
+\[
+ x_i=-\cot v_{2i-1},\qquad
+ M_i(x)=\frac{x-x_i}{1+x_i^2+\varepsilon},\qquad 1\le i\le l.
+\]
+Include \(Y\) in the new group precisely when \(n\) is odd, giving
+\(r\) new factors in all. In particular the old copy of \(Y\), if
+present, is replaced as part of this operation. The desired
+odd-indexed original rows normalize with positive \(x\)-coefficient
+to \(x-x_i-(1+x_i^2+\varepsilon)Y\). Their offsets are free,
+so this is allowed, but we must multiply the final signed count
+by \((-1)^l\). The parameters are chosen in the order small
+\(\varepsilon>0\), then small \(u>0\) if needed, then small
+\(\rho>0\).
+
+For \(i<j\), write \(s=i+j\). The crossing is
+\[
+ X_{ij}=\frac{x_ix_j-1-\varepsilon}{x_i+x_j},
+ \qquad Y_{ij}=-\frac1{x_i+x_j}.
+\]
+We claim the denominator is negative for \(s\le r\), positive
+otherwise, and the number of old limiting abscissas \(a_k\)
+strictly to the left is
+\[
+ g=s-1-r\mathbf1_{s>r}.
+\]
+No crossing lies on a limiting old vertical. Axis crossings, if
+present, have \(g=i-1\) directly by interlacing.
+
+In the first version put \(D=n-d\). At \(\varepsilon=0\) the
+crossing abscissa is \(-\cot(2(s-1)\pi/D)\) by addition.
+The sum of the cotangent arguments is below \(\pi\) for \(s\le r\)
+and above it otherwise, giving the stated denominator sign.
+For \(s\le r\) positive \(\varepsilon\) moves the crossing
+just right of \(a_{s-1}\). For \(s>r\) subtract \(\pi\) in the
+argument. Its numerator in units of \(\pi/D\) becomes
+\(2(s-1-r)+2r-n+d\), strictly between \(2(s-1-r)\) and
+\(2(s-r)\). The crossing is already in the desired gap.
+
+In the second version with odd \(n\) the last old abscissa is
+\(a_{r-1}=\cot(2u)\). For \(s<r\) the same rightward displacement
+holds at \(u=0\) and persists. For \(s=r\) the unperturbed
+crossing at positive \(u\) equals \(a_{r-1}\) exactly and the
+denominator is negative. Hence it moves beyond the last hit.
+For \(s>r\) the limit at \(u=\varepsilon=0\) is \(a_{s-r}\);
+now the denominator is positive and the crossing moves left.
+For even \(n\) the large abscissa is instead \(x_r=\cot(2u)\).
+Pairs with \(j<r\) obey the first argument at \(d=1,u=0\),
+since the reduced index for \(s>r\) exceeds \(2(s-1-r)\)
+by exactly one. For \(j=r\) the denominator is positive and
+the crossing abscissa tends to \(x_i\) as \(u\downarrow0\),
+giving gap \(i-1\). This proves all comparisons.
+
+\paragraph{Signed count.}
+The nonzero denominators imply distinct graph slopes.
+At a graph crossing the identity
+\[
+ Y(1+t^2+\varepsilon)+t-x=Y(t-x_i)(t-x_j)
+\]
+at \(t=x_k\) gives the sign of the other graph factors.
+Thus no three new lines concur. Including the axis when present,
+the remaining new product has sign
+\((-1)^{j-i-1}(\operatorname{sgn}Y)^{r-2}\).
+At an axis crossing the other new factors have sign
+\((-1)^{i-1}\). In either case the old product has sign
+\((-1)^{r-1-g}\) for small \(\rho\). Combining with the minus
+sign of \eqref{sign} gives \((-1)^r\) at every new crossing:
+for \(s>r\) the negative height compensates for the change of
+\(g\) by \(r\).
+
+Old pair crossings escape to unbounded height and mixed crossings
+stay bounded as \(\rho\to0\). Old slopes diverge, and all new
+crossings stay away from the limiting old verticals, proving
+simplicity. The old pair terms persist since at those points the
+new product has the sign of \(Y^r\). On each old line the \(r\)
+mixed terms alternate as in Lemma~\ref{step}. For even \(r\)
+they cancel. For odd \(r\) their sum is precisely the former
+crossing term with \(Y=0\), since at the lowest crossing the
+other \(r-1\) new factors are negative. The sweep has \(2r-1\)
+lines, so no initial contribution. After restoring signs we obtain
+\[
+ (-1)^l(-1)^r\left(R(r)+\binom r2\right)=(-1)^n R(n).
+\]
+This completes the induction.
+
+\subsection{From a grid to a seed}
+Take the second grid at size \(m+1\) for even \(m\) with
+\(u=\arctan h\). Include \(W\) as an input and parametrize it
+by \([\sin t:-\cos t:0]\) in the original coordinates.
+Use abscissa \(\tan t\) on \(W\) and the input line through its
+\(\pi/2\) hit as infinity. Such coordinates exist by extending the
+chosen linear coordinates on the two-dimensional subspace for
+\(W\), with denominator given by that line. We obtain precisely
+the intercepts \(A_m\). A shear along \(W\) avoids vertical lines.
+This gives \(F_m\) of magnitude \(R(m+1)\), with either orientation
+since negating every \(b_a\) reverses the sign by \(y\mapsto-y\).
+
+At indices 14 and 18 the seeds in Section~\ref{families} give
+39 and 61, exceeding \(R(15)=35\) and \(R(19)=59\) by four and
+two. Each regular doubling preserves the improvement by the recurrence
+for \(R\). Thus \(F_m\) can be chosen with signed count
+\((-1)^{m/2}B(m)\) for all sufficiently small \(h>0\). This proves
+the first inequality of Theorem~\ref{all} and, using the aligned
+step, the second. For the third we give another doubling with two
+groups of equal size.
+
+\subsection{Doubling when the half-size is even}
+Here we prove the third inequality of Theorem~\ref{all} and give
+an iteration that retains earlier parallel pairs. This is related
+to the elliptic wrapping of \cite[\S6.5, pp.~27--28]{BPU}, which
+discusses preservation of defects for wiring diagrams at multiples
+of four and straight realizations for powers of two.
+
+\paragraph{A step with two equal groups.}
+Take an even number \(q\) of lines,
+in simple position with no parallels or verticals, and a transversal
+\(H:y=0\). The product of the old factors has signed excess \(\tau J\),
+where \(J\ge0\) and \(\tau=\pm1\).
+Let the columns be the finite abscissas
+\(X_s=\tan(\alpha+s\pi/q)\), with indices read modulo \(q\).
+Normally require the old sign at \((X_s,0)\) to be
+\((-1)^s\tau\). Allow the following exception when \(4\mid q\):
+at odd columns one may instead have two old lines through
+\((X_s,0)\), with opposite slope signs and both neighboring
+intervals on \(H\) of sign \(\tau\). All other old hits must be
+simple and off the columns.
+
+Put \(y=\rho Y\) for small \(\rho>0\),
+\(\theta_i=2\pi i/q+\alpha\) for \(0\le i<q\), and add
+\(q\) factors \(Y-M_i(x)\), with
+\(M_i(x)=x\sin\theta_i+\cos\theta_i\).
+At a new crossing \(i<j\), put \(v=(\theta_i+\theta_j)/2\).
+Then \(\cos v\ne0\), \(x=\tan v=X_{i+j}\) and
+\[
+ Y-M_\ell(x)=
+ 2\sin((\theta_\ell-\theta_i)/2)\sin((\theta_\ell-\theta_j)/2)/\cos v.
+\]
+Thus the remaining new factors have sign \((-1)^{j-i-1}\).
+Only antipodal pairs \(i,i+q/2\) meet on \(H\), at precisely
+the columns \(s\equiv q/2\pmod2\). At a new crossing on an
+exceptional column the ordinate is therefore nonzero.
+The two old factors through the hit have opposite product signs
+along the vertical and horizontal directions, by the slope condition.
+Hence the old product there has sign \(-\tau\), and at every
+new crossing it has sign \((-1)^{i+j}\tau\).
+Each new pair therefore contributes \(\tau\) in the vertical sweep.
+
+All old crossings away from \(H\) escape to unbounded height.
+Those on \(H\) retain their terms too, since the new product there
+has sign \((-1)^{q/2}=1\) when old double hits are allowed.
+The initial signed term persists by the even number of added monic
+factors. The mixed contributions on an old line at a simple hit
+alternate and cancel. At a double hit, the new heights occur in
+nonzero opposite pairs, so exactly \(q/2\) mixed crossings lie on
+each side of \(H\). On either side the other old factors keep
+fixed signs, including the partner through the double. As \(q/2\)
+is then even, the terms cancel separately. These strict separations
+and divergence of the old slopes imply simplicity without parallels.
+In particular a new crossing on an exceptional column has nonzero
+height, so neither old line through its foot can contain it.
+
+The resulting projective signed excess is
+\(\tau(J+\binom q2)\). On \(H\) the added product has sign
+\((-1)^{q/2}\) away from the hits by antipodality. Consequently
+the \(q/2\) new doubles and all old doubles have neighboring
+intervals of sign \(\tau\). Each adds one to the absolute excess
+on using \(H\) as infinity.
+
+\paragraph{Application to a seed.}
+Let \(q=m+2\). Form a projective arrangement by adjoining the
+old infinity to \(F_m\). Its excess is \(B(m)\). It suffices to
+find a line whose hits interlace the \(q\) columns, one per gap.
+Indeed the signs then alternate there, and shifting \(\alpha\)
+by \(\pi/q\) gives either orientation.
+
+Take \(\arctan h<\pi/q\) and
+\(0<\gamma<\min(\arctan h,\pi/q-\arctan h,\pi/(mq))\).
+Use column angles \(\gamma+j\pi/q\).
+Tilt a reference line slightly away from the input axis about the
+axis point \(x=\tan(\pi/2+2\gamma)\). With abscissa \(x\)
+on the transversal, the nonaxis hits before tilting have angular
+parameters \(k\pi/m\), \(1\le k<m\), including infinity, and
+\(\pm\arctan h\). Number gaps by their starting indices \(j\).
+Since \(k\pi/m-k\pi/q=2k\pi/(mq)\), the grid points occupy gaps
+\(k\) for \(k\le m/2\) and \(k+1\) thereafter. The near-zero
+points take gaps \(q-1,0\), and the axis after tilting takes gap
+\(m/2+1\). The strict inequalities persist after a small tilt.
+An angular rotation on this transversal avoids infinite hits and
+columns. Extend to an affine chart with this transversal as \(H\),
+choosing the line at infinity through its prescribed point to avoid
+the finitely many vertices and shearing along \(H\) to avoid vertical
+lines. The step above gives \(M(2q)\ge B(m)+q^2/2\).
+
+\begin{corollary}
+For \(n=2^k t\), \(k\ge2\), \(t\) odd,
+\[
+ M(n)\ge R(n)+n/2-t .
+\]
+\end{corollary}
+\begin{proof}
+Begin with \(2t\) lines of projective signed excess \(+R(2t)\)
+whose hits on \(H\) form \(t\) pairs of distinct points straddling
+equally spaced angular centers. Require the short intervals to be
+positive, with the two hits within \(\pi/(2n)\) of each center.
+For \(t=1\) this is immediate. Otherwise repeat the angular
+recursion at size \(2t\), but allow slightly different directions.
+
+First set the even-indexed angles to \(j\pi/t\), \(0\le j<t\),
+and the odd-indexed ones to \((i-1+w)\pi/t\),
+\(1\le i\le t\), \(1/2<w<1\).
+In the reciprocal graph formula take \(\varepsilon=0\).
+For a new pair the crossing abscissa is
+\(-\cot((s-2+2w)\pi/t)\), where \(s=i+j\) uses graph indices.
+Since \(s-1<s-2+2w<s\), the gap and height signs are exactly
+those of the recursion, all strict. Take \(w\) close to one, then
+replace the even-indexed angles by \(j\pi/(t-d)\) with sufficiently
+small \(d>0\) to preserve these comparisons. Choose their offsets
+by the recursion at size \(t\), then the small scale. The signed
+calculation gives \(+R(2t)\).
+On the original infinity parametrized by \([\sin v:-\cos v:0]\)
+the normalized row signs are the signs of \(\sin(v-t_i)\).
+The short intervals from an odd index to the next even index are
+therefore positive, including the interval across zero.
+Centers just before \(i\pi/t\), shifted back by
+\((1-w)\pi/(2t)\), work as required. Move this infinity to \(H\)
+as above, using a common angular rotation to avoid infinity at all
+columns used below.
+
+Keep this chart with only the positive rescalings, so opposite
+slopes stay opposite. At size \(q\) take new antipodal hits midway between
+the \(q/2\) current centers. For the first step \(q=2t\), the
+old centers are the even columns with positive sign and the odd
+columns have negative sign. The added product reverses the signs
+on \(H\) and creates doubles with positive neighboring signs.
+Thereafter \(4\mid q\), so old centers are odd columns, either
+inside the negative short intervals or occupied by doubles of
+opposite slopes. The even columns have positive sign and the added
+product preserves all interval signs. In each step the center
+spacing halves and the initial short pairs stay within the required
+gaps. The projective excess follows \(R(2q)=R(q)+\binom q2\).
+At the end only the original \(2t\) hits are single, and the
+\((n-2t)/2\) doubles give the stated gain.
+\end{proof}
+
+\subsection{A uniform bound and its variation with the size}
+\begin{corollary}\label{binary}
+For every \(n\ge2\),
+\[
+ M(n)\ge\left\lceil n(n-1)/6\right\rceil.
+\]
+The set of \(n\) for which \(M(n)\ge n^2/6\) has lower natural
+density at least \(3/8\).
+\end{corollary}
+\begin{proof}
+Two parallel lines suffice for \(n=2\). For \(n=2^r t\ge3\)
+with \(t\) odd, Theorem~\ref{all} and the preceding corollary give
+\[
+ M(n)\ge L(n):=R(n)+
+ \begin{cases}
+ 0&r=0,\\
+ (t-1)/2&r=1,\\
+ n/2-t&r\ge2.
+ \end{cases}
+\]
+Write \(x_j\) for bit \(j\) of a nonnegative integer \(x\), starting
+at the units bit. Put
+\[
+ D(x)=4\sum_{j\ge0:\,x_j=0}\left\lfloor x/2^{j+1}\right\rfloor .
+\]
+Then \(D(2a)=D(a)+4a\) and \(D(2a+1)=D(a)\). The recursion for \(R\)
+now gives \(6R(x+1)=x(x-1)+D(x)\) by induction for \(x\ge1\).
+In particular \(D(n-1)=D(t-1)=2(t-1)+D((t-1)/2)\). Thus
+\[
+ 6L(n)-n(n-1)=D((t-1)/2)+
+ \begin{cases}
+ 0&r=0,\\
+ t-3&r=1,\\
+ n-4t&r\ge2 .
+ \end{cases}
+\]
+All terms are nonnegative, proving the first statement.
+
+For the second, sample \(n\) uniformly from \(3,\ldots,N\).
+With \(a=(t-1)/2\), put \(u(a)=\sum_{j\ge0}(1-a_j)2^{-j-1}\).
+The floor errors and geometric tail give
+\(D(a)=4a u(a)+O(\log(a+2))\).
+Conditionally on any fixed \(r\), the variable \(a\) runs through
+consecutive integers from a fixed starting point. Hence \(u(a)\)
+tends in distribution to a uniform variable \(U\) on \([0,1]\).
+Indeed for each \(b\) the residues modulo \(2^b\) are asymptotically
+equally frequent, specifying the first \(b\) digits of this binary
+expansion. One may take the dyadic intervals open on the left
+and closed on the right.
+
+The conditional limits of \(Q=(6L(n)-n(n-1))/n\) are therefore
+\(2U,\ 1/2+U,\ 1-2^{2-r}+2^{1-r}U\) in the three cases above.
+Each \(r\) has limiting weight \(2^{-r-1}\), with tail beyond
+\(r=b\) bounded by \(2^{-b-1}+O(1/N)\). For \(r\ge2\) the
+intervals partition \([0,1]\) up to endpoints and the weights
+are one quarter of their lengths. Writing \(\mathcal U_I\) for
+the uniform law on \(I\), the limit is
+\[
+ \tfrac12\mathcal U_{[0,2]}+\tfrac14\mathcal U_{[1/2,3/2]}
+       +\tfrac14\mathcal U_{[0,1]} .
+\]
+Its mass above one is \(3/8\), with no atom at one. Thus the
+construction alone gives \(L(n)\ge n^2/6\) on a set of density
+\(3/8\). The law describes this lower bound over sizes and makes no
+distributional assumption on the maxima.
+\end{proof}
+
+\section{The twelve-line exception}
+\begin{theorem}\label{twelve}
+\(M(12)=23\).
+\end{theorem}
+\begin{proof}
+The general ceiling is 24. Attainment forces \(D_p=0\) and
+projective simplicity by Corollary~\ref{tight}.
+Take any one of the twelve projective lines as the line at infinity.
+The other eleven give an affine arrangement without parallels or
+multiple crossings. Its bounded black cells are triangles and its
+unbounded black cells are wedges with no bounded sides. In fact a
+projective triangle touching the removed line must have an edge
+on that line, by simplicity at each vertex.
+
+Here is a finite check that such an eleven-line arrangement cannot
+exist. It independently recovers the relevant nonexistence in
+\cite[Table 1 and Corollary 7.1]{PU}. Sweep vertically as in the
+odd argument and label the lines \(1,\ldots,11\) from bottom to top
+at the left. Each crossing swaps an increasing pair of adjacent labels,
+and the final permutation is reversed. Write \(s_j\) for the swap of
+positions \(j,j+1\) counted from one. Gap \(j\) has \(j\) lines below
+it. By reversing the vertical coordinate if necessary, the black gaps
+have even indices, including gap zero.
+
+For each interior even \(j\), restrict the word to \(s_j\) and
+its neighbors \(s_{j-1},s_{j+1}\) that exist. It must begin and end
+with \(s_j\), and alternate \(s_j\) with a neighbor. Indeed the left
+and right unbounded regions in this gap must be wedges. They are
+distinct since no region can be unbounded in both horizontal directions
+at the same interior rank without an intervening swap at that rank:
+the bottom \(j\) labels differ at the two ends. A neighbor swap before
+the first or after the last \(s_j\) would give an extra corner.
+Between consecutive \(s_j\)'s, the two endpoints of the bounded
+region in that gap are vertices and exactly one further vertex is
+needed for a triangle. Such vertices are exactly the neighbor swaps.
+Finally \(s_1\) occurs precisely once since the bottom region is a
+wedge.
+
+Commute all initial even swaps to the beginning. Each first even
+swap has no preceding noncommuting neighbor, and the even swaps are
+pairwise disjoint. Then whenever an odd swap occurs, immediately
+perform all its even neighbors. Indeed each such neighbor must next
+occur before either of its adjacent odd swaps, by the alternation
+just proved. It can be commuted forward past all intervening disjoint
+swaps. This process exhausts the word since every even swap after
+the initial ones needs a preceding neighboring odd swap in its
+restricted word.
+
+The following complete Python recurrence counts the possible paths
+to the reversal under these necessary rules. The state records the
+permutation and whether \(s_1\) has occurred. Each swap increases
+the inversion count, so the search is finite.
+\begin{verbatim}
+from functools import lru_cache
+
+def count(n):
+    def swap(p, i):
+        if p[i-1] > p[i]:
+            return False
+        p[i-1], p[i] = p[i], p[i-1]
+        return True
+
+    @lru_cache(None)
+    def visit(p, used):
+        if p == tuple(range(n, 0, -1)):
+            return int(used)
+        total = 0
+        for i in range(1, n, 2):
+            if used and i == 1:
+                continue
+            q = list(p)
+            if all(swap(q, j) for j in (i, i-1, i+1) if j):
+                total += visit(tuple(q), used or i == 1)
+        return total
+
+    p = list(range(1, n+1))
+    for i in range(2, n, 2):
+        swap(p, i)
+    return visit(tuple(p), False), visit.cache_info().currsize
+
+print([count(n) for n in (3, 5, 9, 11)])
+\end{verbatim}
+The output is \verb|[(1, 2), (1, 6), (21, 178), (0, 1762)]|.
+These are path and state counts, with no quotient by symmetry.
+Zero paths at eleven excludes equality at twelve.
+
+For the reverse bound take \(y=ax+b\) with the following integer
+pairs \((a,b)\):
+\[
+\begin{array}{rrrr}
+ (3,-9)&(3,11)&(14,-19)&(14,6)\\
+ (6,-2)&(6,18)&(-5,16)&(-5,-8)\\
+ (10,0)&(7,3)&(-25,7)&(16,-13).
+\end{array}
+\]
+For reproducibility, for every pair \((a,b),(u,v)\) with \(a\ne u\)
+put \(j=1+\#\{(s,t):((s-a)(v-b)+(t-b)(a-u))(a-u)<0\}\).
+The product is nonzero for each third line, so the crossings are
+ordinary. The formula counts one plus the number of lines strictly
+below the crossing. The counts at ranks \(1,\ldots,11\) are
+\[
+ (3,2,7,4,10,5,10,5,9,3,4).
+\]
+Adding the six odd and seven even initial gaps gives \(49\) and \(26\).
+Disjoint simultaneous swaps may equivalently be separated by a small
+change of sweep direction. Thus the excess is \(23\).
+\end{proof}
+
+\section{Finite witnesses}\label{finite}
+\begin{corollary}
+For even \(n\) through 34 and for \(n=42,46,54,82,90,162\), the values of
+\(M(n)\) are as follows. Each row lists one possible number \(k\)
+of parallel pairs and its two region counts.
+\end{corollary}
+\begin{center}
+\small\begin{tabular}{rrrrrl}
+\hline
+\(n\)&\(k\)&\(B\)&\(W\)&\(M(n)\)&Evidence for attainability\\
+\hline
+2&1&2&1&1&Parallel lines\\
+4&1&6&4&2&Integer certificate below\\
+6&1&13&8&5&Theorem~\ref{alignment}\\
+8&3&22&12&10&Integer certificate below\\
+10&2&35&19&16&Theorem~\ref{alignment}\\
+12&4&49&26&23&Theorem~\ref{twelve}\\
+14&6&66&34&32&Integer certificate below\\
+16&4&88&45&43&Integer certificate below\\
+18&4&111&57&54&Theorem~\ref{alignment}\\
+20&6&136&69&67&Integer certificate below\\
+22&5&165&84&81&Integer certificate below\\
+24&6&196&99&97&Integer certificate below\\
+26&7&229&116&113&Integer certificate below\\
+28&7&266&134&132&Integer certificate below\\
+30&7&305&154&151&Theorem~\ref{alignment}\\
+32&9&346&174&172&Integer certificate below\\
+34&8&391&197&194&Theorem~\ref{alignment}\\
+42&10&595&299&296&Integer certificate below\\
+46&11&713&358&355&Integer certificate below\\
+54&13&981&492&489&Companion integer certificate\\
+82&20&2255&1129&1126&Companion integer certificate\\
+90&22&2715&1359&1356&Companion integer certificate\\
+162&40&8775&4389&4386&Companion integer certificate\\
+\hline
+\end{tabular}
+\end{center}
+\begin{proof}
+Two intersecting lines give equal counts, and two parallel lines
+give a difference of one. The other upper bounds follow from
+Theorems~\ref{main} and \ref{twelve}. In \path{work/1983-4/experiments/}
+run \path{05-fiftyfour.py} for 54, \path{05-aligned.py} for 82
+and 90, and \path{05-162.py} for 162, with Python 3 and assertions
+enabled. Their integer rows define \(ax+by+c=0\).
+The scripts check all triple determinants, count the parallel pairs
+and verify both region counts by a sweep and by sign vectors.
+
+At each of these four sizes \(\Delta-k=\binom n2/3-1\).
+The interval correction and the projective count thus force
+projective equality. Taking any input as infinity and deleting
+it preserves this excess in the affine complement, giving
+\(M(53)=476,\ M(81)=1106,\ M(89)=1334,\ M(161)=4346\) by the odd bound.
+All \(n(n-1)/3\) black projective faces are triangles, of which
+\(n-1\) have a side on the removed line. The others give respectively
+\(901,2133,2581,8533\) bounded triangles. These odd triangle counts are
+also recorded in the Parpalak--Utkin gallery
+\url{https://github.com/ud1/kobon-solutions/tree/d19e98cd63662601aa81de1ca0bce9d875c36460/gallery/certificates}.
+
+At 36 the companion certificate \path{03-thirtysix.py} gives seven
+parallel pairs and counts \(438,222\), so that
+\[
+ 216\le M(36)\le218 .
+\]
+This is sharp with seven pairs by the projective bound, since
+\(\binom{36}2/3-1=209\). The six-pair examples
+\path{02-projective36.py} and \path{04-thirtysix.py} both give
+\(438,223\) and realize two different projective types. The seven-pair
+example retains the first type. As documented in \path{proofs/00-gallery.md},
+the first type occurs in \path{35-9r8ildpjgkof.json} and the second in
+\path{35-3bfir97k3kfqb.json} in the Parpalak--Utkin
+\href{https://github.com/ud1/kobon-solutions/tree/d19e98cd63662601aa81de1ca0bce9d875c36460/gallery/data/35}{35-line data}
+after adding the original line at infinity. The parallel pairs
+depend on the choice of affine chart and the straight realization.
+We claim no new projective type. See also \path{attempts/04-thirtysix.md}.
+For these two types only, \path{proofs/01-cuts36.md} rules out
+218 even when all coordinates and the chart may vary while preserving
+the projective determinant signs. The finite check enumerates four and
+six possible sets of signs involving the line at infinity and excludes
+each by an integer dependence among logarithmic bracket inequalities.
+More generally, the finite argument in \path{proofs/01-local36.md}
+shows that any arrangement attaining 218 differs in at least
+48 triple signs on the 36 input lines from each reference, even
+after relabeling and reorienting the lines.
+
+For the remaining finite lower bounds
+requiring certificates, triples \((a,b,c)\) below mean \(ax+by=c\)
+with \(b>0\). At each nonparallel crossing \((X/D,Y/D)\), test all other
+forms to exclude triple points and count the lines \(j\) below.
+The initial gaps have excess one at even ranks and the new gap has
+rank \(j+1\). The following Python check prints the five numerical
+columns. At 32 we give two arrangements. The first attains 172.
+The second has \(344\) and \(173\) regions with twelve parallel
+pairs, giving the sharp value 171 at that pair count by
+\eqref{affine}. Indeed a score of 172 requires
+projective simplicity by Corollary~\ref{tight}, and
+\(516=525-k-2D_a=493+3g-2D_p\) with \(g\le k\) forces \(k=9\),
+\(D_a=0\), \(g=9\) and \(D_p=2\).
+\footnotesize
+\begin{verbatim}
+cases = {4: [
+(0,1,-16), (1,1,-12), (2,1,-18), (0,1,-4),],
+8: [
+(8,6,-781), (8,6,-68), (5,9,-518), (5,9,-231), (0,10,-484), (0,10,162),
+(10,2,-424), (-4,9,55),],
+14: [
+(10,2,-424), (10,2,-45), (8,6,-781), (8,6,-68), (5,9,-518), (5,9,-231),
+(0,10,-484), (0,10,162), (-4,9,55), (-4,9,-497), (-6,8,-136), (-9,5,-198),
+(-10,2,-451), (-10,2,176),],
+16: [
+(99,16,-2480), (87,50,-3181), (72,70,-7305), (72,70,-2487), (53,85,-5738),
+(26,97,-7300), (0,100,-9872), (0,100,-2227), (-27,96,-6153), (-49,87,-5756),
+(-65,76,-3260), (-65,76,-9416), (-82,57,-4759), (-98,20,-1126), (-100,2,-1149),
+(-100,2,2550),],
+20: [
+(100,2,-1315), (99,12,-1355), (96,27,-4374), (96,27,3794), (90,43,-178),
+(83,56,-3), (74,67,5476), (74,67,-1893), (58,82,2371), (58,82,4204),
+(35,94,-1415), (35,94,7271), (-9,100,3339), (-33,94,4533), (-70,72,-242),
+(-70,72,8859), (-83,56,5948), (-93,36,3687), (-99,14,8086), (-99,14,-948),],
+22: [
+(62,1,0), (56,1,-8), (75,1,-4), (57,1,-15), (88,1,-20), (61,1,-18), (73,1,-22),
+(52,1,-20), (-92,1,83), (93,1,-102), (34,1,-7), (35,1,77), (46,1,7), (93,1,77),
+(52,1,12), (61,1,24), (50,1,7), (73,1,34), (53,1,2), (70,1,11), (60,1,-1),
+(35,1,-14),],
+24: [
+(98,20,1520), (98,20,4388), (91,41,3011), (84,54,3092), (79,61,1901),
+(79,61,3739), (77,64,2469), (60,80,2349), (32,95,2911), (32,95,36),
+(10,99,-136), (-5,100,-1336), (-13,99,-778), (-13,99,-2621), (-17,99,-1648),
+(-39,92,-3338), (-66,75,-3421), (-66,75,-6287), (-81,58,-4723), (-89,46,-4411),
+(-92,38,-3512), (-92,38,-5348), (-94,34,-4701), (-99,12,-3874),],
+26: [
+(1857,1,-476), (8403,1,4410), (3593,1,-205), (4284,1,444), (2326,1,-1431),
+(8403,1,-1129), (-6515,1,-955), (-1943,1,-1265), (-5270,1,495), (-2692,1,-517),
+(-6515,1,3274), (-859,1,-850), (-1926,1,39), (-114,1,-1239), (-980,1,25),
+(-609,1,-417), (-1943,1,1447), (-127,1,-161), (-859,1,2052), (127,1,-130),
+(-114,1,430), (340,1,-562), (1163,1,708), (1383,1,-235), (2326,1,957),
+(1163,1,-2532),],
+28: [
+(315,1,-202), (-385,1,-1724), (12851,1,15092), (-1606,1,-3073), (762,1,-445),
+(12832,1,7211), (879,1,-807), (-23680,1,451), (311,1,-1426), (-2027,1,-497),
+(779,1,-1882), (-1069,1,-706), (12851,1,-20615), (-490,1,-201), (-1606,1,9297),
+(-366,1,13), (-385,1,311), (-282,1,-461), (-213,1,443), (-132,1,-468), (17,1,904),
+(-2,1,-297), (110,1,132), (17,1,-587), (311,1,307), (250,1,-304), (779,1,918),
+(-213,1,-1385),],
+42: [
+(-13,1,9), (7300,1,9842), (124,1,-30), (-3074,1,-4675), (278,1,16),
+(-1121,1,-2231), (403,1,-45), (-468,1,-1457), (516,1,9), (-34,1,-1183),
+(634,1,-38), (192,1,-1113), (742,1,-18), (414,1,-1197), (964,1,-137),
+(722,1,-1367), (1396,1,32), (1123,1,-1736), (1747,1,-76), (2111,1,-2847),
+(2830,1,256), (7300,1,-9823), (4919,1,-212), (-3074,1,4457), (-12112,1,-191),
+(-1121,1,2014), (-4218,1,561), (-468,1,1288), (-1870,1,52), (-233,1,1096),
+(-1272,1,78), (-34,1,997), (-1033,1,-5), (192,1,982), (-691,1,80), (414,1,1042),
+(-431,1,-11), (722,1,1223), (-243,1,47), (1123,1,1595), (-75,1,1),
+(2111,1,2717),],
+46: [
+(-426,1,220), (29976,1,48878), (-113,1,107), (-11137,1,-19252), (186,1,151),
+(-4547,1,-8647), (586,1,50), (-2485,1,-6001), (948,1,204), (-1191,1,-4531),
+(1309,1,-52), (-260,1,-3858), (1810,1,40), (411,1,-3651), (2274,1,-267),
+(1168,1,-3718), (2695,1,132), (1977,1,-4160), (3461,1,63), (4409,1,368),
+(5467,1,-7684), (6306,1,-76), (9616,1,-13160), (9576,1,1007), (29976,1,-41893),
+(29936,1,-865), (-11137,1,16782), (-53691,1,934), (-4547,1,8174),
+(-15591,1,1515), (-2485,1,5680), (-10772,1,15), (-1191,1,4509), (-6395,1,475),
+(-260,1,4161), (-3390,1,-147), (411,1,4051), (-2523,1,144), (1168,1,4269),
+(-2147,1,21), (1977,1,4866), (-1357,1,281), (3154,1,6203), (-766,1,121),
+(5467,1,9650), (3154,1,-5109),],
+}
+small = [
+(112,0,-1357),(112,0,1681),(106,36,256),(95,60,-319),
+(79,79,-1579),(79,79,2201),(54,98,241),(25,109,191),
+(0,112,1088),(0,112,-2259),(-24,109,-547),(-61,94,7),
+(-79,79,-634),(-79,79,1516),(-94,61,671),(-109,25,-187)]
+dirs = [(981,195),(831,556),(556,831),(195,981)]
+large = [(s*a,b,t*10**6) for a,b in dirs for s in (-1,1) for t in (-1,1)]
+cases[32] = [
+(-9865,1636,-67),(-9436,3311,1875),(-8427,5384,-405),(-7424,6700,1049),
+(-6635,7482,-532),(-3899,9208,-708),(-3899,9208,728),(-536,9986,560),
+(462,9989,-714),(2664,9639,655),(3852,9228,-687),(6703,7421,-504),
+(7806,6250,1176),(8905,4550,-345),(9489,3155,2013),(9918,1281,-81),
+(8391,5440,11258),(9843,1764,11153),(-9768,2141,-10984),(-8229,5681,-10228),
+(-5462,8376,-11713),(-2200,9755,-11315),(2196,9756,-12292),(5037,8639,-9876),
+(8391,5440,-14083),(9843,1764,-12310),(-9768,2141,12186),(-8229,5681,10203),
+(-5462,8376,11057),(-2200,9755,10952),(2196,9756,11309),(5037,8639,11167),]
+second = [(a,a+10*b,c) for a,b,c in small+large]
+for n, lines in list(cases.items()) + [(32, second)]:
+    assert len(lines) == n and all(b > 0 for a,b,c in lines)
+    k, delta = 0, 1
+    for i, (a,b,c) in enumerate(lines):
+        for d,e,f in lines[:i]:
+            D, X, Y = a*e-b*d, c*e-b*f, a*f-c*d
+            if not D:
+                assert X != 0
+                k += 1
+                continue
+            h = [(u*X+v*Y-w*D)*D for u,v,w in lines]
+            assert h.count(0) == 2
+            delta += 1 if sum(x > 0 for x in h) % 2 else -1
+    F, d = n*(n+1)//2+1-k, abs(delta)
+    assert d == n*(2*n+1)//12-1-(lines is second)
+    print(n, k, (F+d)//2, (F-d)//2, d)
+\end{verbatim}
+\end{proof}
+
+\subsection{Odd sizes}
+\begin{corollary}
+We have \(M(1)=0\). For every odd \(3\le n\le35\) the odd ceiling of Section~1 is
+attained except at \(n=11\), where \(M(11)=19\).
+It is also attained at \(n=2m+1\) for all four families of indices
+in Theorem~\ref{alignment}. In particular \(M(37)=232\).
+\end{corollary}
+\begin{proof}
+The first assertion is immediate. To see the infinite families, keep
+the old infinity \(W\) in the construction of Section~\ref{families}
+instead of passing to \(H\). The \(2m+1\) affine lines then have excess
+\(\binom{2m+2}{2}/3-1-\eta\), exactly the odd bound since
+\(\eta=4/3\) when \(3\mid m\) and zero otherwise. This is a consequence of
+the seed constructions from \cite{BBL,PU2} and the signed recurrence.
+
+For the remaining small sizes use the example at \(n+1\) in the table, or the six-pair example at
+36. Passing to the projective closures of its input lines gives projective excess
+at least \(B-W-k\) by the interval count. Take an input line as the
+new infinity and delete it, preserving that projective excess in the
+affine complement. Substitution gives the claimed lower bounds
+except at 13. There the index-six seed and one regular step of
+Lemma~\ref{step} give \(7+21=28\).
+
+At eleven the sweep in Theorem~\ref{twelve} rules out 21. Indeed
+equality in \eqref{aidentity} at 21 would force a simple arrangement
+without parallels and \(D_a=0\). To attain 20 requires
+\(p+Q_f+2D_a=3\). If \(p=3\), either one direction contains
+three lines or three directions have two each. In the former case
+the two strips at one end have opposite colors. In the latter case
+the regions between the rays of a pair at the two ends have
+opposite colors since the nine other lines are transverse.
+Either way the black strip end has a bounded side, contradicting
+\(D_a=0\).
+If \(p=1\), all finite crossings are simple. The small rotation in
+the odd bound increases the excess by one. Finally \(p=0\) requires
+exactly one triple point. Translate one incident line slightly in
+either direction. The six sectors retain their colors, and the one
+new triangle has opposite colors for the two choices, since all
+three incident signs reverse. One choice again gives 21.
+\end{proof}
+
+\subsection{A quantitative bracket test at 36}
+Consider 36 projective lines together with a proposed line at infinity
+\(H\). A search for charts with nine parallel pairs produced 112 tables
+of determinant signs on these 37 labels. We specify the tables by the
+output of \path{02-words36.cpp} piped through \path{02-ranks36.py},
+in that order. Each row lists the signs on increasing triples in
+lexicographic order, with \(H\) last. See \path{attempts/02-thirtysix.md}
+for the geometric restrictions used in the search.
+
+\begin{lemma}
+None of these 112 tables admits a real realization.
+\end{lemma}
+\begin{proof}
+The finite certificates and reproduction commands are in
+\path{proofs/01-rows36.md}. Signed relabelings pair the tables,
+leaving 56 tests. In 55 tests an integer dependence among strict
+logarithmic inequalities suffices. For the remaining test (rows 34 and
+48, counting from one), even the full set of single-product
+comparisons from three- and four-term Grassmann--Pl\"ucker relations
+admits a formal logarithmic assignment, verified in
+\path{proofs/04-log36.md}. We give the additional argument.
+
+For pivot \(e\) write \([ij]=\det(e,i,j)\) using homogeneous line
+coordinates. When the three products in
+\(
+ [ac][bd]=[ad][bc]+[ab][cd]
+\)
+have the same nonzero sign, set
+\[
+ u=\log_2\left|\frac{[ac][bd]}{[ad][bc]}\right|,\qquad
+ v=\log_2\left|\frac{[ac][bd]}{[ab][cd]}\right|.
+\]
+Then \(u,v>0\) and \(2^{-u}+2^{-v}=1\).
+Weighted arithmetic--geometric mean applied to
+\((A+B)2^{-u}/A\) and \((A+B)2^{-v}/B\) with weights proportional to
+positive integers \(A,B\) gives
+\[
+ Au+Bv\ge\log_2\frac{(A+B)^{A+B}}{A^A B^B}.
+\]
+For row 34 take \((e,a,b,c,d)=(11,24,32,25,31)\) in zero-based labels.
+The two integer combinations in \path{01-entropy.txt}, checked by
+\path{01-entropy.py}, bound the corresponding \(u,v\) from below.
+They sum nonnegative multiples of the displayed bounds and ordinary
+positivity inequalities, eliminating equations from zero products.
+Rounding each logarithmic lower bound down to tenths by integer
+powers yields
+\[
+ 10u\ge\frac{130761198145632}{9999731280129}>13,\qquad
+ 10v\ge\frac{97976570249866}{9996497966726}>9.
+\]
+Consequently \(2^{-u}+2^{-v}<0.42+0.54<1\), a contradiction.
+\end{proof}
+The specified infinity label matters. Deleting it from row 20 gives
+a realizable projective type, as witnessed by \path{02-projective36.py}.
+The lemma concerns these tables alone. It leaves the unrestricted
+upper bound at 218.
+
+\subsection{A single triangle change at 106}
+The integer certificate \path{work/1983-4/experiments/01-106.py}
+gives 26 parallel pairs and counts \(3762,1884\), hence
+\[
+ 1878\le M(106)\le1880 .
+\]
+In its zero-based row order consider lines \(18,41,49\). Their
+three pair vertices have the same signs on all remaining rows,
+52 positive. Thus no other line meets their closed triangle.
+Only row 41 is positive at the opposite vertex among the three
+incident rows. The triangle has 53 positive signs, a minority
+face since the raw sign-vector count finds 1884 odd cells.
+
+Consequently a single triangle mutation realizes 1880 if bends
+are permitted. In a small disk neighborhood free of all other
+lines, pass one arc across the opposite vertex, exchanging the
+order of its two crossings. The six sectors on the boundary keep
+their signs and the central sign triple is reversed. This replaces
+a minority face by a majority face. The resulting curves still
+have the same directions outside the disk. We do not know whether
+a straight arrangement realizes this improvement. See
+\path{work/1983-4/attempts/01-106.md} for the exact tests and
+the 53- and 27-line search inputs.
+
+The second integer example in
+\path{work/1983-4/experiments/05-repaired.py} realizes precisely
+this change among the projective signs of the 106 lines while
+retaining 24 of the parallel pairs. It gives \(3763\) versus \(1885\).
+This attains \(1854+k\) at \(k=24\), so by the proof of
+\eqref{projective} the projective difference is \(1854\) and every
+pair has black flanks. Slightly rotating one member of each of any
+chosen subset of pairs preserves the projective arrangement type
+and all remaining flank colors. Hence for exactly \(k\) parallel
+pairs in projectively simple arrangements of 106 lines the sharp
+maximum is \(1854+k\) throughout \(0\le k\le24\).
+
+\subsection{An upper bound when one group surrounds the other}
+\begin{theorem}\label{separation}
+Let \(L,T\) be groups of \(p,t\) lines, respectively, with \(p,t\)
+even, \(p\ge4,\ t\ge2\). Suppose their union is simple projectively
+and all finite vertices of \(L\) lie in a single open affine chamber of \(T\).
+Write \(k\) for the number of parallel pairs and \(k_L\) for the
+number internal to \(L\). Then
+\[
+ \Delta(L\cup T)\le\Delta(L)+\binom t2+k-k_L.
+\]
+In particular, when \(p=t=q\),
+\begin{equation}\label{sepbound}
+ \Delta(L\cup T)\le\lfloor 2q^2/3+q/12\rfloor-1.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Use homogeneous coordinates \((X,Y,Z)\) with original chart \(Y=1\)
+and original infinity \(H\colon Y=0\). Put the origin in the specified
+chamber off all lines, and choose the auxiliary infinity \(Z=0\)
+through it avoiding all projective vertices and meeting \(H\) off
+all the lines. Normalize the factors as
+\[
+ L_j=X-a_jZ-b_jY,\qquad T_i=Y-u_iX-v_iZ.
+\]
+Then \(b_j\ne0\), and \(T_i>0\) at every finite old vertex in the
+original chart. Sweep vertically in \(Z=1\). Both signed projective
+counts equal their auxiliary planar counts because the auxiliary
+infinity intervals alternate. In the even version of \eqref{sign}
+there is also an initial term, the sign of the product of the vertical
+derivatives. Adding the \(T_i\) leaves it unchanged. Every originally
+finite old vertex retains its contribution since \(t\) is even.
+
+Parametrize \(L_j\) in the original chart by
+\((a_js+b_j,1,s)\). On it, all old finite vertices lie in an
+interval where all \(T_i\) are positive. Write \(l,r\) for the
+numbers of originally finite crossings with \(T\) to the left and
+right of this interval. The contribution at a crossing with \(T_i\)
+in the auxiliary sweep is
+\[
+ \operatorname{sgn}\left(b_j \prod_{h\ne j}L_h
+                           \prod_{m\ne i}T_m\right).
+\]
+The product has even degree so evaluation in the original chart
+gives the same sign. On either side of the interval the old product
+has constant sign. The signs of the other new factors in product
+alternate, starting positive at the closest crossing. Thus each side
+contributes zero for an even number of crossings, and otherwise the
+old sign times \(\operatorname{sgn} b_j\).
+
+If \(a_j\) is simple among old hits on \(H\), put
+\(A=\operatorname{sgn}\prod_{h\ne j}(a_j-a_h)\).
+The left and right old signs are \(-A,A\). For \(l+r=t\) the
+two sums cancel. If there is a mixed parallel pair, its new factor
+restricts to a positive constant, and \(l+r=t-1\). The finite sum
+is \((-1)^l A\operatorname{sgn} b_j\). The vertex on \(H\)
+contributes \((-1)^r A\operatorname{sgn} b_j\) because exactly
+the \(r\) right-hand roots have negative derivative along the
+parameter \(s\). This cancels the finite sum.
+
+At an old double hit \(a_j=a_h=a\) put
+\[
+ A=\operatorname{sgn}\prod_{d\ne j,h}(a-a_d),\qquad
+ P=\operatorname{sgn}\prod_i T_i(a,0,1).
+\]
+There is no mixed parallel here. On \(L_j\) the old signs on both
+sides are \(A\operatorname{sgn}(b_j-b_h)\), and \(P=(-1)^r\).
+The mixed sum there is
+\((1-P)A\operatorname{sgn}(b_j(b_j-b_h))\).
+Adding the analogous sum on \(L_h\) gives
+\((1-P)A(1-\operatorname{sgn}(b_jb_h))\).
+The old vertex itself had contribution
+\(-A\operatorname{sgn}(b_jb_h)\), now multiplied by \(P\).
+Thus the net change is \((1-P)A\). This cancels exactly the change
+from \(A\) to \(PA\) in the interval correction on \(H\) in
+\eqref{pidentity}.
+
+Only \(\binom t2\) new pair terms and \(k-k_L\) additional interval
+corrections remain. Each has modulus one, proving the first bound.
+By \eqref{projective} this gives
+\(3\Delta(L\cup T)\le\binom p2-3+3\binom t2+3k\).
+For equal sizes add three copies of \eqref{affine} to eliminate
+\(k\), obtaining \(12\Delta\le8q^2+q-12\).
+\end{proof}
+
+\paragraph{Additional integer witnesses.}
+Here the last column gives the unrestricted ceiling. Only the
+first two rows attain the upper bound \eqref{sepbound}.
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\hline
+\(n\)&\(k\)&\(B\)&\(W\)&\(\Delta\)&\eqref{sepbound}&Theorem~\ref{main}\\
+\hline
+32&12&344&173&171&171&172\\
+40&16&536&269&267&267&269\\
+48&17&772&388&384&385&387\\
+56&18&1050&529&521&524&526\\
+80&34&2136&1071&1065&1069&1072\\
+\hline
+\end{tabular}
+\end{center}
+Use the second 32-line input above. For 40 and 80 run
+\path{experiments/02-forty.py}, for 48 run
+\path{experiments/05-fortyeight.py}, and for 56 run
+\path{experiments/04-fiftysix.py}, all under \path{work/1983-4/}
+with Python 3 and assertions enabled. These scripts check integer
+rows by both a sweep and a sign-vector count. Take the first half
+as \(L\) and the rest as \(T\). For each cross product \((x,y,z)\)
+of two homogeneous rows in \(L\) with \(z\ne0\), and every row
+\((a,b,c)\) in \(T\) written with constant term \(+c\), the test
+\(cz(ax+by+cz)>0\) verifies that the vertex and origin lie on the
+same side. The respective numbers of finite old vertices tested
+are \(116,184,271,374,766\). Thus the theorem proves sharpness at
+32 and 40 under its hypotheses. It imposes no restriction on the
+directions of mixed parallel pairs.
+
+\paragraph{Local changes to the second 32-line witness.}
+A separate obstruction in \path{work/1983-4/proofs/01-support.md}
+gives a candidate lower bound of 22 individual projective triangle
+mutations to reach any straight arrangement of excess 172 from
+this witness. The proof groups mutations sharing pairs of lines,
+and checks which initial faces could change within each group.
+The integer test is \path{work/1983-4/experiments/01-support.py}.
+A mutation passes one triangular face through a triple intersection.
+Ambient isotopies and changes of affine chart cost nothing. Intermediate simple
+pseudoline arrangements are allowed. This bound counts individual
+mutations. The first 32-line input gives an endpoint with the
+required score.
+
+\subsection{A parity refinement for separated groups}
+\begin{theorem}\label{sepodd}
+Under the hypotheses of Theorem~\ref{separation}, if
+\(p=t=q=2r\) for odd \(r\ge3\), then
+\[
+ \Delta(L\cup T)\le\lfloor 2q^2/3+q/12\rfloor-2.
+\]
+\end{theorem}
+In particular the upper bound for 36 lines in this class is 215.
+We make no separation assumption on the seven-pair 36-line witness above.
+
+\begin{proof}
+Use the same coordinates and the same normalization of \(T\).
+Write \(B\) for the open projective chamber with all \(T\) forms
+positive in one lift. Every old line meets \(B\), and all old
+vertices outside it lie on \(H\) by affine separation. Choose old
+black to agree in \(B\) with the final black color. Denote the
+old and final projective black defects by \(D_L,D\).
+Write \(\ell,m,d\) for the numbers of double hits on \(H\) of
+types \(LL,LT,TT\), so \(k=\ell+m+d\). Let \(h\) count the
+double hits flanked by white and \(h'\) those among them involving
+\(T\). Let \(h_L\) count old doubles flanked by old white.
+Call a \(TT\) crossing adverse if its sectors with equal incident
+signs are black. Write \(b\) for their number.
+
+\paragraph{The cost of equality.}
+Put \(u=2\binom q2\bmod 3\in\{0,2\}\) and
+\[
+ A=(4\binom q2-3-2u)/3,\qquad K=(3r+u-1)/2.
+\]
+The right side of \eqref{sepbound} is \(A+K\).
+By the projective edge count \(D_L\equiv u\bmod3\).
+The signed sweep in Theorem~\ref{separation} gives
+\[
+ \Delta=A+k-2c,\qquad c=(D_L-u)/3+h_L+h'+b.
+\]
+Indeed each \(TT\) pair contributes \(+1\) except at adverse
+crossings, by \eqref{sign} with both derivatives positive.
+The signed old affine count is
+\((\binom q2-3-2D_L)/3+\ell-2h_L\) and the additional interval
+corrections sum to \(k-\ell-2h'\).
+
+Suppose \(\Delta=A+K\). Then \(k=K+2c\) and \eqref{pidentity}
+gives \(D=r+u+3c-3h\). At least \(2k-q-h\) black intervals of
+\(H\) have two double endpoints. Indeed \(k-h\) doubles each supply
+two black incidences and the \(2q-2k\) singles supply one each.
+Such intervals are diagonals of distinct black faces, each costing
+at least one defect. Thus \(c+2h\le1\). We have \(h=0\), and
+when \(c=1\) every black face is triangular except for quadrilaterals
+cut diagonally by \(H\). The same incidence argument on the old
+arrangement gives
+\[
+ 2\ell\le r+D_L+h_L\le r+u+3c,\qquad
+ \ell\le(r+u-1)/2+2c.
+\]
+
+\paragraph{Exterior chambers.}
+Each chamber of \(T\) other than \(B\) has two boundary chains
+according to the signs of the incident \(T\) forms, with two
+transition corners. To see this, choose a lift \(O\) inside \(B\)
+with all signs positive and project the closed cone of an exterior
+chamber along \(O\) onto a transverse plane. The image is pointed:
+opposite nonzero projections would give a nonzero vector parallel
+to \(O\) in the cone, impossible since its prescribed signs are
+mixed. The original cone is pointed as well. A positive linear
+functional on the projected cone gives a compact polygon section
+in the original space by setting its pullback equal to one.
+The direction \(O\) runs along the section plane. Upper and lower
+boundaries in this direction are the claimed chains because
+every form increases along \(O\). Each old chord in this chamber
+joins opposite chains: starting in \(B\) and following the old
+line through a lifted half-turn, the \(T\) forms each change once
+from positive to negative. At entry and exit the incident signs
+inside the chamber therefore differ.
+
+\paragraph{No adverse crossings.}
+Suppose \(b=0\). In each exterior chamber the transition corners
+are black and every other corner white. Each chain has an even
+number of chord endpoints by alternation. There must be at least
+two chords since a polygon has at least three corners. Each old
+line visits exactly \(q\) chambers, one per interval between its
+\(q\) crossings with \(T\), by convexity in the polygon model. There are \(\binom q2\)
+exterior chambers and \(q(q-1)\) chord visits, so each has two
+chords. Every white corner lies between their two endpoints on its
+chain. Disjoint chords therefore cut off two black triangles with
+one old side each. Crossing chords give two black quadrilaterals,
+each with an \(LL\) corner adjacent to both mixed corners.
+
+Count the \(2m\) black interval incidences on \(H\) at mixed doubles.
+At most two lie inside \(B\) since \(H\) meets it in at most one
+interval. Outside, the quadrilateral option is impossible: its
+\(LL\) corner lies on \(H\), which cannot also contain an adjacent
+corner. In a triangle the opposite side lies on a \(T\) line
+and \(H\) meets its interior in a single hit. Each single supplies
+only one black incidence. Hence
+\[
+ 2m\le q-2d-m+2\mathbf1_{H\cap B\ne\varnothing}.
+\]
+If \(d=0\), then \(m=k-\ell\ge r\), impossible.
+All \(TT\) parallels have opposite oriented normals since the
+flanks are black and the crossing is favorable. Thus \(H\) misses
+the open \(B\). Now \(3k-q\le3\ell+d\) forces \(d\ge r\).
+Consequently \(d=r,\ m=0,\ \ell=k-r\ge1+2c\).
+At every old double the new product is negative, being the product
+of \(r\) negative pairs. Hence \(h_L=\ell>c\), a contradiction.
+
+\paragraph{One adverse crossing.}
+The only remaining case has \(b=c=1,\ D_L=u,\ h_L=0\), so
+\(\ell\le(r+u-1)/2\). Let \(z\le\ell\) count exterior old vertices,
+and \(v\) the corners of \(B\) black on the inside.
+The black defect \(D_i\) inside \(B\) satisfies
+\[
+ D_i\ge r+D_L-2z+v\ge1 .
+\]
+Indeed the old chords supply \(q+2(\binom q2-z)\) black sides.
+The boundary supplies \(q+v\), since the \(2q\) endpoints delimit
+\(q\) black arcs, subdivided at the black corners. Each old
+black face gives at most two pieces by intersecting its two
+opposite cones with the section for \(B\). If duplicated, both
+pieces meet boundary arcs by connectedness of the old face.
+Thus the black piece count is at most \((q(q-1)-D_L)/3+q/2\),
+giving the inequality. A black quadrilateral inside \(B\) must
+therefore be cut diagonally by \(H\). Hence \(H\) meets \(B\).
+All \(TT\) parallels have similarly oriented normals and are adverse
+since \(h=0\), so \(d\le1\).
+
+Let \(P\) count exterior black faces with only \(T\) sides and
+\(M\) exterior black quadrilaterals with alternating \(L,T\) sides.
+No exterior face can use only old sides since all its corners would
+lie on \(H\). We have
+\[
+ 2z-v=D-D_i+3P-3M,\qquad M\le1+P.
+\]
+For the identity sum twice the number of \(LL\) corners plus the
+number of \(TT\) corners minus the number of old sides over
+exterior black faces. This gives
+\(4z+q(q-1)-v-(q(q-1)+2z)\). On a mixed face it counts the side
+number minus three times the number of runs of old sides, and
+on a pure face it counts all sides. The inequality follows from
+\(D=r+u+3\) and the bound on \(D_i\).
+A pure \(T\) face is an entire exterior chamber of \(T\).
+All corners except its two transitions are adverse. Hence it
+is triangular and \(P\le2\) by the two equal-sign sectors at the
+unique adverse vertex.
+
+Again count mixed incidences. An exterior face with such an
+incidence cannot have an \(LL\) corner on an adjacent vertex.
+An opposite \(LL\) corner would force three old sides and a
+second, adjacent \(LL\) corner. Thus a triangle requires one
+single \(T\) hit. A quadrilateral joins the mixed double
+diagonally to a \(TT\) double or has alternating sides with
+both endpoints mixed. If \(d=1\), each pure \(T\) triangle
+uses one incidence at the adverse double and one single \(T\)
+hit opposite, unavailable to mixed doubles. This gives
+\[
+ 2m\le2+(q-m-2d)+2d+2M-2dP,\qquad
+ 3m\le2r+4+2(1-d)P .
+\]
+But \(m=k-\ell-d\ge r+2-d\), impossible for either \(d=0\)
+or \(d=1\) since \(r\ge3\).
+\end{proof}
+
+\subsection{Restrictions on the sizes of separated groups}
+\begin{theorem}\label{sizes}
+Let \(n=p+t\) be even with \(p,t\ge3\). Suppose \(L,T\) have
+\(p,t\) lines respectively, their union is simple projectively,
+and all finite vertices of \(L\) lie in a single open affine chamber
+of \(T\). Suppose the union attains \(\lfloor n(2n+1)/12\rfloor-1\).
+If \(p\) is even then \(p\le10\). If \(p\ge13\), then either
+\[
+ p\le 2n/5+1 \qquad\text{or}\qquad p=t=q,\quad
+ q\text{ odd},\quad q\not\equiv1\pmod3 .
+\]
+In the second case all parallel pairs are internal to \(T\).
+There are \((q-1)/2\) of them and all their strips contain the
+specified chamber. Adjoining infinity to \(L\) gives a simple
+projective arrangement with every black face triangular, taking
+the color agreeing with the full majority in the chamber.
+\end{theorem}
+
+Thus at 26 the unrestricted maximum cannot be attained by such
+a split into thirteens. At 106 a split into two groups of 53
+attaining 1880 would need 26 parallel pairs of the indicated kind.
+
+\begin{proof}
+Retain the notation of Theorem~\ref{sepodd}, now allowing odd groups.
+We first work without the ceiling hypothesis. Write \(\Delta_L\)
+for the signed old affine excess, coloring to agree with the full majority in
+the specified chamber, and set
+\[
+ E=D+3h,\qquad F=D_a(L)+2\ell,\qquad s=t-p .
+\]
+For even \(p\), \eqref{aidentity} and \eqref{pidentity} give
+\(F=p/2+D_L+3h_L\). For odd \(p\), use \(L\cup\{H\}\) with black
+defect \(D_0\). The \(\ell\) triple points cost three each in
+the projective count, so
+\[
+ 3\Delta_L=\binom{p+1}2-3-3\ell-2D_0,\qquad F=D_0+3\ell.
+\]
+
+\paragraph{The signed sweep.}
+For both parities we have
+\begin{equation}\label{split-signed}
+ \Delta=\Delta_L+\binom t2+m+d-2b-2h',\qquad
+ E-F=3(b+h')-s(t-1)/2 .
+\end{equation}
+The second follows from the first by the old affine and full
+projective identities. The first for even groups follows from
+the sweep in Theorem~\ref{separation}.
+For odd groups perform the same vertical sweep in \(Z=1\), comparing
+with the projective arrangement of \(L\) plus \(H\), with factor \(Y\)
+for \(H\). Its projective signed count equals \(\Delta_L\) since
+deleting this input at infinity gives that affine coloring in \(Y=1\).
+The auxiliary infinity is generic, so the alternating interval
+correction vanishes in both arrangements. Both initial terms agree. The
+finite old pair terms agree since the new product and the old \(Y\) are
+positive on their representatives in \(Y=1\).
+
+Use the notation of the preceding sweep, with \(X=a_jw+b_j,\ Y=1,\ Z=w\)
+on old line \(j\), and let \(l_j,r_j\) count finite mixed crossings to
+the left and right of its old vertices. At a single old hit put
+\(A=\operatorname{sgn}\prod_{h\ne j}(a_j-a_h)\). The old remaining sign
+at both extremes is \(A\). An odd-length side contributes
+\(A\operatorname{sgn}b_j\), an even side zero. Without a mixed parallel
+one side has odd length. With one, both lengths have the same parity and
+the mixed parallel vertex contributes \((-1)^{r_j}
+A\operatorname{sgn}b_j\). In either case the total is
+\(A\operatorname{sgn}b_j\), precisely the old \(j,H\) term.
+
+For an old double \(a_j=a_h=a\), let \(A=\operatorname{sgn}\prod_{i\ne
+j,h}(a-a_i)\) and \(P=\operatorname{sgn}\prod_i T_i(a,0,1)\). The old
+triple \(j,h,H\) contributes zero because the sweep adds two adjacent
+gaps of opposite signs there. The two extremes of line \(j\) now have
+opposite remaining signs, the right one
+\(A\operatorname{sgn}(b_j-b_h)\). Exactly one side has odd length and
+\(P=(-1)^{r_j}\). Thus the total mixed contribution there is
+\[
+ -PA\operatorname{sgn}(b_j(b_j-b_h)).
+\]
+Together with the analogous term for \(h\) and the new old-pair term
+\(-PA\operatorname{sgn}(b_jb_h)\), this gives \(-PA\). The affine chart
+correction for this double is \(PA\), canceling that change. Only the
+new pair terms and new interval corrections remain, proving
+\eqref{split-signed}.
+
+For \(p>t\) use \eqref{split-signed} with \(m+d\le t\) and
+\(3\Delta_L\le p(p+1)/2-3\), by the preceding identities. Put \(n=2q,\
+p=q+x,\ t=q-x\), \(1\le x\le q-1\). Thus
+\[
+ 6\Delta\le4q^2+4q-4qx+4x^2-2x-6.
+\]
+The right side is convex in \(x\), giving \(4q^2-4\) at 1 and
+\(4q^2-2q\) at \(q-1\). This excludes the ceiling for \(n\ge16\).
+
+\paragraph{Interior and exterior charges.}
+Use the projective chamber \(B\) of \(T\) containing the specified
+affine chamber, lifted so all \(T\) signs are positive. A compact
+polygonal section exists by pointedness. Call its side count \(f\) and
+the number of corners black on the inside \(v\). Let \(z\) count old
+crossings exterior to \(B\), necessarily on \(H\). Let \(h_i,h_o\) count
+white-flanked old doubles inside and outside. No old crossing lies on
+the boundary. Each old line has at least one finite old crossing and
+cuts \(B\) in a chord. All finite old crossings in this lift are on the
+positive side of \(H\), by our choice of sign for \(H\).
+
+Let \(B_a\) count old affine black regions and \(B_i\) black pieces
+inside \(B\). The portion of \(B\) on the positive side of \(H\) is the
+specified affine chamber, and there are at most \(B_a\) black pieces
+meeting it by convexity. Every other black piece has a chord edge.
+Indeed join an interior point to a generic point in a different piece
+and take the first crossing. Starting on such an edge and following its
+chord toward a finite old crossing, one meets \(H\) before any
+positive-side old crossing. If this point on \(H\) is no old double, the
+piece reaches the positive side. At an old double, only the sector
+wholly on the negative side can fail to reach the positive side. If
+black this requires a white-flanked double. Hence \(B_i\le B_a+h_i\).
+
+Chord edges count once each for the interior black pieces, totaling
+\(p+2(\binom p2-z)\). Black boundary arcs give \(p+v\) sides. As
+\(3B_a=p(p+1)-2\ell-D_a(L)\) by the affine count, interior defect
+satisfies
+\[
+ D_i\ge F-2z+v-3h_i.
+\]
+
+Each black-flanked exterior old double on \(H\) costs two exterior
+defect units. In affine coordinates its two incident black sectors each
+use opposite affine ends of the parallel lines. The first vertex along
+either bounding ray, starting at the double, must be mixed because the
+lines enter \(B\) before reaching any finite old crossing. No single
+\(T\) line supplies both first vertices. Indeed its form is positive at
+every finite old crossing, so on the two parallel lines it can cut off
+empty outgoing rays only in the same direction. Both incident black
+faces are therefore nontriangular. If one exterior face carries two such
+doubles, it has at least six sides, since adjacent old doubles on \(H\)
+would force a line of the arrangement to equal \(H\). The two runs of at
+least two old sides need two separating \(T\) sides. There cannot be
+three such doubles on one face by convexity.
+
+Also charge one unit for each gap, black on the outside, between
+consecutive old chord ends along a single side of \(B\). There are at
+least \(p-f\) such gaps since the \(2p\) arcs alternate and at most
+\(f\) contain corners. They use distinct exterior faces. Indeed the
+chambers across different sides have different sign vectors even up to
+reversal, and a face cannot use two disjoint edges of one side. A
+triangular face here must have a white-flanked old double at its apex by
+the ray argument, so all triangular exceptions together cost at most
+\(2h_o\). A nontriangle carrying one already charged double and such a
+gap has at least five sides. In a quadrilateral with an old double and a
+gap the cyclic letters would be three old lines and one new, forcing two
+consecutive old doubles. A face with two charged doubles already has at
+least six sides. Hence the gap charge can be paid in addition to the
+double charge. Writing \(D_o=D-D_i\), this gives
+\[
+ D_o\ge2(z-h_o)+\max(0,p-f-2h_o).
+\]
+In particular \(E\ge F\).
+
+\paragraph{At the ceiling.}
+Assume now the excess attains the ceiling. Put \(q=n/2\),
+\(C=\binom n2\), \(u=2C\bmod3\in\{0,2\}\).
+Then \(D\equiv u\bmod3\) by the projective edge count. The
+ceiling is \((C-3-2u)/3+\lfloor q/2\rfloor+u/2\).
+Writing \(D=u+3j\), the projective identity forces
+\(k=\lfloor q/2\rfloor+u/2+2j+2h\).
+As in Theorem~\ref{sepodd}, \(D\ge2k-q-h\), so
+\(j+3h\le q\bmod2\). Thus \(h=0,\ D\le5\), and for \(D>2\)
+all nontriangular black faces are quadrilaterals cut diagonally by
+\(H\). From \(F\le D\), even \(p\) forces \(p\le10\).
+Henceforth take \(p\ge13\), necessarily odd, and \(p\le t\)
+by the signed sweep bound.
+
+In fact \(f\ge p-2\). If \(D\le2\) this follows from the gap
+charge. Otherwise each of the gaps counted above borders a
+quadrilateral with alternating sides, since a gap needs two
+old sides and three would force consecutive old doubles.
+A diagonal through this quadrilateral hits one endpoint of the
+gap. There are at most two such hits on the boundary of \(B\),
+since \(H\) is transverse there and different gaps black on
+the outside have distinct endpoints.
+
+If \(s\ge2\), follow a lifted half-turn on a supporting line of
+\(B\), starting in its side with the remaining \(T\) forms positive.
+At successive \(TT\) vertices the remaining \(T\) product
+omitting the two incident factors alternates. Unless either
+vertex is adverse the old product must therefore alternate too,
+forcing an intervening old hit. A supporting line with \(b_i\)
+adverse vertices has at least \(t-2-2b_i\) old hits off its
+side. Summing over sides gives
+\[
+ 2p\le (2-s)f+4b .
+\]
+Use \(f\ge p-2\) and \eqref{split-signed} to get
+\[
+ s(p-2s+2)\le 4D+6(s-2)\le6s+8.
+\]
+Thus \(s=2\) is impossible. For \(s\ge4\), odd \(p\) gives
+\(p\le2s+5\), equivalently \(p\le 2n/5+1\).
+
+\paragraph{Odd balanced groups.}
+It remains to take \(p=t=q\). By \eqref{split-signed} we have
+\(D=D_0+3\ell+3b\), so \(D_0\equiv u\bmod3\) and
+\(j=(D_0-u)/3+\ell+b\). Write \(K=(q-1+u)/2\), so \(k=K+2j\).
+Let \(I=1\) if \(H\) meets \(B\) and \(0\) otherwise.
+
+For \(b=0\), the exterior chamber argument in Theorem~\ref{sepodd}
+applies unchanged since the sign transitions concern the product of all
+\(2q\) forms. Every exterior chamber has an even positive number of
+chords, and the average is two. Its black corner pieces are either
+triangles with one old side or quadrilaterals with an old crossing. The
+latter cannot supply a mixed endpoint on \(H\), since the old crossing
+lies on \(H\) and is adjacent to both mixed corners. Thus
+\[
+ 2m\le q-m-2d+2I,\qquad m\le q-2(k-\ell)+2I .
+\]
+If \(d=0\) then \(m=k-\ell\ge K\ge5\), whereas this bound gives
+\(m\le3\). Hence \(d>0\), and all \(TT\) pairs have opposite oriented
+normals since \(h=b=0\). Thus \(I=0\) and \(m\le
+1-u-4j+2\ell\le1-u-2j\), forcing \(u=j=\ell=D_0=0\).
+
+To exclude \(m=1\), argue as follows. Every \(T\) line supports \(B\).
+Indeed start on a supporting side and follow a lifted half-turn along
+its line. At successive crossings the remaining \(T\) sign omitting the
+two incident factors alternates. Favorability forces the \(L\) product
+to alternate too. Thus at least \(q-2\) old hits lie off the side,
+leaving at most two there. The \(2q\) ends of old chords force all \(T\)
+lines to support.
+
+Make the mixed parallel lines vertical. Each incident black triangle has
+a \(T\) side opposite the double. These are distinct lines \(U,V\),
+since each supplies a single hit. They give the lowest and highest
+intersections on the old vertical. Hence \(U\) is positive above its hit
+and \(V\) below its hit, since the old vertical meets the specified
+chamber. Their order reverses on the new vertical. In either triangle
+the two vertical edges extend to opposite affine ends because \(H\) cuts
+its opposite side in the interior. No point on the new vertical makes
+both forms positive. This contradicts support, since \(H\) misses \(B\)
+and a supporting side has finite points in the affine closure. Thus
+\(m=0\).
+
+If \(b=1\), then \(j=1,\ \ell=0\). The \(2m\) black incidences at mixed
+doubles can use at most two incidences in \(B\), one per chord end, and
+at most \(2(3+u)\) on quadrilateral diagonals. Each exterior triangle
+contributing a mixed incidence must use a single \(T\) hit because no
+exterior \(LL\) crossing exists. Thus
+\[
+ 2m\le q-m-2d+2I+2(3+u),\qquad m\le3+u+2I .
+\]
+If \(I=1\), every \(TT\) double has similarly oriented normals and is
+adverse, so \(d\le1\). Then \(m\ge(q+1+u)/2>5+u\) since \(q\ge13\) and
+\(u\le2\). If \(I=0\), the number of new single hits \(q-m-2d=m-3-u\) is
+nonnegative. Hence \(m=3+u\), using all quadrilateral ends for mixed
+doubles and all mixed incidences on quadrilaterals. Thus each mixed hit
+must have mixed neighbors on both sides in the cyclic order, impossible
+since there are other hits.
+\end{proof}
+
+
+
+\subsection{How many old vertices must lie outside a chamber?}
+
+The preceding obstruction to complete separation has a quantitative
+counterpart which applies even when the arrangement has no prescribed
+symmetry or alignment.
+
+\begin{theorem}\label{walk}
+Take a simple projective arrangement of \(p+t\) lines split into two
+groups \(L,T\) of sizes \(p\ge3\) and \(t=p+s\), with \(s\ge2\) even.
+Designate either color black, with projective defect \(D\). Fix
+\emph{any} open chamber of \(T\), and let \(M\) count the vertices
+of \(L\) outside it. Then
+\[
+ 12M+4D\ \ge\ s(p-2s+2)+2p\,\mathbf{1}_{2\mid p}.
+\]
+The same holds for any open affine chamber, counting only finite
+old vertices, if every double hit on infinity has black flanks.
+\end{theorem}
+
+For instance, in a hypothetical arrangement attaining the affine
+ceiling all double hits have black flanks and \(D\le5\).
+For \(s=p/4+O(1)\), every such split and chamber then misses
+at least \(p^2/96-O(1)\) old vertices. The proof develops the binary
+sorting argument in \path{attempts/03-columns.md} and the reflected
+walks in \path{attempts/04-walk.md}.
+
+\begin{proof}
+A change of chart with generic infinity disjoint from the chosen
+closed projective chamber reduces the projective statement to the
+affine one. Such a chart is obtained by taking the sum of the
+new forms oriented positively on a lift of the chamber as the
+affine denominator, then perturbing slightly. Work in the affine
+setting, calling the chamber \(B\). First suppose every old line
+meets \(B\). Orient the new forms positively there, and let \(b\)
+count adverse \(TT\) crossings as above.
+
+\paragraph{Disjoint cuts.}
+Choose a closed convex polygonal disk in \(B\) containing an interior
+point on each old line, its boundary avoiding all vertices. In the
+sphere covering the projective plane, remove the interiors of the
+two lifted disks. Each old line leaves two arcs across this annulus,
+directed from the boundary where all new signs are positive to the
+one where they are negative. Each new great circle meets each such arc
+once, changing its sign from positive to negative, since there are
+only two intersections on the original great circle.
+
+At every remaining old crossing smooth the two strands in a small
+disk disjoint from the new circles. Use the unique noncrossing
+matching respecting orientations, equivariantly at antipodes.
+The result consists of \(2p\) disjoint directed cuts between the
+boundaries and possibly closed curves. All changes of each new sign
+are still from positive to negative. Hence each cut meets each new
+circle once, and the closed curves meet none. Each closed curve
+bounds a disk in the annulus, since otherwise it would separate
+the ends of a cut. Its disk contains no new circle, since these are
+essential. Discard the closed curves.
+
+The sign of the old product at new crossings is now constant between
+successive cuts and alternates across them. Indeed the alternating
+signs on the boundary of each smoothing disk extend across its
+interior by changing sign at the smoothed strands, and discarding
+a closed curve only reverses the coloring in its disk. The antipodal
+map preserves cyclic order of cuts, reversing orientation and
+exchanging the boundary components. No cut is fixed as a set, by
+the fixed point property of an interval. Thus antipodes shift the
+cuts by \(p\). Take \(p\) consecutive disks between successive cuts,
+called columns. They contain one lift of each \(TT\) crossing.
+Each new circle meets the cuts in cyclic order, and the final order
+of circles on the directed cuts reverses the initial order.
+
+\paragraph{Sorting.}
+In each column direct the new wires from entrance to exit.
+Their crossings admit an ordering respecting all wire directions.
+Indeed a simple directed cycle minimal by inclusion cannot have an
+inward branch at a vertex. Following that branch, forward or backward
+to its next meeting with the cycle, would cut off a smaller directed
+cycle. Thus the cycle must turn at every vertex, always to the same
+side. But the oriented crossing of two wires is determined by their
+order at the entrance since they meet at most once. So these turns
+strictly increase the entrance ranks throughout, or strictly decrease
+them throughout, a contradiction.
+
+Process the crossings in this order. Each swap is adjacent, since
+both incoming strands are on the same side of every third wire,
+and their relative order with it is updated precisely at a crossing.
+Number the slots between consecutive wires from \(0\) to \(t-2\)
+from the positive end. At a swap in slot \(i\), the \(i\) preceding
+wires are precisely those with negative forms there. Thus the
+adverse slots have one parity per column, alternating in consecutive
+columns by the old product sign. Each pair swaps exactly once over
+the \(p\) columns.
+
+\paragraph{Reflected walks.}
+Put \(a=s/2\). Consider a walk \(y_0,\ldots,y_p\) in the slots with
+unit steps, starting in the adverse parity of column zero, and
+ending at \(t-2-y_0\). At least \(a\) swaps in total occur at
+the sites \((c,y_c)\), \(0\le c<p\).
+
+Indeed, suppose there are at most \(a-1\). Mark the first
+\(r=y_0+1\) initial wires as ones and the others as zeros.
+Each mixed swap changes \(10\) to \(01\). Ignore swaps of equal
+bits, retaining token order within each kind. Number ones from the
+right and zeros from the left. Tokens \(i,j\) of opposite kinds
+exchange in slot \(r-i+j-1\), after the exchanges \((i-1,j)\)
+and \((i,j-1)\) whenever present.
+
+Follow these exchanges starting at \((1,1)\), increasing \(i\)
+for left steps and \(j\) for right steps. At step \(c\) maintain
+an exchange in slot \(y_c\) in a column numbered at least \(c\).
+While its column equals \(c\), insert a left step followed by
+a right step, returning to the same slot. Each insertion consumes a
+distinct exchange at a counted site, so at most \(a-1\) are needed.
+Both indices stay in range since the prescribed walk alone has
+\(r-a\) left steps and \(t-r-a\) right steps. Once the column
+exceeds \(c\), follow the prescribed step to \(y_{c+1}\).
+This would produce an exchange in column at least \(p\), impossible.
+
+Take the periodic walk from \(a-1\) to \(a-1+p\) and back.
+Of its \(2p\) shifts, \(p\) have the required starting parity.
+Each reflects after \(p\) steps and each site appears at most twice.
+All counted swaps are adverse. Consequently
+\[
+ 2b\ge ap.
+\]
+
+\paragraph{Returning to the signed sweep.}
+Dilate the new lines about a generic point of \(B\) until the
+expanded chamber contains all finite old vertices, then contract
+back. Track the signed sweep with the fixed black color. Initially
+\eqref{split-signed} applies. At a crossing event of type \(LTT\)
+the two mixed terms cancel on each side, since the new forms on
+the old line are positive at a common point and hence have the same
+derivative sign near their common root. The \(TT\) term is already
+tracked by \(b\). At an \(LLT\) event the signed excess changes
+by two in absolute value as a small triangle reverses color.
+All events can be taken separately by generic perturbation preserving
+parallel directions, incidence signs and the strict chamber tests.
+
+At each fixed old vertex the changes alternate. On both old lines
+fix points in the original chamber. Just before each event at this
+vertex the moving wall meets both lines on the rays pointing away
+from those points. Thus the old sector of the disappearing triangle
+is fixed, while the sign of the new product at the vertex changes
+once per event. The net increase from all \(LLT\) events is at most
+\(2M\). Directions and flank colors at infinity are unchanged, so
+\eqref{split-signed} gives
+\[
+ F\le D+3(M-b)+s(t-1)/2 .
+\]
+Since \(F\ge p\,\mathbf{1}_{2\mid p}/2\), the bound follows.
+
+Finally suppose \(r\ge1\) old lines miss \(B\). Move them to the new
+group, leaving the chamber unchanged. At least
+\(R=r(p-2)-\binom r2\) missed vertices disappear from the count, and
+at least \(p-2\) from just one such line. Write \(J=s(p-2s+2)+
+2p\,\mathbf{1}_{2\mid p}\). Assume \(J>0\), so \(s<p/2+3\).
+Since \(J\le(p+2)^2/8+2p\), we have \(J\le12(p-2)\) for
+\(3\le p\le20\). For \(p>20\) and \(r\ge p/10\),
+\(12R\ge6r(p-3)\ge J\). Otherwise the preceding case applies
+with \(p-r\) and \(s+2r\), giving after dropping the parity term
+\[
+ 12M+4D-J\ge r(14p-9s-14-16r)-2p>0 .
+\]
+\end{proof}
+
+
+\subsection{Symmetry restrictions}
+\begin{lemma}\label{invol}
+Suppose \(4\mid n,\ 3\mid C,\ n\ge8\). An arrangement attaining
+the even ceiling admits no affine symmetry of order two.
+\end{lemma}
+\begin{proof}
+By Corollary~\ref{tight} the projective arrangement is simple,
+exactly \(n/4\) directions are paired and all black affine faces are
+triangles or wedges. Every double hit on the line at infinity is
+flanked by black intervals. Two double hits cannot be consecutive:
+the intervening interval would join two vertices of a black
+projective triangle through its interior.
+
+The involution preserves colors since \(\Delta>0\).
+It has a fixed point by taking midpoints.
+In suitable coordinates it is a half-turn or a reflection.
+A half-turn would put all \(n/2>2\) unpaired lines through the center.
+For a reflection take its axis to be \(y=0\). The axis itself cannot
+be present. Any two interchanged lines intersect on it projectively,
+and at most two vertical lines could be fixed in addition to the
+axis. Thus the only possible fixed lines are vertical, and occur in
+number zero or two. A horizontal pair, if present, is interchanged.
+
+First suppose two verticals \(x=a,b\) occur, \(a<b\).
+Near vertical infinity the two outside regions at the top are black.
+Since these are wedges, the highest nonvertical line on the far left
+stays highest up to \(a\), and the highest on the far right stays
+highest back to \(b\). They have opposite slopes and are interchanged
+by reflection, because the neighboring directions of the vertical
+pair are single. Call the lines \(L,L'\). They are the top and
+bottom lines at \(a\) and have exchanged roles at \(b\). Hence
+they meet on the axis at an abscissa \(c\in(a,b)\).
+
+Inside the strip the region at the top is white. Down to a generic
+point on the axis one crosses exactly \((n-2)/2\) lines, an odd
+number. Thus the axis just left of \(c\) lies in an invariant black
+face. This face is bounded: the strip bounds its horizontal extent
+and the two lines \(L,L'\) bound its vertical extent. Its triangle
+must have third side fixed under reflection, hence on \(x=a\).
+This would join the top and bottom crossings on that vertical by
+one edge, impossible with the other lines between them.
+
+Now suppose no vertical occurs. Every nonhorizontal mirror pair
+forms an upward V with vertex on the axis. There are at least two
+such vertices. Between consecutive vertices the axis lies in a white
+face. Indeed an invariant wedge meets its symmetry axis in a ray,
+and an invariant triangle would require a fixed side. The axis color
+is unchanged across a double crossing, so the upward sector of
+every V is black.
+
+Choose a V of smallest positive absolute slope. A larger absolute
+slope exists since at most four lines have a given positive absolute
+slope and at most two lines are horizontal. Its upward black
+sector cannot extend as a wedge, since a line of larger absolute
+slope would enter the wedge at large height. Its triangle needs
+a base of strictly smaller absolute slope to meet both upward rays.
+Thus a horizontal pair exists. The chosen V is unique since both
+directions next to that pair are single. Its contacts with the upper
+horizontal must be consecutive since they bound the base. They must
+also be the two extreme contacts. Indeed on both ends of that
+horizontal the black wedge above it has as its other side the
+neighboring direction, hence the corresponding arm of this V.
+Other nonhorizontal lines cross the same horizontal, a contradiction.
+\end{proof}
+
+\paragraph{An obstruction to a symmetric construction at 28.}
+Conditional on the symmetry classification in
+\cite[Definition 5.10 and Table 2, p.~34]{PU}, every maximizer at
+28 has trivial affine symmetry group. Indeed Corollary~\ref{tight}
+forces 7 parallel pairs and a simple projective arrangement with all
+black faces triangular. Taking any input line as infinity produces
+a perfect arrangement at 27 as in the twelve-line proof. The reported
+projective symmetry groups for these diagrams are trivial or cyclic
+of order three. An affine symmetry acts on the projective diagram,
+and the action is faithful since four lines in general position form
+a dual projective frame. But an affine transformation of order three
+has a fixed point by averaging an orbit and its linear part has no
+real invariant line. It would have to partition 28 lines into triples.
+This consequence of the table is independent of the direct extremum
+proof, which requires no external enumeration.
+
+\clearpage
+\section{Sources, status and verification}
+\small
+The English statement and Tabachnikov's comment
+\cite[pp.~50, 423]{Arnold} were checked against the supplied scan.
+The latter points to Chekanov's 1986 asymptotic study. The 2012 account
+by Bel\"ev, Parpalak and Utkin \cite[(23), pp.~17, 34--41]{BPU}
+gives the affine bound for ordinary finite crossings with paired
+parallels. Combining it with their comparison to the preceding odd
+size, as in their \S8.2, already implies the numerical even ceiling
+in that setting. Their Theorems 1 and 2 also discuss reductions of
+degeneracies. Our identities quantify the loss directly in the original
+arrangement. In particular we need no assertion about realizability
+after changing an abstract wiring diagram.
+
+The \(n=12,k=4\) entry of \cite[p.~34]{BPU} gives 23, and the
+\(n=22,k=5\) entry on p.~35 gives 81. We claim no priority for
+these scores. The \(n=26,k=7\) entry on p.~36 gives 113.
+These are wiring results in \S8.1, distinct from the straight
+drawings supplied for some cases in Appendix A.1. The authors
+describe complete even computations through 26 on p.~41. At 28, p.~36 lists an unmarked 130 for seven pairs and a marked 131 for eight. Our seven-pair witness gives 132. At \(n=30,34\) their p.~37 entries for \(k=7,8\), respectively, are
+unmarked scores of 149 and 190. Our straight families give 151 and
+194 there. Their p.~38 table lists 237 for \(n=38,k=9\), whereas
+the reflected index-eighteen construction gives 241.
+At 32 the best scores listed on p.~37 are 170, with 169
+listed for twelve pairs. Our two straight arrangements give
+172 with nine pairs and 171 with twelve. At 40 the best listed score on p.~38 is
+266, with nineteen pairs. Our adjusted twenty-line arrangement with
+ten new pairs gives 267, sharp at sixteen pairs by \eqref{affine}.
+At powers of two \cite[\S6.5]{BPU} already describes constructions
+with \(n/2-1\) parallel pairs. Both of our thirty-two-line witnesses use
+fewer pairs.
+
+\paragraph{A distinction at 32.}
+The wiring table comparison above concerns the reported scores in
+\cite[p.~37]{BPU}. In the supplementary experiments,
+\path{work/1983-4/experiments/03-chirotopes.py} produces 25 labeled
+sign tables. For each, an adjacent-swap sweep constructs a wiring
+diagram with nine parallel pairs and \(346\) versus \(174\) regions.
+The initial 33 gaps contribute a signed sum of one. Each of the
+487 swaps starts one new region, of sign \((-1)^j\) for a swap
+between ranks \(j,j+1\) counted from one. The resulting absolute
+difference is \(172\).
+
+None of these particular sign tables, including the designated
+line at infinity, admits a straight realization. For each table
+write \(x_{ijk}=\log|\det(v_i,v_j,v_k)|\) for the nonzero brackets
+of hypothetical homogeneous line coordinates. When the two terms
+on the right of
+\[
+ [eac][ebd]=[eab][ecd]+[ead][ebc]
+\]
+have the same nonzero sign, the left product has strictly larger
+absolute value than either. A zero summand instead gives equality
+of the other two products. The checker
+\path{work/1983-4/experiments/01-nine.cpp} uses these linear
+constraints on the \(x_{ijk}\). After eliminating equalities it
+verifies a nonzero nonnegative integer combination of strict rows
+whose sum is zero. See \path{work/1983-4/proofs/01-nine.md}
+for reproduction and \path{work/1983-4/attempts/03-nearseparation.md}
+for the wiring construction. We make no priority or exhaustiveness
+claim. The straight example in Section~\ref{finite} has a different sign table.
+
+\paragraph{Odd sizes.}
+The enumeration in \cite[pp.~1--2]{PU} concerns odd pseudoline
+arrangements. The companion paper \cite[\S\S4--5]{PU2} gives
+straight configurations for an odd series. Neither triangle counts
+alone nor an abstract wiring diagram certifies a straight even case.
+
+\paragraph{Provenance and checks.}
+All companion paths here are relative to \path{work/1983-4/}.
+The finite witnesses at 14, 16, 20 and 24 are rational reconstructions
+from \cite[Appendix A.1, Figs.~39, 41, 45, 48]{BPU}. The eight-line
+example is a subset at fourteen. The examples at four and twelve
+come from integer searches. The examples at 22, 26, 28, 42 and 46 use searches over projective cuts followed by numerical
+adjustment and integer rounding. For 22, 42 and 46 the starting data
+were derived from \cite[Appendix B, Tables 1--2]{PU2}. At 26 the
+starting diagram is class \texttt{P25-1hqv0u67inm89}, line 2311 of
+\path{data/exhaustive/25-b5.skip5.uniq-p.txt}. At 28 it is
+\texttt{P27-36pfbnm4gj1wb}, line 831 of the decompressed
+\path{data/exhaustive/27.uniq-p.txt.zst}. The data are from
+\url{https://github.com/parpalak/pseudoline-algorithms}
+cited in \cite[ref.~25]{PU}.
+For 54 the seed was class \texttt{P27-1xlxif1e1n6zb}, line 47489 of
+the same file. The search varied the directions and offsets of
+the 27-line arrangement together with those of a second group
+having thirteen parallel pairs. See \path{attempts/05-fiftyfour.md}. The 82- and 90-line searches started with projective types
+from the 42- and 46-line examples, respectively. See
+\path{attempts/05-aligned.md} for details and the individual
+gallery references. The search at 162 used the gallery's
+161-line arrangement with its infinity line adjoined, as detailed
+in \path{attempts/05-162.md}. Only the resulting integer rows enter the check.
+To find the first 32-line example we split the lines into two
+groups of sixteen. We searched crossing orders in which the
+first group has one parallel pair, the second has eight, and
+only six finite vertices of the first group lie outside the
+second group's chamber containing the origin. Four vertices have
+one separating line each and two have three each. We optimized
+directions and offsets for the resulting determinant signs, keeping
+the specified pairs parallel, then rounded the coefficients.
+See \path{experiments/02-thirtytwo.py} for an independent count and
+the six separation tests. No completeness claim for this search
+enters the result.
+For the second 32-line example the first sixteen rows
+come from adjusting the directions in the sixteen-line example,
+and the next sixteen form eight parallel pairs with rounded regular
+directions. This modification of the doubling method retains four
+old parallel pairs. See \path{attempts/04-shared-axis.md} for the
+idea. For the larger examples under Theorem~\ref{separation},
+see \path{attempts/02-interlace.md}, \path{attempts/05-fortyeight.md}
+and \path{attempts/04-fiftysix.md}. The proof of that theorem is
+developed in \path{attempts/04-separated.md}. For the stricter
+bound of Theorem~\ref{sepodd}, see \path{attempts/04-thirtysix.md}
+and the exterior counts of \path{attempts/02-hull.md}.
+For Theorem~\ref{sizes}, see \path{attempts/01-size.md}
+and \path{attempts/01-odd-separation.md}.
+\newpage
+\paragraph{Reproduction.}
+The searches are described in \path{proofs/04-even.md} and
+\path{attempts/05-census.md}. For independent counts run
+\path{experiments/04-even.py} and
+\path{experiments/05-count.py} (option \verb|--verify|). The alignment and signed sweep are developed in
+\path{attempts/02-alignment.md} and \path{attempts/02-signed.md}.
+See \path{attempts/04-recursion.md} for the angular recurrence,
+\path{attempts/04-seed.md} for the interlacing argument and
+\path{attempts/04-shared-axis.md} for its iteration.
+See \path{attempts/01-binary.md} for an additional average over sizes.
+The rational tests in \path{experiments/12-doubling.py} agree with
+the family formula at \(6,10,18,30,34,58,66,114\).
+The computer checks supplement the family proof. The three seed
+checks, eleven-line exclusion and individual integer certificates are
+finite checks reproducible from this article and its companion scripts.
+
+We do not claim a first proof of the numerical ceiling or a
+classification of all equality cases. The first remaining general
+obstacle is a construction meeting that ceiling or an obstruction
+improving it for other even sizes. The first even size left undecided here is 36. The odd-size
+ceiling likewise leaves the general attainment question open in
+this draft.
+\small
+\begin{thebibliography}{9}
+\bibitem{Arnold} V.~I. Arnold (ed.), \emph{Arnold's Problems},
+Springer and PHASIS, 2004. \url{https://doi.org/10.1007/b138219}.
+\bibitem{BBL} N. Bartholdi, J. Blanc and S. Loisel,
+Triangles in arrangements of lines and pseudo-lines.
+\url{https://algebra.dmi.unibas.ch/blanc/articles/simplearrangements.pdf}.
+\bibitem{BPU} S. Bel\"ev, R. Parpalak and D. Utkin, Arnold's problem
+(in Russian), report dated 12 October 2012.
+\url{https://parpalak.com/download/arnold.pdf}.
+\bibitem{FP} Z. F\"uredi and I. Pal\'asti,
+Arrangements of lines with a large number of triangles,
+\emph{Proc. Amer. Math. Soc.} \textbf{92} (1984), 561--566.
+\url{https://doi.org/10.1090/S0002-9939-1984-0760946-2}.
+\bibitem{PU} R. Parpalak and D. Utkin,
+Enumeration and classification of triangle-maximal pseudoline
+arrangements, preprint, 2026. \url{https://arxiv.org/abs/2607.29236v1}.
+\bibitem{PU2} R. Parpalak and D. Utkin,
+The \(18\cdot2^t+1\) triangle-maximal series of straight lines,
+preprint, 2026. \url{https://arxiv.org/abs/2604.22035v1}.
+\end{thebibliography}
+\end{document}

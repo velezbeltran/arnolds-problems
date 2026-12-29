@@ -1,0 +1,36 @@
+# [1970-6](../../../catalog/1970/1970-6.json) · Hostile check of the Green interpolation
+
+29 December 2026. I read [05-green](../attempts/05-green.md) at b043f4a656a0 against [05-green.cpp](../experiments/05-green.cpp) at 3d55bfd339de. **One false intermediate bound, corrected at 7f72727f4bc6062c. The proposed \(10^{-4}\) uniform absolute error survives.** This checks the two whole dual norms assuming the stated position formula and elliptic parametrization. It supplies no index sign and does not enclose any consumer's interpolation or subtraction.
+
+## Kernel and geometry
+
+Physical area divided by the square of \(4\pi/\sqrt3\) is \(\sqrt3/2\). The Green singularity for normalized integration is therefore \(-V\log|p|/(2\pi)\), with regular isotropic term \(\pi |p|^2/\sqrt3\) inside that common factor. The third derivative of the logarithmic part is the locally normally convergent sum with principal parts \(-1/(p-\lambda)^3\). The bounded periodic entire difference is constant and odd. This leaves only linear and quadratic harmonic ambiguity besides the constant, killed by symmetry. In the basis \(i,i e^{-i\pi/3}\), inverse sixth powers have the factor \((-1)^j\) used in the shell calculation. The reproducing identity pairs a complex functional with its conjugate and uses one inverse eigenvalue. Averaging the imaginary part gives zero, and adding the log-sine term requires a **positive** \(1/(2n)\) correction. This matches the two offsets in the program.
+
+Differentiating the stated hexagon series gives \(-3i/(2\pi)\) times the sum over \(1\bmod 6\) of the hyperbolic secants in normalized coordinates. Unfolding the angular translates gives the same result. The first vertex is \((\sqrt3/4,-1/4)\), with each further vertex rotated by \(-\pi/3\). The jump at the next vertex is the negative of \(\pi v_1\), consistent with taking the positive sign at zero. The two integer adjustments of a chord subtract the lattice vectors \((\sqrt3/2,1/2),(0,1)\). Neither the angular nor panel proof needs uniqueness of nearest rounding. Shared vertices are detected **after** translation, so small displacements are never obtained by subtracting nearly equal order-one coordinates.
+
+## Analytic estimates
+
+* At \(r=3/2\) the first means give \(T<2.184\). On \([1,3/2]\) logarithmic differentiation gives \(r^6m\ge1\); the geometric mean thus gives the claimed lower bound on \(\Omega T\). The nearest term and two tails give \(v\ge .8e^{-\pi T/6}\) with the weaker .75 sufficient.
+* The physical complex displacement is less than \((2/1.8)(e^{.36}-1)<.482\), closing the ball bootstrap. Either complex projection has remainder relative to the linear term bounded by \(\sqrt2(e^{.36}-1-.36)/.36<.289\). Taylor's inequality therefore separates both projected points from every same-level translate by the stated quarter-speed estimate. Rounding gives initial distance at most \(\sqrt7/4\), and adding \(.52\sqrt3/(4\pi)\) gives less than .74. The symmetry of the two coordinate logs cancels imaginary branch issues on the real slice. Analytic continuation on the strip glues by uniqueness on overlapping vertical neighborhoods. On a strip edge the lower ratio has log greater than \(-66.745\) even at 116.
+* Taking real parts gives the \(\cosh\) multiplier because the continued function is real on the axis. After the frequency shift the alias bound uses \(\cosh(.6)\) in the numerator and \(N\rho\ge108(.2)\sqrt3/2\) in the denominator, giving less than \(3.724\cdot10^{-5}\) for both integrations combined. This uses only one complex angle at a time. The factor \(N/12\) with two half weights is correct for the discrete rotation and reflection orbits.
+* On the larger parameter disk the weighted chord has bound \(6e^{-h_0}\), giving remainder coefficient \(6(.04/.55)^3/(1-.04/.55)<.002490\). Both Taylor jets reproduce ordinary coefficients, including the derivative's extra \(1+z\) and its second term \(u^2-x^2/2-u\). The center tests cover both complex coordinates by the vector one-norm, while the independent unweighted test keeps the power series inside .85. The single \(t\) factor on the diagonal is fixed. The ellipse at 3.7 fits since \((3.7+1/3.7)/102<.04\). The discrete interpolation error is below \(4.544\cdot10^{-7}\), and the norm of the orthonormal evaluation vector is bounded by \(\sqrt{35}<6\). Only the node arithmetic error receives that amplification.
+
+## Floating and independent replay
+
+The old assertion that the absolute binary exponent in lg is below 140 is invalid on \(10^{-80}<x<10^6\). The lower endpoint permits \(-266\) before mantissa adjustment. Using 267, even \(267(5\cdot10^{-16})\) for constant error and two roundings at magnitude 186 leave ample room under \(10^{-12}\). The log-series tail is less than \(1.313\cdot10^{-10}\). No algorithm or table change is needed.
+
+The dyadic endpoints and centers are exactly representable, including the end caps at 58 and 116. The folded cosine error, node half-width, and degree-18 exponential remainder support the argument and exponential budgets including either choice of exponent near an integer. The degree-43 arctangent remainder is below \(2.76\cdot10^{-19}\) at .421 and scales as the 45th power for smaller arguments. The two geometric summand tails are safe even after multiplying by \(e^h\) and the second-derivative weights. In particular \(x>111.9,h<61\) leaves a gap of 50.9, and each further summand on that tail gains at least \(19\pi/24\) in \(x\). In verify the coefficient errors in the difference of two jets enter with weights .04 and .0016, with \(h_0\le61\); even including \(h_0^2/2\) on the constant-term error leaves less than \(10^{-6}e^{-h_0}\). This is absorbed by the gap between .0025 and .0026. The weighted change guard thus justifies .71 without a near-equality branch assumption.
+
+The real kernel coefficient and truncation contribution is below \(4\cdot10^{-9}\) at .665 by geometric summation. The off-diagonal norm guard gives relative error below \(2.1\cdot10^{-8}\). For the sine log the .5 factor times \(4\cdot10^{-14}/(8/12600^2)\), allowing the logarithm denominator correction, is below \(4.0\cdot10^{-7}\). Thus the weighted summand allowance \(5\cdot10^{-7}\) works. Summation costs at most \(100(12600+1050+10)1.13\cdot10^{-16}\) per term before the common normalization. Multiplying by \(4\pi/\sqrt3\) leaves the node error below \(4\cdot10^{-6}\). Altogether the three allowances sum to less than \(6.25\cdot10^{-5}\).
+
+I rebuilt with the documented sanitizer flags and reproduced both SHA-256 values from the extended run, including the first 82 rows as a prefix. As a separate diagnostic I used a half-step shift in the first angle to remove the diagonal, a denser \(12(16+\lfloor12T\rfloor)\) grid, direct library exponential, arctangent and logarithm, and ten lattice coefficients summed over \([-80,80]^2\) without the original shell cutoff. The absolute discrepancies from printed dyadics were as follows, using zero-based indices.
+
+| Panel | Node | First | Second |
+|---:|---:|---:|---:|
+| 0 | 0 | 3.47e-12 | 3.27e-11 |
+| 35 | 17 | 7.43e-12 | 2.37e-11 |
+| 63 | 9 | 2.96e-12 | 4.79e-11 |
+| 81 | 9 | 2.19e-12 | 3.41e-11 |
+| 99 | 9 | 6.69e-12 | 7.61e-11 |
+
+These are rounded-up spot checks only. The proof uses the uniform estimates.

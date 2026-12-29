@@ -1,0 +1,29 @@
+# [1970-6](../../../catalog/1970/1970-6.json) · Independent audit of the many-wave section
+
+29 December 2026. I reviewed lines 1647–2039 of shellbook.tex, SHA-256
+`be1cf09f0991866c3c7b2c9d7b07a239979c4656162d9d2988d7d8ec3ab3a748`,
+and the new abstract and guide against that section and the stated two-wave and density results. **Pass**. I found no blocking error. The non-shear qualifier in the abstract matters. The only class left undecided here is a subset of the first triangular triples with a tied largest amplitude. I checked the printed statement on p. 9 and comment on pp. 235–236. The section does not purport to answer the whole variational question. This audit does not independently reprove the earlier Fredholm theorem or the symmetric two-wave computation.
+
+## Tests and cutoff
+
+The density argument for finitely many critical points applies before requiring an essential component. A non-shear spectrum spans, so the exposed-face argument applies even when the frequencies generate a proper sublattice. Complexifying and projecting the approximants works since the projection acts on the mass term in $L^2$. The invariant part of the test is fixed at nonzero frequency before time dilation. Translation of the cutoff handles all sufficiently long intervals and the earlier interval argument is for conjugacy to zero.
+
+I obtained the modulation cross term $-4\alpha d v$ by parts. For the second test, after factoring out the wave and dividing by $i\rho$, the gradient parts are $\nabla a-deu^2$ and $\rho(ea+\nabla(u^2))$. The two cross terms integrate to $4dC$. The multiplier identity retains the central contribution, using the mean of $u^2$ and vanishing mean acceleration. Nonzero unit-shell pair sums have at most two orders. Pairing the acceleration with the derivative of the square gives $-2m^2+2m(m-n)+2sv$. The last variance bound uses $\mathbb E(y^2-1/2)^2=1/4-v$. These calculations give $4-10d-4d^2$.
+
+For basis reduction the remainder has length at most $\sqrt{|a_1|^2+|a_2|^2}/2<|a_2|$ and a parallel nonzero remainder violates first minimality. The frame identity also works at zero inner product, when the third weight vanishes. In the excess estimate the factors $1+u_0-2b_0$ and $(u_0-2b_0)/(u_0-b_0^2)$ are nonnegative and increasing with $u_0$. At one the quadratic for the $5/24$ bound has negative discriminant. Rational arithmetic reproduced $2651/729$, $-4$, $25787/23328$ and minimum $336889/61842528$. The cutoff includes equality.
+
+## Lattices and row reductions
+
+On the square every vector of shell five has $x^2y^2=4/25$ in either axial frame. On the triangular lattice I independently summed the Fourier coefficients by ordered convolution. For each pair of signed modes $a,b$, add $[a,k][b,k+a]$ at $k+a+b$, then square and apply the gain weight, omitting zero frequency. Divide by four for unit coefficients on each signed mode. I tested each singleton and each pair, subtracting singleton values and halving for off-diagonals. The results for shells 3 and 4 agree exactly, including $-2943/364$ and $-464/5187$. The equal-index factor in the general matrix accounts for only one order.
+
+Below the eigenvalue cutoff the reduced second height is strictly greater than $1/3$, so there is no missing third row at a transition. With only the first positive row and three directions, the horizontal and both oblique modes are mandatory. For $m>N$ the integer inequality is strict. For $m<N$ averaging works for any nonzero residue modulo $N$ without coprimality. The vertical geodesics are distinct since the horizontal reciprocal primitive has length $1/N$. Their sign separation yields an essential circle. For $m=N$ the common interior level follows from $R(v)+R(w)\ge a|e^{iv}-e^{iw}|$ and $R>0$. The winding graphs stay essential on the finite covering. When $N=1$ the row-one vector and horizontal vector indeed form a basis. For the remaining tied case $\mu\le(1+\sqrt{1-\nu^2})/2\le1-\nu^2/4$. Rescaling amplitudes preserves the dual gain sign.
+
+The first-row frequencies before translation have horizontal parts $\pm1\pm t$, distinct since $0<t<1$. Their mean squared norm after translation is $2+r^2$ within each oblique contribution. The row-two terms give $r^2(1/2+\nu^2/4)$ in four times squared norm. The row-zero side amplitudes are proportional to $r\pm2t$, hence the possible zero mode at $m=1$ vanishes. Both final inequalities are strict, including $r=1/2$.
+
+## Finite checks
+
+I inspected 16-five.py and 17-five.cpp and reran both plus 00-gram.py, with C++20 optimization and undefined-behavior sanitization for the compiled test. The counts were 81 forms, 409 terminal simplices and maximum 72 per form, 81 independent Gram checks, and 666 interval boxes with minimum pivot $5905346/2^{32}$. No sanitizer failures.
+
+The enumeration includes every legitimate triple with a second-row representative and $r\ge1/5$ by square completion, including the endpoint $|i|=6$. Every triple has distinct projective directions on a genuine shell. Extra candidate forms or zero masses cause no loss of coverage. The midpoint update applies the column transformation first and then the row transformation to the updated matrix.
+
+For $r\le1/5$ horizontal modulation gives $t\le\sqrt{1.04}/2<.51$. Duplicate directions at zero carry at most one nonzero mass. After division by squared length the coefficient formulas and central term agree with the program, including zero frequency since the determinant numerator vanishes there. The denominator clamp lowers the contribution. Signed floor and ceiling products, reciprocal and square-root bounds, and overlapping child boxes are outward. Clipping positive off-diagonals gives a lower quadratic form on the positive orthant. The Schur subtractions then have nonnegative magnitudes rounded upward, and a strict pivot handles the case of all remaining coordinates zero. The two checks overlap at the common endpoint.

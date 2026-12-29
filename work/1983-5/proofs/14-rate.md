@@ -1,0 +1,20 @@
+# [1983-5](../../../catalog/1983/1983-5.json) · Uniform degree error for square iteration
+
+29 December 2026. Candidate strengthening of [11-arbitrary](11-arbitrary.md), initial version 6cc5d57f, which passes my review including the transfer via [15-two-sided](15-two-sided.md). The limit coefficients there should give
+$$
+ M_n^{\rm real}(d)\ge A_n d^n-O_n(d^{n-1}).
+$$
+
+Use the same construction, inducting on dimension then degree in place of a separate depth parameter. For bounded degrees use the unsigned seeds of 15-two-sided and enlarge the error constants. Every recursive call is permissible. The inner square uses degree $m<d$ in the same dimension, and each height or transferred top uses dimension one lower. One only needs nonzero pure powers for the input to the first transfer, since the directional test uses signed radial coordinates. Positivity at all axes is restored on raising the degree. The estimates are uniform over finite power lists as these affect only the scale choices.
+
+The special point is dimension two. For **any** plane input $Q$ supplying the full chart counts, every one of its $m(m-1)$ projections is definite. The signs of $z$ times the second derivative of the height on $Q=0$ balance within $O(m)$ without separating the numerator classes. Indeed the real curve is smooth since every stationary point is accounted for with nonzero value. One can alternatively ensure smoothness by an arbitrarily small generic perturbation preserving all finite lists. Its top in two variables splits simply by the one-dimensional projection test of the chart with last variable one and nonzero axis coefficients. Thus the real projective closure is smooth and passes through $m$ points at infinity. Cut this compact one-manifold at infinity and at its at most $m$ points of $z=0$. There are $O(m)$ interval components and possibly more circles. On each interval the height extrema alternate and $z$ has constant sign. Each uncut circle contributes zero discrepancy. Here all projection points are accounted for by the degree bound for $Q=Q_2=0$, with $Q_2$ denoting the second-coordinate derivative. All intersections in our selection are simple. The same argument works for a plane top chart by the contiguous-interval and affine suffix conditions.
+
+Consequently use $C_2=1$ with a uniform normalized error $O(1/m)$ in the inner square. No separate numerator guarantees are needed in the old $Q$ because the two sheet lifts together give one of each numerator sign, preserving the signed height. The corresponding new split $c_2=3/4$, $b_2=1/4$ therefore also has uniform normalized error $O(1/d)$.
+
+For higher ranks bound the shortfalls of the signed guarantees, in normalized counts, uniformly over all charts of a given length $r$. Prove the bounds in increasing order of length at the fixed ambient dimension. With all shorter ranks known and the lower-dimensional height inputs already available with error $O_n(1/d)$, the only repeated error at the same rank is from the old total signed guarantee $C_r$ in the two sheets. Writing $E_r(d)$ for its normalized shortfall, measured as the sum of deficits of the two height signs (or the four separate sign classes), gives
+$$
+ E_r(d)\le 2^{1-r} E_r(m)+K_n/d,\qquad m=d/2+O(1).
+$$
+The estimate can be read for the guaranteed lower bounds from the recursive construction, so no maximization over unspecified inputs is involved. For $r\ge3$, $2^{1-r}d/m$ is eventually below $3/4$. Strong induction gives $E_r(d)=O_n(1/d)$ by enlarging the constant to cover bounded degrees and $4K_n$. In particular the positive-maximum shortfall is $O_n(1/d)$ by the stationary recurrence, where the only old term of equal rank is $C_r$. This proves the displayed bound without interchanging the dimension and degree limits.
+
+As an independent check, if $y_0=1$ and $y_{j+1}=2y_j/(2+y_j+\sqrt{4+y_j^2})$, the dominant pole of the limit generating function is $\lim 2^{j+1}y_j$, since $y_j=D(r/2^j)$. Its reciprocal is approximately $0.78719977998637$.
