@@ -26,14 +26,20 @@
     "note": "Shapiro gives the chamber count by cyclic alternating permutations when the number of distinct real critical values is maximal and reports the other cases open."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold constructs a polyhedral model for normalized real trigonometric polynomials with the maximal number of real critical points. The nongeneric locus corresponds to diagonal sections. The chambers of the generic part are contractible and counted by cyclic alternating data. The model does not classify the remaining real strata with fewer real critical points or the complex stratification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological classification of real trigonometric polynomials and cyclic serpents polyhedron, The Arnold-Gelfand Mathematical Seminars (1997), 101–106",
+        "url": "https://link.springer.com/book/10.1007/978-1-4612-4122-5",
+        "locator": "Theorems 2 and 3 and the corollary to Theorem 3 for normalized M-polynomials."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The diagonal sections supply a concrete incidence model to compare with regions where critical points leave the real circle."
 }

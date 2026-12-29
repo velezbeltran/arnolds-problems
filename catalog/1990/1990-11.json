@@ -33,14 +33,25 @@
     "note": "Polyak attributes the arbitrary-dimensional result to Schläfli, while Aicardi notes that the random bounded-domain formulation needs precise averaging hypotheses."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the typical cell of a stationary isotropic Poisson hyperplane tessellation the expected k-face count is 2^(d−k) binom(d,k), giving four vertices in the plane. Equal weighting of cells is essential. Cover and Efron already give the cube limit for uniformly sampled conical regions on a sphere. That date bounds the probabilistic interpretation only. Polyak’s earlier Schläfli attribution concerns arrangement counting, and neither interpretation implies exact equality in every bounded window.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1967,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "T. M. Cover and B. Efron, Geometrical probability and random points on a hypersphere, Ann. Math. Statist. 38 (1967)",
+        "url": "https://isl.stanford.edu/people/cover/papers/paper6.pdf",
+        "locator": "§4, discussion of (3.2) identifying the limiting face numbers with those of a cube."
+      },
+      {
+        "citation": "Z. Kabluchko, D. Temesvari and C. Thäle, A new approach to weak convergence of random cones and polytopes, arXiv version (2020)",
+        "url": "https://arxiv.org/abs/2003.04001",
+        "locator": "Introduction following (1.3), expectation for the typical Euclidean cell, and §4.2 for its definition."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Choosing the cell that contains a random point weights by volume and changes the sampling problem."
 }

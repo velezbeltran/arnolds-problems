@@ -9,18 +9,24 @@
     "page": 127,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for the full adjacency list. The following paragraph specifies complex parametrizations and also suggests real analogues."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Stevens classifies simple complex parametrizations in arbitrary embedding dimension and gives explicit adjacencies, including those among sporadic types. Section 4 expressly says the arrows are selective. The full relation even after restricting to one branch is not certified by this list. The paper distinguishes deformation of a parametrization from deformation of its image.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Stevens, Simple curve singularities, J. Singul. 12 (2015), 191–206",
+        "url": "https://journalofsing.org/volume12/stevens.pdf",
+        "locator": "§2.3, Theorem 3.1 and the opening of §4 with the adjacency diagrams."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Checking the missing arrows between one-branch types would separate classification of objects from classification of their degenerations."
 }

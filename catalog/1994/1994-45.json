@@ -17,18 +17,34 @@
       "1971-9",
       "1988-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "open",
+    "note": "The note points to 1988-6. Kozlovskii explicitly says on p. 468 that an analogous rapid-growth example for periodic points of an analytic diffeomorphism is unknown. Sevryuk distinguishes the smooth examples on p. 470."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Asaoka’s real analytic Hamiltonian diffeomorphisms on the compact two-torus have only nondegenerate periodic points. For a prescribed sequence such as 2^(n²), even the least-period counts exceed it along a subsequence. The original 2016 generic-family formulation was revised because the analytic topology need not be Baire. The 2017 density result suffices.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2017,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Asaoka, Fast growth of the number of periodic points in generic families of two-dimensional real-analytic area-preserving diffeomorphisms, preprint (2016)",
+        "url": "https://arxiv.org/abs/1603.08639v1",
+        "locator": "Original abstract, superseded generic-family statement."
+      },
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, Comm. Math. Phys. 356 (2017), 1–17",
+        "url": "https://doi.org/10.1007/s00220-017-2972-0",
+        "locator": "Theorem 1.1, definitions of least period and nondegeneracy, example and Baire warning immediately following."
+      },
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, revised manuscript (2017)",
+        "url": "https://arxiv.org/pdf/1603.08639",
+        "locator": "Theorem 1.1 and subsequent remarks, revised formulation and explanation of the change from the first preprint."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The torus examples directly test the nondegeneracy assumption that rules out trivial continua of periodic points."
 }

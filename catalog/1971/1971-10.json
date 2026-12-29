@@ -1,7 +1,7 @@
 {
   "id": "1971-10",
   "title": "Dynamics of a predator-free community",
-  "statement": "Analyze the population equations in which each species’ per capita growth depends exponentially on a weighted sum of abundances.",
+  "statement": "Explore the predator-free population system ẋᵢ = xᵢ(Aᵢ[exp(−Σₖ λᵢₖxₖ) − 1]).",
   "topics": [
     "mathematical biology",
     "dynamical systems"
@@ -10,18 +10,24 @@
     "page": 11,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The predator-free evolution equation is stated without a reported dynamical conclusion or separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on predator-free biocenosis, exponential competition and continuous Kolmogorov systems led to Hirsch’s carrying simplex criterion. It requires positive per capita growth at the origin. With Aᵢ a coefficient multiplying the entire bracket as printed, that rate is zero. I did not find a treatment of this precise system or clarification of the intended coefficient assumptions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. W. Hirsch, On existence and uniqueness of the carrying simplex for competitive dynamical systems, Journal of Biological Dynamics (2008)",
+        "url": "https://doi.org/10.1080/17513750801939236",
+        "locator": "pp. 176–177, equation (19), conditions (A1)–(A4) and theorem immediately following, distinct from discrete model (9)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The placement of the subtraction inside the bracket affects the low-density dynamics and which competition theorems apply."
 }

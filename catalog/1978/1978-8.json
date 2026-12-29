@@ -10,18 +10,24 @@
     "page": 35,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question specifies two series of boundary singularities without giving their obstacle models."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for B and C boundary singularities in obstacle bypass and Shcherbak’s evolvents located the H₃ description of a generic planar inflection. I found no identification there of the obstacle configurations for both indexed series Bμ and Cμ.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Mathematical Methods of Classical Mechanics, 2nd ed. (1989)",
+        "url": "https://www.math.toronto.edu/khesin/biblio/arnold_Math_Methods89.pdf#page=511",
+        "locator": "Appendix 16, singularities of ray systems, bypass time near an inflection."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Distinguishing the two boundary series requires tracking how the extremal meets the obstacle as well as the shape of the resulting front."
 }

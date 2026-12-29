@@ -25,14 +25,20 @@
     "note": "Agrachev, Arnold and Davydov report a classification for three-dimensional contact distributions and partial results for four-dimensional quasi-contact distributions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Agrachev, Chakir and Gauthier classify generic singularities of the exponential map for contact sub-Riemannian metrics in dimension three and distinguish seven symbols for germs of semi-conjugate loci in their classification. These constrained length problems leave the general variational setting and arbitrary finite-parameter families untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Agrachev, El-H. Chakir El-A. and J. P. Gauthier, Sub-Riemannian metrics on ℝ³, Canadian Math. Soc. Conf. Proc. 25 (1998)",
+        "url": "https://people.sissa.it/~agrachev/agrachev_files/sub-Riem_in_R3.pdf",
+        "locator": "Pages 29–32, Figure 1.1 and §3.5, classification of semi-conjugate loci."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The three-dimensional contact classification offers a starting point for studying changes of the cut locus in one-parameter families."
 }

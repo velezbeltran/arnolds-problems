@@ -19,18 +19,24 @@
       "1994-39",
       "1994-40"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement conjectures failure of almost solvability in all three cases. The comment cites §3 of the original essay without a verdict."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Arnold’s almost solvability and analytic unsolvability of polynomial stability and Hamiltonian integrability found no test covering each of the required nested exceptional submanifolds. Ahmadi and Parrilo prove strong NP-hardness for stability decisions, a different computational condition. I could not verify the conjecture for stability, ordinary integrability or complete Hamiltonian integrability.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Ahmadi and P. A. Parrilo, Stability of Polynomial Differential Equations: Complexity and Converse Lyapunov Questions, preprint (2013)",
+        "url": "https://arxiv.org/abs/1308.6833",
+        "locator": "Abstract, part (i), complexity of stability for cubic vector fields."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Clarify how the allowed parameter space varies with polynomial degree before interpreting the increasing codimensions."
 }

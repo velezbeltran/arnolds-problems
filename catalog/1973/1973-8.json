@@ -20,14 +20,20 @@
     "note": "Gusein-Zade attributes semicontinuity of proper modality to Gabrielov."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For an isolated complex analytic function singularity the number of moduli is upper semicontinuous. Gabrielov proves this first for proper modality, measured by the equal-multiplicity locus in a versal deformation, and then identifies it with modality.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1974,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. M. Gabrielov, Bifurcations, Dynkin diagrams, and modality of isolated singularities, Functional Analysis and Its Applications 8 (1974), 94–98",
+        "url": "https://www.math.purdue.edu/~gabriea/BifurcationsDynkinDiagramsModality.pdf",
+        "locator": "§3, Theorems 5 and 6 respectively."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The equality connects orbit dimensions with a deformation-theoretic invariant."
 }

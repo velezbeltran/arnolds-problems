@@ -10,18 +10,24 @@
     "page": 32,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The problem names the Newton filtration but gives no comparison map, complex or result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For convenient Newton-nondegenerate isolated hypersurface singularities, van Straten and Steenbrink identify a shifted Newton filtration on the Brieskorn lattice with the induced V-filtration and describe the Hodge filtration on monodromy pieces. This relates filtered data to vanishing cohomology. I found no page-by-page identification for the unspecified Newton spectral sequence or recovery of the full mixed structure from it.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. van Straten and J. Steenbrink, Extendability of holomorphic differential forms near isolated hypersurface singularities, Abh. Math. Sem. Univ. Hamburg 55 (1985), 97–110",
+        "url": "https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/DvS-Publikationen/Z%20DvS_Homepage_Publikationen/DvS_Steenbrink_Extendability%20of%20holomorphic%20differential%20forms%20near%20isolated%20hypersurface%20singularities_1985.pdf",
+        "locator": "§2, Theorem (2.3) and subsequent mixed Hodge structure discussion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Filtration dimensions can recover spectral numbers while losing extension data between weights."
 }

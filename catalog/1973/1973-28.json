@@ -10,18 +10,24 @@
     "page": 18,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The definition on p. 18 presupposes a large-ball limit and specifies density but no particular point process. No limit theorem is given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Shirai and Suzaki prove convergence per unit volume in expectation for stationary point processes with all finite moments, and almost surely under ergodicity. Equal filtration levels give ordinary Betti numbers, including Čech complexes in growing balls. They restrict the centers to the window before building the complex. The printed question clips the entire union to the ball and asks about dependence on radius and density without specifying a law.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Shirai and K. Suzaki, A limit theorem for persistence diagrams of random filtered complexes built over marked point processes, preprint (2021)",
+        "url": "https://arxiv.org/pdf/2103.08868",
+        "locator": "Theorem 2.7, r = s, and §2 on filtrations and observation windows."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A concrete next comparison is to bound the effect of balls meeting the window boundary for a homogeneous Poisson process."
 }

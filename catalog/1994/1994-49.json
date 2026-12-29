@@ -20,8 +20,8 @@
       "1971-9",
       "1988-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Sevryuk on 1988-6, p. 470, groups this with local intersection-growth problems and cites Arnold’s work. The discussion gives no exponential bound or counterexample for general finite holomorphic plane germs."
   },
   "review": {
     "status": "disproved",

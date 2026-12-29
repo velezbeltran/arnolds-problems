@@ -10,18 +10,24 @@
     "page": 61,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry asks for separate studies of Legendrian and optical examples without asserting any global restriction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh computes adjacency indices for generic Legendrian wave fronts in ambient dimensions at most six and obtains global restrictions on coexistence of singularities. This does not classify the corresponding caustics or separate all restrictions specific to optical manifolds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, On the topology of wave fronts in spaces of low dimension, Izv. Math. 76 (2012), 375–418",
+        "url": "https://doi.org/10.1070/IM2012v076n02ABEH002588",
+        "locator": "p. 375, abstract and §1, dimension range and coexistence problem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Relations among singular strata provide explicit tests for any proposed extra optical constraint."
 }

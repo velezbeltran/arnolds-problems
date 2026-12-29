@@ -1,7 +1,7 @@
 {
   "id": "1976-30",
   "title": "Tangency for polynomial gradient trajectories",
-  "statement": "Prove that a polynomial gradient system has at least one trajectory approaching the specified critical point with a limiting tangent line.",
+  "statement": "R. Thom asks for at least one phase curve of a polynomial gradient system that approaches the critical point at the origin with a limiting tangent line.",
   "topics": [
     "dynamical systems",
     "singularity theory"
@@ -21,14 +21,30 @@
     "note": "Glutsyuk and Novikov’s linked comments on 1972-23 credit Kurdyka, Mostowski and Parusiński with convergence of secant directions for analytic gradients, including polynomial ones."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For a nonconstant polynomial, Moussu’s Theorem 3 supplies a real analytic trajectory approaching the critical point, hence a limiting secant line. This uses either time direction, choosing the sign of the potential so that the origin is not a local maximum for gradient descent. Kurdyka, Mostowski and Parusiński prove convergence of secants for every approaching trajectory in a 1999 preprint published in 2000. A constant potential has no nonstationary trajectories.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1997,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "R. Moussu, Sur la dynamique des gradients. Existence de variétés invariantes, Math. Ann. 307 (1997), 445–460, as reported by Z. Szafraniec (2019)",
+        "url": "https://arxiv.org/pdf/1912.09149",
+        "locator": "p. 2 and [14], citing Moussu’s Theorem 3 on existence of analytic trajectories."
+      },
+      {
+        "citation": "R. Moussu, Sur la dynamique des gradients. Existence de variétés invariantes, Math. Ann. 307 (1997), 445–460, as cited by C. Josz and W. Ouyang, Reachability of gradient descent, preprint (2025)",
+        "url": "https://arxiv.org/pdf/2509.12165",
+        "locator": "p. 2 after Theorem 2 and reference [21], reporting Moussu’s Theorem 3 for continuous time."
+      },
+      {
+        "citation": "K. Kurdyka, T. Mostowski and A. Parusiński, Proof of the gradient conjecture of R. Thom, preprint (1999), Ann. Math. 152 (2000), 763–792",
+        "url": "https://arxiv.org/abs/math/9906212",
+        "locator": "Abstract and introduction, finite length of radial projection and convergence of secants."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Existence at a prescribed critical point and convergence of the secant direction are independent checks in applying the gradient theorem."
 }

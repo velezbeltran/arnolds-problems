@@ -1,7 +1,7 @@
 {
   "id": "1993-23",
   "title": "Elliptic geodesics near a sphere",
-  "statement": "Can a nonsymmetric convex hypersurface lack elliptic closed geodesics, and can averaging over great circles establish their existence near a sphere?",
+  "statement": "Can a nonsymmetric convex hypersurface lack elliptic closed geodesics, and must near-round ones have one? Describe the averaged motion of approximating great circles for conformal perturbations and the range of the suggested great-disk integral transform.",
   "topics": [
     "Riemannian geometry",
     "dynamical systems"
@@ -10,18 +10,29 @@
     "page": 90,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement cites a centrally symmetric result and proposes averaging. Arnold explicitly expresses uncertainty even about the argument near a triaxial ellipsoid."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Golo and Sinitsyn’s preprint constructs averaged Hamiltonian dynamics for a deformed two-sphere and studies nearly closed geodesics. For n ≥ 3 Wang proves elliptic existence under pinching and finiteness of prime closed geodesics, including the Riemannian case with 1/4 < K ≤ 1. This does not resolve arbitrary nonsymmetric hypersurfaces, unconditional near-round existence, the Jordan condition or the full range of the integral transform.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. L. Golo and D. O. Sinitsyn, Geodetic Coils on Deformed Sphere, preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0507206",
+        "locator": "Abstract, great-circle approximation and auxiliary Hamiltonian system."
+      },
+      {
+        "citation": "W. Wang, Closed geodesics on positively curved Finsler spheres, arXiv (2007)",
+        "url": "https://arxiv.org/abs/0705.4190",
+        "locator": "Abstract, infinitely many prime geodesics or an elliptic one under curvature pinching."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A stationary point of the averaged motion must still yield an actual closed geodesic with the specified stability."
 }

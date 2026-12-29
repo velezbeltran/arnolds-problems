@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment identifies p. 252 of Arnold’s 1993 article as the source and records no estimate."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for elliptic curves in polynomial orbit spaces, complex cycles and holonomy located work on neighborhoods of an individual elliptic curve. Loray, Thom and Touzet classify formal neighborhoods with torsion normal bundle. That does not bound the family of curves in a quotient for fixed degree or genus. I found no such estimate for fields, maps or correspondences.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Loray, O. Thom and F. Touzet, Two-dimensional neighborhoods of elliptic curves: formal classification and foliations, Moscow Mathematical Journal 19 (2019), 357–392",
+        "url": "https://perso.univ-rennes1.fr/frederic.touzet/ellipticcurvesformal.pdf",
+        "locator": "Abstract and introduction, scope of the neighborhood classification."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A local classification near a single embedded curve does not control how many distinct curves coexist in an orbit space."
 }

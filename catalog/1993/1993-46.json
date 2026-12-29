@@ -17,18 +17,24 @@
     "related": [
       "1993-34"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment gives an earlier formulation and points to 1993-34. That question asks about a spectral sequence and the Hopf fibration without supplying the requested lower bounds."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian expresses the Euler number of an oriented circle bundle over a closed oriented surface through signed singularity counts of a generic fiberwise function. One formula uses weighted counts of triple critical points and pairs of double critical points. A nonzero Euler number therefore forces degeneracies in this setting. The formula constrains a combination of types, leaving separate lower bounds for general compact fibers and bases unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. È. Kazarian, The Chern-Euler number of circle bundle via singularity theory, Mathematica Scandinavica 82 (1998), 207–236",
+        "url": "https://doi.org/10.7146/math.scand.a-13834",
+        "locator": "Definitions 1.1–1.3 and Theorem 1.4, especially the weighted relation for the caustic."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Circle bundles already illustrate why characteristic numbers can force a combination of singularity types without forcing each one separately."
 }

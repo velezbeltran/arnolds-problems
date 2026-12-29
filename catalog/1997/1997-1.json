@@ -16,14 +16,20 @@
     "note": "Shapiro’s comment on 1995-1 describes the count outside the maximal real critical-value case as open."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for nonreal critical values, real Laurent polynomials and cyclic serpents led back to Shapiro’s component count. Shapiro identifies the result in his comment on 1995-1 as the maximal real case. I could not verify a count for the other chambers or a description of how their boundary strata meet.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Z. Shapiro, On the number of connected components of the space of trigonometric polynomials of degree n with 2n different critical values, Math. Notes 62 (1997), 529–534",
+        "url": "https://doi.org/10.1007/BF02358990",
+        "locator": "Component count, pp. 529–534. See the author’s scope clarification in Arnold’s Problems, p. 571."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The case of one nonreal conjugate pair tests which features of the cyclic ordering model survive."
 }

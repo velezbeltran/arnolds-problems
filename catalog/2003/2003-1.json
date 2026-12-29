@@ -1,7 +1,7 @@
 {
   "id": "2003-1",
   "title": "Fermat–Euler statistics and turbulence",
-  "statement": "Arnold discusses irregular periods of modular geometric progressions and their proposed average growth laws.",
+  "statement": "Prove or disprove that the least period of aᵗ modulo n, for fixed a coprime to n, has Cesàro growth Cn/log n, at least for a = 2 and odd n.",
   "topics": [
     "number theory",
     "dynamical systems"
@@ -12,18 +12,24 @@
     "related": [
       "2003-2"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "open",
+    "note": "Arnold introduces the 2003 list as open on p. 150. The proposed Cesàro law rests on computations, and p. 151 gives the averaging convention."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kurlberg and Pomerance give a conditional negative answer. Under the generalized Riemann hypothesis the mean grows faster than any constant times x/log x, including for base 2 over odd moduli. The unconditional upper bound does not exclude Arnold’s law. The unconditional result averaging also over bases has different quantifiers.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Kurlberg and C. Pomerance, On a problem of Arnold: the average multiplicative order of a given integer, Algebra Number Theory 7 (2013)",
+        "url": "https://math.dartmouth.edu/~carlp/arnoldfinal.pdf",
+        "locator": "Introduction, Theorem 1 and remarks on Shparlinski’s earlier conditional bound and the double average."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The point at issue is whether the fixed-base mean contradicts the experimental law unconditionally."
 }

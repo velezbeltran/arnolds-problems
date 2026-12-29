@@ -17,18 +17,24 @@
     "related": [
       "1983-14"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The pointer to 1983-14 leads to Khesin’s reference on continuous diffusion eigenvalues and eigenfunctions. It gives no discrete analogue."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Mayberry identifies limiting eigenvalues and local eigenmeasure profiles under small Gaussian perturbations of smooth circle maps with finitely many hyperbolic periodic orbits and convergence to attracting cycles outside the repellers. Each attracting fixed point contributes a limiting unit mode. This does not supply a full Gibbs law or resolve the small splitting of near-unit eigenvalues for arbitrary near-identity maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Mayberry, Gaussian perturbations of circle maps: A spectral approach, Annals of Applied Probability 19 (2009)",
+        "url": "https://arxiv.org/abs/0908.1058",
+        "locator": "§2, Theorems 1 and 2 on limiting spectrum and profiles at stable orbits."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "With two attracting fixed points the splitting near one would quantify the time to exchange mass between their basins."
 }

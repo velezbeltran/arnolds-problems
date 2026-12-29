@@ -14,14 +14,25 @@
     "note": "The statement credits Givental with the equator-intersection result in a more general Lagrangian setting."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s 1995 account attributes at least two intersections with every great circle to Givental’s 1990 work. The precise pseudofunction definition requires the whole loop to bisect area modulo the sphere’s area throughout the deformation and excludes half-area subloops throughout. This is the area-preserving reading of the book. A deformation that preserves only the subloop condition is outside that statement. The date is an indirect upper bound.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1990,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Math. Surveys 50:1 (1995), 1–68",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/arnold5.pdf",
+        "locator": "p. 63, definition and Givental’s theorem, and bibliography [14]."
+      },
+      {
+        "citation": "A. B. Givental, Nonlinear generalization of the Maslov index, Adv. Soviet Math. 1 (1990), 71–103",
+        "url": "https://doi.org/10.1090/advso/001/04",
+        "locator": "Original work cited in Arnold’s [14]. The sphere specialization was checked through Arnold."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Legendrian lifting explains why the restriction on proper subloops matters even when the total area is fixed."
 }

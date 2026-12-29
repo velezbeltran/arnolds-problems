@@ -28,14 +28,20 @@
     "note": "Grigorchuk surveys radial ergodic theorems on several classes of Lie groups and flags an unresolved endpoint at p = 1."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For PSL₂(ℝ), acting by orientation-preserving hyperbolic isometries, Nevo’s ball averages converge almost everywhere for probability-preserving actions and p > 1. Bowen and Burton give an L¹ counterexample at the endpoint singled out in the comment. This does not classify averaging sets giving convergence at every point to the measure on its orbit closure.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Bowen and P. Burton, Failure of the L¹ pointwise ergodic theorem for PSL₂(ℝ), arXiv preprint (2019)",
+        "url": "https://arxiv.org/abs/1901.01299",
+        "locator": "Abstract, comparison with Nevo and counterexample for ball averages."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between almost-everywhere convergence and equidistribution of each orbit matters even after fixing the averaging sets."
 }

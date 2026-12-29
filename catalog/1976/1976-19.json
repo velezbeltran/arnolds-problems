@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment identifies Problem 8 of Arnold’s 1976 list and mentions a later annotation without reproducing its conclusion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Matsui and Takeuchi give combinatorial formulas for the Jordan block counts under convenience and Newton nondegeneracy. The statement does not require the diagram to meet every axis. Saito’s preprint on non-isolated singularities treats selected eigenvalues, leaving unrestricted coverage unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Matsui and K. Takeuchi, Motivic Milnor Fibers and Jordan Normal Forms of Milnor Monodromies, Publ. RIMS 50 (2014), 207–226",
+        "url": "https://doi.org/10.4171/PRIMS/130",
+        "locator": "Theorem 4.3(ii)–(iii), block counts for eigenvalues λ ≠ 1 and λ = 1 under convenience and nondegeneracy. Theorem 4.6 assumes prime compact faces as well."
+      },
+      {
+        "citation": "T. Saito, Milnor monodromies and mixed Hodge structures for non-isolated hypersurface singularities, arXiv manuscript, 2017",
+        "url": "https://arxiv.org/abs/1710.05307",
+        "locator": "Abstract, restriction to part of the Jordan form."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The zeta function alone loses the block sizes, particularly for eigenvalue one."
 }

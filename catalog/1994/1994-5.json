@@ -21,14 +21,25 @@
     "note": "Sedykh reports that Anisov gave affirmative answers to the projection and lifting questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh explicitly credits Anisov with affirmative answers to this entry, covering projection and lifting under the convexity condition counting multiplicities. I verified the publication but could not check its theorem text separately for the odd-dimensional projective case. The full scope and the 1998 upper date bound rest on Sedykh’s retrospective attribution.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "S. S. Anisov, Convex curves in RPⁿ, Proc. Steklov Inst. Math. 221 (1998), 3–39",
+        "url": "https://www.mathnet.ru/eng/tm632",
+        "locator": "Publication identified in Sedykh’s comment, Russian original pp. 9–47."
+      },
+      {
+        "citation": "V. D. Sedykh, comment on 1994-5, Arnold’s Problems (2005)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 553, affirmative answers attributed to Anisov [1]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Checking the projective parity conditions directly would clarify how the lift is constructed outside an affine chart."
 }

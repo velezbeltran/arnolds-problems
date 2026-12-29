@@ -1,7 +1,7 @@
 {
   "id": "1998-23",
   "title": "Discriminant of Poisson-commuting pairs",
-  "statement": "For Poisson-commuting function germs modulo symplectomorphisms, determine the fundamental group and cohomology ring of the discriminant complement and test asphericity.",
+  "statement": "N. A. Nekrasov asks for the fundamental group and cohomology ring of the discriminant complement for pairs of Poisson-commuting function germs modulo symplectomorphism germs, and whether the complement is aspherical.",
   "topics": [
     "symplectic geometry",
     "algebraic topology"
@@ -10,18 +10,24 @@
     "page": 127,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Nekrasov asserts a symplectic structure and discriminant of complex codimension one on p. 127. No topological computation is given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Nekrasov’s quotient of commuting germs and the topology of its discriminant led to deformation results for integrable systems. Garay treats pairs consisting of a Hamiltonian and an involutive ideal. This is a different parameter space, and I could not verify a computation of π₁, asphericity or the cohomology ring for the requested complement.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Garay, Degenerations of invariant Lagrangian manifolds, preprint (2013)",
+        "url": "https://arxiv.org/abs/1309.4028",
+        "locator": "Abstract and introduction, deformation problem for a Hamiltonian and an ideal defining a 2n-gon singularity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A precise model of the quotient and its discriminant is needed before comparing it to ordinary singularity complements."
 }

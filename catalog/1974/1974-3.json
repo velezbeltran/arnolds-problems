@@ -10,18 +10,24 @@
     "page": 19,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Pages 19–20 ask for all changes in realizable cluster decompositions and their elliptic interpretation without identifying any such values."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for exceptional moduli of parabolic singularities and branching of the simple elliptic Lyashko–Looijenga map located a global covering description. A covering over distinct critical values does not list the fixed elliptic moduli where allowed collisions change. I could not verify such a list or its elliptic-curve interpretation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Hertling, The universal unfolding is an atlas of Stokes data for the simple and the simple elliptic singularities, lecture (2021)",
+        "url": "https://indico.sissa.it/event/41/contributions/712/attachments/295/385/Hertling-Dubrovin-2021.pdf",
+        "locator": "Slide 24, global Lyashko–Looijenga map for the three simple elliptic families."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Tracking collisions at fixed elliptic modulus could reveal special fibers hidden by the global covering degree."
 }

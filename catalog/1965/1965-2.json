@@ -20,18 +20,24 @@
       "1976-39",
       "2002-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 215 identifies Remark C of Arnold’s 1965 paper. Sevryuk on 1972-33 discusses fixed-point estimates, without specifying the multiplicity count for these torus intersections."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The homotopy and period conditions on pp. 5–6 make both tori exact after translating the momentum by −p₀. Ike’s intersection bound for compact connected exact Lagrangians gives the total Betti number 2ⁿ for transverse intersections. His clean case counts cohomology of components. I did not verify the multiplicity convention or bound for arbitrary degenerate intersections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Ike, Compact exact Lagrangian intersections in cotangent bundles via sheaf quantization, arXiv preprint (2017)",
+        "url": "https://arxiv.org/pdf/1701.02057",
+        "locator": "Theorem 1.1 and Corollary 1.2, especially (1.2) and (1.4)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The unresolved comparison is between a local multiplicity at a tangency and the contribution of that intersection to a cohomological bound."
 }

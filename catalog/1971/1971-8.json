@@ -1,7 +1,7 @@
 {
   "id": "1971-8",
   "title": "Topological moduli and stability in jet spaces",
-  "statement": "Can finite diffeomorphism jets exhibit continuously varying topological types and infinitely many connected components of stable or unstable jets?",
+  "statement": "Can finite diffeomorphism jets in high dimension and codimension have continuum many topological types, or form a manifold of determining jets with nowhere locally constant type? Study analogous phenomena and component counts for Lyapunov and asymptotic stability and instability.",
   "topics": [
     "singularity theory",
     "dynamical systems"
@@ -10,18 +10,24 @@
     "page": 11,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The two proposed phenomena are conjectural on p. 11. The stability questions have no answer there."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on finite determinacy, jet spaces, topological conjugacy moduli and Lyapunov stability found moduli for surface diffeomorphisms involving heteroclinic orbits. Those global invariants do not give a manifold of locally determining finite jets with varying type. Neither the continuum assertion nor the component counts for stable and unstable jets were verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Mitryakova and O. Pochinka, To a question on classification of diffeomorphisms of surfaces with a finite number of moduli of topological conjugacy, Nelin. Dinam. 6 (2010), 91–105",
+        "url": "https://doi.org/10.20537/nd1001007",
+        "locator": "Abstract, global moduli for surface maps with heteroclinic intersections."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The challenge is to make the local type vary along a family while retaining finite determinacy at every member."
 }

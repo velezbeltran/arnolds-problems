@@ -15,18 +15,34 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment gives the 1994 source, §1.8, without a verdict. Unlike the preceding problem, this printed statement has no explicit lower bound on degrees of freedom."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The printed entry omits a dimension caveat. Fayad and Krikorian explicitly except generic stability in two degrees of freedom and formulate the instability conjecture for elliptic equilibria in at least three. Fayad gives analytic unstable examples. A 2026 preprint proves perturbability to instability near locally integrable nondegenerate indefinite elliptic equilibria in at least five degrees of freedom while preserving an arbitrary finite normal-form jet. This does not prove generic instability across the intended class.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Fayad and R. Krikorian, Some questions around quasi-periodic dynamics, Proc. ICM (2018)",
+        "url": "https://www.imj-prg.fr/wp-content/uploads/2020/prix/fayad2018.pdf#page=8",
+        "locator": "§4.1, Conjecture 4.1, preceding exceptions and Question 21."
+      },
+      {
+        "citation": "B. Fayad, Lyapunov unstable elliptic equilibria, arXiv preprint (2018)",
+        "url": "https://arxiv.org/pdf/1809.09059",
+        "locator": "pp. 2–3, discussion of Arnold’s §1.8 and Theorem A."
+      },
+      {
+        "citation": "B. Fayad, J. Paradela, M. Saprykina and T. M. Seara, On the density of Lyapunov unstable elliptic equilibria, preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.03722",
+        "locator": "Abstract and introduction, density result near integrable equilibria."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The gap between finite normal-form perturbations and generic instability in the analytic topology is a precise target."
 }

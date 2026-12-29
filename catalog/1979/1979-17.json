@@ -31,14 +31,20 @@
     "note": "Kharlamov describes upper and lower bounds on the logarithm of the component count differing by a logarithmic factor in the degree."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Orevkov and Kharlamov bound the logarithm of the deformation count in real projective n-space below by order dⁿ via isotopy types and above by order dⁿ log d via the discriminant. The sharper planar estimate for ordinary isotopy types does not close the gap for components of the parameter space.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Yu. Orevkov and V. M. Kharlamov, Asymptotic growth of the number of classes of real plane algebraic curves when the degree increases, Zap. Nauchn. Sem. POMI 266 (2000), 218–233, English manuscript",
+        "url": "https://www.math.univ-toulouse.fr/~orevkov/asympt.pdf",
+        "locator": "Propositions 1–2 for plane curves and 10–11 for hypersurfaces, specializing to projective space."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Several components can give the same embedded topology. Counting topological types alone can lose information."
 }

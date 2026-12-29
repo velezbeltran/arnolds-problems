@@ -9,18 +9,24 @@
     "page": 65,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies the shear and the order-five rotation without a bound or a range of kick strengths."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for the q = 5 Zaslavsky web map, kicked harmonic oscillators and unbounded transport found numerical stochastic webs, including Zaslavsky’s The Physics of Chaos in Hamiltonian Systems, §8.2, Fig. 8.2.1. Finite orbit plots give no uniform bound on the diameters of all invariant curves enclosing zero for a fixed kick strength. No theorem for that quantifier was verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. M. Zaslavsky, The Physics of Chaos in Hamiltonian Systems, 2nd ed., Imperial College Press (2007)",
+        "url": "https://doi.org/10.1142/p507",
+        "locator": "§8.2, Fig. 8.2.1, numerical illustration of the fivefold web."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful first distinction is between the exact iterated map and the level sets of its averaged Hamiltonian."
 }

@@ -10,18 +10,24 @@
     "page": 33,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The one-line request gives no description of the discriminant or particular invariant to compute."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sekiguchi exhibits an explicit weighted polynomial h₂ defining the H₃ discriminant in three invariant coordinates and gives a matrix of logarithmic vector fields establishing freeness. This describes the equation and divisor structure. The broad instruction to explore the discriminant has no specified terminal classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Sekiguchi, Uniformizing model of type A₃ and almost Belyi functions, Josai Mathematical Monographs 12 (2020), 163–185",
+        "url": "https://libir.josai.ac.jp/il/user_contents/02/G0000284repository/pdf/JOS-13447777-1212.pdf",
+        "locator": "Pages 178–180, polynomials h₁ through h₄, relation (34) and matrix M_H₃."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The explicit logarithmic vector fields allow direct study of the strata in orbit coordinates."
 }

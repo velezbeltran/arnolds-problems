@@ -21,18 +21,24 @@
       "1983-3",
       "2002-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment traces the conjecture to Arnold’s ICM paper and refers to 1972-33. The results for closed manifolds there do not establish the linked boundary case."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Fonda and Ureña’s preprint gives k+1 distinct periodic solutions for Hamiltonian flows with boundary displacements avoiding the inward or outward normal rays, and 2ᵏ for nondegenerate solutions under C² regularity. This covers such time maps on the torus times a ball. I could not verify either a reduction from linking alone to those hypotheses or the multiplicity count for degenerate maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Fonda and A. J. Ureña, A Poincaré–Birkhoff theorem for Hamiltonian flows on nonconvex domains, preprint (2018)",
+        "url": "https://arxiv.org/abs/1805.02980",
+        "locator": "Theorem 1.1 and condition (3) on the displacement at the boundary."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Linking gives topological information about displacement. The twist hypotheses in available fixed point theorems control its direction pointwise."
 }

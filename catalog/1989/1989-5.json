@@ -10,18 +10,24 @@
     "page": 69,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question does not specify the map class, target or volume data and gives no criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Under the interpretation of a smooth orientation-preserving self-diffeomorphism on a closed connected oriented manifold with reference volume μ, Moser’s theorem realizes every smooth positive f with ∫fμ = ∫μ as the Jacobian. The statement does not specify the map class. The volume-form result does not characterize sign-changing or vanishing Jacobians of arbitrary maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Moser, On the volume elements on a manifold, Transactions of the AMS 120 (1965), 286–294",
+        "url": "https://web.ma.utexas.edu/users/dafr/M392C-2018-MorseTheory/Readings/Moser.pdf",
+        "locator": "p. 286, theorem on equivalence of volume elements of equal total volume, applied to μ and fμ."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The zero set marks the transition from the volume-form problem to constraints on singular maps."
 }

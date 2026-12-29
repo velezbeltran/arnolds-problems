@@ -21,14 +21,30 @@
     "note": "Kostov and Lando describe a versality theorem extending from coefficient germs to weighted forms, including the resonant powers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kostov constructs versal deformations for one-variable coefficient germs of finite order, in the holomorphic setting and for smooth real powers on the line. In the resonant case α = −(μ+1)/q the standard family for x^(μ+1) includes an extra coefficient at degree μ+q. Lando also treats powers of volume forms in several variables. The date bound concerns the one-variable question across the two categories.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1991,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. P. Kostov, Versal deformations of differential forms of degree α on the line, Functional Analysis and Its Applications 18 (1984), 335–337",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=faa&option_lang=eng&paperid=1500&wshow=paper",
+        "locator": "Definition of standard deformation and Main Theorem for holomorphic germs."
+      },
+      {
+        "citation": "V. P. Kostov, Versal deformations of differential forms of real power on a line, Math. USSR Izvestiya 37 (1991), 525–537",
+        "url": "https://www.mathnet.ru/eng/im1039",
+        "locator": "§1.1 Main Theorem and §1.2, smooth versal family."
+      },
+      {
+        "citation": "S. K. Lando, Deformations of differential forms, Proc. Steklov Inst. Math. 209 (1995), 145–173",
+        "url": "https://www.mathnet.ru/eng/tm1173",
+        "locator": "Introduction attributes the one-variable result to Kostov. Theorems 1.1–1.3 address general powers."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The extra resonant direction records precisely where a coefficient unfolding can lose versality."
 }

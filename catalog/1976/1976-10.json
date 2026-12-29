@@ -26,14 +26,20 @@
     "note": "Neishtadt interprets deviations through exceptional sets for averaging and points to the estimates under frequency hypotheses in 1972-10."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pronchatov bounds both the averaging error and the measure of exceptional initial data for analytic two-frequency systems with monotone frequency ratio along the averaged motion. For l > 1 the common order bound is ε^(1/3 + 2/(9l+3)). This supplies neither a sharp equivalent nor a generic result for arbitrary numbers of phases.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. E. Pronchatov, An error estimate for the averaging method in a two-frequency problem, Math. USSR-Sbornik 50 (1985)",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=2289&wshow=paper",
+        "locator": "Abstract, exceptional measure and error exponent for l > 1"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A matching lower estimate must distinguish trajectories captured by resonance from ordinary crossings."
 }

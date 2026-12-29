@@ -9,18 +9,29 @@
     "page": 24,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The printed equation is explicit in the highest derivative. The entry gives no convergence result and specifies no particular algorithm."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For local point transformations, Kossovskiy and Zaitsev construct a complete normal form with an analytic normalizing map and analytic equation for analytic data, and a smooth version for smooth data. This answers convergence as existence of a convergent normalization. It does not assert that every formal normalization converges. Their 2016 preprint precedes journal publication.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2016,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "I. Kossovskiy and D. Zaitsev, Normal form for second order differential equations, preprint (2016)",
+        "url": "https://arxiv.org/pdf/1611.08532",
+        "locator": "Pages 3–4, equation (1.5), Theorem 1 and Remark 2, including complex analytic data."
+      },
+      {
+        "citation": "I. Kossovskiy and D. Zaitsev, Normal Form for Second Order Differential Equations, Journal of Dynamical and Control Systems 24 (2018), 541–562",
+        "url": "https://doi.org/10.1007/s10883-017-9380-9",
+        "locator": "Abstract and Theorem 1, complete local normalization."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "A complete normalization controls the substantial freedom left by the earlier preliminary form."
 }

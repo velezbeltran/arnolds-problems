@@ -24,14 +24,20 @@
     "note": "Chmutov credits Varchenko and Steenbrink with spectral semicontinuity without giving the proposed oscillator interpretation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Steenbrink establishes semicontinuity on half-open unit intervals (a, a+1] for arbitrary deformations of isolated hypersurface singularities. His introduction distinguishes Varchenko’s open-interval result for low-weight deformations of quasihomogeneous germs. Neither gives the proposed compatible oscillators of dimensions μ and μ − 1.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. H. M. Steenbrink, Semicontinuity of the singularity spectrum, Invent. Math. 79 (1985), 557–565",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf",
+        "locator": "p. 557, comparison with Varchenko, and §2, semicontinuity domains."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A mechanical interpretation would have to relate the two systems under deformation to explain interlacing."
 }

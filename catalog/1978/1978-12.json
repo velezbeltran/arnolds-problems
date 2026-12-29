@@ -1,7 +1,7 @@
 {
   "id": "1978-12",
   "title": "Geometry of p-real submanifolds",
-  "statement": "Study submanifolds of complex Euclidean or Kähler spaces subject to a dimension bound on intersections of tangent planes with their complex rotations.",
+  "statement": "Study the geometry and topology of p-real submanifolds in ℂᴺ or a Kähler manifold, with a dimension bound on the intersection of each tangent plane with its image under the complex structure.",
   "topics": [
     "complex geometry"
   ],
@@ -9,18 +9,24 @@
     "page": 35,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question singles out the dimension of the complex tangent space without giving any geometric restriction that follows from the bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kasuya and Takase obtain an embedding obstruction when the complex tangent has the minimum dimension in ℂⁿ⁻¹. For closed orientable n-manifolds with n ≢ 3 mod 4, a CR-regular embedding there implies a totally real embedding in ℂⁿ. This handles particular dimensions and tangency conditions, leaving more general bounds and Kähler targets.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "N. Kasuya and M. Takase, Generic immersions and totally real embeddings, preprint (2018, revised 2019)",
+        "url": "https://arxiv.org/abs/1803.08238",
+        "locator": "Theorem 1.1 and abstract, CR-regular to totally real embedding implication."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Varying the maximum complex tangent dimension by one tests how far the topological obstructions for totally real embeddings extend."
 }

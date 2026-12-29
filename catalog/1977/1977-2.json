@@ -10,18 +10,34 @@
     "page": 32,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry proposes extending the inequalities by mixed Hodge theory but states no bound for singular curves or hypersurfaces."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For isolated critical points of finite multiplicity, the local Petrovskii–Oleinik bound controls the real gradient index by a middle Hodge number of vanishing cohomology, after suspension in odd dimension. This yields local Euler characteristic estimates. Finashin also gives global Arnold–Viro inequalities for plane curves with nondegenerate Milnor forms via real linking forms. These results do not establish a general global mixed-Hodge bound for arbitrary singular hypersurfaces.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Index of a singular point of a vector field, the Petrovskii–Oleinik inequality, and mixed Hodge structures, Functional Analysis and Its Applications 12 (1978)",
+        "url": "https://geodesic.mathdoc.fr/item/FAA_1978_12_1_a0/",
+        "locator": "Pages 1–12, index estimate, restated in Theorem 14.10 below."
+      },
+      {
+        "citation": "V. I. Arnold, S. M. Gusein-Zade and A. N. Varchenko, Singularities of Differentiable Maps, vol. II (1988)",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/agzv2.pdf",
+        "locator": "Pages 422–423, Theorem 14.10 and Remark 2 on local Euler characteristics."
+      },
+      {
+        "citation": "S. Finashin, Generalization of Arnold-Viro inequalities for real singular algebraic curves, preprint (1997)",
+        "url": "https://arxiv.org/abs/alg-geom/9706001",
+        "locator": "Abstract, hypothesis on Milnor forms and role of the linking form."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The difficulty is to combine local corrections at singularities with the global topology of the real locus."
 }

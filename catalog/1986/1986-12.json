@@ -26,14 +26,20 @@
     "note": "Khesin cites numerical work and topological restrictions on stationary Euler flows without reporting the requested bifurcation classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bär proves discreteness of critical zeros in dimension two for nontrivial smooth solutions of scalar semilinear elliptic equations preserving the zero section. This covers smooth f with f(0) = 0. It leaves f(0) ≠ 0 and the requested generic types and bifurcations of codimension one and two unclassified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Bär, Zero Sets of Solutions to Semilinear Elliptic Systems of First Order, preprint (1998)",
+        "url": "https://arxiv.org/pdf/math/9805065",
+        "locator": "§4, definition preceding Theorem 2 and the theorem’s planar conclusion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A classification must account for the different trace constraints on the Hessian at a critical zero as f(0) varies."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1992-1",
   "title": "Removing a critical point of index zero",
-  "statement": "Can a local perturbation erase an index-zero critical point of a real function, and can a versal deformation do so in the finite-multiplicity case?",
+  "statement": "B. Teissier asks whether an isolated critical point of index zero can be removed by changing a real function only in an arbitrarily small neighborhood, and whether a versal deformation can remove it in the finite-multiplicity case.",
   "topics": [
     "singularity theory"
   ],
@@ -26,14 +26,25 @@
     "note": "Gusein-Zade explains why index zero is insufficient in three or more variables and gives a positive result for plane germs of finite multiplicity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Gusein-Zade reports that index zero is insufficient in three or more variables. His 1997 paper explains the obstruction for small deformations of finite-multiplicity germs via the noncontractibility of the negative sublevel set and proves existence in the plane with one real branch. I rely on his published commentary for the general negative verdict on Teissier’s formulation, including local removal. The first counterexample date is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "S.M. Gusein-Zade, On the Existence of Deformations without Critical Points (the Teissier problem for functions of two variables), Functional Analysis and Its Applications 31 (1997), 58–60",
+        "url": "https://www.mathnet.ru/eng/faa448",
+        "locator": "Russian original pp. 74–75, sublevel-pair obstruction and one-real-component theorem."
+      },
+      {
+        "citation": "S.M. Gusein-Zade, Comment on 1992-1, in V.I. Arnold (ed.), Arnold’s Problems, English edition (2004)",
+        "url": "https://openlibrary.org/books/OL3314443M",
+        "locator": "p. 521, second heading for 1992-1, higher-dimensional negative answer and planar exception."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The stronger question replaces the index test by contractibility of the nearby negative sublevel set."
 }

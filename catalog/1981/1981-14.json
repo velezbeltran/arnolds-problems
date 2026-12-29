@@ -25,14 +25,20 @@
     "note": "Bogaevsky reports a detailed treatment of the formation of a first caustic for generic analytic data in one spatial dimension."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Roytvarf treats generic density and velocity singularities in one-dimensional self-gravitating matter. The local first-caustic analysis assumes analytic data. I could not verify a corresponding classification for general smooth potential flows in higher dimensions. Free transport misses the loss of smoothness of the self-consistent force.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Roytvarf, On the dynamics of a one-dimensional self-gravitating medium, Physica D 73 (1994), 189–204",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0167278994901562",
+        "locator": "Abstract on the one-dimensional singularities. Bogaevsky details the first-caustic hypotheses in Arnold’s Problems, p. 403."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The persistence of the first cusp under self-gravity suggests testing later interactions of folds."
 }

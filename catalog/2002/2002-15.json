@@ -1,7 +1,7 @@
 {
   "id": "2002-15",
   "title": "Comparing periodic continued-fraction digits",
-  "statement": "Compare limiting digit frequencies in periods of random quadratic irrationalities and real eigenvalues of random integral unimodular two-by-two matrices under the stated size cutoffs.",
+  "statement": "Compare limiting digit frequencies pooled over continued fraction periods of real irrational roots of x² + px + q = 0 with integer p,q and p² + q² ≤ N, and of real irrational eigenvalues of SL(2,Z) matrices whose squared entries sum to at most N.",
   "topics": [
     "continued fractions",
     "number theory"
@@ -28,14 +28,30 @@
     "note": "Arnold conjectures agreement of the two statistics and proposes numerical comparisons."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold later reports that in the matrix ball the mean eigenvalue period tends to two and digit 1 has frequency 1/2, contradicting the proposed common Gauss law. He credits Bykovsky’s school with Gauss statistics on the quadratic side, but Lerner reports the pooled-period proof unpublished. Lerner obtains Gauss with geometric position weights for the larger root, taking the disk limit first. I did not verify the exact pooled quadratic law or a full comparison for all digits. Eigenvector slopes would give a different problem.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Arnold, Problems for the seminar, ICTP, 2007–2008, IC/2008/004 (2008)",
+        "url": "https://www.osti.gov/etdeweb/servlets/purl/21078118",
+        "locator": "Problem 4, pp. 5–6, unimodular eigenvalue periods in the Euclidean matrix ball and the comparison with Gauss at digit 1."
+      },
+      {
+        "citation": "V. I. Arnold, Continued fractions of square roots of rational numbers and their statistics, Russian Mathematical Surveys 62 (2007), 843–855",
+        "url": "https://doi.org/10.1070/RM2007v062n05ABEH004453",
+        "locator": "Abstract and discussion of the 1993 conjecture and its attribution to Bykovsky’s school."
+      },
+      {
+        "citation": "E. Yu. Lerner, About statistics of periods of continued fractions of quadratic irrationalities, arXiv preprint (2009)",
+        "url": "https://arxiv.org/pdf/0904.0616",
+        "locator": "§1, pp. 1–2, Conjecture 1, remark on nonpublication and Theorem 1 with geometric weighting."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Sampling all digits of pooled periods assigns more weight to longer periods. The determinant restriction also changes which quadratics occur."
 }

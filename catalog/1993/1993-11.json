@@ -1,7 +1,7 @@
 {
   "id": "1993-11",
   "title": "Gauss statistics of continued fractions",
-  "statement": "Find limiting digit and period statistics for continued fractions from integral matrices, quadratic equations and rational slopes, testing Gauss’s law and dependence on the sampling region.",
+  "statement": "Test Gauss digit frequencies and study period lengths for (A) SL(2,Z) or GL(2,Z) matrices and (B) real roots of monic integral quadratics. In (C) use finite expansions of p/q. Compare growing balls in the matrix entries, coefficient pairs or (p,q) with other dilated domains.",
   "topics": [
     "number theory",
     "ergodic theory"
@@ -30,14 +30,45 @@
     "note": "Arnold credits Avdeeva and Bykovskii with the rational case C, while Sevryuk points to related multidimensional results by Kontsevich and Sukhov."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "A. For SL(2,Z) eigenvalues Arnold reports mean period tending to two and digit 1 frequency 1/2, contrary to Gauss. The book leaves the matrix expansion unspecified. Eigenline slopes are a different observable, and the example does not cover GL or general domains. B. Arnold credits a proof for quadratic periods, but Lerner reports it unpublished. His preprint obtains Gauss for disk sampling with geometric digit weights, taking the radius limit first. Pooled periods, length laws and domain independence remain unverified here. C. Ustinov confirms the Gauss limit for pooled tails of positive pairs in a disk, crediting Avdeeva and Bykovskii. His 2012 slides extend the formula to regions with regular boundary without specifying exact regularity. Karpenkov cites the 2000 edition and studies sail faces separately.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Arnold, Problems for the seminar, ICTP, 2007–2008 (2008)",
+        "url": "https://www.pdmi.ras.ru/~arnsem/Arnold/prob08.pdf",
+        "locator": "Problem 4, pp. 5–6, SL(2,Z) eigenvalue example in a Euclidean ball."
+      },
+      {
+        "citation": "V. I. Arnold, Statistics of the periods of continued fractions for quadratic irrationals, Izvestiya Mathematics 72 (2008), 1–34",
+        "url": "https://doi.org/10.1070/IM2008v072n01ABEH002389",
+        "locator": "p. 4, attribution of averaged Gauss statistics to Bykovsky and Avdeeva."
+      },
+      {
+        "citation": "E. Yu. Lerner, About statistics of periods of continued fractions of quadratic irrationalities, arXiv:0904.0616 (2009)",
+        "url": "https://arxiv.org/pdf/0904.0616",
+        "locator": "§1, Conjecture 1 and Theorem 1, pp. 1–2, distinguishing pooling from geometric weights for the larger root."
+      },
+      {
+        "citation": "A. V. Ustinov, On the statistical properties of finite continued fractions, Zap. Nauchn. Sem. POMI 322 (2005)",
+        "url": "https://www.mathnet.ru/links/9be495cd5066921546c0d0d4789902d6/znsl401.pdf",
+        "locator": "§1, item 3, pp. 188–189, references 1–2 and Theorem 3, p. 209. Normalizing the count at x by its value at 1 gives log(1+x)/log 2."
+      },
+      {
+        "citation": "A. Ustinov, The Farey Fraction Spin Chain and Gauss–Kuz’min Statistics for Quadratic Irrationals, UDT lecture (2012)",
+        "url": "https://www.mat.savba.sk/confer/UDT2012/TALKS/Ustinov.pdf",
+        "locator": "Slide 11 of 27, regional asymptotic for rational pairs."
+      },
+      {
+        "citation": "O. N. Karpenkov, On invariant Möbius measure and Gauss-Kuzmin face distribution, arXiv:math/0610042v2 (2007)",
+        "url": "https://arxiv.org/pdf/math/0610042",
+        "locator": "§§1–2 and reference 4, citing Phasis (2000), Problem 1993-11."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Pooling period digits gives long periods more influence. Choosing a polynomial uniformly and then a digit can lead to a different limit."
 }

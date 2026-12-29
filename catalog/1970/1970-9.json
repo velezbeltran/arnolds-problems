@@ -21,14 +21,20 @@
     "note": "Lukatskii distinguishes the unresolved planar indices from the indefinite second variation in dimension three."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Khesin give the planar Hessian and conditions for definiteness. In dimension at least three, they distinguish locally potential steady flows, with zero second variation, from those for which its spectrum is unbounded in both directions. This qualifies the blanket three-dimensional assertion in the comment. Generic planar indices and bifurcations remain outside the result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer, 1998",
+        "url": "https://doi.org/10.1007/b97593",
+        "locator": "Chapter II, Theorems 4.1 and 5.5′ and Remark 5.7 (p. 107), including the locally potential exception."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Tracking loss of definiteness in a family of shear flows could distinguish a change of index from a neutral direction."
 }

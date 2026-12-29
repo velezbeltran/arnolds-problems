@@ -21,14 +21,25 @@
     "note": "Vassiliev identifies double-loop limits in codimension at least two and distinguishes stable from ordinary homotopy in codimension one."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For polynomials with roots of multiplicity below n = k+1, Guest, Kozlowski and Yamaguchi’s preprint gives a jet-map comparison in a range tending to infinity. For k ≥ 2 this yields the double-loop limit Ω²S²ᵏ⁺¹. For k = 1 the comparison is homological. Ordinary stabilization gives the classifying space of the infinite braid group, with the double-loop comparison only after stabilization in the sense of stable homotopy. The date follows Vassiliev’s retrospective account, p. 473, and does not claim priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1990,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Topology of complements to discriminants and loop spaces, Advances in Soviet Mathematics 1 (1990), 9–21",
+        "url": "https://homepage.mi-ras.ru/~vva/publ.pdf",
+        "locator": "Publication list [64], identified by Vassiliev in the comment on 1988-10, p. 473, reference [2] for the stabilization result."
+      },
+      {
+        "citation": "M. A. Guest, A. Kozlowski and K. Yamaguchi, Spaces of polynomials with roots of bounded multiplicity, preprint (1998)",
+        "url": "https://arxiv.org/abs/math/9807053",
+        "locator": "Introduction pp. 1–3 and Theorems 2.4 and 2.9, distinguishing homology for n = 2 from homotopy for n ≥ 3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "In codimension one the braid fundamental group prevents the naive ordinary double-loop identification."
 }

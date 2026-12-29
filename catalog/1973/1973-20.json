@@ -16,18 +16,24 @@
     "related": [
       "1986-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Khesin’s note on 1986-12 mentions the connection with steady Euler flows but gives no description of the transformation group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Rayleigh quotient preservers and Sobolev isometries found Lin’s rigidity result for isometries of positive unit spheres in anchored Sobolev spaces. That metric condition differs from preserving a ratio of quadratic forms. I found no classification for the stated ratio. The domain, boundary conditions and linearity of the maps are unspecified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M.-R. Lin, Metric Rigidity in Anchored Sobolev Spaces on Intervals, preprint (2026)",
+        "url": "https://arxiv.org/abs/2607.27646",
+        "locator": "Abstract, positive unit spheres for a specified anchored Sobolev norm."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Linear maps on periodic functions provide a precise starting case with explicit eigenspaces of the Laplacian."
 }

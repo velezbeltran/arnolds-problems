@@ -20,14 +20,25 @@
     "note": "Sedykh describes volume invariance under polyhedral flexure. The smooth isometric deformation question is a separate part."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Cohn-Vossen’s examples include infinitesimally flexible closed surfaces of revolution of torus type. The Berlanga–Sandoval-Romero preprint also gives such deformations after small ambient perturbations. This answers the infinitesimal existence question, leaving finite bendings, a criterion for a given embedding and the dynamics at parabolic curves unaccounted for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Ivanova-Karatopraklieva and I. Kh. Sabitov, Bending of surfaces. Part II, J. Math. Sci. 74 (1995), 997–1043",
+        "url": "https://doi.org/10.1007/BF02362831",
+        "locator": "§7.2, discussion of Cohn-Vossen [154] on both topological types."
+      },
+      {
+        "citation": "R. Berlanga and M. de los Angeles Sandoval-Romero, Small Perturbations and Infinitesimal Deformations on Surfaces of Revolution, preprint (2013)",
+        "url": "https://arxiv.org/abs/1312.3266",
+        "locator": "Abstract, ambient perturbations of embedded surfaces of revolution."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A bending field solves the linearized isometry equations. Extending it through higher orders and across the parabolic curve poses further compatibility conditions."
 }

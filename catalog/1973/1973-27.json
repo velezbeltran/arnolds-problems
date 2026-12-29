@@ -24,14 +24,25 @@
     "note": "Glutsyuk and Lando describe combinatorial models for related coverings and type D but report no explicit graphs for type E."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For every ADE Weyl group of rank k, k! hᵏ/|W| counts ordered minimal reflection factorizations of a fixed Coxeter element. This includes E₆, E₇ and E₈ and answers the counting question without requiring a graph model. Chapuy and Stump attribute the real-group formula to Deligne’s 1974 letter, citing Tits and Zagier. The letter gives an indirect date bound. Bessis’s later correspondence also labels generic fibers.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1974,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "P. Deligne, Letter to E. Looijenga, 9 March 1974, as cited by G. Chapuy and C. Stump",
+        "url": "https://arxiv.org/pdf/1211.2789",
+        "locator": "Formula (1), attribution immediately following it and bibliography [Del]."
+      },
+      {
+        "citation": "T. Douvropoulos, Lyashko-Looijenga morphisms and primitive factorizations of the Coxeter element, arXiv preprint (2018)",
+        "url": "https://arxiv.org/pdf/1808.10395",
+        "locator": "p. 2, Trivialization Theorem, and §4.2 on the correspondence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Reflection factorizations supply a single finite model even in exceptional type."
 }

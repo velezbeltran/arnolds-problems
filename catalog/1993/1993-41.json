@@ -28,14 +28,30 @@
     "note": "Entov reports that his 1999 work gives the desired Lagrangian embedding."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Entov’s compactly supported Hamiltonian deformation eliminates all cusps of the Lagrangian collapse while preserving embeddedness and the ends. The 1997 preprint already gives the surgery, published in 1999. Entov’s comment confirms the application to this cylinder. This does not impose the optical constraint in 1993-43.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1997,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Entov, Surgery on Lagrangian and Legendrian Singularities, preprint (1997)",
+        "url": "https://arxiv.org/pdf/dg-ga/9706005v1",
+        "locator": "Introduction p. 3, Theorem 2(B,C) and §2 on the Lagrangian collapse."
+      },
+      {
+        "citation": "M. Entov, Surgery on Lagrangian and Legendrian Singularities, Geometric and Functional Analysis 9 (1999), 298–352",
+        "url": "https://sites.google.com/site/michaelentov/Home/papers",
+        "locator": "Author’s publication list, entry for the 1999 surgery paper."
+      },
+      {
+        "citation": "M. R. Entov, comment on 1993-41, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 550 confirms the embedded and immersed cases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The compact support isolates cusp elimination from any change to the prescribed ends."
 }

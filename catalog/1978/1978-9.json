@@ -10,18 +10,29 @@
     "page": 35,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question identifies the slow amplitude and reflection-equivariant formulations but supplies no cycle count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kuznetsov reports at most one limit cycle in the positive quadrant for the difficult case of the truncated Hopf–Hopf amplitude system, attained via a Hopf bifurcation in cases I, II and VI. This gives a sharp count for that reduction. I did not verify a bound including unrestricted higher terms in the equivariant family.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. A. Kuznetsov, Elements of Applied Bifurcation Theory, second edition, Springer, 1998",
+        "url": "https://www.ma.imperial.ac.uk/~dturaev/kuznetsov.pdf",
+        "locator": "§8.6, equation (8.114), Fig. 8.27 and p. 365, uniqueness in the truncated amplitude system."
+      },
+      {
+        "citation": "J. Guckenheimer and Y. A. Kuznetsov, Hopf-Hopf bifurcation, Scholarpedia (2008)",
+        "url": "https://doi.org/10.4249/scholarpedia.1856",
+        "locator": "Equations (4)–(5) and discussion of the Hopf bifurcation of the positive equilibrium."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A cycle of the amplitude equations has a different interpretation from a periodic orbit of the unreduced system."
 }

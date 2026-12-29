@@ -18,14 +18,20 @@
     "note": "The editors regard stabilization as largely understood through the structure of double branched coverings."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For isolated complex hypersurface singularities the Sebastiani–Thom product gives the vanishing lattice and monodromy of a sum in separate variables. A square contributes a rank-one factor with monodromy −1, preserving the Milnor number and reversing the monodromy sign at each suspension. The problem leaves the full list of invariants unspecified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Brillon, R. Ramazashvili, V. Schechtman and A. Varchenko, Vanishing Cycles and Cartan Eigenvectors, Arnold Mathematical Journal (2017)",
+        "url": "https://armj.math.stonybrook.edu/pdf-Springer-final/017-0065.pdf",
+        "locator": "PDF p. 7 on stabilization and monodromy, §4 on the Sebastiani–Thom product."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The parity change in the intersection pairing matters even when the lattice rank stays fixed."
 }

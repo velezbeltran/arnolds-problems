@@ -1,7 +1,7 @@
 {
   "id": "1976-27",
   "title": "Whitehead groups and Picard–Lefschetz theory",
-  "statement": "What corresponds in Picard–Lefschetz theory to the generalized Whitehead groups of Morse theory?",
+  "statement": "Complete Arnold’s commutative square by finding the Picard–Lefschetz analogue of the generalized Whitehead groups of Morse theory and the maps to it.",
   "topics": [
     "algebraic topology",
     "singularity theory"
@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies Problem 16 in Arnold’s 1976 article and points to an added comment in translation. It gives no group or maps."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches pairing Picard–Lefschetz theory and vanishing cycles with generalized Whitehead groups, torsion and higher K-theory led to Igusa’s construction on the Morse side. It sends families of cellular chain complexes from generalized Morse functions to a Whitehead category. I could not verify a corresponding construction for vanishing cycles with both maps making Arnold’s square commute.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Igusa, Higher complex torsion and the framing principle, preprint (2003)",
+        "url": "https://arxiv.org/pdf/math/0303047",
+        "locator": "§2, p. 14, expansion functor for fiberwise generalized Morse functions, and §2.6, Definition 2.16, Whitehead category."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A candidate must explain how the Morse invariant transforms under passage to vanishing cycles."
 }

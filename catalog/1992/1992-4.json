@@ -10,18 +10,24 @@
     "page": 82,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement lists real and complex topological invariants to examine without giving the diagram or computing the invariants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the complex complement, the cubic in x² must have three distinct nonzero roots. This gives the unordered configuration space of three points of ℂ* treated by Hoang, with fundamental group the Artin group of type B₃. This covers the complex complement model. The real chambers, topology of the discriminant itself and the requested stabilization analysis are outside this identification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. T. N. Hoang, Fox-Neuwirth cells, quantum shuffle algebras, and the homology of type-B Artin groups, preprint (2022)",
+        "url": "https://arxiv.org/pdf/2207.12469",
+        "locator": "§4, cellular model for configurations in the punctured plane. The cubic reduction is the application here."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separating the zero-root component from the cubic discriminant helps compare the real and complex questions."
 }

@@ -24,14 +24,25 @@
     "note": "Neishtadt reports bounds for generic frequency maps but leaves sharper estimates involving how the averaged flow crosses resonance surfaces unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bakhtin’s estimates, as detailed by Neishtadt, control the averaging error outside an exceptional set using hypotheses on the frequency map. For instance a nondegenerate frequency map gives O(√ε/κ) outside a set of measure at most κ for κ > c√ε. Searches for multifrequency resonance passage did not verify a sharper general bound using the relative position of the averaged field and resonant surfaces for more than two frequencies.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Bakhtin, Averaging in multifrequency systems, Functional Analysis and Its Applications 20 (1986)",
+        "url": "https://doi.org/10.1007/BF01077261",
+        "locator": "Pages 83–88, generic frequency maps, reference [3] of Neishtadt’s discussion."
+      },
+      {
+        "citation": "A. I. Neishtadt, comment on 1972-10, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 261–263, exceptional-set estimates and the additional crossing condition."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Bounds sensitive to tangencies and multiple resonances could explain when adding frequencies actually worsens the error."
 }

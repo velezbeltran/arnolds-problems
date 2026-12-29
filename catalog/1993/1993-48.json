@@ -23,14 +23,25 @@
     "note": "Sevryuk gives a parity constraint on dimensions at quadruples of fixed points and realizes all possibilities for a circle in a surface."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Sevryuk attributes to Quispel and Sevryuk (1993) the restriction that p(0)+p(a)+p(b)+p(a+b) is even for fixed points indexed by (ℤ/2)ⁿ. This rules out independent choices in general. All choices for a circle in a surface are realized, but the complete list in higher dimensions is not established here. The parity result was checked in the author’s retrospective account. The original abstract confirms the setting only.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1993,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "G. R. W. Quispel and M. B. Sevryuk, KAM theorems for the product of two involutions of different types, Chaos 3 (1993), 757–769",
+        "url": "https://doi.org/10.1063/1.165935",
+        "locator": "Abstract, components of Fix(G) of different dimensions. Attribution of the parity rule is from the author’s later note."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1993-48, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Printed p. 552, second paragraph and reference [2], parity on four fixed points and subsequent surface examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Determining which parity-compatible assignments come from an equivariant normal bundle would address the remaining classification."
 }

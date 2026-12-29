@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement reports quadratic upper and lower estimates for nodal domains on S², without exact maxima for either requested count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Leydold proves sharp nodal-domain counts on S² through degree six. For positive odd n in this range the maximum is (n+1)²/2 and for positive even n it is n(n+2)/2. He presents the general formula as a conjecture. I did not verify sharp counts in all degrees or a general maximum for the number of local maxima.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Leydold, On the number of nodal domains of spherical harmonics (1993)",
+        "url": "https://doi.org/10.57938/438350df-da97-47f5-a7e6-a795048f9bd6",
+        "locator": "Equation (5) and the following theorem restricting the proof to degrees at most six."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separated spherical harmonics provide an explicit benchmark for the two extremal questions."
 }

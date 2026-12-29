@@ -10,18 +10,24 @@
     "page": 83,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text raises the possible ambiguity between homology and cobordism and asks for a criterion to select the rank conditions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for horizontal chains, Rumin complexes and intersection homology on contact and symplectic manifolds located a related construction on differential forms. The Rumin resolution computes ordinary real cohomology. I did not find a derivation of admissible ranks on chains at every point or a selection principle for a perverse sheaf theory.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Čap and T. Salač, Pushing down the Rumin complex to conformally symplectic quotients, preprint (2013)",
+        "url": "https://arxiv.org/abs/1312.2712",
+        "locator": "Introduction, resolution of the constant sheaf on the contact manifold and descent to its quotient."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Stability of admissible chains under the boundary operator is a first test for any proposed rank rule."
 }

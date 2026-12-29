@@ -1,7 +1,7 @@
 {
   "id": "2000-12",
   "title": "Torus decompositions from cubic irrationalities",
-  "statement": "Compute marked quotient tori for lattice sails of small unimodular cubic matrices and compare their face, edge and vertex statistics with other triangulations.",
+  "statement": "For small SL(3,Z) matrices with positive irrational real eigenvalues, tabulate quotient tori of sails with all face lattice points marked. Compare face types, lattice lengths, vertex degrees and joint shape statistics under equal or area weighting with random octants, integer hulls of smooth bodies and planar Voronoi cells.",
   "topics": [
     "geometry of numbers",
     "continued fractions"
@@ -32,14 +32,30 @@
     "note": "Sevryuk cites results on periodicity and statistics of sails. The proposed tables and their detailed comparisons go beyond this survey."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Karpenkov gives explicit face coordinates, identifications and lattice markings in special families. One two-triangle torus has b interior lattice points on its diagonal, with a positive-spectrum symmetry A⁻². His separate classification through entrywise absolute sum six allows other signs and determinants. Its diagrams classify types and do not provide the requested marked sample in the positive SL(3,Z) ensemble. The weighted comparisons and correlations across the proposed models remain unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. N. Karpenkov, On tori triangulations associated with two-dimensional continued fractions of cubic irrationalities, arXiv:0911.3025 (2009)",
+        "url": "https://arxiv.org/pdf/0911.3025",
+        "locator": "§3, Proposition 3.1 and proof, pp. 6–7, generators, side pairings and lattice points on BD."
+      },
+      {
+        "citation": "O. Karpenkov, On two-dimensional continued fractions for the integer hyperbolic matrices with small norm, arXiv:0911.3040 (2009)",
+        "url": "https://arxiv.org/pdf/0911.3040",
+        "locator": "pp. 1–2, definition of H and diagrams following Theorem 1 for norms five and six."
+      },
+      {
+        "citation": "O. Karpenkov, Constructing multidimensional periodic continued fractions in the sense of Klein, arXiv:math/0411031v3 (2008)",
+        "url": "https://arxiv.org/pdf/math/0411031",
+        "locator": "§4, Theorem 4.3, sufficient conditions for verifying a proposed fundamental domain."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The same two triangles can carry different numbers of marked points. A table of combinatorial types alone loses that information."
 }

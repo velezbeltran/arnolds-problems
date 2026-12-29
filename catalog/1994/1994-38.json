@@ -1,7 +1,7 @@
 {
   "id": "1994-38",
   "title": "Analytic solvability of equilibrium stability",
-  "statement": "For sufficiently large dimension or degree, can stability at the origin of a polynomial field be decided using rational maps, set operations, differentiation and integration?",
+  "statement": "Is stability at the origin of a polynomial vector field analytically unsolvable using the listed rational, set, composition, differentiation and integration operations when (a) dimension n and degree d are both large, (b) d > 1 and n > N(d), or (c) n > 2 and d > D(n)? The text says “n-th degree” before distinguishing n and d.",
   "topics": [
     "dynamical systems",
     "real analysis"
@@ -18,18 +18,24 @@
       "1994-41",
       "1994-42"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment gives two sources for analytical solvability. The conjecture uses d as degree in (a)–(c) despite the earlier printed “n-th degree”."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Arnold’s analytic solvability and polynomial stability found Korda’s 2026 preprint claiming algorithmic undecidability for rational homogeneous fields in a fixed dimension and odd degree. The theorem concerns algorithms on coefficients. I found no deduction excluding Arnold’s feasible maps with images, complements and primitives, or establishing the three threshold regimes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.22058",
+        "locator": "Main Theorem and remarks, p. 2, scope of algorithmic undecidability."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The relation between a formula using unrestricted projections and an effective decision procedure needs separate justification."
 }

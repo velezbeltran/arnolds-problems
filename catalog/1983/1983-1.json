@@ -25,14 +25,25 @@
     "note": "Baryshnikov and Garay report Arnold’s count of (n+1)! special parabolic points vanishing at a generic complex Morse singularity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold counts (n+1)! special parabolic points specializing to a generic complex Morse point in ambient dimension n. These are detected by a swallowtail of the projective dual. Neither arbitrary singularities nor positive-dimensional inflection loci of every type are covered.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Vanishing inflections, Functional Analysis and Its Applications 18 (1984), 128–130",
+        "url": "https://www.mathnet.ru/eng/faa1447",
+        "locator": "Pages 128–130, generic Morse case."
+      },
+      {
+        "citation": "Yu. M. Baryshnikov and M. Garay, comment on 1983-1, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 418, definition of special parabolic points and factorial count."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The cluster decomposition in the Morse case separates complex multiplicities from counts of real inflections."
 }

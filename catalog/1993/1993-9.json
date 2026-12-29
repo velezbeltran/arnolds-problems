@@ -17,14 +17,20 @@
     "note": "Aicardi’s comment on 1995-9 cites a four-cusp obstruction for reversing a circle’s coorientation while avoiding direct tangencies, leaving the precise illustrated immersion question to be matched."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Tchernov records the Whitney and Maslov index test for unrestricted regular homotopy of planar fronts. That homotopy permits births of cusp pairs. Searches for two-cusp figure-eight fronts and coorientation reversal did not verify either a two-cusp path or an obstruction for the two pictured lifts, with either exact or upper-bound cusp count.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Tchernov, Arnold-type invariants of wave fronts on surfaces, arXiv preprint (1999)",
+        "url": "https://arxiv.org/pdf/math/9901133",
+        "locator": "Theorems 2.1.1 and 2.1.3 on the cusp birth stratum and regular homotopy."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The cusp budget restricts which discriminant crossings can implement an otherwise allowable regular homotopy."
 }

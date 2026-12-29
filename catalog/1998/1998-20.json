@@ -21,14 +21,20 @@
     "note": "Arnold discusses the related symplectic classification and the role of stabilization without giving a complete contact classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kolgushkin lists normal forms for stably simple complex analytic curve multigerms in a contact space, including the irreducible case, up to stable formal contact equivalence and branch permutation. Simplicity in a fixed dimension need not be assumed to persist under stabilization, and formal classification alone does not establish a smooth classification in every contact dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. A. Kolgushkin, Classification of simple multigerms of curves in a contact space, Russian Math. Surveys 59 (2004), 578–579",
+        "url": "https://doi.org/10.1070/RM2004v059n03ABEH000749",
+        "locator": "Theorem and Part I of the list on p. 578, definitions of stable simplicity and formal equivalence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing the stable normal forms with orbits in contact dimension three would isolate exactly where stabilization matters."
 }

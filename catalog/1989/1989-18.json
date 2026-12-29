@@ -20,13 +20,24 @@
     "note": "Lando’s comment on 1986-7 explicitly includes these permutations and says the leading term is unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "open",
+    "as_of": "2026-12-29",
+    "finding": "Belousov’s 2026 preprint revision explicitly identifies the growth rate of ordinary meanders as conjectural. The printed initial terms match open meanders A005316 with n crossings, including n = 0. The fixed southwest and northeast ends, taken literally, would exclude even n. The sequence identifies the intended convention. Neither finite counts nor the predicted critical exponent for closed meanders give the requested equivalent. The printed lower bound with base 4 also conflicts with Lando’s conjectural base near 3.5 per crossing.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Belousov, Singular Meanders, arXiv:2512.23091v2 (2026), preprint",
+        "url": "https://arxiv.org/pdf/2512.23091",
+        "locator": "Introduction, p. 1, on Arnold’s original meander problem before tangencies are introduced."
+      },
+      {
+        "citation": "OEIS Foundation, A005316, open meanders",
+        "url": "https://oeis.org/A005316",
+        "locator": "Initial terms, indexing and reference to Arnold’s manuscript."
+      }
+    ]
   },
   "priority": "unranked",
   "interest": ""

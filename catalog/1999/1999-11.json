@@ -21,14 +21,25 @@
     "note": "Arnold’s joint comment on 1999-10 formulates the multiplicity-weighted version by counting each representation in the averaged measure."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For fixed relatively prime positive generators, Woods records Schur’s quasipolynomial formula for the number of representations of N. Every constituent has leading term Nⁿ⁻¹/((n − 1)!∏ aᵢ). This includes large N above the conductor. It gives no uniform error for growing generators at conductor scale. I could not verify the proposed averaged measure or its comparison below the conductor with distinct sums in dimension at least three.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Woods, The generalized Frobenius problem via restricted partition functions, preprint (2020, revised version)",
+        "url": "https://arxiv.org/pdf/2011.00600",
+        "locator": "Proposition 6, p. 3, leading term for fixed generators and attribution to Schur."
+      },
+      {
+        "citation": "V. I. Arnold, joint comment on 1999-10 and 1999-11, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 616, primitive generators in a dilated domain and normalization by K(a)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The fixed-generator quasipolynomial identifies what must be controlled uniformly before averaging over generators."
 }

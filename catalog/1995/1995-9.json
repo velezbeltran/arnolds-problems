@@ -29,14 +29,20 @@
     "note": "Ferrand credits Chekanov with a 1995 solution and Aicardi describes examples distinguishing framed and Legendrian equivalence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ng gives plane immersions with isotopic framed conormal knots in the unit cotangent bundle but Legendrian inequivalent lifts. One example uses opposite orientations of the same curve. This establishes existence in the requested ambient space. I did not verify minimality among all curves or fronts, or identification with Aicardi’s first candidate. The book’s earlier attribution to Chekanov concerns an unpublished result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Ng, Plane curves and contact geometry, Proceedings of Gökova Geometry-Topology Conference 2005",
+        "url": "https://sites.math.duke.edu/~ng/math/papers/planecurves.pdf",
+        "locator": "Theorem 1, Figure 2(iv) and Propositions 3–4 in §2.3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A minimality argument must also exclude simpler pairs with the same framed type."
 }

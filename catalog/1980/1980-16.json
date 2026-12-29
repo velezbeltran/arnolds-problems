@@ -20,14 +20,20 @@
     "note": "Vassiliev’s related discussion of 1979-6 identifies a codimension discrepancy but leaves several possible explanations for it."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Vasil’ev and Serganova prove a discrepancy in characteristic modality in three variables. Their corollaries allow ordinary real modality to exceed real characteristic modality. The alternative in which ordinary real and complex modalities differ therefore does not follow from their example alone. Searches on real versus complex modality and matroid realizations did not resolve this alternative.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vasil’ev and V. V. Serganova, On the number of real and complex moduli of singularities of smooth functions and realizations of matroids, Mathematical Notes (1991)",
+        "url": "https://doi.org/10.1007/BF01137056",
+        "locator": "Theorem 1 and Corollaries 1–2, distinction between ordinary and characteristic modality"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "One needs to control nearby real orbit families outside the constant-Milnor-number stratum."
 }

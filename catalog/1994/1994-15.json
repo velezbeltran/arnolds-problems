@@ -1,7 +1,7 @@
 {
   "id": "1994-15",
   "title": "Convexity and osculating hyperplanes",
-  "statement": "Does avoiding any further intersections with each osculating hyperplane imply convexity, and what are the components and boundary strata of the space of convex projective curves?",
+  "statement": "Does a projective curve meeting each osculating hyperplane only at the contact point meet every hyperplane at most n times with multiplicity in ℝPⁿ? Determine the components, boundary strata, bifurcation diagrams and stabilization of the convex-curve space.",
   "topics": [
     "projective geometry",
     "differential geometry"
@@ -35,14 +35,25 @@
     "note": "Anisov and Uribe-Vargas disprove the proposed convexity criterion above dimension two, and Shapiro reports homotopy and component results for the space of convex curves."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Uribe-Vargas gives counterexamples in every dimension above two. Shapiro’s account reports contractibility after fixing a Frenet frame at the marked point, and the statement credits Anisov with connectedness when orientation is disregarded. I did not verify a full boundary stratification, bifurcation diagrams or stabilization.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Uribe-Vargas, Weak convexity does not imply convexity for curves in RPⁿ, n > 2, C. R. Acad. Sci. Paris I 335 (2002), 47–52",
+        "url": "https://doi.org/10.1016/S1631-073X(02)02435-4",
+        "locator": "Theorems 1 and 2, examples in even and odd dimensions."
+      },
+      {
+        "citation": "V. I. Arnold (ed.), Arnold’s Problems, English second edition, 2004",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 101, continuation of 1994-15, and B. Z. Shapiro’s comment on p. 559, component and framed homotopy statements."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Testing a curve only against its own osculating hyperplanes misses other high-multiplicity intersections."
 }

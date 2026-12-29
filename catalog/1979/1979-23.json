@@ -16,18 +16,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment identifies Arnold and Oleinik’s Problem 7 as the source and gives no extremal count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Brugallé and López de Medrano realize a smooth real quartic with two ordinary real inflections on each of four ovals. Each such flex changes the sign of curvature, so all four ovals are nonconvex. Their quartic classification and higher-degree constructions do not give the maximum for every degree.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Brugallé and L. López de Medrano, Inflection points of real and tropical plane curves, J. Singularities 4 (2012), 74–103",
+        "url": "https://journalofsingularities.com/volume4/brugalle-lopez.pdf",
+        "locator": "Proposition 7.1 and Figure 19, pp. 100–101, type (2,2,2,2)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Total inflection counts constrain the number of nonconvex ovals. Attaining a bound depends on how the flexes distribute among components."
 }

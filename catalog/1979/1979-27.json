@@ -27,14 +27,20 @@
     "note": "Yakovenko reports cyclicity estimates for elementary singularities and certain low-codimension polycycles, leaving the general degenerate case unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "The search for local Hilbert–Arnold bounds found Kaloshin’s estimate for elementary polycycles in generic finite-parameter families. Its parameter is the family dimension. When n exceeds one the linear part at the origin vanishes, so the elementary hypothesis misses the singularity in question. I found no bound in n for almost every leading pair.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Kaloshin, The Hilbert 16-th problem and an estimate for cyclicity of an elementary polycycle, arXiv preprint, 2000",
+        "url": "https://arxiv.org/abs/math/0010174",
+        "locator": "§1, Finiteness Theorem and Main Theorem for elementary polycycles."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The obstacle is to control the degenerate origin using only its leading degree, independently of the higher coefficients."
 }

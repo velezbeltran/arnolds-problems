@@ -22,14 +22,20 @@
     "note": "Sedykh’s linked discussion of 1972-12 classifies generic convex hull singularities in three-space and describes moduli in higher dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevsky describes the boundary germs up to diffeomorphism for generic compact smooth hypersurfaces in affine four-space, adding two isolated persistent singularities to the lower-dimensional list. This leaves other codimensions and higher dimensions outside the classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Bogaevsky, Singularities of convex hulls of smooth hypersurfaces, preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0302173",
+        "locator": "Abstract, classification in ambient dimension four."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The appearance of isolated types in four dimensions gives a test for how classifications change with ambient dimension."
 }

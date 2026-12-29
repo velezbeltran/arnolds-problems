@@ -1,7 +1,7 @@
 {
   "id": "1999-12",
   "title": "Complexifying integers through braids",
-  "statement": "What complex analogues of ℤ arise by viewing it as either the full or the pure braid group on two strands?",
+  "statement": "What complex analogues of ℤ arise from the full and pure braid groups on two strands? Arnold suggests ℤ and ℤ² as alternatives.",
   "topics": [
     "braid groups",
     "algebraic topology"
@@ -18,18 +18,29 @@
       "1998-10",
       "1998-14"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold conjectures ℤ or ℤ². The comments on 1998-10 and 1998-14 suggest holomorphic loops and an analogy with self-maps of Lie groups without deciding the two braid cases."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s discussion of complexifying two-strand braids suggests polynomial pairs without a common zero and different conditions at infinity. Bergeron, Filom and Nariman record π₁ = ℤ for based degree-d rational maps and a cyclic group of order 2d for unbased maps. I found no identification of these particular boundary choices with both braid constructions or a derivation of the proposed ℤ² alternative.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Polymathematics: Is Mathematics a Single Science or a Set of Arts? (2000), reprinted in Arnold: Swimming Against the Tide, ed. B. Khesin and S. Tabachnikov (2014)",
+        "url": "https://www.essra.org.cn/upload/202008/132419392399818989.pdf?id=30497965-27792991.scm#page=61",
+        "locator": "Pp. 43–44 on colored and ordinary braids and the leading terms of pairs of polynomials."
+      },
+      {
+        "citation": "M. Bergeron, K. Filom and S. Nariman, Topological aspects of the dynamical moduli space of rational maps, preprint (2019, revised 2021)",
+        "url": "https://arxiv.org/abs/1908.10792",
+        "locator": "Proposition 2.4 comparing based and unbased rational maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The conditions at infinity affect the fundamental group of the proposed polynomial mapping space."
 }

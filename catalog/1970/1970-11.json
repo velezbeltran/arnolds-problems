@@ -21,14 +21,25 @@
     "note": "Vassiliev computes the second homotopy group using a wedge of spheres and identifies the exceptional plane case."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev gives π₂ = ℤ^((m−1)³) for n = 2 and zero otherwise. Maxim’s covering description supports the calculation via the Milnor fiber without needing the comment’s stronger claim of a trivial ℂ* bundle. The date of the first explicit computation is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, comment on 1970-11 in Arnold’s Problems, Springer and PHASIS, English second edition",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 238, explicit group and bouquet description."
+      },
+      {
+        "citation": "L. G. Maxim, On the topology of complex projective hypersurfaces, author’s survey (22 February 2024)",
+        "url": "https://people.math.wisc.edu/~lmaxim/hypersurface.pdf",
+        "locator": "Lemma 2.2 and proof of Proposition 3.3, pp. 6–7, degree-m covering and sphere count."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The cyclic Milnor cover isolates the exceptional contribution in complex dimension two."
 }

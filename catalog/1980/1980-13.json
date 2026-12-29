@@ -9,18 +9,24 @@
     "page": 42,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The Lie group formula is an analogy. The volume gives no reconstruction for convolutions of invariants here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for linearized convolution of reflection group invariants and Saito coordinates led to Dubrovin’s formula (4). It relates convolution to the Frobenius multiplication and at the origin recovers Arnold’s local-algebra identity. I found no derivation of the full operation solely from its linearization.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Dubrovin, Differential geometry of the space of orbits of a Coxeter group, preprint hep-th/9303152 (1993)",
+        "url": "https://people.sissa.it/~dubrovin/Papers/1993/dubrovin_1993_coxeter.pdf",
+        "locator": "Discussion of formula (4) immediately before Theorem 2, p. 7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "It matters which additional orbit-space data, such as a flat metric, are needed for reconstruction."
 }

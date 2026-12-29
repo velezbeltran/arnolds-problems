@@ -9,18 +9,24 @@
     "page": 17,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The example (x,y) ↦ (x,xy) and the parabolic analogy motivate the proposed law. No general formulation is supplied."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "In the simple elliptic example the algebraic Lyashko–Looijenga map covers configurations of distinct critical values by Jaworski’s theorem, as stated by Hertling and Roucairol. That result excludes collisions from the target under study. Searching for omitted values and degeneracy in Lyashko–Looijenga maps did not identify a general quantitative conservation law.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Hertling and C. Roucairol, Distinguished bases and Stokes regions for the simple and the simple elliptic singularities, preprint (2018)",
+        "url": "https://arxiv.org/abs/1806.00996",
+        "locator": "§6, Theorems 6.1 and 6.2 on the covering over distinct critical values."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separating collisions of critical values from genuinely omitted configurations is essential to any proposed relation."
 }

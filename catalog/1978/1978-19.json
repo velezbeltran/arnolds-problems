@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement credits Bakhtin with studying the question and p. 370 cites his D-series paper without stating its classification or hypotheses."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian describes the exchange of the two D₄ types with preservation of sign at a D₅ transition for three-dimensional pseudooptical manifolds. Searches for Bakhtin’s D-series topological normal forms did not verify a complete list of local topological models in three-space.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. È. Kazarian, Umbilical characteristic number of Lagrangian mappings of 3-dimensional pseudooptical manifolds, Banach Center Publ. 33 (1996)",
+        "url": "https://matwbn.icm.edu.pl/ksiazki/bcp/bcp33/bcp33115.pdf",
+        "locator": "pp. 163–164, proof immediately before §2.4, D₅ transition."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Following the signs of the two umbilic types gives a local check on any proposed transition diagram."
 }

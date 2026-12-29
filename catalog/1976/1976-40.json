@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment locates the problem in Browder’s collection, item XXI(E), without proposing a definition or theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Albritton, Brué and Colombo construct distinct Leray solutions with zero initial velocity and the same force. Hou, Wang and Yang’s preprint reports computer-assisted nonuniqueness even without forcing for particular initial data. These weak-solution results constrain possible uniqueness statements. They do not give a general mathematical characterization of turbulence or resolve global smooth well-posedness for smooth data.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Albritton, E. Brué and M. Colombo, Non-uniqueness of Leray solutions of the forced Navier-Stokes equations, Ann. Math. 196 (2022), 415–455",
+        "url": "https://doi.org/10.4007/annals.2022.196.1.3",
+        "locator": "Abstract, common body force and zero initial data."
+      },
+      {
+        "citation": "T. Hou, Y. Wang and C. Yang, Nonuniqueness of Leray-Hopf solutions to the unforced incompressible 3D Navier-Stokes Equation, preprint (2025)",
+        "url": "https://arxiv.org/pdf/2509.25116",
+        "locator": "Theorem 1 and §2 on the construction of multiple weak solutions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The role of data regularity and admissibility in selecting a flow is central to the uniqueness question."
 }

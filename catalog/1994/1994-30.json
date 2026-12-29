@@ -17,18 +17,24 @@
     "related": [
       "1986-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note refers to 1986-12, where Khesin lists numerical studies and restrictions on stationary flows without a formula for the infimum."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For zero boundary values and a single critical point, Arnold and Khesin give the radial equimeasurable minimizer. They also give a necessary condition on smooth minimizers in general. This leaves arbitrary boundary values and multiple critical points without a general infimum formula. Their energy includes a factor of one half.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)",
+        "url": "https://doi.org/10.1007/b97593",
+        "locator": "Chapter II, §2, Problem 2.1′, Proposition 2.7 and Theorem 2.8, pp. 78–79"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "Multiple critical points constrain the topology of level sets under diffeomorphisms even when the distribution of values stays fixed."
 }

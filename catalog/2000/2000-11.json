@@ -18,18 +18,24 @@
       "2000-10",
       "2002-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment points to Arnold’s 2002 variational paper and to 2000-10, which describes the control motivation without specifying transition laws."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold studies the same upper and lower density constraints and reports topologically forced nonsmooth dependence of optimal means and strategies, including logarithmic singularities in even dimension. The abstract does not specify all genericity assumptions or a classification for arbitrary parameter families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, On a Variational Problem Connected with Phase Transitions of Means in Controllable Dynamical Systems, Nonlinear Problems in Mathematical Physics and Related Topics I (2002), 23–34",
+        "url": "https://doi.org/10.1007/978-1-4615-0777-2_2",
+        "locator": "Chapter abstract, density constraints and logarithmic singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Changes in level-set topology can affect both the maximal mean and the optimizing density."
 }

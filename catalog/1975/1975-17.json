@@ -26,14 +26,20 @@
     "note": "Goryunov and Gusein-Zade describe Siersma’s approach via limits with nonisolated singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pellikaan gives a jet-based definition of a stem and characterizes complex analytic stems by an irreducible critical curve with transverse A₁ type off the origin. This characterizes possible limits in that setting but does not identify all germs in a common series.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Pellikaan, On hypersurface singularities which are stems, Compositio Mathematica 71 (1989), 229–240",
+        "url": "https://www.numdam.org/article/CM_1989__71_2_229_0.pdf",
+        "locator": "§1, examples, limitation of the definition and Theorem 1.1"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The intrinsic test for a stem separates classifying limits from classifying their finite perturbations."
 }

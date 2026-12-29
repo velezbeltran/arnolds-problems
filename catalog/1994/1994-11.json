@@ -21,14 +21,20 @@
     "note": "Arnold describes Newton-type singularities at pairwise eigenvalue collisions and the corresponding structure near a triple collision."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ercolessi and coauthors analyze the three-level curvature in eight real parameters, locate the two double-degeneracy strata meeting at the triple collision and recover the inverse-square monopole singularity as a pair coalesces. This does not classify the germs at arbitrary multiplicity patterns.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Ercolessi, G. Marmo, G. Morandi and N. Mukunda, Geometry of mixed states and degeneracy structure of geometric phases for multi-level quantum systems. A unitary group approach, arXiv version, 2001",
+        "url": "https://arxiv.org/pdf/quant-ph/0105007",
+        "locator": "§7, singular terms of the curvature near double degeneracy, with the three-level formula (77)."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A triple crossing tests how two singular sets of pairwise degeneracies interact in a transverse slice."
 }

@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry gives the ADE baseline. The unsigned comment on pp. 336–337 supplies earlier formulations without a verdict on the extension."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lönne computes braid monodromy and presents the fundamental group of the discriminant complement for versal unfoldings of Brieskorn–Pham singularities, including nonsimple cases. This addresses topology for the level discriminant. A presentation does not determine asphericity, and the two complements and the broader differentiable-map question remain distinct.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Lönne, Braid Monodromy of Hypersurface Singularities, habilitation thesis (1997), posted 2006",
+        "url": "https://arxiv.org/abs/math/0602371",
+        "locator": "Abstract, Brieskorn–Pham computation and final fundamental group presentation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Explicit fundamental groups offer a starting point for testing higher homotopy in particular nonsimple families."
 }

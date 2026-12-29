@@ -26,14 +26,25 @@
     "note": "Gusein-Zade and Vassiliev explain why the smooth pieces of fixed Milnor number fail to provide the requested stratification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Campillo, Greuel and Lossen compute equations for the equisingular locus in a deformation with section of a reduced plane curve. In characteristic zero this describes a μ-constant piece. Gusein-Zade and Vassiliev explain that adjacencies can vary along such a piece. Computing it does not supply the refinements and incidence data for a full stratification of real and complex germs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Campillo, G.-M. Greuel and C. Lossen, Equisingular calculations for plane curve singularities, J. Symbolic Comput. 42 (2007), 89–114",
+        "url": "https://doi.org/10.1016/j.jsc.2006.02.005",
+        "locator": "Abstract, algorithm for a deformation with section and its characteristic-zero interpretation."
+      },
+      {
+        "citation": "S. M. Gusein-Zade and V. A. Vassiliev, comments on 1973-17, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 299–300, failure of the frontier condition and references to examples with Nekhoroshev."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "In a fixed versal base, changes in adjacency to Aₖ points test where a computed equisingular locus needs to be subdivided."
 }

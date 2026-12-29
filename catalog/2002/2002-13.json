@@ -1,7 +1,7 @@
 {
   "id": "2002-13",
   "title": "Caustics over general algebraic curves",
-  "statement": "Which properties of caustics for periodic functions persist if the base circle is replaced by a general plane curve and the function by a restricted polynomial?",
+  "statement": "For a plane curve C and polynomial P, study the parameter locus where P + Ax + By restricted to C fails to be Morse. Extend the Sturm–Hurwitz and caustic properties from 2002-12 to these curves.",
   "topics": [
     "singularity theory",
     "real algebraic geometry"
@@ -29,14 +29,20 @@
     "note": "Arnold discusses algebraicity and genus and explains the difficulty of deriving higher-genus caustic information from known oscillation theorems."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold relates singularities of the caustic for the family P + Ax + By on a plane curve to flattenings of the graph of the restricted polynomial. A convex base gives at least four flattenings. The discussion of nonconvex algebraic curves suggests a program. I did not verify higher-genus bounds or analogues of the alternating length and cusp barycenter identities in general.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Math. Surveys 56 (2001), 1019–1083",
+        "url": "https://doi.org/10.1070/RM2001v056n06ABEH000452",
+        "locator": "p. 1070, discussion following formula (5) on planar points of the lifted curve and the convex case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The determinant for flattenings may help distinguish cusp bounds that use convexity from those that depend on the genus of the base."
 }

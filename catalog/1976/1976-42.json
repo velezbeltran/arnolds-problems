@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The reference to §2 of Arnold’s 1977 paper gives the origin of the numerical program without assessing its three tasks."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Grassberger and Procaccia give algorithms for estimating a correlation exponent from a scalar time series. This addresses the dimension question with a particular statistic. It does not certify entry into an attracting neighborhood, recover topology in general or decide positive entropy from finite data.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Grassberger and I. Procaccia, Measuring the strangeness of strange attractors, Physica D 9 (1983), 189–208",
+        "url": "https://doi.org/10.1016/0167-2789(83)90298-1",
+        "locator": "Abstract, single-variable extraction algorithms and comparison with dimension and Lyapunov exponents."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A test of transient detection should distinguish slow convergence from persistent dynamics."
 }

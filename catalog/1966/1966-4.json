@@ -1,7 +1,7 @@
 {
   "id": "1966-4",
   "title": "Fixed points on the area-preserving torus",
-  "statement": "Prove that an area-preserving diffeomorphism of the two-torus with zero mean displacement has at least three distinct fixed points and four counting multiplicity.",
+  "statement": "Prove that an area-preserving map q ↦ q + f(q) of the two-torus with periodic f of zero mean, assumed a diffeomorphism, has at least three distinct fixed points and four counting multiplicity.",
   "topics": [
     "symplectic geometry",
     "dynamical systems"
@@ -22,18 +22,29 @@
       "1983-3",
       "2002-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "solved",
+    "note": "The comment directs readers to 1972-33. On p. 285 Sevryuk credits Conley and Zehnder with both torus bounds, giving three distinct and four counted with multiplicity in dimension two."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Conley and Zehnder give three distinct fixed points under the stated center-of-mass condition and four for nondegenerate fixed points. With only three distinct points at least one must therefore be multiple. Sevryuk reports both counts and mentions an earlier announcement by Eliashberg, so the date bounds publication without claiming priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1983,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "C. Conley and E. Zehnder, The Birkhoff-Lewis fixed point theorem and a conjecture of V. I. Arnold, Inventiones Mathematicae 73 (1983)",
+        "url": "https://doi.org/10.1007/BF01393824",
+        "locator": "Abstract and torus fixed-point theorem, dimension two."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1972-33, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 284–285, torus bounds and earlier announcement."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The zero mean excludes translations and makes the Hamiltonian torus theorem applicable."
 }

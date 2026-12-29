@@ -17,18 +17,24 @@
     "related": [
       "1983-14"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The pointer to 1983-14 leads to Khesin’s reference to Fock and subsequent discussion, without specifying which circle eigenfunctions or potentials are covered."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Landim and Seo derive small-noise asymptotics including prefactors for the invariant density of a nonreversible circle diffusion with nonzero mean drift. This is the zero eigenfunction of the forward equation in a multivalued potential case. The stationary density does not describe the other eigenfunctions with eigenvalues tending to zero.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Landim and I. Seo, Metastability of one-dimensional, non-reversible diffusions with periodic boundary conditions, arXiv preprint (2017)",
+        "url": "https://arxiv.org/pdf/1710.06672",
+        "locator": "§5, Propositions 5.2, 5.3 and 5.7, stationary density."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A nonzero period of the drift obstructs the usual periodic Gibbs weight and makes the slowly decaying modes particularly informative."
 }

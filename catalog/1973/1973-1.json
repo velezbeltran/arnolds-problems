@@ -10,18 +10,24 @@
     "page": 15,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for typical singularities without specifying a class of games or reporting a classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for singular surfaces and generic value-function singularities in differential games found examples of dispersal, universal and equivocal surfaces. The pursuit-evasion literature surveyed by Von Moll describes particular games. I found no genericity theorem specifying which types persist under perturbations of game data.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. L. Von Moll, Skirmish-Level Tactics via Game-Theoretic Analysis, dissertation (2022)",
+        "url": "https://avonmoll.github.io/files/dissertation.pdf",
+        "locator": "Discussion of singular surfaces, especially references [88], [159–161] and [233]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful first case is persistence of a dispersal surface under small perturbations of a planar pursuit game."
 }

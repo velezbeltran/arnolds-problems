@@ -9,18 +9,24 @@
     "page": 45,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question has no accompanying answer or definition of convexity for the part of the surface."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for convex surface patches, geodesically convex subsets and coincident centroids led to work on sections and on the distance between the volume centroid and the boundary centroid of a convex body. The latter estimate compares two different measures. I found no verified answer comparing the surface-area centroids of a proper convex part and the entire surface.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Myroshnychenko, D. Ryabogin, K. Tatarko and V. Yaskin, The sharp bound on the distance between the centers of mass of a convex body and its boundary, preprint (2026)",
+        "url": "https://arxiv.org/pdf/2611.11635",
+        "locator": "§1, pp. 1–2, definitions of the two measures and Theorem 1.1, a bound for the solid body and its whole boundary."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Any comparison needs to specify intrinsic convexity or the precise extrinsic condition on the patch."
 }

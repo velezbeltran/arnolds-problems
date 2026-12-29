@@ -21,14 +21,25 @@
     "note": "Kruglikov’s joint comment on 1993-25 explains why the Nijenhuis tensor obstructs the usual holomorphic neighborhood model."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kruglikov obtains normal forms along pseudoholomorphic submanifolds, relates the first jet to the Nijenhuis tensor and studies isolation and persistence of tori in real dimension four. Moduli obstruct direct extension of the holomorphic normal form. The cited work does not give a general theory of resonances, divergent normalizing series and bifurcations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Kruglikov, Nijenhuis tensors in pseudoholomorphic curves neighborhoods, arXiv preprint (2001)",
+        "url": "https://arxiv.org/abs/math/0105130",
+        "locator": "Abstract, first jet along a pseudoholomorphic curve."
+      },
+      {
+        "citation": "B. Kruglikov, Tangent and normal bundles in almost complex geometry, Differential Geometry and its Applications (2007)",
+        "url": "https://arxiv.org/pdf/math/0304165",
+        "locator": "Introduction, pp. 1–2 on normal forms, moduli and persistence, and Theorem 25 on hyperbolicity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The Nijenhuis data distinguish neighborhoods with identical underlying torus and normal bundle."
 }

@@ -10,18 +10,24 @@
     "page": 46,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold lists a magnetic extension, two spectral settings, the Hilbert transform and applications without supplying formulas."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vaninsky explicitly addresses Arnold’s question by linearizing Camassa–Holm type flows on the line via infinite-dimensional Jacobi coordinates for a string spectral problem with decay assumptions. This covers an instance of (b) and (d). It does not settle the magnetic Ivory extension (a), the full discrete and continuous momentum–inversion duality (b), or (c) on the Hilbert transform.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. L. Vaninsky, Equations of Camassa–Holm type and Jacobi ellipsoidal coordinates, preprint (2003, revised 2004)",
+        "url": "https://arxiv.org/pdf/math-ph/0303063",
+        "locator": "Abstract and §§1.1–1.2, Arnold’s problem and hypotheses on the initial data."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The spectral problem gives a concrete setting to test the proposed inversion duality."
 }

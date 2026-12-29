@@ -1,7 +1,7 @@
 {
   "id": "1991-14",
   "title": "Novikov’s strip question for plane sections",
-  "statement": "In Novikov’s problem, must each unbounded component of a generic irrational planar section of a triply periodic surface in ℝ³ stay within bounded distance of a straight line?",
+  "statement": "S. P. Novikov asks whether every unbounded component of a generic irrational affine plane section of a triply periodic surface in ℝ³ stays within bounded distance of a straight line.",
   "topics": [
     "dynamical systems",
     "topology"
@@ -25,14 +25,25 @@
     "note": "Zorich reports the strip property on an open dense set of directions, with exceptional behavior for special directions and a separate measure question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes for topologically generic directions on a generic periodic surface. Zorich proves the strip property near rational directions, giving an open dense set on which every unbounded component of a nonsingular section has bounded transverse deviation. This allows exceptional irrational directions and does not assert full measure.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1984,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. V. Zorich, A problem of Novikov on the semiclassical motion of an electron in a uniform almost rational magnetic field, Russian Math. Surveys 39:5 (1984), 287–288",
+        "url": "https://www.mathnet.ru/eng/rm2491",
+        "locator": "Theorem on strip containment for perturbations of a rational direction."
+      },
+      {
+        "citation": "A. Zorich, How do the leaves of a closed 1-form wind around a surface, Pseudoperiodic Topology (1999), 135–178",
+        "url": "https://webusers.imj-prg.fr/~anton.zorich/Papers/zorich_how_do.pdf",
+        "locator": "Author’s PDF p. 7, following Fig. 4 and reference [67], precise generic formulation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Exceptional directions distinguish topological genericity from a probability-one conclusion."
 }

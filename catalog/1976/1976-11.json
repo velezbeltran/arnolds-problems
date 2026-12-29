@@ -10,18 +10,24 @@
     "page": 25,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies the desired homology without a construction, and there is no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for homology of vanishing limit cycles, planar singularities and Bautin ideals found cyclicity results. Gavrilov reduces counting cycles from an open period annulus to a one-parameter deformation under finite cyclicity. That result neither treats the collapsing endpoint as part of the annulus nor supplies a chain complex for a singular point.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Gavrilov, Cyclicity of period annuli and principalization of Bautin ideals, arXiv preprint (2007)",
+        "url": "https://arxiv.org/abs/0705.1112",
+        "locator": "Abstract, finite cyclicity of an open period annulus."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The challenge is to encode the cycles themselves and their degeneration beyond a numerical cyclicity bound."
 }

@@ -18,18 +18,24 @@
       "1976-31",
       "1994-37"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The references include algebraic unsolvability of stability. The note does not establish algorithmic undecidability for both tasks."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Korda’s 2026 preprint claims undecidability of Lyapunov stability at zero for rational homogeneous polynomial vector fields even for some fixed dimension and odd degree. This goes beyond the algebraic obstruction cited on p. 295. Searches for undecidable limit cycle problems also returned maximal-interval results for polynomial ODEs, which do not establish the cycle claim.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv preprint (2026)",
+        "url": "https://arxiv.org/pdf/2609.22058",
+        "locator": "Abstract and §6, fixed dimension and degree for Lyapunov stability."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A decision problem for cycles requires specifying the coefficient representation and whether one asks for existence or a count."
 }

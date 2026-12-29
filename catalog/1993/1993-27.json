@@ -1,7 +1,7 @@
 {
   "id": "1993-27",
   "title": "Higher braid groups from successive projections",
-  "statement": "Compare actual relations among successive discriminant groups with those forced by trivial braid action, especially at the third stage for a swallowtail.",
+  "statement": "For successive discriminants of a hypersurface germ compare actual relation subgroups with those forced by trivial braid action. For a swallowtail determine equality or strict inclusion at stage three, describe Γ₃ and assess quasihomogeneous versus generic projections.",
   "topics": [
     "braid groups",
     "singularity theory"
@@ -27,14 +27,25 @@
     "note": "Napolitano constructs projection-independent pseudo-homology groups, identifies the first with the local complement’s fundamental group and notes nontrivial higher examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Napolitano constructs noncommutative pseudo-homology groups extending the complement’s fundamental group. His book comment explains the quotient of the boundary kernel by the relation subgroup and independence of generic projections. I found no calculation deciding equality at stage three for the swallowtail, describing Γ₃ or comparing quasihomogeneous projections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Napolitano, Pseudo-homology of complex hypersurfaces, Comptes Rendus de l’Académie des Sciences, Série I 328 (1999), 1025–1030",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0764444299803188",
+        "locator": "Abstract, construction extending the Poincaré group of the complement."
+      },
+      {
+        "citation": "F. Napolitano, comment on 1993-27, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Printed pp. 540–541, boundary kernel, quotient and independence of projections."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A nonzero higher group in a different example does not determine which braid relations hold for the swallowtail."
 }

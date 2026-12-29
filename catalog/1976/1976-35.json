@@ -31,14 +31,20 @@
     "note": "Kharlamov gives general Morse bounds and a sharp plane bound realized by a general arrangement of lines."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For unions of projective lines, Annor and Payne give an exact region count in terms of intersection multiplicities. This yields 1 + n(n−1)/2 regions for n lines in general position, the plane extremizer in Kharlamov’s comment. The calculation gives no sharp maximum for unrestricted hypersurfaces in higher dimensions, including singular surfaces in ℝP³.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Y. B. Annor and M. S. Payne, A note on the number of regions in a line arrangement, preprint (2022)",
+        "url": "https://arxiv.org/pdf/2205.09304",
+        "locator": "§2, equations (1)–(2), p. 2."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A sharp bound for surfaces has to accommodate singular and reducible surfaces as well as smooth examples."
 }

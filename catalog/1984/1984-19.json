@@ -10,18 +10,24 @@
     "page": 54,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The volume requests a contact classification at the vertex without specifying a stability assumption or giving normal forms."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ishikawa classifies contact-stable integral map germs of corank at most one as open Whitney umbrellas, distinguished by an integer type. This covers those parametrized germs. The printed question does not specify integrality, stability or even whether equivalence concerns parametrizations or their images.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Ishikawa, Infinitesimal deformations and stability of singular Legendre submanifolds, Asian Journal of Mathematics 9 (2005), 133–166",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/14483/Ishikawa-Gajm.pdf",
+        "locator": "§§2–3, normal forms and Theorem 3.1 with the following comparison of types."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Identifying the intended umbrella model is essential before extending a classification by map germs to subsets of contact space."
 }

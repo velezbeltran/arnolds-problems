@@ -10,18 +10,24 @@
     "page": 16,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement singles out a zero eigenvalue with an imaginary pair but supplies no unfolding or classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Baldomá, Ibáñez and Seara prove that a class of analytic Hopf-zero unfoldings exhibits Shilnikov homoclinic bifurcations. Their one- and two-parameter results describe behavior relevant to slices through the indicated singularity. They do not classify topological changes throughout general three-parameter families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Baldomá, S. Ibáñez and T. M. Seara, Hopf-Zero singularities truly unfold chaos, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1903.09023",
+        "locator": "Theorem 1.1 and Remark 1.2, genericity and dependence on the full jet."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Exponentially small separatrix splitting can produce bifurcations invisible in a truncated normal form."
 }

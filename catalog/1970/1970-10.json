@@ -26,14 +26,25 @@
     "note": "Arnold and Khesin give the extrema argument for vector fields and cite the independent fixed-point results of Nikishin and Simon for maps."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Simon proves the local upper bound of one for an isolated fixed point and both sphere conclusions, including the divergence-free case. Arnold and Khesin also credit Nikishin independently for the map result. Both papers appeared in 1974, with priority left undetermined.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1974,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "C. P. Simon, A bound for the fixed-point index of an area-preserving map with applications to mechanics, Invent. Math. 26 (1974), 187–200",
+        "url": "https://doi.org/10.1007/BF01418948",
+        "locator": "Theorems 1 and 2, planar index and the two sphere bounds."
+      },
+      {
+        "citation": "N. A. Nikishin, Fixed points of diffeomorphisms of two-dimensional spheres preserving an oriented plane, Funct. Anal. Appl. 8 (1974), 77–79",
+        "url": "https://doi.org/10.1007/BF02028317",
+        "locator": "Sphere theorem, independently credited on p. 237 of the book."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The index estimate explains how a global count with multiplicities forces distinct fixed points."
 }

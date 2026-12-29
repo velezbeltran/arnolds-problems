@@ -20,14 +20,20 @@
     "note": "Sevryuk credits Kleinbock and Margulis with proving extremality for nondegenerate submanifolds without restrictions on dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kleinbock and Margulis prove even strong extremality in arbitrary dimension when derivatives of the parametrization through some finite order span the ambient space almost everywhere. This gives the claimed ordinary exponent n with the book’s interpretation of sufficient curvature. The journal article and arXiv posting both date to 1998.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "D. Y. Kleinbock and G. A. Margulis, Flows on homogeneous spaces and Diophantine approximation on manifolds, Annals of Mathematics 148 (1998), 339–360",
+        "url": "https://arxiv.org/pdf/math/9810036",
+        "locator": "§1, Theorem A and the preceding definitions of nondegeneracy and strong extremality."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The finite-order condition permits curvature to vanish in some directions."
 }

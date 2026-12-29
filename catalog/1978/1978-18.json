@@ -10,18 +10,24 @@
     "page": 36,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry credits a smooth classification through dimension ten and separately poses the topological, multijet and Whitney questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Zakalyukin classes, topological stability and Whitney stratifications found a classification of simple stable coisotropic caustics. Its exclusion of continuous invariants misses the modal case. I could not verify constancy of topological type or of the five diagram structures, their multijet extensions, or Whitney A and B.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Zakalyukin, Simple Coisotropic Projections and Caustics, Third European Congress of Mathematics (2000)",
+        "url": "https://www.math.uni-bielefeld.de/~rehmann/ECM/cdrom/3ecm/pdfs/pant3/zakalyuk.pdf",
+        "locator": "§1, pp. 1–2, scope of the simple classification."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A change of topology along a smooth modulus would require refining the proposed stratification."
 }

@@ -21,14 +21,30 @@
     "note": "Chmutov credits Gabrielov and Looijenga with the solution through intersection matrices and the simple elliptic discriminant."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Gabrielov gives the vanishing-cycle diagram and reflection generators for the cubic. Looijenga describes the simple elliptic discriminant via a period space and monodromy quotient, giving a model of its complement. The cubic is the degree-three case with finite Weyl quotient of type E₆ and rank-two radical. This assessment concerns the requested description and does not presume asphericity.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1978,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. M. Gabrielov, Intersection matrices for certain singularities, Functional Analysis and Its Applications 7 (1973), 182–193",
+        "url": "https://www.math.purdue.edu/~gabriea/IntersectionMatrices.pdf",
+        "locator": "PDF p. 9, diagram for the sum of three cubes and monodromy construction."
+      },
+      {
+        "citation": "E. Looijenga, On the semi-universal deformation of a simple-elliptic hypersurface singularity II. The discriminant, Topology 17 (1978), 23–40",
+        "url": "https://doi.org/10.1016/0040-9383(78)90010-1",
+        "locator": "Discriminant description for simple elliptic hypersurfaces, applied in degree three."
+      },
+      {
+        "citation": "E. Looijenga, Homogeneous spaces associated to certain semi-universal deformations, Proceedings ICM Helsinki (1978)",
+        "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1978.2/ICM1978.2.ocr.pdf#page=27",
+        "locator": "§3, pp. 531–532, monodromy exact sequence and theorem [17]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The radical distinguishes the simple elliptic monodromy from its finite Weyl quotient."
 }

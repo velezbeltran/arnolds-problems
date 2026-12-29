@@ -27,14 +27,25 @@
     "note": "Arnold and Dolbilin report related transference estimates for lattices, without discussing every closed cocompact subgroup."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Yudin gives a dimension-only upper bound for the covering radius times the dual packing radius, half the shortest dual length. This gives the requested estimate for full lattices. Garrett’s structure theorem identifies the remaining case as the inverse image of a lattice in a quotient by a vector subspace. I found no explicit formulation of the wave-vector bound for those inverse images in the sources checked.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Yudin, Two extremal problems for trigonometric polynomials, Sb. Math. 187 (1996), 1721–1736",
+        "url": "https://www.mathnet.ru/eng/sm175",
+        "locator": "Theorem 3, inequality (28), p. 1730, and the preceding estimate (27′)."
+      },
+      {
+        "citation": "P. Garrett, Closed topological subgroups of Rⁿ, notes (2010)",
+        "url": "https://www-users.cse.umn.edu/~garrett/m/mfms/notes_c/discrete_sbgps.pdf",
+        "locator": "Theorem [0.0.1], vector subspace and discrete quotient description."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The quotient metric and the identification of its dual with the orthogonal complement are the points to check in transferring the lattice estimate."
 }

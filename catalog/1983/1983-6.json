@@ -10,18 +10,24 @@
     "page": 51,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The printed request specifies C∞ contact equivalence in first jet space and gives no classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for pairs of surface germs in contact three-space, simultaneous characteristic foliations and local contact equivalence found work on individual surfaces and bifurcations of their foliations, including Giroux’s tomography. I could not verify a smooth classification under one contact transformation acting on both germs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Giroux, Structures de contact en dimension trois et bifurcations des feuilletages de surfaces, arXiv (1999)",
+        "url": "https://arxiv.org/abs/math/9908178",
+        "locator": "Abstract and parts 2–3 on tomography, a different classification problem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The intersection curve carries compatibility conditions between the two characteristic foliations."
 }

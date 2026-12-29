@@ -17,18 +17,29 @@
     "related": [
       "1971-11"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Kolmogorov’s expectations differ for the two questions. Lukatskii’s comment on 1971-11 restates them and gives upper bounds for maximal attractors, which do not establish either divergence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I checked the weak and strong Kolmogorov conjectures in Drivas’s lectures and recent numerical estimates by Cleary and Page for two-dimensional Kolmogorov flow. Global attractor bounds and latent dimensions estimated at finite Reynolds numbers establish neither divergence for a sequence of minimal attractors nor divergence of the least dimension under the prescribed forcing.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. D. Drivas, Mathematical Aspects of Turbulence, Lecture 4, slides",
+        "url": "https://www.math.stonybrook.edu/~tdrivas/notes/Lectures4.pdf",
+        "locator": "PDF pp. 11 and 16, distinction between growth along a sequence of minimal attractors and growth of the least dimension."
+      },
+      {
+        "citation": "A. Cleary and J. Page, Estimating the Reynolds number dependence of the chaotic attractor dimension in two-dimensional Kolmogorov flow, preprint (2025)",
+        "url": "https://arxiv.org/abs/2505.21361v1",
+        "locator": "Abstract, numerical estimation for 25 ≤ Re ≤ 400."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The weak and strong versions separate the appearance of a complicated attractor from the disappearance of all simple ones."
 }

@@ -10,18 +10,29 @@
     "page": 82,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement identifies the inverse-variation classes and asks for both representatives and reconstruction from their boundaries. It gives neither construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bae and collaborators construct noncompact Lagrangians mapping under variation to distinguished vanishing cycles for plane curves with depth-zero divides. Their 2025 preprint extends the topological construction to arcsets for divide collections. Neither result as stated recovers the intersection or variation matrix solely from the boundary Legendrian link in general.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Bae, C.-H. Cho, D. Choa and W. Jeong, Floer theory for the variation operator of an isolated singularity, arXiv manuscript, 2023, revised 2025",
+        "url": "https://arxiv.org/abs/2310.17453",
+        "locator": "Abstract and depth-zero construction, pp. 53–54 of the manuscript."
+      },
+      {
+        "citation": "H. Bae, C.-H. Cho, D. Choa, W. Jeong and P. Portilla Cuadrado, Vanishing arcs for isolated plane curve singularities, preprint, 2025",
+        "url": "https://arxiv.org/abs/2506.04917",
+        "locator": "Abstract, arcsets matching a distinguished collection from a divide."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "Relative classes in a surface admit concrete arc models, making it possible to isolate what boundary data forget."
 }

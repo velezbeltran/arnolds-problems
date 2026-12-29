@@ -1,7 +1,7 @@
 {
   "id": "2002-22",
   "title": "The Fermat–Euler dynamical system",
-  "statement": "This entry concerns the statistical behavior of doubling orbits among the invertible residues for large odd moduli.",
+  "statement": "For large odd n, do the units in a single orbit of doubling modulo n behave like a random set? Compare its length and the number of available residues using the probability of a repeated sample.",
   "topics": [
     "number theory",
     "dynamical systems"
@@ -19,14 +19,20 @@
     "note": "The unsigned comment gives numerical tables and distinguishes empirical trends from established asymptotic results."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for statistical tests of randomness in the Fermat–Euler system found Arnold’s comparison of neighboring spacings with those of randomly chosen residues. The reported computations suggest repulsion. They do not establish a limiting spacing law or an asymptotic random model for an individual orbit across large odd moduli.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Ergodic and arithmetical properties of geometrical progression’s dynamics and of its orbits, Moscow Math. J. 5 (2005), 5–22",
+        "url": "https://www.mathjournals.org/mmj/vol5-1-2005/abst5-1-2005.html",
+        "locator": "First abstract, randomness parameter based on neighbor distances and numerical observations."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Spacing statistics and collision probabilities probe different meanings of randomness for an orbit sampled without repetition."
 }

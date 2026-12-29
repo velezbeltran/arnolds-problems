@@ -1,7 +1,7 @@
 {
   "id": "2003-9",
   "title": "Classifying and sampling torus decompositions",
-  "statement": "Determine possible and typical marked torus decompositions of cubic sails and relate equivalence of these decompositions to the associated fields, operators and octants.",
+  "statement": "For SL(3,ℤ) matrices with distinct positive irrational eigenvalues, which torus decompositions of sails occur, with or without lattice markings? Determine face statistics as the matrix norm bound grows, and study equivalence, finiteness, algorithms and octant correlations for the associated operators and cubic fields.",
   "topics": [
     "geometry of numbers",
     "continued fractions"
@@ -17,14 +17,30 @@
     "note": "The statement discusses examples and numerical work of Karpenkov and identifies outstanding realization and equivalence questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Karpenkov constructs explicit families of torus decompositions and tests equivalence of whole continued fractions via a commuting conjugate. His approximate face frequencies use an invariant measure. Arnold asks for sampling by bounded integral matrices. German and Tlyustangelov treat extra symmetries beyond field units. I found no complete realization test for marked quotients, bounded-matrix limiting law, classification or finiteness for a fixed field, or general account of correlations between octants.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. N. Karpenkov, On tori triangulations associated with two-dimensional continued fractions of cubic irrationalities, arXiv (2009)",
+        "url": "https://arxiv.org/abs/0911.3025",
+        "locator": "Proposition 1.1 on equivalence and Propositions 3.1–3.3 on explicit families."
+      },
+      {
+        "citation": "O. Karpenkov, On invariant Mobius measure and Gauss-Kuzmin face distribution, arXiv (2006)",
+        "url": "https://arxiv.org/abs/math/0610042",
+        "locator": "Abstract, invariant forms and numerical estimates for individual two-dimensional faces."
+      },
+      {
+        "citation": "O. N. German and I. A. Tlyustangelov, Symmetries of a two-dimensional continued fraction, arXiv (2020)",
+        "url": "https://arxiv.org/abs/2007.02831",
+        "locator": "Abstract, Dirichlet symmetries and the criterion for a palindromic symmetry."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A bounded-matrix sample weights a sail according to how many operators represent it. Comparing it with an invariant-measure sample requires controlling that multiplicity."
 }

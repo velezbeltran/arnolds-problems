@@ -31,17 +31,33 @@
       "1999-15"
     ],
     "status": "partial",
-    "note": "Duzhin addresses Arnold’s sum-of-squares formulation for the determinant of the associated complex operator, distinguishing rational functions from polynomials."
+    "note": "Arnold excludes multiplicative characters on p. 602. He asks about four defining hypersurfaces for the singular matrices and sums of polynomial squares for the determinant H of the complex representation. Duzhin reports rational squares and a polynomial obstruction for n ≥ 2. Sevryuk lists alternative determinants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "In Cohen and De Leo’s normalization H is the square of the Study determinant, equal to the product of the eigenvalues of A* A. For a 2 × 2 matrix this is the quaternionic Gram determinant of its columns. Ge and Tang rule out a polynomial sum of squares for this quartic, even with more than four summands. They give one after multiplication by the sum of the two squared norms. Restriction to a 2 × 2 block with an identity block transfers the obstruction to larger sizes. This confirms the polynomial obstruction reported on p. 603. It does not decide Arnold’s separate real complete-intersection question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "N. Cohen and S. De Leo, The quaternionic determinant, Electronic Journal of Linear Algebra 7 (2000), 100–111",
+        "url": "https://www.ime.unicamp.br/~deleo/Pub/p27.pdf",
+        "locator": "End of §7, comparison of the complex q-determinant with Sdet² and the real determinant of the Hermitian Gram matrix."
+      },
+      {
+        "citation": "J. Ge and Z. Tang, Isoparametric polynomials and sums of squares, Int. Math. Res. Not. (2023), 21226–21271",
+        "url": "https://arxiv.org/pdf/1811.05587#page=30",
+        "locator": "Proposition 6.1 on p. 30 of the preprint gives the obstruction and the multiplier for the quaternionic Cauchy–Schwarz form."
+      },
+      {
+        "citation": "H. L. B. Ng and J. Saunderson, Non-negative polynomials without hyperbolic certificates of non-negativity, Adv. Geom. 26 (2026), 197–227",
+        "url": "https://doi.org/10.1515/advgeom-2026-0005",
+        "locator": "p. 221, (24) and Theorem 8 identify the quartic with the Moore determinant of XX* for a 2 × 2 matrix."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A nonnegative equation can cut out a high-codimension real set without displaying independent equations for its normal directions."
 }

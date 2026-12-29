@@ -21,14 +21,35 @@
     "note": "Gusein-Zade’s linked discussion of 1973-7 cites Luengo’s counterexample to smoothness of the μ-constant locus, refuting the proposed general principle."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Luengo’s surface singularity with Milnor number 547 has a nonsmooth μ-constant stratum. His 1987 calculation concerns the finer μ*-constant locus, which also fixes sectional Milnor numbers. Stevens showed in 1989 that this locus is a component of the μ-constant stratum, supplying the missing implication. The counterexample also defeats the general stabilizer principle as proposed in the question. No separate linear representation example is claimed here.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1989,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "I. Luengo, The μ-constant stratum is not smooth, Inventiones Mathematicae 90 (1987), 139–152",
+        "url": "https://doi.org/10.1007/BF01389034",
+        "locator": "Three-variable example and computation, pp. 139–152, qualified by Stevens’s later account."
+      },
+      {
+        "citation": "E. Artal Bartolo, I. Luengo and A. Melle Hernández, Superisolated Surface Singularities, survey preprint (2005)",
+        "url": "https://arxiv.org/pdf/math/0509283",
+        "locator": "PDF pp. 8–9, degree-nine tangent cone example and Stevens’s component argument"
+      },
+      {
+        "citation": "J. Stevens, On the μ-constant stratum and the V-filtration: an example, Mathematische Zeitschrift 201 (1989), 139–144",
+        "url": "https://doi.org/10.1007/BF01162001",
+        "locator": "Component result for Luengo’s example, identified as [27] in the 2021 account."
+      },
+      {
+        "citation": "J. Stevens, Conjectures on Stably Newton Degenerate Singularities, Arnold Mathematical Journal 7 (2021), 441–465",
+        "url": "https://doi.org/10.1007/s40598-021-00178-8",
+        "locator": "§3.2, Example 3.4, pp. 454–455, μ versus μ* and the component argument."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A singular constant-Milnor-number stratum shows why controlling one numerical invariant does not guarantee smooth deformation parameters."
 }

@@ -77,6 +77,17 @@ When a linear recurrence has only finitely many zero terms, can their number be 
 
 Duzhin credits Beukers with the order-three bound of six zeros, leaving the general order question unassessed.
 
+**Literature · solved · published · 2026-12-29**
+
+Schmidt gives an order-only bound even for degenerate complex recurrences. The zero set is a union of at most exp(exp(exp(20n))) singletons and arithmetic progressions. Finiteness excludes the progressions. His two-sided convention applies to the invertible recurrence on the tail, with at most n extra initial terms if the last coefficient vanishes. This answers boundedness without identifying an optimal bound. Duzhin’s report of six zeros for order three needs qualification. Beukers assumes a nondegenerate rational recurrence.
+
+- [W. M. Schmidt, Zeros of linear recurrence sequences, Publicationes Mathematicae Debrecen 56 (2000), 609–630](<https://publi.math.unideb.hu/paper/608/download/10_5486_PMD_2000_2336.pdf>) — §1, pp. 609–611, especially the theorem and (1.5). The preceding paragraph distinguishes the earlier nondegenerate bound.
+- [F. Beukers, The zero-multiplicity of ternary recurrences, Compositio Mathematica 77 (1991), 165–177](<https://www.numdam.org/item/CM_1991__77_2_165_0.pdf>) — P. 165, abstract and opening definitions for the rational nondegenerate case.
+
+**Research priority · low**
+
+A finite zero set does not preclude roots of unity among ratios of characteristic roots.
+
 number theory · combinatorics
 
 [Back to 1991](#top)
@@ -89,7 +100,19 @@ Describe the singularities of the space of normal operators.
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-4.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement gives no specified operator topology or description of a singular stratum.
+
+**Literature · unclear · 2026-12-29**
+
+Searching for singular loci of normal matrices and commuting Hermitian pairs led to McCarthy’s dimension count. For a normal matrix written as a pair of commuting Hermitian parts, the locus with p distinct eigenvalues of the first part and prescribed multiplicities has real dimension n²+p. This stratification of one part does not identify the singular locus of the pair or classify general normal operators.
+
+- [J. E. McCarthy, Random commuting matrices, manuscript dated May 13, 2025](<https://johnmccarthymath.com/wp-content/uploads/2025/05/RandomCommutingMatrices_13May20254.pdf>) — Definition 4.1 and Proposition 4.2, specialization to two Hermitian matrices.
+
+**Research priority · medium**
+
+A repeated eigenvalue of one Hermitian part need not be a repeated joint eigenvalue. Local models should distinguish these collisions.
 
 linear algebra · singularity theory
 
@@ -103,7 +126,19 @@ Stratify singularities and omitted values of Lie exponential maps and investigat
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-5.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement lists local and global topological questions without answering them even for matrices.
+
+**Literature · partial · 2026-12-29**
+
+Culver’s criterion, reproved by Gallier, characterizes the image of the real matrix exponential. An invertible real matrix has a real logarithm exactly when blocks of each size for each negative eigenvalue occur with even multiplicity. This identifies the omitted matrices but leaves stratification of the singular map, stabilization, complement topology and general Lie groups untreated.
+
+- [J. Gallier, Logarithms and Square Roots of Real Matrices, arXiv preprint (2008)](<https://arxiv.org/pdf/0805.0245>) — Theorem 3.4 and p. 4, attribution to Culver (1966).
+
+**Research priority · medium**
+
+Changes of Jordan block type give concrete loci at which the topology of the exponential image may change.
 
 Lie theory · singularity theory
 
@@ -117,7 +152,19 @@ Do the real and complex complements of open umbrellas have equal sums of Betti n
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-6.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Page 79 asks for equality of the total Betti numbers of the complements and gives no comparison.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for the Petrovskiĭ M-property, complement homology and open Whitney umbrellas found work on local polynomial convexity in ℂ² and on stable corank-one integral maps. Neither result supplied paired calculations of the real and complex complements. Polynomial convexity of a real surface in complex coordinates alone does not establish the proposed equality.
+
+- [O. Mitrea and R. Shafikov, Open Whitney umbrellas are locally polynomially convex, preprint (2016)](<https://arxiv.org/abs/1602.05948>) — Abstract, local polynomial convexity near a singularity of a real surface in ℂ².
+
+**Research priority · medium**
+
+The first comparison should distinguish the complexification of an umbrella from its realization as a real Lagrangian in complex coordinates.
 
 singularity theory · algebraic topology
 
@@ -131,7 +178,19 @@ Compare total Betti numbers of the real and complex complements of degree-n biva
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-7.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The definition uses fewer than (n−1)² different critical values. The statement gives no comparison of total Betti numbers.
+
+**Literature · unclear · 2026-12-29**
+
+Searches on the Petrovskii M-property and components of spaces of strictly Morse polynomials led to Vassiliev’s quartic classification. Its distinctness condition concerns values at real critical points. The component count alone neither enforces distinctness at all complex critical points nor compares the two total Betti numbers.
+
+- [V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², arXiv:2311.11113v12 (2026), preprint version](<https://arxiv.org/pdf/2311.11113v12>) — Definition 1 and §2.6, strict Morse condition and isotopy counts
+
+**Research priority · medium**
+
+A low-degree test requires the real locus of the complex complement, including conditions on conjugate critical points.
 
 Related questions · [1972-26](../1972/README.md#problem-1972-26)
 
@@ -151,6 +210,16 @@ Give explicit conditions on a complex linear operator A and complementary-dimens
 
 Sevryuk cites Rosales-González for the existence of an arithmetic progression of intersection times whenever infinitely many such times occur.
 
+**Literature · partial · 2026-12-29**
+
+Rosales-González gives eventual periodicity of the intersection dimension for Grassmannian automorphisms induced by invertible complex linear maps. In particular infinite occurrence entails an arithmetic progression. I did not verify an explicit criterion in the original data covering every operator, including singular A where dim AⁿX may drop.
+
+- [E. Rosales-González, Intersection dynamics on Grassmann manifolds, Boletín de la Sociedad Matemática Mexicana (3) 2 (1996), 129–138](<https://www.smm.org.mx/boletin_anterior/v2/n2.pdf#page=8>) — p. 129, abstract, Grassmannian automorphism and intersection-dimension strata.
+
+**Research priority · medium**
+
+A useful criterion should identify the recurring strata from the input planes and operator.
+
 linear algebra · dynamical systems
 
 [Back to 1991](#top)
@@ -163,7 +232,19 @@ Deform a connection to concentrate curvature on a special submanifold and extrac
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-9.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The problem suggests curvature concentration and residues but leaves the equivalence relation unspecified.
+
+**Literature · partial · 2026-12-29**
+
+Harvey and Lawson announce a characteristic-current theory for singular connections induced by bundle maps. Their residue terms pair smooth forms with currents on singular sets, recovering characteristic forms up to exact transgression. This addresses the invariant construction without providing an equivalence that makes an arbitrary given connection flat away from a special submanifold.
+
+- [R. Harvey and H. B. Lawson Jr., A theory of characteristic currents associated with a singular connection, Bull. AMS 31 (1994), 54–63](<https://arxiv.org/abs/math/9407216>) — Research announcement, p. 54, residue and transgression formula for bundle maps.
+
+**Research priority · medium**
+
+A useful distinction is whether the deformation preserves only characteristic classes or also holonomy.
 
 differential geometry · topology
 
@@ -181,6 +262,17 @@ Must a smooth fiber of a linear plus lattice-periodic map ℝ³ → ℝ² with i
 
 The statement attributes a counterexample to the uniqueness of the unbounded component to Panov.
 
+**Literature · disproved · published · 2026-12-29**
+
+Panov constructs a stable pseudoperiodic map ℝ³ → ℝ² with multiple unbounded components on every regular level. The book explicitly identifies this negative answer for the incommensurable kernel condition. The abstract states stability and the regular-level conclusion without spelling out that arithmetic condition. The publication supplies an upper bound on the date.
+
+- [D. A. Panov, Multicomponent pseudoperiodic mappings, Funct. Anal. Appl. 30 (1996), 23–29](<https://doi.org/10.1007/BF02509553>) — Abstract and pp. 23–29, stable counterexample.
+- [V. I. Arnold, Arnold’s Problems, Springer (2005)](<https://doi.org/10.1007/b138219>) — p. 79, problem 1991-10, exact kernel condition and attribution.
+
+**Research priority · medium**
+
+Stability distinguishes a robust failure of uniqueness from multiplicity caused by a resonant period.
+
 topology · dynamical systems
 
 [Back to 1991](#top)
@@ -189,13 +281,24 @@ topology · dynamical systems
 
 **Statistics and periodicity of lattice sails**
 
-Study statistics of integer hulls in three-dimensional cones and characterize periodicity of their labeled boundaries by eigenplanes of lattice automorphisms.
+Study vertex degrees, face sizes and lattice points on edges of the integer hull in x,y &gt; 0, z &gt; ax + by for arbitrary a,b &gt; 0. Seek a Gauss law for trihedral cones and characterize eigencones of SL(3,Z) by topological periodicity of the sail colored by affine lattice types of vertex neighborhoods.
 
 [Statement p. 79](../../book/arnolds-problems.pdf#page=94) · [JSON](1991-11.json) · [p. 517 · V.I. Arnold](../../book/arnolds-problems.pdf#page=531) · [p. 517 · J.-O. Moussafir](../../book/arnolds-problems.pdf#page=531)
 
 **Book · partial**
 
 Moussafir reports universal statistics for some invariants of almost all simplicial cones and a periodicity theorem for hyperbolic eigencones.
+
+**Literature · partial · 2026-12-29**
+
+For irrational three-dimensional cones, German and Lakshtanov characterize hyperbolic symmetry by a chain unbounded both ways with periodic affine types of unions of stars along triples and quadruples. They flag the 1994 formulation credited to Korkina in the book as inaccurate and unproved there. Kontsevich and Suhov report exponential bounds for face vertex counts in dimension three and a divergent mean count of lattice points per cell. Their random-lattice law does not give the edge and vertex averages for every printed pyramid, which has two rational walls.
+
+- [O. N. German and E. L. Lakshtanov, On a multidimensional generalization of Lagrange’s theorem on continued fractions, Izvestiya Mathematics 72 (2008), 47–61](<https://doi.org/10.1070/IM2008v072n01ABEH002391>) — End of §1 and reference 5 on Korkina. §2, Definitions 3–4 and Theorem 5, on periodic chains in irrational cones in dimension three.
+- [M. L. Kontsevich and Yu. M. Suhov, Statistics of Klein polyhedra and multidimensional continued fractions, Pseudoperiodic Topology, AMS Translations 197 (1999), 9–27](<https://www.ihes.fr/~maxim/TEXTS/Klein%20polyhedra.pdf>) — §3, Theorems 2–3, equations (3.6)–(3.7), on lattice points per cell and the number of vertices of a face.
+
+**Research priority · unranked**
+
+The two coordinate walls distinguish the original family from generic cones. The choice of neighborhood radius also controls what the periodic coloring records.
 
 number theory · convex geometry
 
@@ -236,7 +339,20 @@ Compute the fundamental group and cohomology of spaces of immersed or embedded L
 
 [Statement p. 80](../../book/arnolds-problems.pdf#page=95) · [JSON](1991-13.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Givental’s analogy with a train in a Lagrangian Grassmannian suggests a model but supplies neither group nor cohomology.
+
+**Literature · partial · 2026-12-29**
+
+For parametrized Legendrian immersions, the h-principle reduces the problem to the free loop space of the circle of contact directions over the knot complement. For embeddings, Fernández and Min compute homotopy types of certain positive Legendrian link spaces in standard S³. Their links may move all components. This does not compute the requested groups for arbitrary fixed-knot complements.
+
+- [V. Tchernov, Isomorphism of the groups of Vassiliev invariants of Legendrian and of pseudo Legendrian knots in contact 3-manifolds, arXiv version (2000)](<https://arxiv.org/pdf/math/0012065>) — p. 5, h-principle for Legendrian curves immediately before §2.0.2.
+- [E. Fernández and H. Min, Spaces of Legendrian cables and Seifert fibered links, arXiv preprint (2023)](<https://arxiv.org/pdf/2310.12385>) — Theorem 1.9, positive Seifert links with maximal Thurston–Bennequin invariant.
+
+**Research priority · medium**
+
+Fixing one component leads to the fibre of the map that forgets the other components.
 
 contact topology · knot theory
 
@@ -246,13 +362,24 @@ contact topology · knot theory
 
 **Novikov’s strip question for plane sections**
 
-In Novikov’s problem, must each unbounded component of a generic irrational planar section of a triply periodic surface in ℝ³ stay within bounded distance of a straight line?
+S. P. Novikov asks whether every unbounded component of a generic irrational affine plane section of a triply periodic surface in ℝ³ stays within bounded distance of a straight line.
 
 [Statement p. 81](../../book/arnolds-problems.pdf#page=96) · [JSON](1991-14.json) · [p. 518 · Unsigned](../../book/arnolds-problems.pdf#page=532) · [p. 518 · A.V. Zorich](../../book/arnolds-problems.pdf#page=532)
 
 **Book · solved**
 
 Zorich reports the strip property on an open dense set of directions, with exceptional behavior for special directions and a separate measure question.
+
+**Literature · solved · published · 2026-12-29**
+
+Yes for topologically generic directions on a generic periodic surface. Zorich proves the strip property near rational directions, giving an open dense set on which every unbounded component of a nonsingular section has bounded transverse deviation. This allows exceptional irrational directions and does not assert full measure.
+
+- [A. V. Zorich, A problem of Novikov on the semiclassical motion of an electron in a uniform almost rational magnetic field, Russian Math. Surveys 39:5 (1984), 287–288](<https://www.mathnet.ru/eng/rm2491>) — Theorem on strip containment for perturbations of a rational direction.
+- [A. Zorich, How do the leaves of a closed 1-form wind around a surface, Pseudoperiodic Topology (1999), 135–178](<https://webusers.imj-prg.fr/~anton.zorich/Papers/zorich_how_do.pdf>) — Author’s PDF p. 7, following Fig. 4 and reference [67], precise generic formulation.
+
+**Research priority · low**
+
+Exceptional directions distinguish topological genericity from a probability-one conclusion.
 
 dynamical systems · topology
 

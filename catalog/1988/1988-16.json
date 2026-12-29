@@ -1,7 +1,7 @@
 {
   "id": "1988-16",
   "title": "Iterated discriminants and higher braids",
-  "statement": "For successive projections of the universal centered polynomial hypersurface, determine asphericity and fundamental groups of discriminant complements and interpret higher Zariski relations.",
+  "statement": "Successively project the universal centered monic polynomial hypersurface along the root and then the coefficients in ascending order of their monomials, taking discriminants at each step. Are the complements aspherical, what are their fundamental groups, and do these encode iterated Zariski relations? Compare a generic projection flag.",
   "topics": [
     "algebraic topology",
     "singularity theory"
@@ -22,14 +22,20 @@
     "note": "Arnold’s comment on 1998-9 identifies the first two discriminants and explains why coordinate and generic projections differ starting at the third."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The first complement is the polynomial configuration space with braid fundamental group. At the second step the type A bifurcation complement is aspherical with fundamental group a finite-index subgroup of a braid group by Looijenga’s covering theorem. Searches on iterated discriminants and second braids did not verify analogous results for the third and later coordinate projections, the generic flag variant or the proposed recursive Zariski interpretation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, The complement of the bifurcation variety of a simple singularity, Inventiones Mathematicae 23 (1974), 105–116",
+        "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=112",
+        "locator": "p. 105, construction using unordered critical values, covering and K(π,1) conclusion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The third projection tests whether braid descriptions survive coincidences caused by a special projection flag."
 }

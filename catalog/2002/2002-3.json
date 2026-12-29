@@ -20,8 +20,8 @@
       "2002-1",
       "2002-4"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement reports infinitely many index values, bounded above and unbounded below. The cross-reference to 2002-1 points to Arnold’s work on Hessian topology without saying whether the index separates components."
   },
   "review": {
     "status": "unclear",

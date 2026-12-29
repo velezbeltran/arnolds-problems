@@ -35,14 +35,25 @@
     "note": "Zorich reviews almost-everywhere unique ergodicity for irreducible interval exchanges and quantitative deviations. The printed program also includes changes of orientation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Avila and Forni give almost-everywhere weak mixing for irreducible permutations other than rotations, including the three-piece reversal. Avila, Forni and Safaee give logarithmic versus polynomial estimates for averaged correlations according to rotation class. These are quantitative weak mixing estimates for translations. They do not identify every ergodic characteristic or cover exchanges with flips.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Avila and G. Forni, Weak mixing for interval exchange transformations and translation flows, Annals of Mathematics 165 (2007)",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p07.pdf",
+        "locator": "Introduction, Theorem A, almost every length vector for a fixed irreducible nonrotation permutation."
+      },
+      {
+        "citation": "A. Avila, G. Forni and P. Safaee, Quantitative weak mixing for interval exchange transformations, preprint (2021)",
+        "url": "https://arxiv.org/abs/2105.10547",
+        "locator": "Abstract, decay dichotomy for Cesàro averages."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The three-piece reversal illustrates why the rate of averaged correlations must be distinguished from ordinary mixing."
 }

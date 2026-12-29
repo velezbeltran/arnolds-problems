@@ -14,18 +14,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The continuation on p. 78 asks for an open set satisfying all four conditions. The unsigned comment traces it to Ten problems, §10, without a result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Arnold’s nonintegrability problem, invariant Pfaffian systems and robust absence of invariant distributions led to regularity and integrability results for invariant bundles of partially hyperbolic maps. Such maps already have invariant subbundles. I did not find an open family excluding all four kinds of invariant object on compact manifolds of sufficiently high dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Rodriguez Hertz, M. A. Rodriguez Hertz and R. Ures, A non-dynamically coherent example on T³, preprint (2014)",
+        "url": "https://arxiv.org/pdf/1409.0738",
+        "locator": "Abstract and §1, p. 1, the invariant splitting and strong foliations that remain despite failure of dynamical coherence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A transitive example alone would address continuous first integrals but could still preserve smooth tangent distributions."
 }

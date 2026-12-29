@@ -21,14 +21,20 @@
     "note": "Zakalyukin’s comment on 1995-13 points to Kazarian’s invariant for D₄ points of normal caustics without deriving the proposed bound for conjugate loci."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Itoh and Kiyohara identify D₄⁺ singularities on the first conjugate locus of a general point on ellipsoids and certain Liouville manifolds. The specified locus in dimension three is S⁰ × S⁰, giving four points in the tangent space. This does not prove the bound for arbitrary metrics on S³ or arbitrary r.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Itoh and K. Kiyohara, The Structure of the Conjugate Locus of a General Point on Ellipsoids and Certain Liouville Manifolds, Arnold Math. J. 7 (2021), 31–90",
+        "url": "https://doi.org/10.1007/s40598-020-00153-9",
+        "locator": "Introduction, Fig. 2 and statement D, Corollary 7.13. Compare the additional hypothesis of Corollary 7.14."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The integrable examples supply a sharp model for a possible metric-independent lower bound."
 }

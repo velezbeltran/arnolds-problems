@@ -25,14 +25,20 @@
     "note": "Sedykh credits Bryzgalova and Matov with the generic case in all parameter dimensions and gives no answer for arbitrary families."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Matov treats germs of fiberwise maxima for smooth families in general position with compact fiber. Applying the result to −F gives a smooth local model for the minimum in (a) without a parameter dimension bound. This argument retains the genericity assumption and leaves (b) undecided.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Matov, The topological classification of germs of the maximum and minimax functions of a family of functions in general position, Russian Math. Surveys 37:4 (1982), 127–128",
+        "url": "https://www.mathnet.ru/eng/rm3807",
+        "locator": "p. 127, §0, compact fibers and local Morse models."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The challenge for arbitrary families is controlling what happens when degenerate minima exchange roles."
 }

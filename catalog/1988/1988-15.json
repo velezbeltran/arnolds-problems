@@ -21,14 +21,20 @@
     "note": "Uribe-Vargas gives a four-point bound for generic pseudo-optical Lagrangians isotopic to the standard cylinder."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian defines an invariant signed D₄ count for pseudooptical Lagrangian three-folds. For generic representatives isotopic in that class to the standard cylinder the count is four. The framing and isotopy hypotheses matter, and the result does not establish an unrestricted Legendrian bound.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. È. Kazarian, Umbilical characteristic number of Lagrangian mappings of 3-dimensional pseudooptical manifolds, Banach Center Publications 33 (1996)",
+        "url": "https://matwbn.icm.edu.pl/ksiazki/bcp/bcp33/bcp33115.pdf",
+        "locator": "Theorem 1.2 and Proposition 1.4, invariant and cylinder bound"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The framing supplies the signs used to make the lower bound persist through isotopy."
 }

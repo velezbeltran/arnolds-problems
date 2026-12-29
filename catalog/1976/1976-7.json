@@ -1,7 +1,7 @@
 {
   "id": "1976-7",
   "title": "Tresse’s finiteness theorems",
-  "statement": "Give rigorous foundations for finiteness results on differential invariants.",
+  "statement": "A. Tresse asks for rigorous foundations for finiteness theorems on differential invariants.",
   "topics": [
     "invariant theory",
     "differential geometry"
@@ -10,18 +10,34 @@
     "page": 25,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Tresse is credited with the question. No hypotheses for a finiteness theorem or proof are supplied."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the classical local Lie–Tresse finiteness assertion, Kumpera gives a proof under explicit regularity assumptions on a Lie sheaf. Kruglikov and Lychagin later prove generation by finitely many invariants and invariant differentiations on regular open sets for formally integrable actions satisfying their density hypotheses. Their 2011 preprint, published in 2016, gives a global algebraic version off a singular set. The date records an early rigorous treatment without settling precedence.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1975,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. Kumpera, Invariants différentiels d’un pseudogroupe de Lie II, J. Differential Geom. 10 (1975)",
+        "url": "https://doi.org/10.4310/jdg/1214432952",
+        "locator": "§23, Le théorème de Lie, especially Theorem 23.3."
+      },
+      {
+        "citation": "B. Kruglikov and V. Lychagin, Invariants of pseudogroup actions: Homological methods and Finiteness theorem, arXiv preprint (2005)",
+        "url": "https://arxiv.org/pdf/math/0511711",
+        "locator": "Remark 3 and Theorem 16, p. 18."
+      },
+      {
+        "citation": "B. Kruglikov and V. Lychagin, Global Lie-Tresse theorem, Selecta Math. 22 (2016), 1357–1411, preprint 2011",
+        "url": "https://arxiv.org/pdf/1111.5480",
+        "locator": "Theorem 2 and §3.2, rational-polynomial invariants."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A finite basis reduces equivalence questions to computing invariant derivatives on regular jets."
 }

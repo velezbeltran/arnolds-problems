@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note refers to Givental’s Lagrangian embeddings of surfaces and unfolded Whitney umbrella without identifying a conclusion about the proposed correspondences or bounds."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Givental develops singular Lagrangian models and gives local symplectic normal forms involving open swallowtails for generic ray systems at an obstacle. This addresses the geometric framework. I found no corresponding general construction for arbitrary nonsmooth Hamiltonians and polyhedral duality with both requested exact intersection and fixed-point bounds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian maps, Journal of Soviet Mathematics 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf",
+        "locator": "§6, Theorem 7 and corollary on generic obstacle ray systems."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Local singular models offer a test for how to count intersections when a flow is multivalued."
 }

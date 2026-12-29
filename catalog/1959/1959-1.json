@@ -16,18 +16,24 @@
     "related": [
       "1972-20"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment on 1972-20, p. 270, gives counterexamples for unrestricted analytic circle diffeomorphisms without specifying one in the sine family."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Pérez-Marco constructs a non-linearizable analytic circle diffeomorphism without nearby cycles. Searches for small cycles in the Arnold or standard sine family did not identify that example with z ↦ z + a + b sin z, or establish the assertion for this two-parameter family.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Pérez-Marco, Sur les dynamiques holomorphes non linéarisables et une conjecture de V. I. Arnold, Ann. Sci. ENS 26 (1993), 565–644",
+        "url": "https://doi.org/10.24033/asens.1681",
+        "locator": "p. 565, abstract, circle diffeomorphism construction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The fixed Fourier support may constrain complex cycles much more than analyticity alone."
 }

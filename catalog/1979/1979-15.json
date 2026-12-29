@@ -10,18 +10,24 @@
     "page": 39,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The parenthesis connects the line and crossing to zero-Hopf and double-Hopf normal forms. The volume supplies no bifurcation diagrams here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the two-axis case Moza and coauthors’ preprint studies a polynomial Kolmogorov family with two small parameters. It reports twelve local bifurcation diagrams and twenty-six generic phase portraits under its coefficient assumptions. This does not classify arbitrary smooth families tangent to two lines or cover the one-line case.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Moza, C. Lazureanu, F. Munteanu, C. Sterbeti and A. Florea, Bifurcation diagrams in a class of Kolmogorov systems, preprint (2024)",
+        "url": "https://arxiv.org/abs/2403.14211",
+        "locator": "Equation (1) for the invariant axes, Figures 1–9 and summary on p. 15."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The invariant axes constrain collisions of interior equilibria with those on the boundary."
 }

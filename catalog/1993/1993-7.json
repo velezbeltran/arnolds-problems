@@ -1,7 +1,7 @@
 {
   "id": "1993-7",
   "title": "Symmetric representatives of invariant classes",
-  "statement": "When does a symmetry preserving an equivalence class of maps, immersions or embeddings fix some representative of that class?",
+  "statement": "For generic immersed plane circles consider classes under orientation-preserving diffeomorphisms of source and target. Generalize the realization of reflection-invariant classes by symmetric representatives to a criterion for maps, immersions and embeddings.",
   "topics": [
     "differential topology",
     "plane curves"
@@ -10,18 +10,24 @@
     "page": 85,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 85–86 assert realizability by involutive isometries for symmetric classes of generic immersed plane curves. Arnold suggests possible failure in space and asks for a broader criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For oriented knots in S³ the analogous distinction is between invertibility and a reversing symmetry realized by an ambient orientation-preserving involution. Hirasawa, Hiura and Sakuma recall Whitten’s counterexamples to automatic strong invertibility and the positive implication for hyperbolic knots. This treats an embedding case. It gives neither a general criterion for the listed map classes nor a separate verification of the plane-curve assertion.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Hirasawa, R. Hiura and M. Sakuma, Invariant Seifert surfaces for strongly invertible knots, OCAMI preprint (2022)",
+        "url": "https://www.sci.osaka-cu.ac.jp/OCAMI/publication/preprint/pdf2022/22_04.pdf",
+        "locator": "§2 opening paragraph, definitions, reference [50] and the hyperbolic case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The order of an ambient symmetry matters even when the class is unchanged by reversing orientation."
 }

@@ -20,14 +20,20 @@
     "note": "The statement reports that the complete list was unknown even with four generators, and Moussafir points to Sturmfels’s examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sturmfels uses degree-zero isomorphisms and records finiteness for three weights, which implies finiteness after forgetting the grading too. For (1,3,4,7) he exhibits a one-dimensional family distinguished under graded isomorphism, confirming that exclusion in (b). The rescaling invariant does not by itself distinguish the abstract algebras in (a). Searches on A-graded moduli and toric Hilbert schemes did not yield a full weight list for either equivalence.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Sturmfels, The geometry of A-graded algebras, preprint (1994)",
+        "url": "https://arxiv.org/pdf/alg-geom/9410032",
+        "locator": "Definition of isomorphism and Corollary 1.2, p. 2. Theorem 2.1(b) and family (2.3), pp. 3–4."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first gap is whether the parameter for (1,3,4,7) can be detected intrinsically after forgetting degrees."
 }

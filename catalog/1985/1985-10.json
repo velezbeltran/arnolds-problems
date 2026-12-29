@@ -20,14 +20,20 @@
     "note": "Shapiro’s comment on 1982-7 discusses stabilization of both lists but does not state the proposed inclusion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Vainshtein and Shapiro announce stabilization for families with fixed parameter count and a relation to elliptic singularities. The available abstract does not specify whether every ellipticity boundary germ occurs stably on a hyperbolicity boundary. Searches for that inclusion did not clarify the quantifier.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. D. Vainshtein and B. Z. Shapiro, Singularities of the boundary of a domain of hyperbolicity, J. Soviet Math. 52 (1990), 3326–3337, Russian original 1988",
+        "url": "https://doi.org/10.1007/BF01095253",
+        "locator": "Abstract, stabilization and comparison with elliptic singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Stabilization of each list separately would still allow different limiting lists."
 }

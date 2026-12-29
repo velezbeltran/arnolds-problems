@@ -24,14 +24,25 @@
     "note": "Sevryuk credits Zehnder with the residual set result on transverse homoclinic intersections accumulating near an elliptic point, including the analytic case."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Zehnder obtains transverse homoclinic points of hyperbolic periodic orbits arbitrarily close to the elliptic fixed point for a residual set of analytic planar symplectic maps. Transversality gives the required separatrix splitting. The date bounds the result by publication.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1973,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "E. Zehnder, Homoclinic points near elliptic fixed points, Comm. Pure Appl. Math. 26 (1973), 131–182",
+        "url": "https://doi.org/10.1002/cpa.3160260204",
+        "locator": "Main generic homoclinic point theorem."
+      },
+      {
+        "citation": "I. Baldomá, Chaoticity of generic analytic convex billiards, Kyoto lecture (2025)",
+        "url": "https://mat.upc.edu/en/people/immaculada.baldoma/conferences/ibaldomakyoto.pdf",
+        "locator": "Slide 12, statement of Zehnder’s result in the analytic topology."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Transverse homoclinic intersections detect chaotic dynamics at arbitrarily small scales around an elliptic orbit."
 }

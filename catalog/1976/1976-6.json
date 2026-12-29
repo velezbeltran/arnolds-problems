@@ -22,14 +22,20 @@
     "note": "Mishustin reports a solution for projective lines in complex surfaces."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Falla Luza and Loray describe the analytic classification of neighborhoods of rational curves of self-intersection +1 in complex surfaces using Mishustin’s convergent normal form and its residual coordinate freedom. This supplies a concrete surface theory. Higher-rank normal bundles are outside its scope.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Falla Luza and F. Loray, Projective structures, neighborhoods of rational curves and Painlevé equations, Moscow Mathematical Journal 23 (2023), 59–95",
+        "url": "https://arxiv.org/pdf/1707.07868",
+        "locator": "Extended version, Theorem 4.2 and Proposition 4.4 on normalization and its ambiguity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The freedom in the normal form controls whether a neighborhood admits a transverse fibration."
 }

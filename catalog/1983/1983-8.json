@@ -9,18 +9,24 @@
     "page": 51,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The volume does not delimit the groups or the sense of real form and gives no classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For finite complex reflection groups Marin and Michel recall that the defining representation can be realized over its character field. Thus a real-valued reflection character gives a real matrix model, and a nonreal trace excludes one. This addresses existence for a fixed representation. The question does not specify whether to classify compatible real structures up to conjugacy, or whether infinite groups are included.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Marin and J. Michel, Automorphisms of complex reflection groups, preprint (2007)",
+        "url": "https://arxiv.org/abs/math/0701266",
+        "locator": "Introduction, p. 2, paragraph defining the character field K and citing [Bens, 7.1.1]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A real model of the reflection representation and an involution normalizing its image pose different classification questions."
 }

@@ -10,18 +10,24 @@
     "page": 73,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold describes the expected picture for finitely many sheets near the round metric. He gives no examples of late mergers or infinite chains and asks how the D₄ bridges are arranged."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For general points of ellipsoids and the Liouville manifolds under their assumptions, Itoh and Kiyohara’s preprint locates the D₄⁺ singularities on the first tangential conjugate locus along Sⁿ⁻³ × S⁰, giving four points in dimension three. The result does not determine whether arbitrarily late sheets of general perturbations merge into chains or how many connected components persist.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Itoh and K. Kiyohara, The structure of the conjugate locus of a general point on ellipsoids and certain Liouville manifolds, preprint (2019)",
+        "url": "https://arxiv.org/abs/1901.06123",
+        "locator": "Introduction, statement D and preceding description of the singular set on p. 5, Corollary 7.13."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Control of the first conjugate time does not give uniform separation of later sheets."
 }

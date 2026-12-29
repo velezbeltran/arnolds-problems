@@ -22,14 +22,25 @@
     "note": "Napolitano’s comment on 1993-27 constructs pseudo-homology from higher relations, while the specific swallowtail calculation is not given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Napolitano constructs noncommutative pseudo-homology groups extending the complement fundamental group, with local versions and morphisms for adjacencies of simple singularities. This supplies higher invariants for the projection approach. I could not verify an explicit presentation of the dependencies among the swallowtail’s Zariski relations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Napolitano, Pseudo-homology of complex hypersurfaces, C. R. Acad. Sci. Paris Sér. I 328 (1999), 1025–1030",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0764444299803188",
+        "locator": "Abstract, local groups and morphisms for adjacencies."
+      },
+      {
+        "citation": "F. Napolitano, comment on 1993-27, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 540, cited via the unsigned pointer on p. 402 for the successive projections."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The swallowtail is a concrete test for separating relations imposed by braid action from additional relations at the next projection."
 }

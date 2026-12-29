@@ -17,18 +17,29 @@
     "related": [
       "1973-4"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note traces earlier formulations and points to 1973-4. The cited algebraic obstruction there does not by itself establish algorithmic undecidability."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
-    "first_resolution_year": null,
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Korda’s September 2026 preprint claims undecidability of Lyapunov stability at zero even for rational homogeneous polynomial fields of fixed dimension and degree. This answers the stated stability question provisionally. The planar limit-cycle and Abelian-integral tests are suggested routes in the text. The proof does not require or settle their undecidability.",
+    "first_resolution_year": 2026,
     "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv:2609.22058 (2026), preprint",
+        "url": "https://arxiv.org/html/2609.22058v2",
+        "locator": "§1, Main Theorem and Remark 1.2, prior algebraic and complexity results"
+      },
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, submission history (2026)",
+        "url": "https://arxiv.org/abs/2609.22058",
+        "locator": "v1 on 18 September and v2 on 25 September 2026"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "Independent review of the reduction is valuable. The preprint reaches dimension five and singles out dimensions three and four for further work."
 }

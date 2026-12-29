@@ -24,14 +24,30 @@
     "note": "Arnold explains right distributivity and credits Dold with pointing out noncommutative addition already for a product of two three-spheres."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Tomoda and Zvengrowski give the extension describing [M, ℝP³] for closed oriented three-manifolds, nonsplit when M admits a degree-one map to ℝP³. This covers the pointwise group for M = SO(3). Mutter identifies both operations on tori with integer matrix arithmetic. Maruyama computes the kernels of the action on homotopy groups for SU(3) and Sp(2). I did not verify a joint description including composition for SO(3) and Spin(4).",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Mutter, Near-rings of homotopy classes of continuous functions, Bull. Austral. Math. Soc. 49 (1994), 25–33",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/955E39EF9CC317DB8C50D85E6F5351EA/S000497270001604Xa.pdf/div-class-title-near-rings-of-homotopy-classes-of-continuous-functions-div.pdf",
+        "locator": "§3, pointed classes [G,G]∗, and Example 4.1 for tori."
+      },
+      {
+        "citation": "K. Maruyama, π∗-kernels of Lie groups, arXiv preprint (2002)",
+        "url": "https://arxiv.org/abs/math/0208194",
+        "locator": "Abstract, kernels for SU(3) and Sp(2)."
+      },
+      {
+        "citation": "S. Tomoda and P. Zvengrowski, Remarks on the cohomology of finite fundamental groups of 3-manifolds, Geom. Topol. Monogr. 14 (2008), 519–556",
+        "url": "https://arxiv.org/pdf/0904.1876",
+        "locator": "Theorem 6.1, extension for [M, ℝP³] and degree-one maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Classes acting trivially on homotopy groups test whether linear representations can recover the full operations."
 }

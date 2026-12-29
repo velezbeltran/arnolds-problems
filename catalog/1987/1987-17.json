@@ -10,18 +10,24 @@
     "page": 63,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question concerns density in the identity component. It supplies no obstruction or topology of approximation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Sugimoto constructs contactomorphisms without square roots arbitrarily C∞ close to the identity on any contact manifold, hence also on S³. This rules out local surjectivity of the autonomous time map. I could not verify a neighborhood disjoint from all autonomous maps, as would be needed for a negative density result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Sugimoto, Applications of square roots of diffeomorphisms, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1903.07055",
+        "locator": "Introduction pp. 1–2, contact case and comparison with Hamiltonian density results."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The central issue is whether an obstruction to being a time map persists under perturbations."
 }

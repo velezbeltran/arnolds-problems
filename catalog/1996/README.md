@@ -14,7 +14,19 @@ Can characteristic classes, numbers and other global invariants be recovered fro
 
 [Statement p. 112](../../book/arnolds-problems.pdf#page=127) · [JSON](1996-1.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement gives the index formula as motivation and asks about further characteristic data in both real and complex settings.
+
+**Literature · partial · 2026-12-29**
+
+Ebeling and Gusein-Zade localize Chern numbers of a smoothing using collections of one-forms on complex complete intersections with isolated singularities. For analytic forms the local contributions are dimensions of quotient algebras. These algebras use the chosen collections. The result does not reconstruct general characteristic classes from the original algebra alone or give the requested real theory.
+
+- [W. Ebeling and S. M. Gusein-Zade, Indices of vector fields or 1-forms and characteristic numbers, preprint (2003)](<https://arxiv.org/pdf/math/0303330>) — Theorems 3 and 4, pp. 5–6, and the qualification for vector fields following Theorem 4.
+
+**Research priority · medium**
+
+The real version would need to retain sign information lost in complex algebra dimensions.
 
 singularity theory · algebraic topology
 
@@ -58,6 +70,18 @@ Identify unordered n-tuples of points of the real projective plane, allowing rep
 
 Duzhin and Mostovoy credit Dupont and Lusztig with the homeomorphism and sketch a proof via meromorphic functions on the sphere.
 
+**Literature · solved · published · 2026-12-29**
+
+Dupont and Lusztig’s projective-bundle theorem for nonorientable surfaces gives ℝP²ⁿ for the projective plane, with base a point. Mostovoy also gives the identification by antipodal root pairs and notes the much earlier spherical-harmonic formulation. The first explicit topological formulation is uncertain.
+
+- [J. L. Dupont and G. Lusztig, On manifolds satisfying w₁² = 0, Topology 10 (1971), 81–92](<https://doi.org/10.1016/0040-9383(71)90031-0>) — Appendix on nonorientable surfaces, projective-bundle result restated in Theorem 2.10 of the survey below.
+- [P. Blagojević, V. Grujić and R. Živaljević, Symmetric products of surfaces, a unifying theme for topology and physics, survey preprint (2004)](<https://arxiv.org/pdf/math/0408417>) — Theorem 2.10 with g = 0, attribution to Dupont and Lusztig.
+- [J. Mostovoy, Symmetric Products and Quaternion Cycle Spaces, Edinburgh doctoral thesis, 1997](<https://era.ed.ac.uk/server/api/core/bitstreams/491fb37d-67d2-4a3d-9f71-419c4d45ef5f/content>) — Example 1.4 and the subsequent remark on Maxwell, pp. 11–12.
+
+**Research priority · low**
+
+The binary form description includes repeated antipodal pairs, hence the entire symmetric product.
+
 algebraic topology
 
 [Back to 1996](#top)
@@ -73,6 +97,17 @@ Construct a diffeomorphism between the B₄ caustic and Maxwell stratum and exte
 **Book · partial**
 
 The statement cites Napolitano’s symplectic duality for even B and C types, including B₄.
+
+**Literature · partial · 2026-12-29**
+
+Napolitano generalizes the B₄ symmetry to even indices B₂ₖ and C₂ₖ. The result compares Lagrangian strata for two symplectic structures on the versal unfolding. I found no corresponding theorem for all odd indices with the requested contact structure.
+
+- [F. Napolitano, Duality between the generalized caustic and Maxwell stratum for the singularities B₂ₖ and C₂ₖ, Comptes Rendus de l’Académie des Sciences I 325 (1997), 313–317](<https://www.sciencedirect.com/science/article/pii/S0764444297839626>) — Abstract, symplectomorphism for paired Lagrangian strata.
+- [V. I. Arnold, comment on 1993-24, Arnold’s Problems (2004)](<https://doi.org/10.1007/b138219>) — Page 536, Observation 2 describes the B₄ and C₄ models.
+
+**Research priority · medium**
+
+Odd-dimensional bases require a contact formulation of the even-dimensional comparison.
 
 Related questions · [1985-24](../1985/README.md#problem-1985-24) · [1993-24](../1993/README.md#problem-1993-24)
 
@@ -112,13 +147,24 @@ harmonic analysis · analysis · differential equations
 
 **Ellipsoid offsets and quadraticoids**
 
-Explain matching bifurcations of ellipsoid offsets and fronts with quadratic support functions, extend the correspondence to higher dimensions and test which moves front eversion forces.
+F. Aicardi asks for a natural map explaining matching bifurcations of ellipsoid offsets and fronts with quadratic support functions, an extension from ℝ³ to ℝⁿ and a test of which moves are forced by Legendrian collapse or arbitrary Legendrian isotopy.
 
 [Statement p. 113](../../book/arnolds-problems.pdf#page=128) · [JSON](1996-6.json) · [p. 582 · F. Aicardi](../../book/arnolds-problems.pdf#page=596)
 
 **Book · partial**
 
 Aicardi gives a parameter correspondence for discriminants in dimension three and formulates conjectures on singularities forced during eversion.
+
+**Literature · partial · 2026-12-29**
+
+Aicardi gives an exponential change of the three semiaxis parameters on the indicated region of the discriminants. The different matching from the Gauss map need not give the same order of events. Searching ellipsoid front metamorphoses and quadraticoids found explicit triaxial examples but no extension of this correspondence to arbitrary dimension or proof that all moves are forced in a Legendrian eversion.
+
+- [F. Aicardi, comment on 1996-6, Arnold’s Problems (2004)](<https://doi.org/10.1007/b138219>) — Pages 583–585, parameter map, Gauss-map caveat and Conjectures 1–4.
+- [O. Meneses Rojas, Singularity Theory and Strong Gravity: Caustics and Wave Fronts as probes Black Holes, PhD thesis, Université Bourgogne Europe (2025)](<https://inspirehep.net/files/38566ec2670ced83145ac4823f612bbb>) — Equation (6.15) and Figures 6.23–6.25, ellipsoid fronts and caustic.
+
+**Research priority · medium**
+
+Matching the principal direction fields does not determine the chronological order of front transitions.
 
 Related questions · [1993-9](../1993/README.md#problem-1993-9) · [1995-3](../1995/README.md#problem-1995-3)
 
@@ -130,11 +176,23 @@ differential geometry · singularity theory
 
 **Asymptotic direction fields on graphs**
 
-What topological constraints characterize the pairs of asymptotic directions arising in the negative-Hessian-determinant region of a smooth graph?
+For a generic graph z = f(x,y), what topological restrictions must the pair of asymptotic directions d²f = 0 satisfy on the negative-Hessian-determinant region, where the directions coalesce at the parabolic boundary?
 
 [Statement p. 114](../../book/arnolds-problems.pdf#page=129) · [JSON](1996-7.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The equation d²f = 0 defines the directions and the statement describes their merger on the parabolic boundary, without giving a topological obstruction.
+
+**Literature · partial · 2026-12-29**
+
+Kazarian and Uribe-Vargas obtain an Euler characteristic constraint on compact hyperbolic domains of generic projective surfaces. The signed number of godrons, where the unique asymptotic direction is tangent to the parabolic boundary, equals twice the Euler characteristic. This gives a boundary constraint applicable to graph patches under their hypotheses, without classifying the homotopy classes of realizable direction pairs.
+
+- [M. Kazarian and R. Uribe-Vargas, Characteristic Points, Fundamental Cubic Form and Euler Characteristic of Projective Surfaces, preprint (2020)](<https://arxiv.org/abs/2005.03481>) — Theorem 1(b), algebraic godron count along the boundary of a hyperbolic component.
+
+**Research priority · medium**
+
+Boundary tangencies give accessible tests for whether an abstract pair of line fields can come from a Hessian.
 
 differential geometry · topology
 
@@ -182,6 +240,16 @@ Describe components, boundary singularities, duality, projections and suspension
 
 Sedykh finds open sets of strongly convex curves with no convex projection and characterizes the possible sets of projection centers.
 
+**Literature · partial · 2026-12-29**
+
+Sedykh constructs an open family of Barner-convex curves without a convex projection. For a fixed curve, the admissible centres for convex projections, if any, form one component cut out by the osculating hyperplanes at flattenings. This distinguishes two classes of curves but does not count components of the space of Barner curves or settle its boundary, duality, strongly convex projections and suspensions.
+
+- [V. D. Sedykh, On some classes of curves in a projective space, Banach Center Publ. 50 (1999), 237–266](<https://bibliotekanauki.pl/articles/1341479.pdf>) — Theorem 1 on the open family and Theorem 4 on projection centres.
+
+**Research priority · medium**
+
+Projection to a convex curve is strictly more restrictive than Barner convexity. The gap persists under small perturbations.
+
 Related questions · [1998-7](../1998/README.md#problem-1998-7)
 
 projective geometry · convex geometry
@@ -200,6 +268,16 @@ Determine existence and topology of codimension-two planes in ℝP²ⁿ for whic
 
 The printed entry reports an affirmative solution by Anisov and Gusein-Zade without listing the topological invariants.
 
+**Literature · partial · 2026-12-29**
+
+Arnold reports independent proofs of existence by Anisov and Gusein-Zade and gives the linking coefficient n for an interior plane. The linking coefficient describes an individual plane relative to the curve. I found no determination of the topology of the parameter space in general dimension.
+
+- [V. I. Arnold, Topological problems of the theory of wave propagation, Russian Math. Surveys 51:1 (1996), 1–47](<https://www.mathnet.ru/eng/rm919>) — p. 34, definition of interior planes, linking coefficient and attribution of existence.
+
+**Research priority · medium**
+
+The planar case gives a contractible domain. The topology of the corresponding open subset of the Grassmannian in dimension four is a concrete next case.
+
 projective geometry · topology
 
 [Back to 1996](#top)
@@ -208,13 +286,23 @@ projective geometry · topology
 
 **Exterior lines of a convex curve**
 
-Determine existence and topology of lines in ℝP²ⁿ through each point of which pass 2n tangent hyperplanes to a given convex curve.
+For a convex curve in ℝP²ⁿ, do there exist lines through each point of which pass 2n tangent hyperplanes of the curve (osculating hyperplanes in Arnold’s earlier formulation)? Determine the topology of the space of such lines.
 
 [Statement p. 114](../../book/arnolds-problems.pdf#page=129) · [JSON](1996-11.json)
 
 **Book · solved**
 
 The printed entry credits Anisov and Gusein-Zade with an affirmative solution without giving the topology explicitly.
+
+**Literature · partial · 2026-12-29**
+
+Arnold’s earlier article specifies osculating hyperplanes and deduces existence of exterior lines by duality from the existence of interior codimension-two planes, attributed independently to Anisov and Gusein-Zade. For n = 1 the lines are precisely those missing the oval. I did not verify topological invariants of the whole space of exterior lines in higher dimensions. The book’s affirmative attribution does not spell out this part.
+
+- [V. I. Arnold, Topological problems of the theory of wave propagation, Russian Mathematical Surveys 51 (1996), 1–47](<https://doi.org/10.1070/RM1996v051n01ABEH002734>) — Page 34, definitions of interior planes and exterior lines and the duality argument.
+
+**Research priority · medium**
+
+The exterior-line condition can be studied on the dual Grassmannian using interior planes.
 
 projective geometry · topology
 
@@ -228,7 +316,20 @@ Compute group cohomology for the subgroups arising from polynomial and Laurent-p
 
 [Statement p. 115](../../book/arnolds-problems.pdf#page=130) · [JSON](1996-12.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Arnold identifies the two classifying spaces with the ordinary and Laurent polynomial bifurcation complements but does not compute their cohomology.
+
+**Literature · unclear · 2026-12-29**
+
+I checked the Lyashko–Looijenga covering description for the ordinary polynomial case and searched for cohomology of bifurcation complements for both polynomials and Laurent polynomials. Lando and Zvonkine compute a cohomology algebra for a compactified Hurwitz space of rational functions. That calculation does not identify the cohomology of the open covering spaces in the question. I did not verify either requested group calculation.
+
+- [E. Looijenga, The complement of the bifurcation variety of a simple singularity, Inventiones Mathematicae 23 (1974), 105–116](<https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=112>) — Introduction p. 105 on the braid subgroup and classifying space for simple singularities.
+- [S. K. Lando and D. Zvonkine, Counting ramified coverings and intersection theory on spaces of rational functions I (Cohomology of Hurwitz spaces), preprint (2003)](<https://arxiv.org/abs/math/0303218>) — Abstract and description of the compactified space Hₙ on p. 3.
+
+**Research priority · medium**
+
+The covering descriptions invite comparison of the two monodromy actions. Cohomology of the ambient braid group alone misses these actions.
 
 braid groups · algebraic topology
 
@@ -241,6 +342,20 @@ braid groups · algebraic topology
 Describe the space of rational functions with three poles and the map assigning to each its critical values.
 
 [Statement p. 115](../../book/arnolds-problems.pdf#page=130) · [JSON](1996-13.json) · [p. 586 · Unsigned](../../book/arnolds-problems.pdf#page=600)
+
+**Book · partial**
+
+The linked comments on 1970-15 describe the fixed-pole Hurwitz spaces and the generic count for arbitrary pole orders (pp. 241–247), without detailing all three-pole degenerations. Lando flags a gap in one proof on p. 242.
+
+**Literature · partial · 2026-12-29**
+
+Lando fixes the labeled poles at ∞, 0 and 1, models the parameter space with weighted coefficients and gives a polynomial quasihomogeneous extension of the critical-value map of finite multiplicity. Formula (4.5) computes its degree and (4.6) counts isomorphism classes with distinct branch values. The result describes the generic covering and leaves the full geometry over colliding values untreated.
+
+- [S. K. Lando, Ramified coverings of the two-dimensional sphere and the intersection theory in spaces of meromorphic functions on algebraic curves, Russian Mathematical Surveys 57 (2002), 463–533](<https://doi.org/10.1070/RM2002v057n03ABEH000511>) — §§4.1.1–4.1.2, Theorems 4.1 and 4.5 for the maps, Corollaries 4.2 and 4.6 for isomorphism classes.
+
+**Research priority · medium**
+
+Normalizing three poles removes the freedom of changing the source coordinate. The coefficient cover still has a different degree from the count of unmarked functions.
 
 Related questions · [1970-15](../1970/README.md#problem-1970-15) · [1991-2](../1991/README.md#problem-1991-2)
 
@@ -259,6 +374,16 @@ Build a Morse complex from flux through spanning surfaces in S³ and compute rel
 **Book · partial**
 
 Kontsevich points to a Floer-type cohomology due to Eliashberg and Hofer for closed two-forms of maximal rank on odd-dimensional manifolds.
+
+**Literature · partial · 2026-12-29**
+
+For nondegenerate Reeb flows on closed oriented three-manifolds, Hutchings describes an integer index on relative surfaces between orbit sets and a differential counting index-one holomorphic curves. This gives relative grading data for a contact-type case. Orbit sets and the Reeb hypothesis do not establish the proposed flux complex for arbitrary divergence-free fields on S³ or the formula for fields tangent to contact planes.
+
+- [M. Hutchings, The embedded contact homology index revisited, arXiv preprint (2008)](<https://arxiv.org/abs/0805.1240>) — Abstract, relative surface index, nondegeneracy and differential.
+
+**Research priority · medium**
+
+A relative grading can remain finite even when the Hessian of the action has infinite positive and negative index.
 
 Morse theory · dynamical systems
 
@@ -301,7 +426,19 @@ Classify real-linear actions of (2n−1)-dimensional Lie groups on ℂ²ⁿ with
 
 [Statement p. 116](../../book/arnolds-problems.pdf#page=131) · [JSON](1996-16.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The Maxwell–Sylvester construction on p. 116 supplies a family of examples but no classification of all Lie group actions.
+
+**Literature · partial · 2026-12-29**
+
+Ayzenberg gives a topological model for complexity-one torus representations with weights in general position. On ℂ²ⁿ this gives the required quotient dimension 2n+1 and Euclidean homeomorphism type. The lemma alone does not establish the requested smooth structure or classify representations of arbitrary Lie groups of dimension 2n−1.
+
+- [A. Ayzenberg, Torus actions of complexity one and their local properties, preprint (2018)](<https://arxiv.org/pdf/1802.08828>) — Lemma 2.11, replacing the complex dimension in the lemma by 2n.
+
+**Research priority · medium**
+
+The quotient’s smooth structure near nonfree orbits is a separate test even when its homeomorphism type is Euclidean.
 
 Lie theory · invariant theory
 
@@ -314,6 +451,10 @@ Lie theory · invariant theory
 Determine low-energy drift near the zero set of a sign-changing magnetic field on a flat torus and test whether four closed trajectories in the fiber class must persist.
 
 [Statement p. 116](../../book/arnolds-problems.pdf#page=131) · [JSON](1996-17.json) · [p. 587 · Unsigned](../../book/arnolds-problems.pdf#page=601)
+
+**Book · unclear**
+
+The statement describes Larmor drift away from the zeros. The cross-reference on p. 587 leads to Ginzburg’s §2 on p. 396, which assumes a nowhere-vanishing field. Neither gives crossing asymptotics or a four-orbit conclusion for sign changes.
 
 **Literature · partial · 2026-12-29**
 
@@ -367,7 +508,19 @@ Determine whether asymptotic lines of real projective cubic surfaces exhibit int
 
 [Statement p. 117](../../book/arnolds-problems.pdf#page=132) · [JSON](1996-19.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The statement notes the 27 complex lines as asymptotic curves and suggests local normal forms near them. It gives no return map.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold describes the lifted flow on asymptotic directions and poses the integrability, chaos and parabolic return questions again. A search on asymptotic lines of real cubic surfaces, parabolic points and Poincaré maps did not verify a return law or a dynamical classification beyond the straight-line examples.
+
+- [V. I. Arnold, The principle of topological economy in algebraic geometry, Surveys in Modern Mathematics (2005), 13–23](<https://doi.org/10.1017/CBO9780511614156.003>) — p. 20, induced flow, 27 complex periodic solutions and questions about return to the parabolic curve
+
+**Research priority · medium**
+
+Local behavior near real lines would help distinguish periodic dynamics from trajectories returning to the parabolic set.
 
 differential geometry · dynamical systems
 
@@ -377,13 +530,23 @@ differential geometry · dynamical systems
 
 **Hamiltonian dynamics and exact powers**
 
-What special properties follow for Hamiltonian systems when the rth exterior power of the symplectic form is the first exact power?
+M. B. Sevryuk asks what special properties Hamiltonian systems have when the rth exterior power of the symplectic form is exact and the preceding power is nonexact.
 
 [Statement p. 117](../../book/arnolds-problems.pdf#page=132) · [JSON](1996-20.json) · [p. 587 · M.B. Sevryuk](../../book/arnolds-problems.pdf#page=601)
 
 **Book · partial**
 
 Sevryuk cites Herman’s theorem that invariant tori carrying quasiperiodic motion are isotropic in the exact case r = 1.
+
+**Literature · partial · 2026-12-29**
+
+For r = 1 Herman’s lemma forces nonresonant invariant Kronecker tori to be isotropic. Sevryuk also constructs nonexact examples with coisotropic or neither isotropic nor coisotropic tori. I found no classification of dynamical restrictions by the least exact exterior power r &gt; 1 in these results.
+
+- [M. B. Sevryuk, Hamiltonian and reversible systems with smooth families of invariant tori, arXiv preprint (2020)](<https://arxiv.org/pdf/2005.04616>) — §1.2, p. 4, Herman lemma and nonexact alternatives, and constructions announced on p. 7.
+
+**Research priority · medium**
+
+A first test for higher powers is whether the rank of the form restricted to an invariant torus can detect r.
 
 symplectic geometry · Hamiltonian dynamics
 

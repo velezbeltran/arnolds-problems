@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment identifies the original problem and translation without stating any classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For shock formation from smooth data, Haberman describes the generic first breaking by a cusp of the characteristics and a local Burgers model. This covers one mechanism for loss of smoothness, without a classification by singular stratum or function space for arbitrary equations and boundary data.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Haberman, Note on the Initial Formation of Shocks, SIAM J. Appl. Math. 46 (1986)",
+        "url": "https://doi.org/10.1137/0146002",
+        "locator": "Abstract, generic cubic at the first shock and local Burgers description."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The cusp at first breaking gives a model for comparing loss of derivatives across equations."
 }

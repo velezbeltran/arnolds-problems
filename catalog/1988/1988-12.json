@@ -10,18 +10,24 @@
     "page": 64,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry proposes a factorization through a curve and asks for a precise formulation in several regularity classes."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The Mattei–Moussu theorem quoted by Suwa gives g = λ(f) when df ∧ dg = 0 for holomorphic germs with f a nonunit and not a proper power. This supplies the analytic model, including real analytic pairs with such a complexification by restriction and taking real parts. The formal and unrestricted smooth formulations require separate arguments.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Suwa, A factorization theorem for unfoldings of analytic functions, Hokkaido Univ. Preprint Series in Mathematics 8 (1987)",
+        "url": "https://doi.org/10.14943/49128",
+        "locator": "§1, Theorem (1.1), Mattei–Moussu factorization."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The critical locus is where a choice of a single curve parameter can fail to extend smoothly."
 }

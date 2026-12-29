@@ -17,18 +17,24 @@
     "related": [
       "2002-16"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned note traces the question to Arnold and Krylov, §4, item 5, without stating a criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For hypergeometric equations with disjoint parameter sets on the unit circle, Beukers gives an interlacing criterion for conjugacy into the unitary group, hence bounded monodromy. This does not characterize general systems from their differential coefficients on arbitrary punctured surfaces.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Beukers, Hypergeometric functions in one variable, lecture notes, 2008",
+        "url": "https://webspace.science.uu.nl/~beuke106/springschool99.pdf",
+        "locator": "§§1.1–1.3, especially Corollary 1.3.4 on unitarity."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Interlacing offers a concrete test case for passing from local exponents to an invariant positive Hermitian form."
 }

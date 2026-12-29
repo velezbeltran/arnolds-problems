@@ -21,14 +21,20 @@
     "note": "Tabachnikov cites the four-inflection theorem for embedded spherical curves that bisect area, leaving the extra freedom of immersions to consider."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ghomi bounds the number of inflections plus twice the number of double-point pairs for regular spherical curves whose convex hull contains the center. This yields four inflections in the embedded case. The pseudofunction definition permits self-intersections while restricting the homotopy and the areas of proper subloops. I found no deduction of four inflections under those restrictions alone.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Ghomi, Tangent lines, inflections, and vertices of closed curves, preprint (2012)",
+        "url": "https://arxiv.org/pdf/1201.1515",
+        "locator": "Theorem 1.2, inequality (4) and its specialization to simple regular curves."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful test is whether the area restriction rules out examples in which double points replace inflections in Ghomi’s bound."
 }

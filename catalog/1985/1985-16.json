@@ -9,18 +9,24 @@
     "page": 57,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement assumes discrete spectrum and convergence of the relevant series. It gives no infinite-dimensional formulas."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vaninsky explicitly links the construction to this problem. For simple ordered poles γₖ tending to infinity, the levels of ∑ νₖ/(γₖ − λ) give interlacing coordinates. Theorems 5.1–5.2 characterize their range under summability of the positive coefficients or of νₖ/γₖ. This supplies the coordinate equation and convergence conditions. I did not verify extensions of all Jacobi formulas, such as the full metric and geodesic quadratures, for arbitrary admissible axes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. L. Vaninsky, Equations of Camassa–Holm type and Jacobi elliptic coordinates, Comm. Pure Appl. Math. 58 (2005), 1149–1187, preprint first posted 2003",
+        "url": "https://arxiv.org/pdf/math-ph/0303063v4",
+        "locator": "2004 version, §1.1 footnote 1 and §5, especially Theorems 5.1–5.2, pp. 21–23."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Vaninsky’s range conditions make it possible to separate convergence of the coordinates from convergence of derived metric formulas."
 }

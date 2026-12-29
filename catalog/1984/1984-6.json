@@ -21,14 +21,20 @@
     "note": "Kruglikov describes formal normal forms and special linearization results, with degeneracy along subvarieties still requiring classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Dufour and Zhitomirskii treat singularities with nonzero first jet and typical bifurcations. Their formal family normal form in Theorem 1.1 excludes linear type (1.1). This analysis by linear type does not by itself select generic germs across the possibly different components of the space in Arnold’s question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J.-P. Dufour and M. Zhitomirskii, Singularities and bifurcations of 3-dimensional Poisson structures, preprint (1998)",
+        "url": "https://arxiv.org/pdf/math/9802115",
+        "locator": "§1, Theorem 1.1, equations (1.1)–(1.4) and following case distinction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The genericity question requires comparing the first-jet conditions across components."
 }

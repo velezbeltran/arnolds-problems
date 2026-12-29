@@ -18,14 +18,25 @@
     "note": "The comment cites Arnold’s 1999 affirmative answer for a closed asymptotic line on an everywhere hyperbolic graph."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kovaleva’s 1968 example predates the 1999 construction cited by the book. Ghomi and Raffaelli reproduce the curve and explicitly confirm that the negatively curved strip forms a graph. This answers the question over a planar domain, with no requirement of an entire graph over ℝ². Their objection to a separate 1995 claim about injective Gauss maps does not affect this example.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1968,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "G. A. Kovaleva, Example of a surface that is homotopic to a tube and has a closed asymptotic line, Mathematical Notes 3 (1968), 257–263",
+        "url": "https://doi.org/10.1007/BF01159941",
+        "locator": "Abstract and example of a closed asymptotic strip. The graph property is confirmed in the later reconstruction."
+      },
+      {
+        "citation": "M. Ghomi and M. Raffaelli, Topology of closed asymptotic curves on negatively curved surfaces, Journal of Geometric Analysis (2025 online)",
+        "url": "https://doi.org/10.1007/s12220-025-02200-3",
+        "locator": "Example 4.1, particularly its last paragraph, references [4] and [26], and Note 5.5 on the distinct claim."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A strip over an annular domain allows a closed asymptotic curve whose projection is not star-shaped."
 }

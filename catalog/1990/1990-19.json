@@ -1,7 +1,7 @@
 {
   "id": "1990-19",
   "title": "Local counts of vanishing inflections",
-  "statement": "Given critical point types X and Y, count type-X tangent hyperplane contacts of nearby level hypersurfaces merging at a generic type-Y singularity.",
+  "statement": "For a holomorphic critical type X of codimension k in k variables and a type Y in k+1 variables, count points of type-X tangent hyperplane contact on nearby levels merging at a generic Y singularity.",
   "topics": [
     "singularity theory",
     "complex geometry"
@@ -21,14 +21,20 @@
     "note": "Baryshnikov and Garay’s comment on 1983-1 gives the count (n+1)! for the special parabolic points vanishing at a generic Morse singularity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For plane curves Garay relates tangent contact excess to the intersection multiplicity of the level with its Hessian curve, under reducedness assumptions. He also lists the projectively simple normal forms. I did not find a count for arbitrary codimension-k types X on k-dimensional levels approaching Y.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Garay, On vanishing inflection points of plane curves, Ann. Inst. Fourier 52 (2002), 849–880",
+        "url": "https://doi.org/10.5802/aif.1904",
+        "locator": "Proposition 1.1(2), anomaly and intersection multiplicity, and Theorem 3.2, projectively simple normal forms."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Keeping the tangent hyperplane as part of the germ makes ordinary right equivalence too coarse."
 }

@@ -20,8 +20,8 @@
       "1988-6",
       "1992-13"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Sevryuk’s comment on 1988-6, pp. 469–470, reports exponential bounds on Betti and Morse numbers for diffeomorphisms and almost every member of sufficiently large typical families of test manifolds Y. Fixed examples can grow arbitrarily fast. This leaves general smooth self-maps and other complexity measures."
   },
   "review": {
     "status": "partial",

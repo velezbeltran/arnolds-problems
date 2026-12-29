@@ -20,13 +20,19 @@
     "note": "Ferrand reports that the connected component count for Lagrangian tori is still unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "There is one component. Smooth isotopy to the zero section ensures a nonzero homology class. Theorem 7.1 thus takes every torus in the question by Hamiltonian isotopy to the graph of a closed one-form. Scaling that form to zero gives the remaining Lagrangian isotopy. This argument allows nonexact tori. The 2016 preprint already contains the theorem, also published that year. Prior priority was not established.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2016,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "G. Dimitroglou Rizell, E. Goodman and A. Ivrii, Lagrangian isotopy of tori in S² × S² and ℂP², Geometric and Functional Analysis (2016), preprint arXiv:1602.08821v1",
+        "url": "https://arxiv.org/pdf/1602.08821v1",
+        "locator": "§7, Theorem 7.1, p. 50 of v1, for embedded homologically essential tori."
+      }
+    ]
   },
   "priority": "unranked",
   "interest": ""

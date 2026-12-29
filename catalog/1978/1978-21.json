@@ -9,18 +9,24 @@
     "page": 37,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The diagram defines the two equivalences for sweeping a D₄ bicaustic but gives no classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for D₄ bicaustic sweeping, strong equivalence and plane curve triples led to Shcherbak’s treatment of projections of discriminants. The classification of projected fronts does not by itself identify triples with one common source reparametrization, still less with only translations. I did not verify either classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. P. Shcherbak, Wavefronts and reflection groups, Russian Mathematical Surveys 43:3 (1988), 149–194",
+        "url": "https://www.mathnet.ru/eng/rm1892",
+        "locator": "Introduction p. 151 and §5 pp. 173–182, bicaustics and projections involving D₄ and F₄."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A shared clock can retain relative speed information absent from a classification of the three images."
 }

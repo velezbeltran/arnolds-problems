@@ -23,14 +23,25 @@
     "note": "Karpushkin reports uniform bounds for analytic phases in two variables and special singularities, with obstacles to a general formula from the individual index."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Karpushkin gives a two-term uniform bound for analytic perturbations in two variables under assumptions on the adapted Newton face and multiplicity. Greenblatt’s preprint treats linear perturbations. For Newton-nondegenerate phases with index below 1/2 it recovers Varchenko-type bounds up to endpoints. This addresses a restricted family of perturbations and does not compute the optimal index for arbitrary neighborhoods.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. N. Karpushkin, More precise uniform estimates of oscillatory integrals and areas, Russian Math. Surveys 43:5 (1988)",
+        "url": "https://doi.org/10.1070/RM1988v043n05ABEH001944",
+        "locator": "Theorem 1 and the preceding restrictions on the analytic phase, including compactness of the principal face."
+      },
+      {
+        "citation": "M. Greenblatt, Oscillatory integrals and weighted gradient flows, arXiv preprint, 2024",
+        "url": "https://arxiv.org/abs/2403.12751",
+        "locator": "Abstract, linear perturbations and Newton polyhedron application."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A sharp endpoint estimate could separate logarithmic losses from genuine deterioration of the decay exponent."
 }

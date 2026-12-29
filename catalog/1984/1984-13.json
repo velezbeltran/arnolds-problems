@@ -14,14 +14,25 @@
     "note": "The statement credits Chekanov with establishing existence of a map with exactly one Whitney cusp in 1984."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Millett describes an immersion of ℝP² in ℝ³ whose planar projection has a single fold curve with exactly one cusp. This directly answers the existence question. The paper was received in February 1984. Arnold separately credits Chekanov on 23 October 1984, so I leave priority and the first public date unspecified.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1984,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "K. C. Millett, Generic smooth maps of surfaces, Topology Appl. 18 (1984), 197–215",
+        "url": "https://web.math.ucsb.edu/~millett/Papers/1984Millett3Generic.pdf",
+        "locator": "Page 197, abstract, final sentence on the explicit projective-plane example, and received date."
+      },
+      {
+        "citation": "V. I. Arnold, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 54, statement of 1984-13, dated Chekanov attribution."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "A single cusp realizes the minimal odd count while the surrounding fold curve records how the local model closes up."
 }

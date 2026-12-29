@@ -21,14 +21,20 @@
     "note": "Vassiliev gives the unoriented ring and reports rational and low-degree integral computations in the oriented case."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Audin identifies the Thom-spectrum groups with exact Lagrangian immersion cobordism, credits Smith and Stong for U/O and gives a partial calculation for U/SO including low-dimensional generators. I could not verify a full integral presentation with products in the oriented case.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Audin, Quelques calculs en cobordisme lagrangien, Annales de l’Institut Fourier 35:3 (1985), 159–194",
+        "url": "https://doi.org/10.5802/aif.1023",
+        "locator": "Abstract, comparison of U/O and U/SO computations and low-dimensional examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Knowing the low-dimensional groups leaves both higher torsion and multiplication to determine."
 }

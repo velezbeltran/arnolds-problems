@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement gives two classes for n = 3 and describes the deformation problem for four quadrics, allowing degenerate forms. The note on p. 500 gives the earlier source."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev gives the rational Poincaré polynomial for systems of k real ternary quadrics without a nonzero common zero. For k = 3 there are exactly two components, distinguished by mod-two degree. The calculation varies the number of forms while keeping three input variables. It leaves quadruples in four variables and the general equal-dimension count.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Homology groups of spaces of non-resultant quadratic polynomial systems in ℝ³, arXiv preprint (2014)",
+        "url": "https://arxiv.org/pdf/1412.8194",
+        "locator": "Theorem 1 and Example 1, pp. 1–2, k = 3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Testing which homotopy invariants distinguish quadruples of quadrics is the first step beyond the two ternary classes."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1996-20",
   "title": "Hamiltonian dynamics and exact powers",
-  "statement": "What special properties follow for Hamiltonian systems when the rth exterior power of the symplectic form is the first exact power?",
+  "statement": "M. B. Sevryuk asks what special properties Hamiltonian systems have when the rth exterior power of the symplectic form is exact and the preceding power is nonexact.",
   "topics": [
     "symplectic geometry",
     "Hamiltonian dynamics"
@@ -21,14 +21,20 @@
     "note": "Sevryuk cites Herman’s theorem that invariant tori carrying quasiperiodic motion are isotropic in the exact case r = 1."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For r = 1 Herman’s lemma forces nonresonant invariant Kronecker tori to be isotropic. Sevryuk also constructs nonexact examples with coisotropic or neither isotropic nor coisotropic tori. I found no classification of dynamical restrictions by the least exact exterior power r > 1 in these results.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. B. Sevryuk, Hamiltonian and reversible systems with smooth families of invariant tori, arXiv preprint (2020)",
+        "url": "https://arxiv.org/pdf/2005.04616",
+        "locator": "§1.2, p. 4, Herman lemma and nonexact alternatives, and constructions announced on p. 7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A first test for higher powers is whether the rank of the form restricted to an invariant torus can detect r."
 }

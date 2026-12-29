@@ -1,7 +1,7 @@
 {
   "id": "1992-7",
   "title": "An exotic four-space of trajectories",
-  "statement": "Exhibit a nonsingular analytic vector field on ℝ⁵ whose smooth orbit space is an exotic ℝ⁴.",
+  "statement": "Write down explicitly a nonsingular analytic vector field on ℝ⁵ with smooth orbit space an exotic ℝ⁴, possibly using polynomial or trigonometric polynomial components.",
   "topics": [
     "differential topology",
     "dynamical systems"
@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Page 522 gives the original reference. The repeated question 1994-43 records smooth realizability for arbitrary exotic ℝ⁴ while still asking for an explicit analytic field."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Calcut and Gompf confirm Arnold’s smooth realization for every exotic ℝ⁴. Their introduction distinguishes the explicit polynomial or trigonometric request. I could not verify an explicit nonsingular analytic example with the prescribed smooth quotient.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. S. Calcut and R. E. Gompf, Orbit spaces of gradient vector fields, preprint (2011)",
+        "url": "https://arxiv.org/pdf/1105.5286",
+        "locator": "§1, first paragraph on Arnold’s question and smooth realization."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An explicit example must specify the orbit foliation well enough to recognize the smooth structure of its quotient."
 }

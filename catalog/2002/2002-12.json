@@ -36,14 +36,20 @@
     "note": "Arnold discusses the Chekanov–Pushkar wave front result and leaves its applicability to these Lagrangian caustics undecided."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Chekanov and Pushkar prove Hurwitz bounds for Legendrian knots in the component of the zero section. Under orthogonality of a selected front function to harmonics 1 through k, Theorem 7.4 gives at least 2k+2 Arnold λ-points, improved to 2k+4 at λ = (k+1)². Theorem 7.5 bounds critical points. I could not verify that these counts give the full caustic statement for arbitrary exact Lagrangians with multivalued potential.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Yu. V. Chekanov and P. E. Pushkar, Combinatorics of fronts of Legendrian links and the Arnol’d 4-conjectures, Russian Math. Surveys 60 (2005), 95–149",
+        "url": "https://doi.org/10.1070/RM2005v060n01ABEH000808",
+        "locator": "§§7.1–7.5, definitions and Theorems 7.3–7.5, pp. 124–126."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The central comparison is between critical points of the generalized curvature map and actual cusps of the parameter caustic."
 }

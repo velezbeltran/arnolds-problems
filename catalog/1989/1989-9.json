@@ -10,18 +10,29 @@
     "page": 70,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 70 gives no field, definition of simplicity or classification. There is no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Complete complex flags up to the symplectic group are indexed by fixed-point-free involutions. Derksen and Weyman classify finite-type symmetric quivers and their indecomposable symplectic representations by Dynkin data. The book does not define ‘simple symplectic quivers’, so the match with that finite-type formulation is uncertain.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Bertiger, The Orbits of the Symplectic Group on the Flag Manifold, preprint (2014)",
+        "url": "https://arxiv.org/abs/1411.2302",
+        "locator": "§§1–2, orbit labels and their closure order for complete flags."
+      },
+      {
+        "citation": "H. Derksen and J. Weyman, Generalized quivers associated to reductive groups, Colloq. Math. 94 (2002)",
+        "url": "https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/7/497/files/2020/12/A.I.a.11.pdf",
+        "locator": "Theorem 2.6 and §3, symmetric quivers of finite type and symplectic indecomposables."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A definition of simplicity is needed to compare quiver classifications with flag orbits."
 }

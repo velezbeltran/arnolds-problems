@@ -10,18 +10,24 @@
     "page": 48,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement illustrates an algebraic replacement for regularity using {f,h} = 1 and suggests isolated singularities without reporting a theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Domitrz gives a symplectic classification via algebraic restrictions to finitely generated quasi-homogeneous ideals in complex symplectic space. Vanishing restriction characterizes containment of the vanishing ideal of a smooth Lagrangian germ. This supplies an ideal-based extension in a restricted setting. It leaves general ideals, the contact analogue and the broader extension program unaccounted for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Domitrz, Zero-dimensional symplectic isolated complete intersection singularities, arXiv preprint (2012)",
+        "url": "https://arxiv.org/pdf/1202.1122",
+        "locator": "Theorems 2.6 and 2.9, quasi-homogeneous ideals and relative Darboux and Lagrangian criteria."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Algebraic restrictions retain information even when a singular scheme has only one underlying point."
 }

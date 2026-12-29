@@ -10,18 +10,24 @@
     "page": 41,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The one-line question gives no criterion for equivalence of contact fields or behavior at infinity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For contact plane fields, Eliashberg states that all tight structures on ℝ³ are isomorphic. This controls equivalence within that class. It does not specify a neighborhood of stable perturbations on the open manifold or address the possible interpretation as dynamics of contact vector fields.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Eliashberg, Contact 3-manifolds twenty years since J. Martinet’s work, Ann. Inst. Fourier 42 (1992), 165–192",
+        "url": "https://doi.org/10.5802/aif.1288",
+        "locator": "Theorem 2.1.4, uniqueness of the tight contact structure on ℝ³."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "On a noncompact manifold the distinction between compactly supported perturbations and changes at infinity affects stability."
 }

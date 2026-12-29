@@ -19,18 +19,24 @@
       "1994-39",
       "1994-40"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment identifies two formulations of the stability question and the source of the wider conjecture, without reporting a proof."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching geometric unsolvability and polynomial stability led to Korda’s 2026 preprint claiming algorithmic undecidability for rational homogeneous vector fields at fixed dimension and degree. This does not establish failure of Arnold’s feasible operations after every diffeomorphic parameter change. I found no such invariant obstruction for either integrability question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, preprint, 2026",
+        "url": "https://arxiv.org/abs/2609.22058",
+        "locator": "Abstract, rational-input algorithmic decision problem for Lyapunov stability."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An arbitrary smooth reparametrization can change which operations on the original coefficients are available."
 }

@@ -10,18 +10,24 @@
     "page": 66,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The two existence questions are posed without a nonvanishing hypothesis or a separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Legendrian divergence-free vector fields on S³ and contact structures tangent to flows found the Legendrian Seifert problem (1994-13) and bi-contact results for orientable Anosov flows. The former assumes tangency and the latter require dynamical hypotheses absent here. Neither decides existence for a prescribed field or equivalence to the standard structure.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Jackman, Bi-contact structures with symmetry: local normal forms, J. Fixed Point Theory Appl. 27 (2025), article 96",
+        "url": "https://doi.org/10.1007/s11784-025-01235-x",
+        "locator": "§3.1, Corollary 1, requires an orientable Anosov vector field."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A contact plane field must accommodate all flow lines simultaneously, including any constraints imposed by zeros of the field."
 }

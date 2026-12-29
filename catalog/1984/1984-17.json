@@ -20,14 +20,20 @@
     "note": "Ferrand’s comment on 1981-4 credits Gromov with the required nonexistence theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Gromov rules out every closed exact Lagrangian submanifold of standard complex Euclidean space. The case of a two-torus in ℂ² gives precisely the requested nonexistence in standard ℝ⁴. The embedding hypothesis matters for the disk argument.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1985,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Gromov, Pseudo holomorphic curves in symplectic manifolds, Inventiones Mathematicae 82 (1985), 307–347",
+        "url": "https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/945.pdf",
+        "locator": "Theorem 2.3.B₁ and Corollary 2.3.B₂, nonzero relative class and exclusion of closed exact Lagrangians."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The holomorphic disk obstruction works independently of the topology of the proposed closed Lagrangian."
 }

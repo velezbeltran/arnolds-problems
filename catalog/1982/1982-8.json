@@ -10,18 +10,24 @@
     "page": 47,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The first sheet’s convexity is the starting observation. No assertion about higher sheets follows in the text."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a homogeneous polynomial hyperbolic in a fixed direction, Bauschke and coauthors show that the sum of the k largest characteristic roots is sublinear for every k. This constrains successive sheet heights collectively. It gives no corresponding convexity assertion for each individual intermediate sheet.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. H. Bauschke, O. Güler, A. S. Lewis and H. S. Sendov, Hyperbolic Polynomials and Convex Analysis, Canadian Journal of Mathematics 53 (2001), 470–488",
+        "url": "https://people.orie.cornell.edu/aslewis/publications/01-hyperbolic.pdf",
+        "locator": "Theorem 2.5 and Corollary 3.3, comparing the largest root to the partial sums."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Convexity of partial sums permits quantitative comparisons even when individual sheets change curvature."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1986-3",
   "title": "Time-optimal rotation of a rigid body",
-  "statement": "Determine the fastest reorientation under a fixed-magnitude control moment with freely chosen direction and describe the control’s discontinuity set on SO(3).",
+  "statement": "Find the fastest rigid-body reorientation under a fixed-magnitude control moment of freely chosen direction, for example from rest to rest. Describe the topology of the optimal control’s discontinuity set on SO(3).",
   "topics": [
     "control theory",
     "mechanics"
@@ -10,18 +10,24 @@
     "page": 58,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement on pp. 58–59 singles out zero endpoint angular velocities as an example and supplies no control law."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bai and Junkins prove minimum time for rotation about the eigenaxis for an inertially symmetric body with free control direction and a magnitude bound, starting and ending at rest. The saturated acceleration and braking phases fit fixed magnitude. This does not cover arbitrary inertia tensors or determine the topology of the discontinuity locus on SO(3).",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "X. Bai and J. L. Junkins, New results for time-optimal three-axis reorientation of a rigid spacecraft, J. Guid. Control Dyn. 32 (2009), 1071–1076",
+        "url": "https://doi.org/10.2514/1.43097",
+        "locator": "Abstract, magnitude-constrained case for an inertially symmetric rigid body."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Inertia asymmetry couples the choice of rotation axis to the switching problem."
 }

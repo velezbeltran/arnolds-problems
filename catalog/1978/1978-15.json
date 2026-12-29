@@ -10,18 +10,24 @@
     "page": 36,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for the number of emerging cycles and a diagram-dependent bound, with no answer in this entry."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for cyclicity and nondegenerate Newton diagrams located Medvedeva’s focal quantities and stability criteria for monodromic singularities, including diagrams with two and three edges. These concern a given field. I could not verify a bound for the number of cycles under perturbation uniform in all higher terms, or a counterexample satisfying the stated nondegeneracy.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "N. B. Medvedeva, The problem of distinguishing between a centre and a focus in the space of vector fields with given Newton diagram, Sbornik: Mathematics 211 (2020), 1399–1446",
+        "url": "https://doi.org/10.1070/SM9186",
+        "locator": "Abstract and opening discussion, scope of the centre-focus and stability tests."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The key distinction is between determining the stability of an individual germ and bounding cyclicity uniformly across perturbations."
 }

@@ -20,14 +20,25 @@
     "note": "Khesin credits Eliashberg and Ratiu with proving infinite diameter for the symplectomorphism group of an even-dimensional ball."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "In the right-invariant L² metric intended by the comparison with Shnirelman, Eliashberg and Ratiu prove infinite diameter for the symplectomorphism group of a compact exact symplectic manifold with boundary, including the standard ball. The book credits the two-dimensional case earlier. The 1991 publication gives an upper bound on the date in general dimension.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1991,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "Y. Eliashberg and T. Ratiu, The diameter of the symplectomorphism group is infinite, Invent. Math. 103 (1991), 327–340",
+        "url": "https://doi.org/10.1007/BF01239516",
+        "locator": "Main diameter theorem, applied to the standard exact ball."
+      },
+      {
+        "citation": "B. Khesin and R. Wendt, The Geometry of Infinite-Dimensional Groups (2009)",
+        "url": "https://www.math.utoronto.ca/khesin/papers/Lecture_notes.pdf",
+        "locator": "Theorem II.3.46 and §6.2, Theorem 6.6 for the boundary-fixed Hamiltonian version, with references [99]–[100]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The choice of metric and boundary subgroup affects which diameter theorem applies."
 }

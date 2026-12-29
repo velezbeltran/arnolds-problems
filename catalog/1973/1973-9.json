@@ -10,18 +10,24 @@
     "page": 16,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement poses a program for lower deformations and supplies no answer or separate commentary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For simple ADE critical points the standard deformation parameters multiply terms below the defining weighted degree. In this case the discriminant complement has the corresponding Artin group as fundamental group. This identification does not describe all lower deformations outside ADE or give their vanishing cycles.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Allcock and T. Basak, Generators for a complex hyperbolic braid group, preprint (2017)",
+        "url": "https://arxiv.org/abs/1702.05707",
+        "locator": "Introduction, p. 2, recalls the ADE discriminant complement identification as background."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The first marginal deformation parameter marks where a lower slice can differ from the full versal base."
 }

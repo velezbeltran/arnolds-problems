@@ -10,18 +10,29 @@
     "page": 115,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold identifies the two classifying spaces with the ordinary and Laurent polynomial bifurcation complements but does not compute their cohomology."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I checked the Lyashko–Looijenga covering description for the ordinary polynomial case and searched for cohomology of bifurcation complements for both polynomials and Laurent polynomials. Lando and Zvonkine compute a cohomology algebra for a compactified Hurwitz space of rational functions. That calculation does not identify the cohomology of the open covering spaces in the question. I did not verify either requested group calculation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, The complement of the bifurcation variety of a simple singularity, Inventiones Mathematicae 23 (1974), 105–116",
+        "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=112",
+        "locator": "Introduction p. 105 on the braid subgroup and classifying space for simple singularities."
+      },
+      {
+        "citation": "S. K. Lando and D. Zvonkine, Counting ramified coverings and intersection theory on spaces of rational functions I (Cohomology of Hurwitz spaces), preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0303218",
+        "locator": "Abstract and description of the compactified space Hₙ on p. 3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The covering descriptions invite comparison of the two monodromy actions. Cohomology of the ambient braid group alone misses these actions."
 }

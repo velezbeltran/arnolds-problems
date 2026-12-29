@@ -21,14 +21,25 @@
     "note": "Aicardi confirms connectability through four double points and exhibits a five-crossing candidate where connectability is unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Aicardi’s four-crossing result rules out smaller examples in the book’s convention. Goryunov shows that complex-valued finite-type invariants for regular plane curves avoiding direct tangencies correspond via the lift to invariants of framed knots in the solid torus. Thus this family of invariants cannot distinguish the proposed pair with Legendrian-isotopic lifts. No separation or connecting regular homotopy for the five-crossing candidate was verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Aicardi, comment on 1995-8, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 574, four-crossing bound and five-crossing diagram."
+      },
+      {
+        "citation": "V. V. Goryunov, Vassiliev type invariants in Arnold’s J⁺-theory of plane curves without direct self-tangencies, Topology 37 (1998), 603–620",
+        "url": "https://doi.org/10.1016/S0040-9383(97)00024-4",
+        "locator": "Abstract, isomorphism induced by the Legendrian lift."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The five-crossing diagram tests whether the cusp-free path constraint detects information invisible to finite-type invariants of the lift."
 }

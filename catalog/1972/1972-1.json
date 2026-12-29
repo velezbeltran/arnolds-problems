@@ -10,18 +10,24 @@
     "page": 12,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks about higher homotopy of the complex complement and reports no calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for complex D₄ caustic complements, asphericity and Lyashko–Looijenga coverings found a K(π,1) result for the complement of the full bifurcation diagram. This also excludes Maxwell points with coincident critical values. The result does not decide asphericity after those points are restored.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian mappings, J. Soviet Math. 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf#page=21",
+        "locator": "§9, Corollary 3 to Theorem 14, bifurcation diagram."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between the caustic and the full bifurcation diagram is crucial for applying braid-group results."
 }

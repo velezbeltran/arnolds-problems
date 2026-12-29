@@ -23,14 +23,20 @@
     "note": "Davydov reports regular synthesis and singularity classifications for generic planar bidynamical systems, leaving the general case unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Piccoli classifies the singularities of generic planar minimum-time synthesis from the origin for systems linear in the control. The generic family of maps into tangent spaces in the question has neither that control restriction nor the planar dimension bound.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Piccoli, Classification of Generic Singularities for the Planar Time-Optimal Synthesis, SIAM J. Control Optim. 34 (1996), 1914–1946",
+        "url": "https://doi.org/10.1137/S0363012993256149",
+        "locator": "Abstract, planar classification and restrictions on the controls."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Planar synthesis with a continuous family of allowed velocities offers a comparison with the case of two controls."
 }

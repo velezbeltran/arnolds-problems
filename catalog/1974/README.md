@@ -14,7 +14,19 @@ Does the root configuration of weight-zero monomial vector fields, up to arbitra
 
 [Statement p. 19](../../book/arnolds-problems.pdf#page=34) · [JSON](1974-1.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The statement reports reconstruction up to signs of certain structure constants. All tested sign choices yield isomorphic algebras, with no general conclusion.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for quasihomogeneous Lie algebra reconstruction, resonant monomial vector fields and linearly equivalent root configurations found Arnold’s use of roots to classify forms. That application does not verify invariance of the bracket under arbitrary changes of the root hyperplane or settle the sign ambiguity.
+
+- [V. I. Arnold, Local Normal Forms of Functions, Inventiones Mathematicae 35 (1976), 87–109](<https://webhomes.maths.ed.ac.uk/~v1ranick/papers/arnold15.pdf>) — p. 108, classification table using quasihomogeneous roots
+
+**Research priority · medium**
+
+Small weight systems with several compatible sign assignments would test the missing isomorphism step.
 
 Lie algebras
 
@@ -28,6 +40,20 @@ Develop singular Lagrangian correspondences for nonsmooth Hamiltonians and polyh
 
 [Statement p. 19](../../book/arnolds-problems.pdf#page=34) · [JSON](1974-2.json) · [p. 304 · Unsigned](../../book/arnolds-problems.pdf#page=318)
 
+**Book · unclear**
+
+The note refers to Givental’s Lagrangian embeddings of surfaces and unfolded Whitney umbrella without identifying a conclusion about the proposed correspondences or bounds.
+
+**Literature · partial · 2026-12-29**
+
+Givental develops singular Lagrangian models and gives local symplectic normal forms involving open swallowtails for generic ray systems at an obstacle. This addresses the geometric framework. I found no corresponding general construction for arbitrary nonsmooth Hamiltonians and polyhedral duality with both requested exact intersection and fixed-point bounds.
+
+- [A. B. Givental, Singular Lagrangian manifolds and their Lagrangian maps, Journal of Soviet Mathematics 52 (1990), 3246–3278](<https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf>) — §6, Theorem 7 and corollary on generic obstacle ray systems.
+
+**Research priority · medium**
+
+Local singular models offer a test for how to count intersections when a flow is multivalued.
+
 symplectic geometry · singularity theory
 
 [Back to 1974](#top)
@@ -40,7 +66,19 @@ Find moduli where the allowed splittings of a parabolic critical point change ty
 
 [Statement p. 19](../../book/arnolds-problems.pdf#page=34) · [JSON](1974-3.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Pages 19–20 ask for all changes in realizable cluster decompositions and their elliptic interpretation without identifying any such values.
+
+**Literature · unclear · 2026-12-29**
+
+Searching for exceptional moduli of parabolic singularities and branching of the simple elliptic Lyashko–Looijenga map located a global covering description. A covering over distinct critical values does not list the fixed elliptic moduli where allowed collisions change. I could not verify such a list or its elliptic-curve interpretation.
+
+- [C. Hertling, The universal unfolding is an atlas of Stokes data for the simple and the simple elliptic singularities, lecture (2021)](<https://indico.sissa.it/event/41/contributions/712/attachments/295/385/Hertling-Dubrovin-2021.pdf>) — Slide 24, global Lyashko–Looijenga map for the three simple elliptic families.
+
+**Research priority · unranked**
+
+Tracking collisions at fixed elliptic modulus could reveal special fibers hidden by the global covering degree.
 
 singularity theory · algebraic geometry
 
@@ -57,6 +95,17 @@ Find a classification of Lagrangian or Legendrian singularities naturally indexe
 **Book · solved**
 
 Arnold identifies Givental’s classification of simple singularities of projections of singular Lagrangian manifolds as the requested correspondence.
+
+**Literature · solved · published · 2026-12-29**
+
+Givental gives the requested classification problem. For complex Lagrangian sources locally diffeomorphic to products of plane curve germs, simple projection germs are suspensions of the models attached to irreducible finite Coxeter groups, and the models are simple. The date uses the Russian publication.
+
+- [A. B. Givental, Singular Lagrangian manifolds and their Lagrangian mappings, Itogi Nauki i Tekhniki 33 (1988), 55–112](<https://www.mathnet.ru/php/archive.phtml?jrnid=intd&option_lang=eng&paperid=107&wshow=paper>) — Original publication and translation dates.
+- [A. B. Givental, Singular Lagrangian manifolds and their Lagrangian mappings, J. Soviet Math. 52 (1990), 3246–3278](<https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf#page=21>) — §9, Theorem 14, both directions.
+
+**Research priority · unranked**
+
+Allowing singular sources brings noncrystallographic groups into the classification of projection germs.
 
 singularity theory · reflection groups
 
@@ -128,6 +177,16 @@ Classify simple function singularities on manifolds with a group action under ch
 
 Chmutov reports classifications for several cyclic and dihedral actions without a general list for arbitrary groups.
 
+**Literature · partial · 2026-12-29**
+
+For invariant complex function germs with a linear involution, Gusein-Zade and Rauch reduce simplicity up to equivariant stabilization to the simple boundary list. The classification assumes invariance and a specific group. It does not cover general actions or arbitrary functions under commuting coordinate changes.
+
+- [S. M. Gusein-Zade and A.-M. Ya. Rauch, On simple Z₂-invariant and corner function germs, arXiv preprint (2019)](<https://arxiv.org/pdf/1907.01087>) — Theorem 1 and its stable formulation on p. 5.
+
+**Research priority · medium**
+
+For larger groups the irreducible summands constrain which coordinate changes can split off quadratic terms.
+
 singularity theory · group actions
 
 [Back to 1974](#top)
@@ -144,6 +203,16 @@ Classify generic changes of a time-dependent wave front and the corresponding Le
 
 Bogaevsky reports finite classifications in low dimensions and unresolved questions about functional moduli in dimension six.
 
+**Literature · partial · 2026-12-29**
+
+Izumiya gives normal forms under P-Legendrian equivalence for generic graphlike Legendrian unfoldings in dimensions n ≤ 5. This covers optical propagation in that setting. The theorem does not classify arbitrary higher-dimensional front families.
+
+- [S. Izumiya, Perestroikas of optical wave fronts and graphlike Legendrian unfoldings, J. Differential Geom. 38 (1993), 485–500](<https://doi.org/10.4310/jdg/1214454479>) — Theorem 2.3, classification for n ≤ 5.
+
+**Research priority · medium**
+
+The distinction between arbitrary families and fronts generated by a propagation law affects which transitions occur.
+
 singularity theory · contact geometry
 
 [Back to 1974](#top)
@@ -156,7 +225,19 @@ Classify up to topological equivalence the Legendrian singularities associated w
 
 [Statement p. 20](../../book/arnolds-problems.pdf#page=35) · [JSON](1974-9.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+No classification or equivalence criterion accompanies the question.
+
+**Literature · unclear · 2026-12-29**
+
+Searching for topological equivalence of parabolic Legendrian germs and their wave fronts located Vassiliev’s lower bounds for component counts of real versal discriminant complements. These concern the topology of the front complement. They do not decide equivalence of the Legendrian maps, and I found no complete classification in this search.
+
+- [V.A. Vassiliev, Complements of discriminants of real parabolic function singularities, arXiv version (2022, revised 2023)](<https://arxiv.org/abs/2208.10929>) — Theorem 1, lower bounds for the real parabolic classes.
+
+**Research priority · medium**
+
+An invariant of the front may distinguish maps without detecting all the information in the Legendrian lift.
 
 singularity theory · contact geometry
 
@@ -170,7 +251,19 @@ For nonconical singularities, what local algebraic structures record discrete in
 
 [Statement p. 20](../../book/arnolds-problems.pdf#page=35) · [JSON](1974-10.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement proposes the rank and signature of the Milnor fibre as test invariants. It gives no local algebra construction or separate comment.
+
+**Literature · partial · 2026-12-29**
+
+For isolated complex hypersurface singularities the dimension of the Jacobian algebra recovers the middle Betti number of the Milnor fibre. The account checked does not recover the signature or identify characteristic classes and numbers of a proposed base in the general nonconical setting.
+
+- [M. Banagl and L. Maxim, Deformation of Singularities and the Homology of Intersection Spaces, arXiv version, 2011](<https://arxiv.org/pdf/1101.4883>) — p. 12, bouquet of spheres and Jacobian quotient formula for the Milnor number.
+
+**Research priority · unranked**
+
+Recovering a signature requires more structure than the vector-space dimension of the local algebra.
 
 singularity theory · algebraic topology
 

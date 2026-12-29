@@ -17,18 +17,24 @@
     "related": [
       "1998-5"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "In 1998-5 Arnold gives direct realization for analytic or nonvanishing germs and realization up to right equivalence at finite-multiplicity critical zeros."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold treats finite multiplicity by allowing a local coordinate change and describes direct realization in regular cases. This leaves the prescribed graph coordinates at degenerate zeros and general smooth germs of infinite multiplicity unsettled by this source.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Arnold, On the Problem of Realization of a Given Gaussian Curvature Function, Topological Methods in Nonlinear Analysis 11 (1998), 199–206",
+        "url": "https://www.tmna.ncu.pl/static/archives/vol-11-2.html",
+        "locator": "Opening realization statement, pp. 199–200, finite multiplicity and parametrization"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "Fixing the graph coordinates tests how much of the local prescription problem finite determinacy can handle."
 }

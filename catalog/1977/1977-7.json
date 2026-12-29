@@ -21,14 +21,20 @@
     "note": "Gusein-Zade reports work with Ebeling defining indices of one-forms for isolated complete intersection singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ebeling and Gusein-Zade go beyond isolated complete intersections by defining a radial index at an isolated singular point of a 1-form on a real or complex analytic variety. In the complex case they express it using Euler obstructions on stratum closures. The result addresses isolated zeros and one choice of index within the broad program.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Ebeling and S. M. Gusein-Zade, Radial index and Euler obstruction of a 1-form on a singular variety, arXiv version (2004)",
+        "url": "https://arxiv.org/pdf/math/0402388",
+        "locator": "Abstract and Theorem 4, p. 9, relation to local Euler obstructions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing the radial and homological indices can distinguish contributions of the ambient singularity from those of the form."
 }

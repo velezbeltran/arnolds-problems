@@ -12,18 +12,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question proposes flags or quivers of ideals as possible descriptions without constructing them."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for vanishing Chern classes, vanishing inflections and local ideals led back to Arnold’s count of inflections specializing to a Morse singularity. The requested objects are the higher-dimensional strata induced on the original hypersurface. I found no local-ring description with discrete invariants for those strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Vanishing inflections, Funct. Anal. Appl. 18 (1984), 128–130",
+        "url": "https://doi.org/10.1007/BF01077823",
+        "locator": "Pages 128–130, point inflections in the Morse case, the comparison problem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first positive-dimensional stratum would test what incidence information survives in a local ideal."
 }

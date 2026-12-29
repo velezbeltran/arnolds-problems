@@ -1,7 +1,7 @@
 {
   "id": "1996-7",
   "title": "Asymptotic direction fields on graphs",
-  "statement": "What topological constraints characterize the pairs of asymptotic directions arising in the negative-Hessian-determinant region of a smooth graph?",
+  "statement": "For a generic graph z = f(x,y), what topological restrictions must the pair of asymptotic directions d²f = 0 satisfy on the negative-Hessian-determinant region, where the directions coalesce at the parabolic boundary?",
   "topics": [
     "differential geometry",
     "topology"
@@ -10,18 +10,24 @@
     "page": 114,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The equation d²f = 0 defines the directions and the statement describes their merger on the parabolic boundary, without giving a topological obstruction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian and Uribe-Vargas obtain an Euler characteristic constraint on compact hyperbolic domains of generic projective surfaces. The signed number of godrons, where the unique asymptotic direction is tangent to the parabolic boundary, equals twice the Euler characteristic. This gives a boundary constraint applicable to graph patches under their hypotheses, without classifying the homotopy classes of realizable direction pairs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Kazarian and R. Uribe-Vargas, Characteristic Points, Fundamental Cubic Form and Euler Characteristic of Projective Surfaces, preprint (2020)",
+        "url": "https://arxiv.org/abs/2005.03481",
+        "locator": "Theorem 1(b), algebraic godron count along the boundary of a hyperbolic component."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Boundary tangencies give accessible tests for whether an abstract pair of line fields can come from a Hessian."
 }

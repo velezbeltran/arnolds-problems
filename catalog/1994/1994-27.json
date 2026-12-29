@@ -17,18 +17,29 @@
     "related": [
       "1971-11"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Lukatskii at 1971-11, p. 254, identifies this as the strong Kolmogorov conjecture. The upper bounds concern maximal attractors and give no divergence of the minimum."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "For an unrestricted Navier–Stokes system the minimum need not grow. Marchioro gives forced periodic two-dimensional flows with an attracting stationary state at every Reynolds number. Foias and coauthors detail the singleton global attractor with fixed nonzero first-mode forcing for all positive viscosities, so even the minimum stays zero. This does not decide existence of systems with divergent minimum, or a generic-forcing conjecture. Earlier priority is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1986,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "C. Marchioro, An example of absence of turbulence for any Reynolds number, Commun. Math. Phys. 105 (1986), 99–106",
+        "url": "https://doi.org/10.1007/BF01212343",
+        "locator": "Abstract, attracting stationary state on a flat two-torus for a class of forces."
+      },
+      {
+        "citation": "C. Foias, O. Manley, R. Rosa and R. Temam, Navier–Stokes Equations and Turbulence, Cambridge University Press (2001)",
+        "url": "https://www.cambridge.org/core/books/abs/navierstokes-equations-and-turbulence/finite-dimensionality-of-flows/829410E8E7BFB8A983F51AF67D354F11",
+        "locator": "Chapter III, pp. 146–147, (3.31)–(3.35), and Appendix A.4, singleton attractor."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Any positive result needs hypotheses on the forcing that exclude globally attracting laminar flows."
 }

@@ -12,18 +12,24 @@
     "related": [
       "1981-21"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for typical boundary singularities without specifying a dimension or listing local models."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on light-cone cuts, null wave fronts and chronological boundaries found a classification of creases, corners and caustics on black hole event horizons smooth at late times. I could not verify that these hypotheses or their genericity results apply to the timelike reachability boundary from a prescribed starting point.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Gadioux and H. S. Reall, Creases, corners and caustics: properties of non-smooth structures on black hole horizons, preprint (2023)",
+        "url": "https://arxiv.org/abs/2303.15512",
+        "locator": "Abstract, late-time smoothness and classification for event horizons."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The causal boundary selects just part of a wave front, so the survival of singularities after a first cut is essential."
 }

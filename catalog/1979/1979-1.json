@@ -10,18 +10,34 @@
     "page": 37,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks for a construction from local data without prescribing an orientation or giving a construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Auslander recovers the McKay quiver from the reflexive modules of the quotient surface singularity. For ADE the stable Auslander–Reiten quiver gives the doubled Dynkin diagram, from which one chooses an orientation. The later construction of Kajiura, Saito and Takahashi (preprint 2005, published 2007) realizes the chosen oriented path algebra via graded matrix factorizations. The date bounds the local-ring construction, without asserting priority or a canonical orientation.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1986,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Auslander, Rational singularities and almost split sequences, Trans. Amer. Math. Soc. 293 (1986), 511–531",
+        "url": "https://doi.org/10.1090/S0002-9947-1986-0816307-7",
+        "locator": "Abstract, McKay quiver as the Auslander–Reiten quiver of reflexive modules."
+      },
+      {
+        "citation": "H. Kajiura, K. Saito and A. Takahashi, Matrix factorizations and representations of quivers II: type ADE case, preprint (2005, revised 2006)",
+        "url": "https://arxiv.org/pdf/math/0511155",
+        "locator": "Theorem 3.1 and §3.2, Step 1 on p. 13 for the doubled diagram, citing Auslander and Auslander–Reiten, and Steps 2–3 on orientations."
+      },
+      {
+        "citation": "H. Kajiura, K. Saito and A. Takahashi, Matrix factorizations and representations of quivers II: type ADE case, Adv. Math. 211 (2007), 327–362",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0001870806003136",
+        "locator": "Abstract, equivalence with the derived category of the Dynkin quiver."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The construction separates the graph encoded by the singularity from the orientation chosen to obtain a path algebra."
 }

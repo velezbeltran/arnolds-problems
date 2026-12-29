@@ -1,7 +1,7 @@
 {
   "id": "2002-21",
   "title": "Average and fluctuations of the totient ratio",
-  "statement": "Make the weak limit 6/π² for φ(n)/n precise and describe fluctuations, variance and other distributional properties.",
+  "statement": "Give a precise averaging interpretation of the value 6/π² for φ(n)/n and describe oscillations, variance and other distributional properties.",
   "topics": [
     "number theory",
     "probability"
@@ -10,18 +10,34 @@
     "page": 149,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement motivates the constant by coprimality and numerical observations but asks for the precise limiting assertion and its proof."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "With n uniform up to N, the limiting mean is 6/π². The full limiting law is the product of independent factors 1−Bₚ/p with P(Bₚ=1)=1/p over primes. The second moment from this law gives variance ∏ₚ(1−2/p²+1/p³)−(6/π²)². The distribution function is continuous and strictly increasing on [0,1], so fluctuations persist across the interval. This treats oscillation as empirical spread, distinct from errors in short-interval sums. The law is attributed to Schoenberg in 1928, with strict increase documented by 1936.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1936,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "E. Kowalski, Arithmetic Randonnée: An introduction to probabilistic number theory, author’s text (2021)",
+        "url": "https://people.math.ethz.ch/~kowalski/probabilistic-number-theory.pdf",
+        "locator": "§1.4, Proposition 1.4.1, Remark 1.4.2 and Exercise 1.4.3, product law and mean. The variance is the second moment of that product less the squared mean."
+      },
+      {
+        "citation": "G. Tenenbaum and V. Toulmonde, Sur le comportement local de la répartition de l’indicatrice d’Euler, Functiones et Approximatio 35 (2006), 321–338",
+        "url": "https://doi.org/10.7169/facm/1229442631",
+        "locator": "§1.1, formula (1.1) and historical attribution to Schoenberg’s 1928 and 1936 papers [6–7]."
+      },
+      {
+        "citation": "I.J. Schoenberg, Über die asymptotische Verteilung reeller Zahlen mod 1, Mathematische Zeitschrift 28 (1928), 171–199",
+        "url": "https://doi.org/10.1007/BF01181156",
+        "locator": "Original result cited indirectly via §1.4 and reference [108] in Kowalski."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The singular continuous law explains why a stable empirical mean coexists with large fluctuations of individual values."
 }

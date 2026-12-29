@@ -10,18 +10,24 @@
     "page": 36,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The volume asks for a global investigation without specifying dimensions or reporting a theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For compact oriented immersed surfaces in three-space whose Gauss map has only folds and cusps, the Bleecker–Wilson formula identifies the signed cusp count with twice the Euler characteristic of the negative-curvature region. Saji, Umehara and Yamada extend the relation to space forms. This gives a global constraint in dimension two. The program places no such dimension or genericity restrictions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Saji, M. Umehara and K. Yamada, Coherent tangent bundles and Gauss-Bonnet formulas for wave fronts, preprint (2009)",
+        "url": "https://arxiv.org/abs/0910.3456",
+        "locator": "Theorem 3.12, equation (3.18) and reference [2] to Bleecker and Wilson (1978)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The topology of the hyperbolic region constrains the imbalance of the two types of cusp."
 }

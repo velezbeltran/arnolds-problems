@@ -93,7 +93,19 @@ Compare numbers of arrangement types for generic lines and noncontractible circl
 
 [Statement p. 133](../../book/arnolds-problems.pdf#page=148) · [JSON](2000-4.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement extends the projective comparison to affine and spatial versions without giving estimates.
+
+**Literature · partial · 2026-12-29**
+
+For affine arrangements Felsner, Pilz and Schnider contrast 2^Θ(n log n) line types with 2^Θ(n²) types even for approaching pseudolines, which cross pairwise once. This establishes a growth gap in a restricted model. Generic projective noncontractible circles in the statement have no one-crossing condition. The unrestricted projective comparison, prescribed intersection counts for other affine embeddings and spatial knotting bounds require separate treatment.
+
+- [S. Felsner, A. Pilz and P. Schnider, Arrangements of Approaching Pseudo-Lines, arXiv version (2020)](<https://arxiv.org/abs/2001.08419>) — Abstract and introduction, affine definition and comparison of numbers of isomorphism classes.
+
+**Research priority · medium**
+
+Fixing pairwise intersection numbers separates stretchability from complexity caused by repeated crossings.
 
 combinatorics · topology
 
@@ -103,11 +115,23 @@ combinatorics · topology
 
 **A scaling law for volcanic eruptions**
 
-Can one justify the reported inverse three-halves power law relating eruption counts and volume at Piton de la Fournaise?
+Can one justify the reported growth like V^(−3/2) as V decreases for the number of Piton de la Fournaise eruptions emitting less than volume V?
 
 [Statement p. 133](../../book/arnolds-problems.pdf#page=148) · [JSON](2000-5.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement cites a proposed empirical scaling and asks for its explanation. The printed less-than threshold conflicts with the stated direction of growth.
+
+**Literature · partial · 2026-12-29**
+
+Lahaie and coauthors model threshold-driven magma transfer and fit simulated cumulative volumes to 76 eruptions from 1920–1992. This gives a proposed mechanism for power-law behaviour. The scan says volume less than V, whose count cannot increase when V decreases. Neither the threshold direction nor a derivation of the stated −3/2 exponent for that count is supported by the fit.
+
+- [F. Lahaie, J.-R. Grasso, P. Marcenac and S. Giroux, Modélisation de la dynamique auto-organisée des éruptions volcaniques, C. R. Acad. Sci. Paris IIa 323 (1996), 569–574](<https://www.persee.fr/doc/cras_1251-8050_1996_num_323_7_27262?pageId=T2_570>) — English summary on p. 570 and Fig. 3, cumulative volume distribution and simulation.
+
+**Research priority · medium**
+
+A density, an exceedance count and a lower cumulative count have different scaling interpretations. Identifying the measured quantity comes first.
 
 mathematical physics · scaling laws
 
@@ -121,7 +145,20 @@ Explain why a three-quarter power of mass might describe metabolic rate among si
 
 [Statement p. 133](../../book/arnolds-problems.pdf#page=148) · [JSON](2000-6.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement contrasts the reported exponent with the surface-area prediction and cites West, Brown and Enquist without evaluating their proposed explanation.
+
+**Literature · partial · 2026-12-29**
+
+West, Brown and Enquist obtain three-quarter scaling in a model of space-filling branching transport networks with size-independent terminal units and minimized energy loss. White and Seymour instead report an exponent consistent with two-thirds for mammalian basal metabolism after controlling for confounders. These are a conditional explanation and contrasting interspecies evidence. Neither establishes a universal exponent within a species, as in the human example.
+
+- [G. B. West, J. H. Brown and B. J. Enquist, A general model for the origin of allometric scaling laws in biology, Science 276 (1997), 122–126](<https://doi.org/10.1126/science.276.5309.122>) — Abstract, transport model assumptions and predicted metabolic scaling.
+- [C. R. White and R. S. Seymour, Mammalian basal metabolic rate is proportional to body mass²ᐟ³, PNAS 100 (2003), 4046–4049](<https://doi.org/10.1073/pnas.0436428100>) — Abstract and results on the corrected mammalian basal metabolic rate exponent.
+
+**Research priority · medium**
+
+Within-species scaling and interspecies regression need separate empirical tests.
 
 mathematical biology · scaling laws
 
@@ -131,13 +168,24 @@ mathematical biology · scaling laws
 
 **Scaling of island species and cell diversity**
 
-Explain observed power laws relating island area to species counts and gene counts to cell types, and compare them with Kolmogorov’s scaling for computing networks.
+Explain the reported scaling of island species counts as area to the ¼ power and of cell-type counts as the square root of gene number. Compare Kolmogorov’s square-root law for the radius of a typical minimal computing network.
 
 [Statement p. 134](../../book/arnolds-problems.pdf#page=149) · [JSON](2000-7.json) · [p. 617 · V.I. Arnold](../../book/arnolds-problems.pdf#page=631)
 
 **Book · unclear**
 
 Arnold gives references for the species–area relation. The short comment supplies no common derivation of the exponents.
+
+**Literature · partial · 2026-12-29**
+
+Sólymos and Lele discuss the lognormal abundance model behind the quarter-power prediction and estimate a global island slope of 0.228 with substantial local variation. For the cell-type analogy, Samuelsson and Troein prove that the mean number of attractors in the Kauffman network model grows faster than any power. That model result does not measure actual cell types or derive the proposed common scaling with computer radius.
+
+- [P. Sólymos and S. R. Lele, Global pattern and local variation in species–area relationships, Global Ecol. Biogeogr. 21 (2012), 109–120](<https://ftp-public.abmi.ca/home/publications/documents/356_Solymos_etal_2012-01-01_SpeciesAreaRelationships.pdf>) — p. 109, abstract and introduction, island data and lognormal prediction.
+- [B. Samuelsson and C. Troein, Superpolynomial growth in the number of attractors in Kauffman networks, Phys. Rev. Lett. 90 (2003), 098701](<https://doi.org/10.1103/PhysRevLett.90.098701>) — Abstract, growth of the ensemble mean. Earlier version at arXiv:cond-mat/0211020.
+
+**Research priority · medium**
+
+The model predictions depend on whether one averages over networks, organisms or islands.
 
 mathematical biology · scaling laws
 
@@ -154,6 +202,17 @@ Classify homeomorphisms and arbitrary bijections preserving complex subspaces in
 **Book · partial**
 
 Sevryuk cites the smooth projective result. The question specifically raises lower regularity and general bijections.
+
+**Literature · partial · 2026-12-29**
+
+For projective dimension at least two, line-preserving bijections are semilinear. Continuity restricts the field automorphism to identity or conjugation, while discontinuous automorphisms are available with choice. The projective argument leaves the projective line and the vector formulation with only linear subspaces through zero untreated, in particular the freedom within each ray.
+
+- [A. Corichi, Quantum Superposition Principle and Geometry, arXiv version (2004, revised 2026)](<https://arxiv.org/abs/quant-ph/0407242>) — Theorem 3, first paragraph of the proof on p. 6, before the extra symplectic hypothesis is used.
+- [P.B. Larson and J. Zapletal, Discontinuous homomorphisms, selectors and automorphisms of the complex field, arXiv version (2018)](<https://arxiv.org/abs/1803.02740>) — Introduction, p. 2, automorphisms under choice and the contrast with weaker assumptions.
+
+**Research priority · medium**
+
+A classification on vectors must specify whether all affine translates are included and which radial changes are allowed.
 
 Related questions · [2002-9](../2002/README.md#problem-2002-9) · [2002-10](../2002/README.md#problem-2002-10)
 
@@ -173,6 +232,17 @@ Extend the oscillation theorem and associated caustic constraints from the circl
 
 Sevryuk credits Natanzon with extensions of Sturm–Hurwitz to higher genus and tensors. Further constraints on caustics are addressed in 2002-13.
 
+**Literature · partial · 2026-12-29**
+
+Natanzon’s real trigonometric tensor expansion starting at n gives at least 2n − g zeros on the real ovals under the hypotheses of Theorem 7.3, including n &gt; g/2 for weights 0 and 1. This extends oscillation theory on smooth dividing real curves. It does not by itself count unavoidable caustic singularities, give an alternating length identity, or handle the singular cubic y² = x² + x³.
+
+- [S. M. Natanzon, Trigonometric tensors on algebraic curves of arbitrary genus. An analogue of the Sturm–Hurwitz theorem, Russian Math. Surveys 50 (1995), 1286–1287](<https://doi.org/10.1070/RM1995v050n06ABEH002666>) — Theorem 2, pp. 1286–1287, for curves whose real part separates the complex curve.
+- [S. M. Natanzon, Moduli of real algebraic surfaces, and their superanalogues. Differentials, spinors, and Jacobians of real curves, Russian Math. Surveys 54 (1999), 1091–1147](<https://www.mathnet.ru/eng/rm229>) — Theorem 7.3 and the following remark, pp. 1119–1120.
+
+**Research priority · medium**
+
+The nodal rational cubic is a test case for separating effects of the genus from those of singular branches.
+
 Related questions · [1996-5](../1996/README.md#problem-1996-5) · [2002-13](../2002/README.md#problem-2002-13)
 
 singularity theory · real algebraic geometry
@@ -183,13 +253,23 @@ singularity theory · real algebraic geometry
 
 **Phase transitions in optimal control**
 
-Determine how the optimal long-time average of a smooth objective can lose smoothness as a compact control system varies, with the initial point fixed or optimized.
+How do optimal controls and the maximal long-time mean of a smooth objective lose smoothness in families with compact state and control manifolds, for a fixed initial state or when optimizing over it?
 
 [Statement p. 135](../../book/arnolds-problems.pdf#page=150) · [JSON](2000-10.json) · [p. 620 · M.B. Sevryuk](../../book/arnolds-problems.pdf#page=634)
 
 **Book · unclear**
 
 Sevryuk points to Arnold’s work on mean optimization and the example that motivated it. The comment does not give a classification.
+
+**Literature · partial · 2026-12-29**
+
+Arnold describes jumps in the first or second derivative of the optimal mean for generic one-parameter families with restricted strategies. He explicitly cautions that even on the circle this need not describe optimization over all controls. This leaves the general strategy and value singularities for fixed or optimized initial conditions unresolved by that result.
+
+- [V. I. Arnold, Optimization in Mean and Phase Transitions in Controlled Dynamical Systems, Funct. Anal. Appl. 36 (2002), 83–92](<https://doi.org/10.4213/faa186>) — Theorem 2 and the discussion on p. 90 limiting its scope to special admissible strategies.
+
+**Research priority · medium**
+
+The circle case already tests whether allowing arbitrary controls changes the list of singularities.
 
 Related questions · [2000-11](../2000/README.md#problem-2000-11) · [2002-5](../2002/README.md#problem-2002-5)
 
@@ -205,6 +285,20 @@ Study phase transitions in the largest normalized mean of a smooth function when
 
 [Statement p. 136](../../book/arnolds-problems.pdf#page=151) · [JSON](2000-11.json) · [p. 620 · Unsigned](../../book/arnolds-problems.pdf#page=634)
 
+**Book · unclear**
+
+The unsigned comment points to Arnold’s 2002 variational paper and to 2000-10, which describes the control motivation without specifying transition laws.
+
+**Literature · partial · 2026-12-29**
+
+Arnold studies the same upper and lower density constraints and reports topologically forced nonsmooth dependence of optimal means and strategies, including logarithmic singularities in even dimension. The abstract does not specify all genericity assumptions or a classification for arbitrary parameter families.
+
+- [V. I. Arnold, On a Variational Problem Connected with Phase Transitions of Means in Controllable Dynamical Systems, Nonlinear Problems in Mathematical Physics and Related Topics I (2002), 23–34](<https://doi.org/10.1007/978-1-4615-0777-2_2>) — Chapter abstract, density constraints and logarithmic singularities.
+
+**Research priority · medium**
+
+Changes in level-set topology can affect both the maximal mean and the optimizing density.
+
 Related questions · [2000-10](../2000/README.md#problem-2000-10) · [2002-6](../2002/README.md#problem-2002-6)
 
 optimization · analysis
@@ -215,13 +309,25 @@ optimization · analysis
 
 **Torus decompositions from cubic irrationalities**
 
-Compute marked quotient tori for lattice sails of small unimodular cubic matrices and compare their face, edge and vertex statistics with other triangulations.
+For small SL(3,Z) matrices with positive irrational real eigenvalues, tabulate quotient tori of sails with all face lattice points marked. Compare face types, lattice lengths, vertex degrees and joint shape statistics under equal or area weighting with random octants, integer hulls of smooth bodies and planar Voronoi cells.
 
 [Statement p. 136](../../book/arnolds-problems.pdf#page=151) · [JSON](2000-12.json) · [p. 620 · V.I. Arnold](../../book/arnolds-problems.pdf#page=634) · [p. 621 · M.B. Sevryuk](../../book/arnolds-problems.pdf#page=635)
 
 **Book · partial**
 
 Sevryuk cites results on periodicity and statistics of sails. The proposed tables and their detailed comparisons go beyond this survey.
+
+**Literature · partial · 2026-12-29**
+
+Karpenkov gives explicit face coordinates, identifications and lattice markings in special families. One two-triangle torus has b interior lattice points on its diagonal, with a positive-spectrum symmetry A⁻². His separate classification through entrywise absolute sum six allows other signs and determinants. Its diagrams classify types and do not provide the requested marked sample in the positive SL(3,Z) ensemble. The weighted comparisons and correlations across the proposed models remain unverified.
+
+- [O. N. Karpenkov, On tori triangulations associated with two-dimensional continued fractions of cubic irrationalities, arXiv:0911.3025 (2009)](<https://arxiv.org/pdf/0911.3025>) — §3, Proposition 3.1 and proof, pp. 6–7, generators, side pairings and lattice points on BD.
+- [O. Karpenkov, On two-dimensional continued fractions for the integer hyperbolic matrices with small norm, arXiv:0911.3040 (2009)](<https://arxiv.org/pdf/0911.3040>) — pp. 1–2, definition of H and diagrams following Theorem 1 for norms five and six.
+- [O. Karpenkov, Constructing multidimensional periodic continued fractions in the sense of Klein, arXiv:math/0411031v3 (2008)](<https://arxiv.org/pdf/math/0411031>) — §4, Theorem 4.3, sufficient conditions for verifying a proposed fundamental domain.
+
+**Research priority · unranked**
+
+The same two triangles can carry different numbers of marked points. A table of combinatorial types alone loses that information.
 
 Related questions · [1993-11](../1993/README.md#problem-1993-11) · [1993-33](../1993/README.md#problem-1993-33) · [2002-14](../2002/README.md#problem-2002-14) · [2003-9](../2003/README.md#problem-2003-9)
 

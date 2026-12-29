@@ -28,14 +28,20 @@
     "note": "Chmutov credits Varchenko and Steenbrink with semicontinuity of the singularity spectrum."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Steenbrink proves semicontinuity of the number of spectral values in each half-open interval (t, t + 1] for deformations of isolated hypersurface singularities. He identifies the resulting half-line inequalities with Arnold’s conjecture, giving the ordered comparison through the smaller Milnor number. Varchenko’s earlier open-interval result concerned lower-weight deformations of quasihomogeneous germs.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1985,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J. H. M. Steenbrink, Semicontinuity of the singularity spectrum, Inventiones Mathematicae 79 (1985), 557–565",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf",
+        "locator": "Page 562, §§2.3–2.4, comparison with Varchenko and general theorem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The ordered inequalities give computable necessary conditions for adjacency."
 }

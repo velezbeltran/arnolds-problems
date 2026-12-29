@@ -20,14 +20,20 @@
     "note": "Yakovenko’s discussion of 1978-6 derives explicit intersection bounds using Pfaffian methods without identifying a sharp attainable value."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Yakovenko reports Khovanskii’s Bézout theorem for P-curves, giving at most (n+m)(2n+m)+n+1 isolated intersections for a pair of cycles. His account explicitly leaves sharpness undecided. I found no matching construction or proof of the optimal bound.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Yakovenko, Commentaries to Arnol’d Problems, author manuscript, citing A. Khovanskii, Fewnomials (1991), p. 26",
+        "url": "https://www.wisdom.weizmann.ac.il/~yakov/arnold-prob.pdf",
+        "locator": "Entry 1976-2, displayed bound in the comment and final sentence on sharpness."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The estimate treats the two degrees asymmetrically. Lower bounds for equal degrees would help measure the gap."
 }

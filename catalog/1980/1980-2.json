@@ -22,14 +22,20 @@
     "note": "Yakovenko reports a coefficient-dependent doubly exponential upper bound by Ilyashenko for the periodic Abel equation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ilyashenko bounds isolated periodic orbits of the real monic Abel equation by degree and coefficient size. The period-one normalization is immaterial, but monicity and real coefficients matter. This gives neither a general solution count for the printed P(x, exp(it)) nor a count of members of periodic families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Yu. Ilyashenko, Hilbert-type numbers for Abel equations, growth and zeros of holomorphic functions, Nonlinearity 13 (2000)",
+        "url": "https://doi.org/10.1088/0951-7715/13/4/319",
+        "locator": "Abstract and first part, real monic equation with periodic coefficients."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A coefficient-independent bound would have to use the restricted time dependence."
 }

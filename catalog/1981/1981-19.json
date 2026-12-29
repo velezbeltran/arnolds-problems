@@ -9,18 +9,24 @@
     "page": 45,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The single request for a contact formulation provides no construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold gives two Legendrian constructions for the obstacle problem, using the contact elements of a wave front and the first jets of the multivalued travel time. He illustrates them at an inflection of a plane obstacle. This supplies the requested formulation. The Warsaw proceedings give a bound on the date, with priority uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1984,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Singularities of Ray Systems, Proceedings of the International Congress of Mathematicians, Warsaw 1983, vol. 1 (1984)",
+        "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1983.1/ICM1983.1.ocr.pdf#page=108",
+        "locator": "p. 46, two Legendrian varieties for obstacles and the plane example."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The front and travel-time lifts allow one to study grazing trajectories in the same contact framework."
 }

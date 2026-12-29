@@ -10,18 +10,29 @@
     "page": 65,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The stochastic web is specified explicitly but the diameter question is left unanswered."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Maltsev’s 2025 preprint on dihedral symmetry claims a diameter bound D(c) off one exceptional level, under complete irrationality and critical-point assumptions for the translated family. I did not verify all those hypotheses for the five-wave sum. The bound deteriorates near the exceptional level, where the open-or-large-closed alternative says nothing about enclosure of the origin. This leaves the required uniformity and the central nesting question unclear.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Ya. Maltsev, On the Novikov problem with a large number of quasiperiods and its generalizations, preprint (2023)",
+        "url": "https://arxiv.org/abs/2309.01475",
+        "locator": "Lemma 3.3 and discussion of the planar case, p. 11."
+      },
+      {
+        "citation": "A. Ya. Maltsev, On the Novikov problem for dihedral symmetry potentials, preprint (2025)",
+        "url": "https://arxiv.org/abs/2505.07657",
+        "locator": "§II, p. 3, embedding and critical-point assumptions and sector argument. Page 6, final paragraph before §III, dependence of the bound on the level."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The enclosure condition makes nesting around the symmetry center central to the question."
 }

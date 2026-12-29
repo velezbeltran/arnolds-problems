@@ -10,18 +10,24 @@
     "page": 15,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question refers to the polynomial foliations in 1972-28 without specifying a normalization or giving a period calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Godbillon–Vey integrality and Bott classes led to Geiges and Gonzalo Pérez’s computation of a parameter-dependent Bott invariant for Poincaré foliations on S³. I could not identify that integral with a period of the intended global class on the punctured projective plane in 1972-28. The normalization and the real variant also need specification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Geiges and J. Gonzalo Pérez, Transversely holomorphic flows and contact circles on spherical 3-manifolds, preprint version 2 (2016)",
+        "url": "https://arxiv.org/pdf/1510.08670v2",
+        "locator": "Proposition 4.4 on the Bott invariant in the parametric family on S³."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Identify the normalization and the cycles linking singularities before comparing period formulas."
 }

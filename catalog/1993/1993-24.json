@@ -23,14 +23,25 @@
     "note": "Arnold describes Givental’s equivalence for the A series and Napolitano’s results for even B and C types."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Napolitano constructs symplectic equivalences of paired Lagrangian strata for the generalized caustic and Maxwell loci in the even B and C series. Arnold also describes Givental’s A-series correspondence. These examples do not supply a general duality for arbitrary families or all their strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Napolitano, Duality between the generalized caustic and Maxwell stratum for the singularities B₂ₖ and C₂ₖ, Comptes Rendus de l’Académie des Sciences, Série I (1997)",
+        "url": "https://doi.org/10.1016/S0764-4442(97)83962-6",
+        "locator": "Abstract, paired Lagrangian strata of the discriminant."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1993-24, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 535–536, Observations 1 and 2, polynomial models and even boundary series."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing the Lagrangian structures tests a stronger correspondence than similarity of the two projected sets."
 }

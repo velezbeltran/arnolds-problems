@@ -21,14 +21,20 @@
     "note": "Arnold credits Givental’s work on singular Lagrangian manifolds with the requested construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Givental replaces the obstacle by a singular Lagrangian variety, the open swallowtail. The simple singularities of its Lagrangian maps reproduce Shcherbak’s list, including H₃ and H₄. The Russian publication establishes the 1988 upper bound. I did not verify priority over earlier announcements.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1988,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian maps, Itogi Nauki i Tekhniki 33 (1988), 55–112, English translation J. Soviet Math. 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf",
+        "locator": "Introduction and §§5–6, 10, open swallowtails, ray systems and classification of simple Lagrangian maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The open swallowtail explains how the reflection-group singularities arise without a physical obstacle."
 }

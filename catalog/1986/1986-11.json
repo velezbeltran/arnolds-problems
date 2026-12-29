@@ -10,18 +10,24 @@
     "page": 60,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The surface tension analogy motivates the question, but the volume does not derive equations valid across codimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For gravity-capillary waves of an incompressible irrotational fluid with graph boundary, the surface height and the trace of the velocity potential evolve by a Hamiltonian system involving the Dirichlet–Neumann operator. This codimension-one model does not characterize the common equations for arbitrary observation submanifolds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. de Poyferré and Q.-H. Nguyen, A paradifferential reduction for the gravity-capillary waves system at low regularity and applications, preprint (2015)",
+        "url": "https://arxiv.org/abs/1508.00326",
+        "locator": "§1.1, system (1.7) and Hamiltonian formulation in the two surface variables."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The nonlocal surface operator records how the bulk fluid responds to boundary data. Its analogue in higher codimension is less evident."
 }

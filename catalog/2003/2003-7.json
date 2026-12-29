@@ -1,7 +1,7 @@
 {
   "id": "2003-7",
   "title": "Near-maximal dimensions and Young diagram limits",
-  "statement": "Count diagrams whose representation dimensions are close to maximal, and seek analogues of limit shapes and dimension statistics for other Coxeter groups and Lie algebras.",
+  "statement": "Count size-n Young diagrams of degree above the maximum minus C, also for growing C or a fixed relative loss. Seek analogues of the Vershik–Kerov statistics and Plancherel limit domains for other Coxeter groups and complex simple Lie algebras.",
   "topics": [
     "representation theory",
     "combinatorics"
@@ -12,18 +12,29 @@
     "related": [
       "2003-5"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 166–167 give a dimension formula and report the Vershik–Kerov results and limit shape for type A. They leave the near-maximum counts and extensions to other groups as questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Halasi, Hannusch and Nguyen bound the number of partitions with degree strictly between one quarter of the maximum and the maximum from below by the number of maximizers. Śniady gives asymptotic fluctuations for wreath products, including the hyperoctahedral groups of types B and C under Plancherel sampling. This does not supply an asymptotic count in a fixed additive or arbitrary relative window or a full set of Coxeter and Lie algebra analogues.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Z. Halasi, C. Hannusch and H. N. Nguyen, The largest character degrees of the symmetric and alternating groups, preprint (2014)",
+        "url": "https://arxiv.org/abs/1410.3055",
+        "locator": "Page 7, Proposition 8(1), lower bound for degrees in the interval (b₁/4, b₁)."
+      },
+      {
+        "citation": "P. Śniady, Gaussian fluctuations of representations of wreath products, preprint (2006, revised 2007)",
+        "url": "https://arxiv.org/abs/math/0601089",
+        "locator": "Abstract, Theorem 3.2 and Example 3.4 on the regular representation, taking G of order two."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Plancherel concentration weights a large dimension quadratically, whereas the requested statistic counts each diagram once."
 }

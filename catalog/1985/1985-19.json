@@ -23,14 +23,30 @@
     "note": "Kostov cites his 1989 proof that the weighted moment map is a homeomorphism onto its image."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Givental proves the result on the strictly ordered chamber and explicitly conjectures the extension to its closure. Kostov’s Corollary 1.5, restated in his 1999 Remark 26, covers the closed chamber with arbitrary fixed positive weights, including coincident points. The 1989 publication gives an upper bound on the date.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1989,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. B. Givental, Moments of random variables and the equivariant Morse lemma, Russian Mathematical Surveys 42 (1987), 275–276",
+        "url": "https://www.mathnet.ru/eng/rm2459",
+        "locator": "P. 275, corollary for k = n and the following conjecture."
+      },
+      {
+        "citation": "V. P. Kostov, On the geometric properties of Vandermonde’s mapping and on the problem of moments, Proceedings of the Royal Society of Edinburgh A 112 (1989), 203–211",
+        "url": "https://doi.org/10.1017/S0308210500018679",
+        "locator": "Synopsis and Corollary 1.5 as identified in the subsequent restatement."
+      },
+      {
+        "citation": "V. P. Kostov, On the hyperbolicity domain of the polynomial xⁿ + a₁xⁿ⁻¹ + ⋯ + aₙ, Serdica Mathematical Journal 25 (1999), 47–70",
+        "url": "https://www.math.bas.bg/serdica/1999/1999-047-070.pdf",
+        "locator": "§1.3, definition of W and Remark 26 on the chamber and its strata."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The collision strata are exactly where the ordinary Vandermonde Jacobian loses rank."
 }

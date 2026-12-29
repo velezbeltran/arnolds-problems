@@ -10,18 +10,34 @@
     "page": 88,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold asks for a historical comparison and recalls Kruzhkov’s work. There is no separate assessment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kruzhkov treated Hamilton–Jacobi equations with a strictly convex smooth Hamiltonian in 1967 and used vanishing viscosity for scalar conservation laws in 1970. The distinct contribution of Crandall and Lions was a solution concept for fully nonlinear first-order equations that permits comparison without differentiability, formulated via test functions. These sources clarify the distinction but do not trace every Hamilton–Jacobi–Bellman or shock-convergence claim in the unnamed prize announcement.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. N. Kružkov, Generalized solutions of nonlinear first order equations with several independent variables. II, Math. USSR-Sb. 1 (1967)",
+        "url": "https://www.mathnet.ru/eng/sm4077",
+        "locator": "Equations (1)–(2) and p. 114, Hamilton–Jacobi interpretation."
+      },
+      {
+        "citation": "S. N. Kružkov, First order quasilinear equations in several independent variables, Math. USSR-Sb. 10 (1970)",
+        "url": "https://www.mathnet.ru/eng/sm3372",
+        "locator": "Abstract, Cauchy problem and vanishing viscosity construction."
+      },
+      {
+        "citation": "M. G. Crandall, L. C. Evans and P.-L. Lions, Some properties of viscosity solutions of Hamilton-Jacobi equations, Trans. Amer. Math. Soc. 282 (1984)",
+        "url": "https://www.math.unipd.it/~ancona/pdf/others-papers/properties_viscosity_solns_hj.pdf",
+        "locator": "Abstract and introduction, equivalent definitions and comparison theory."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The comparison separates a method for approximating solutions from a definition that permits uniqueness without differentiability."
 }

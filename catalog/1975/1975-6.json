@@ -23,14 +23,25 @@
     "note": "Gabrielov cites work on homogeneous functions, while Gusein-Zade’s linked comment on 1973-7 records the failure of smoothness in general."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Luengo’s example defeats smoothness in general. Stevens explains that the singular μ*-constant locus computed there is an irreducible component of the μ-constant stratum. He also reports a Newton-nondegenerate stabilization, which would obstruct linearity in that class. The displayed stabilized expression in Example 3.4 omits the original x⁹ term. I could not confirm the precise nondegenerate representative from that display, so the restricted verdict remains provisional.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Luengo, The μ-constant stratum is not smooth, Invent. Math. 90 (1987), 139–152",
+        "url": "https://doi.org/10.1007/BF01389034",
+        "locator": "Counterexample, with the μ* qualification discussed by Stevens."
+      },
+      {
+        "citation": "J. Stevens, Conjectures on Stably Newton Degenerate Singularities, Arnold Math. J. 7 (2021), 441–465",
+        "url": "https://doi.org/10.1007/s40598-021-00178-8",
+        "locator": "Example 3.4, pp. 454–455, and reference [27] on the component assertion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Checking the stabilization in the earlier V-filtration calculation would clarify whether the same example answers both questions."
 }

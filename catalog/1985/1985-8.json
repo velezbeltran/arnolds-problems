@@ -22,14 +22,20 @@
     "note": "Baryshnikov and Garay describe Kazarian’s local curve theory, including the two- and three-parameter diagrams, and extensions to higher dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Garay develops local equivalence and normal forms for simple complex plane function germs with a critical point, tracking inflections under deformation. This treats a plane-curve part of the program. The corresponding full real theory and higher-dimensional flattenings are outside that classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. D. Garay, On vanishing inflection points of plane curves, Ann. Inst. Fourier 52 (2002), 849–880",
+        "url": "https://doi.org/10.5802/aif.1904",
+        "locator": "§3, especially Theorem 3.2, classification of P-simple germs."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Inflections depend on the ambient projective geometry, so an ordinary local normal form may forget the relevant tangencies."
 }

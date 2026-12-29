@@ -23,14 +23,20 @@
     "note": "Vassiliev reports topological results for finite-dimensional slices of the cone and its dual, together with stratifications of their boundaries."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Nie identifies the Zariski closure of the boundary of the cone of nonnegative forms of fixed even degree with an irreducible discriminant hypersurface. This describes a finite-dimensional family, equivalently homogeneous forms tested on a sphere. It leaves stabilization, the homology of the smooth-function strata and reconstruction of general M untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Nie, Discriminants and nonnegative polynomials, arXiv preprint (2010)",
+        "url": "https://arxiv.org/pdf/1002.2230",
+        "locator": "Theorem 4.1, boundary of the cone of nonnegative forms."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The stratum of a single nondegenerate zero already remembers the base manifold. Multiple zeros lead to configuration spaces and collision strata."
 }

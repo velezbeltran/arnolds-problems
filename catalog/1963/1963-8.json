@@ -26,14 +26,20 @@
     "note": "Grigorchuk mentions preliminary Euclidean results and treats the general noncompact extension as conjectural."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vorobets proves planar equidistribution of every orbit for typical isometric actions of free groups, free semigroups and free products of involutions. This counts words in the acting group, which can have the same image. It does not give arbitrary image-group averages or the hyperbolic-plane extension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Ya. B. Vorobets, On the uniform distribution of orbits of finitely generated groups and semigroups of plane isometries, Sb. Math. 195 (2004), 163–186",
+        "url": "https://people.tamu.edu/~yvorobets/Research/Equi3.pdf",
+        "locator": "§1, planar uniform distribution and Theorems 1.3–1.4."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "In infinite volume the normalization matters, as does the multiplicity of group words representing the same isometry."
 }

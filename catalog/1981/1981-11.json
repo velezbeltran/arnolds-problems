@@ -21,14 +21,25 @@
     "note": "Chmutov credits Shcherbak with identifying the Lagrangian singularity associated with H₄."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Shcherbak realizes H₄ in the three-dimensional obstacle problem. The travel-time graph has a germ diffeomorphic to the H₄ discriminant, obtained through the even-multiplicity stratum of an E₈ deformation. Chmutov explicitly identifies this as the requested example. The 1988 paper establishes an upper bound on the date.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1988,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "O. P. Shcherbak, Wave fronts and reflection groups, Russian Mathematical Surveys 43 (1988), 149–194",
+        "url": "https://www.mathnet.ru/eng/rm1892",
+        "locator": "§4, Theorem 9 and Table 2 (E₈ row), Theorem 10 on the travel-time graph."
+      },
+      {
+        "citation": "S. V. Chmutov, comment on 1981-11, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 401–402, attribution and pointer to Givental’s Chapter 7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The E₈ deformation offers a concrete way to study a noncrystallographic reflection group in optics."
 }

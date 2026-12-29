@@ -21,14 +21,20 @@
     "note": "The comment on 1983-1 treats generic Morse singularities and does not establish the requested A₂ count in all dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Dedieu’s preliminary notes verify the plane baseline of eight as the local Hessian intersection multiplicity at an ordinary cusp. Searches for vanishing inflections and Plücker formulas at A₂ hypersurface singularities found the Morse case but no verified count in ℂ³ or higher dimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Dedieu, Some classical formulæ for curves and surfaces, preliminary notes for the Roma Tor Vergata seminar (2015–2017)",
+        "url": "https://www.math.univ-toulouse.fr/~tdedieu/13-th-formulae.pdf",
+        "locator": "p. 5, computation of Hessian intersections immediately before (1.13)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first new case is a surface in three-space, where the plane Hessian calculation alone does not count A₃ contacts."
 }

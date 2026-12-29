@@ -10,18 +10,24 @@
     "page": 110,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Page 110 gives six for conic contact, at least eight cubic inflections near a circle and at least ten near a cubic oval. The quartic bounds and transitions between neighborhoods remain unspecified."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Guieu, Mourre and Ovsienko prove the six-sextactic-point theorem for convex plane curves using Sturm theory. This covers degree two in the general-degree question. Searches on higher inflections, osculating quartics and convex ovals did not verify degree-four bounds near the three reference curves, the transition between the cubic bounds or a general convexity criterion.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Guieu, E. Mourre and V. Yu. Ovsienko, Theorem on six vertices of a plane curve via the Sturm theory, preprint (1995)",
+        "url": "https://arxiv.org/pdf/dg-ga/9510008",
+        "locator": "pp. 8–9, application of Theorem 2 to sextactic points."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A quartic can have unusually high contact for reasons inherited from a lower-degree equation, complicating uniform bounds near a circle."
 }

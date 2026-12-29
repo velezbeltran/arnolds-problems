@@ -10,18 +10,24 @@
     "page": 101,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold defines the component by the area and inflection requirements and gives no description of its boundary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes an area-halving regular homotopy from the equator to an immersion with only two inflections. Thus the four-inflection restriction can fail along the deformation, even with area fixed. The example does not characterize the boundary of the component or its possible degenerations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Mathematical Surveys 50 (1995), 1–68",
+        "url": "https://doi.org/10.1070/RM1995v050n01ABEH001662",
+        "locator": "Page 64, tennis-ball theorem and the following immersed example using Fig. 24."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Studying a single loss of two inflections would help identify which local degeneracies lie on the boundary of the specified component."
 }

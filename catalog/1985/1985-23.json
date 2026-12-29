@@ -10,18 +10,29 @@
     "page": 57,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "No lower bound or construction appears alongside the question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "The minimum is zero for every degree. Eliashberg gives a cusp-free representative in each homotopy class when the closed source surface has even Euler characteristic and the target is orientable. Kálmán restates the result for stable maps. The theorem predates this problem.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1970,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "Y. Eliashberg, On singularities of folding type, Math. USSR-Izvestiya 4 (1970), 1119–1134",
+        "url": "https://www.mathnet.ru/eng/im2460",
+        "locator": "Corollary 4.10, even Euler characteristic case"
+      },
+      {
+        "citation": "T. Kálmán, Stable maps of surfaces into the plane, Topology and its Applications 107 (2000), 307–316",
+        "url": "https://www.math.titech.ac.jp/top/~kalman/felulet.pdf",
+        "locator": "Theorem 1.3, p. 308, orientable surface targets and attribution"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The parity criterion depends on the source Euler characteristic and allows every homotopy class."
 }

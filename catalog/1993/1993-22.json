@@ -10,18 +10,24 @@
     "page": 89,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 89–90 credit Pecker with real space curves attaining the maximal double-point count. Cusps and the extension to other maps remain questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pecker realizes prescribed numbers of real nodes with real branches, isolated real nodes and conjugate pairs up to the Castelnuovo bound on a nondegenerate irreducible projective curve. This includes all-real nodal configurations. It does not establish simultaneous realization with cusps or the proposed principle for arbitrary maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Pecker, Sur la réalité des points doubles des courbes gauches, Ann. Inst. Fourier 49 (1999), 1439–1452",
+        "url": "https://doi.org/10.5802/aif.1725",
+        "locator": "Abstract, construction subject to α + β + 2γ ≤ C(d,n)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Mixed cusp and node prescriptions test whether freedom to choose the reality of nodes extends to higher ramification."
 }

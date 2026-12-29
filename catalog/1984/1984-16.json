@@ -27,14 +27,25 @@
     "note": "Yakovenko’s comment on 1980-2 reports at most two cycles in trigonometric degree one and examples with at least six in degree two."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ershov’s low-degree results, as reported by Yakovenko, give at most two limit cycles for degree one and examples with at least six for degree two. The latter is a lower bound. I found no count or upper bound in terms of an arbitrary Newton polygon.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. K. Ershov, On the number of cycles of some differential equations on a two-dimensional torus, Differ. Uravn. 27 (1991), 2167–2169",
+        "url": "https://www.mathnet.ru/eng/de7679",
+        "locator": "pp. 2167–2169, low trigonometric degrees, cited in Yakovenko’s entry 1984-16."
+      },
+      {
+        "citation": "S. Yakovenko, Commentaries to Arnol’d Problems, author’s manuscript for Arnold’s Problems (2004)",
+        "url": "https://www.researchgate.net/publication/250872080_Selected_commentaries_to_Arnol%27d%27s_problems",
+        "locator": "Problem 1984-16, first paragraph of the comments and reference [1]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Fixing the Fourier support may reveal whether sparsity constrains the number of periodic trajectories at degree two."
 }

@@ -21,14 +21,20 @@
     "note": "Arnold describes Davydov’s substantial solution for ordinary equations and more limited progress for partial differential equations."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Davydov and coauthors classify generic local families of phase curves of implicit first-order planar ODE systems up to smooth orbital equivalence. Their extra case beyond vector fields and scalar implicit equations involves a Whitney umbrella in the space of directions. This scope leaves the PDE part and higher-dimensional systems untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Davydov, G. Ishikawa, S. Izumiya and W.-Z. Sun, Generic singularities of implicit systems of first order differential equations on the plane, preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0302134",
+        "locator": "Abstract, scope of the local classification and the additional singularity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The planar classification provides models against which one can compare the characteristic directions of implicit first-order PDEs."
 }

@@ -21,14 +21,20 @@
     "note": "The statement records a lower bound of 2g+2 in strong fields, and Ginzburg’s comment on 1981-9 specifies nondegeneracy for this count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ginzburg and Gürel report the low-energy Morse and category bounds for a nowhere-vanishing magnetic field on a closed orientable surface. The Morse count 2g + 2 uses nondegeneracy. Their Theorem 5.2 gives infinitely many simple closed trajectories at sufficiently low energy in genus at least one. Low energy corresponds to strong field. I found no comparable conclusion based solely on a metric close to constant curvature for unrestricted field strength.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. L. Ginzburg and B. Z. Gürel, The Conley Conjecture and Beyond, Arnold Mathematical Journal 1 (2015), 299–337",
+        "url": "https://doi.org/10.1007/s40598-015-0017-3",
+        "locator": "Section 5, pp. 324–325, low-energy multiplicity results and Theorem 5.2."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between short orbits near a fiber and all simple closed trajectories changes the available bounds."
 }

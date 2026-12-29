@@ -21,14 +21,20 @@
     "note": "Chmutov adds a reference on instanton homology of Seifert fibred homology spheres. The note does not resolve the proposed correspondence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Fintushel and Stern compute integer-graded instanton groups for Brieskorn homology spheres and tabulate examples. Searches combining these groups with lattice points and Newton polyhedra did not verify a Newton formula for the gradings or a higher-dimensional extension. The original computations supply the target data only.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Fintushel and R. J. Stern, Integer graded instanton homology groups for homology three spheres, Topology 31 (1992), 589–604",
+        "url": "https://doi.org/10.1016/0040-9383(92)90053-K",
+        "locator": "§7, Brieskorn homology spheres, algorithm and examples"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Any lattice formula must reproduce the integer gradings in the examples and distinguish them from gradings modulo eight."
 }

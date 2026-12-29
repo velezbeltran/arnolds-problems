@@ -25,14 +25,25 @@
     "note": "Arnold proposes quaternionic structures and a curvature four-form for the second complexification, without deriving the physical applications."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hatsugai develops quaternionic Berry connections for systems with Kramers degeneracy and relates the quaternionic projective line model to Chern numbers. Zhang and Hu construct a four-dimensional quantum Hall model using an SU(2) field. These realize parts of Arnold’s proposed quaternionic analogy. They do not furnish a general second complexification of holomorphic line bundles with a prescribed four-form curvature.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Hatsugai, Symmetry protected Z₂-quantization and quaternionic Berry connection with Kramers degeneracy, preprint (2009)",
+        "url": "https://arxiv.org/pdf/0909.4831",
+        "locator": "pp. 5–7, quaternionic Berry connection and curvature invariants."
+      },
+      {
+        "citation": "S.-C. Zhang and J. Hu, A Four Dimensional Generalization of the Quantum Hall Effect, preprint (2001)",
+        "url": "https://arxiv.org/abs/cond-mat/0110572",
+        "locator": "Abstract, four-dimensional SU(2) Hall system."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A degree-four characteristic form built from ordinary curvature provides a concrete comparison with Arnold’s proposed hypercurvature."
 }

@@ -10,18 +10,29 @@
     "page": 17,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question proposes a comparison with tube volume but supplies no coefficient identities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a closed Euclidean submanifold the first two scalar heat-trace coefficients after removing the Gaussian factor are volume and one sixth of total scalar curvature. Weyl’s normalized tube coefficients k₀ and k₂ are volume and one half of total scalar curvature. These formulas give a direct low-order relation. I did not verify a general correspondence for the higher terms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Burtscher and G. Heckman, Variations of Weyl’s tube formula, preprint (2021)",
+        "url": "https://arxiv.org/pdf/2102.04305",
+        "locator": "Page 1, Weyl formula with codimension factors and k₀, k₂."
+      },
+      {
+        "citation": "D. V. Vassilevich, Heat kernel expansion: user’s manual, Physics Reports 388 (2003)",
+        "url": "https://arxiv.org/pdf/hep-th/0306138",
+        "locator": "Equations (4.26)–(4.28), with f = 1 and E = 0 for the scalar Laplacian."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first useful comparison beyond scalar curvature involves quadratic curvature contractions."
 }

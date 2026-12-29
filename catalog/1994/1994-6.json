@@ -30,14 +30,20 @@
     "note": "Sedykh cites Arnold’s admissible homotopies and invariants, while Uribe-Vargas proposes preserving the knot of Frenet frames as a more general sufficient condition."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh recalls the four-flattening theorem for smooth embedded curves without inflections on the boundary of their convex hull. His admissibility conditions also exclude particular tangencies and repeated osculating planes. The source does not establish that unknottedness and embeddedness of the curve and its dual suffice, or settle the Frenet-frame conjecture in the second comment.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, Some invariants of admissible homotopies of space curves, Funct. Anal. Appl. 35 (2001), 284–293",
+        "url": "https://api.newton.ac.uk/website/v0/events/preprints/NI00020",
+        "locator": "Preprint p. 1, abstract and introduction, convex-hull theorem and admissibility conditions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A deformation preserving the two knot types might still cross an osculation stratum that changes the flattening count."
 }

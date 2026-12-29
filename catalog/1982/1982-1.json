@@ -10,18 +10,29 @@
     "page": 47,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks for a standard neighborhood without providing an equivalence or obstruction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for symplectic equivalence and rigidity of the open swallowtail located Ishikawa’s versal opening description and Garay’s conditional analytic rigidity theorem for Lagrangian deformations. I did not verify a relative Darboux theorem identifying the ambient symplectic germ for this singularity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Ishikawa, Openings of differentiable map-germs and unfoldings, Topics on Real and Complex Singularities, World Scientific (2014), 87–113",
+        "url": "https://www.math.sci.hokudai.ac.jp/~ishikawa/IshikawaGoo-Kobe11-revised.pdf",
+        "locator": "Introduction, open swallowtail as a versal opening."
+      },
+      {
+        "citation": "M. D. Garay, A rigidity theorem for Lagrangian deformations, arXiv manuscript, 2003",
+        "url": "https://arxiv.org/abs/math/0305394",
+        "locator": "Abstract, hypotheses relating infinitesimal and analytic rigidity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An equivalence of parametrizations need not preserve the ambient two-form."
 }

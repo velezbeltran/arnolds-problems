@@ -10,18 +10,24 @@
     "page": 35,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question proposes relating conjugation to mixed Hodge theory without stating a specific comparison or reporting one."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Renaudineau and Shaw bound individual mod-two Betti numbers of the real locus by Hodge numbers for hypersurfaces near nonsingular tropical limits. Their spectral sequence also gives a maximality criterion relevant to equality in the Smith bound. This addresses a pure projective setting and does not identify a general relation with the mixed weight filtration.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Renaudineau and K. Shaw, Bounding the Betti numbers of real hypersurfaces near the tropical limit, preprint (2018)",
+        "url": "https://arxiv.org/abs/1805.02030",
+        "locator": "Abstract, tropical homology on the first page and convergence to real homology."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison of filtrations would say more about conjugation than the total Betti number bound."
 }

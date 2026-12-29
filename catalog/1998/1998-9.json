@@ -1,7 +1,7 @@
 {
   "id": "1998-9",
   "title": "Higher braids of algebraic functions",
-  "statement": "Determine successive discriminants under projection, fundamental group presentations, complement cohomology and monodromy, beginning with the roots of a general polynomial.",
+  "statement": "Study successive atypical-value loci of projections starting with the graph of an entire algebraic function. Find presentations of the local complement groups, cohomology and monodromy, comparing generic projections with successively forgetting coefficients for the general polynomial.",
   "topics": [
     "braid groups",
     "singularity theory"
@@ -27,14 +27,25 @@
     "note": "Arnold identifies the first two discriminants and points out that generic and coordinate-forgetting projections diverge from the third stage onward."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The first complement for the universal polynomial has braid group as fundamental group. At the next step, the Lyashko–Looijenga covering for type A identifies the bifurcation complement up to contractible factors as a K(π,1) with π a finite-index braid subgroup. Arnold distinguishes generic from coefficient-forgetting projections starting at the third stage. I did not verify general presentations, cohomology rings or monodromies for these later stages.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Critical points of smooth functions and their normal forms, Russian Mathematical Surveys 30 (1975), 1–75",
+        "url": "https://www.mathnet.ru/eng/rm4237",
+        "locator": "Page 11, Theorem XI (Lyashko–Looijenga), simple functions and the finite-index subgroup."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1998-9, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 598, identification of stages one and two and divergence of projection choices."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first stage at which the two projection rules differ is a natural test for whether their groups also differ."
 }

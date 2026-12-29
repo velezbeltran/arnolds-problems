@@ -1,7 +1,7 @@
 {
   "id": "2002-5",
   "title": "Singularities of time-average optimization",
-  "statement": "Classify generic singularities in the best control and optimal time average as external parameters vary, starting in low dimensions.",
+  "statement": "For a controlled flow on a compact manifold with compact control space, maximize the infinite-time average of a smooth state function, possibly choosing the initial state. Classify generic singularities of the strategy and value as external parameters vary, starting in low dimensions.",
   "topics": [
     "optimal control",
     "singularity theory"
@@ -21,14 +21,20 @@
     "note": "The statement calls the classification open even when all three manifolds have dimension one and notes individual stable singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Davydov and Mena Matos classify generic optimal average singularities for smooth one-parameter families on a circle, including a compact one-dimensional control manifold. They select an optimum among stationary motions and level cycles. Transitions between these strategies give either a corner at an interior stop or a one-sided logarithmic term of order p/|log p| at a boundary stop. They allow convexified velocities, which coincide with attainable scalar velocities for connected controls. This covers the highlighted circle case with free initial state. It does not classify all optimizing controls, fixed-start reachability effects or general higher-dimensional state and parameter spaces.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Davydov and H. Mena Matos, Generic phase transitions and profit singularities in Arnol’d’s model, Sbornik: Mathematics 198 (2007), 17–37",
+        "url": "https://doi.org/10.1070/SM2007v198n01ABEH003827",
+        "locator": "§1, admissible motions. §2, Theorem 2.1 and Tables 1 and 3 on cycles and stationary strategies. Theorem 2.6, Table 4 and Remark 3, pp. 23–24, for transitions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The logarithmic singularity comes from a switching point meeting the boundary where stopping becomes possible. With more parameters it can interact with competing stationary optima."
 }

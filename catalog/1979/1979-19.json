@@ -28,14 +28,25 @@
     "note": "Tabachnikov cites Itenberg and Viro’s patchworking counterexamples to Ragsdale’s conjecture."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Itenberg constructs nonsingular curves of degree 2k violating each Ragsdale bound separately for k ≥ 5. This disproves the conjecture asked here, using the book’s identification of the signed levels with the oval-count formulation. The original paper counts ovals directly and does not calculate the local mixed Hodge numbers. The 1996 joint article postdates the 1993 counterexamples.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1993,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "I. Itenberg, Contre-exemples à la conjecture de Ragsdale, C. R. Acad. Sci. Paris 317 (1993), 277–282",
+        "url": "https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Itenberg/Itenberg9.pdf",
+        "locator": "Theorem 1(a,b), even and odd oval counts."
+      },
+      {
+        "citation": "I. Itenberg and O. Viro, Patchworking Algebraic Curves Disproves the Ragsdale Conjecture, Math. Intelligencer 18(4) (1996), 19–28",
+        "url": "https://www.math.stonybrook.edu/~oleg/math/papers/1996-Pw4Intellig1.pdf",
+        "locator": "Opening paragraph, attribution to Itenberg and role of patchworking."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The explicit excess in the oval count measures how far any replacement Hodge bound must move."
 }

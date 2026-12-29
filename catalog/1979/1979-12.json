@@ -12,18 +12,29 @@
     "related": [
       "1981-21"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement singles out minimal travel time. The broader question 1981-21 concerns controlled systems without a specific answer here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "At unit speed with a fixed point target, Albano, Basco and Cannarsa prove sharp fractional semiconcavity near a smooth obstacle and propagation of singularities in Euclidean space. A 2026 preprint gives propagation along Lipschitz arcs for Riemannian metrics and singularities on every sufficiently high level. These results do not classify all local singularity types.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Albano, V. Basco and P. Cannarsa, The distance function in the presence of an obstacle, preprint (2021)",
+        "url": "https://arxiv.org/abs/2103.14960",
+        "locator": "Abstract, half-order modulus and singular continua."
+      },
+      {
+        "citation": "P. Albano, P. Cannarsa and C. Sinestrari, Obstacles and Singularities of Riemannian Distance Functions, preprint (2026)",
+        "url": "https://arxiv.org/abs/2606.24397",
+        "locator": "Abstract, high level sets and propagation outside the obstacle."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Propagation describes the extent of the singular set even where its local normal forms are unknown."
 }

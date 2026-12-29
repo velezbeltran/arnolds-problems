@@ -1,7 +1,7 @@
 {
   "id": "2003-11",
   "title": "Coulomb fields from eigenline curvature",
-  "statement": "Generalize inverse-square fields through curvature of eigenline bundles over Hermitian matrices with simple spectrum and study higher-dimensional and quaternionic cases.",
+  "statement": "Study the curvature fields of normalized eigenvectors of Hermitian matrices, especially the singularity at a triple eigenvalue for order three, then higher orders and quaternionic Hermitian versions.",
   "topics": [
     "mathematical physics",
     "differential geometry"
@@ -10,18 +10,29 @@
     "page": 175,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 175–176 give the inverse-square model for two levels and distinguish pairwise and triple collisions for three levels. The higher and quaternionic extensions are requested."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The Berry curvature formula sums transitions with inverse squared energy gaps over the other eigenstates. It applies to simple Hermitian spectra of arbitrary size and locates possible divergences. Sadun and Segert compute second Chern numbers and analyze non-Abelian adiabatic curvature for half-odd-integer quadrupole systems. These examples do not classify the simultaneous singularities at triple and higher eigenvalue collisions or all hyper-Hermitian families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Xiao, M.-C. Chang and Q. Niu, Berry phase effects on electronic properties, Reviews of Modern Physics 82 (2010), 1959–2007",
+        "url": "https://arxiv.org/pdf/0907.2021",
+        "locator": "Equations (1.13)–(1.14) and surrounding discussion, inverse squared gaps and degeneracies."
+      },
+      {
+        "citation": "L. Sadun and J. Segert, Chern numbers for fermionic quadrupole systems, Journal of Physics A (1989)",
+        "url": "https://authors.library.caltech.edu/records/mx6xv-m7h37",
+        "locator": "Abstract, second Chern numbers, self-duality and spin dependence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separating the several small gaps near a triple eigenvalue is essential for comparing the curvature with an isolated monopole."
 }

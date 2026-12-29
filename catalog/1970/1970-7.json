@@ -21,14 +21,25 @@
     "note": "Lukatskii presents sectional curvature calculations for selected flows, including rotations and generalized trade winds on the sphere."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Yoshida gives the sphere curvature tensor in terms of angular momentum 3-j coefficients. Lukatskii treats n-tori, including dimension three according to his retrospective on p. 236. I could verify the torus publication but could not check the full range of its curvature formula.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Yoshida, Riemannian curvature on the group of area-preserving diffeomorphisms (motions of fluid) of 2-sphere, Physica D 100 (1997), 377–389",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167278996001923",
+        "locator": "Abstract, explicit tensor components for S²."
+      },
+      {
+        "citation": "A. M. Lukatskii, On the curvature of the group of measure-preserving diffeomorphisms of an n-dimensional torus, Russian Math. Surveys 36:2 (1981), 179–180",
+        "url": "https://doi.org/10.1070/RM1981v036n02ABEH002612",
+        "locator": "pp. 179–180, n-torus announcement. Scope of the calculation taken from the author’s book comment."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The tensor gives a way to compare how individual fluid modes contribute to instability."
 }

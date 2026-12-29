@@ -21,14 +21,20 @@
     "note": "Khesin cites the antidynamo paper and a hydrodynamics survey without settling the requested asymptotics and uniqueness in the comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Chicone and Latushkin exhibit a growing eigenmode of the diffusive induction operator for geodesic flow on the unit tangent bundle of a closed surface of constant negative curvature at sufficiently small diffusivity. This supplies explicit long-time behavior for magnetic flux forms. The growth result does not settle uniqueness of stationary representatives in each class for general forms and flows.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Chicone and Y. Latushkin, The geodesic flow generates a fast dynamo: an elementary proof, Proc. Amer. Math. Soc. 125 (1997), 3391–3396",
+        "url": "https://doi.org/10.1090/S0002-9939-97-04187-7",
+        "locator": "pp. 3394–3395, invariant two-dimensional space and positive eigenvalue for k < 0."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Zero eigenmodes of the induction operator are the relevant objects for stationary uniqueness, even in flows with growing modes."
 }

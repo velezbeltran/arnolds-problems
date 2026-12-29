@@ -21,14 +21,35 @@
     "note": "Sevryuk’s comment on 1988-6 reports smooth vector fields with arbitrarily fast growth, leaving the analytic restriction unaddressed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "This is an inference from Asaoka’s map theorem via the standard unit-time suspension. The analytic torus map gives a compact analytic mapping torus, since the gluing (x,t) ↦ (f(x),t−1) is analytic and preserves the vertical vector field. Each hyperbolic orbit of least period n gives an isolated cycle of period n with transverse return map fⁿ. Asaoka’s hyperbolic point count exceeds 2^(n²) along a subsequence, hence at T = n+1 there are more than 2^(n²)/n distinct cycles. This uses the 2017 density theorem, superseding the 2016 generic-family formulation. The date bounds the availability of the map result, with no separate priority claim for the flow consequence.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2017,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, Comm. Math. Phys. 356 (2017), 1–17",
+        "url": "https://doi.org/10.1007/s00220-017-2972-0",
+        "locator": "Theorem 1.1, real-analytic Hamiltonian torus diffeomorphisms."
+      },
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, revised preprint (2017)",
+        "url": "https://arxiv.org/pdf/1603.08639",
+        "locator": "Theorem 1.1, preceding least-period definition and following choice of sequence and Baire caveat."
+      },
+      {
+        "citation": "M. Asaoka, Fast growth of the number of periodic points in generic families of two-dimensional real-analytic area-preserving diffeomorphisms, first preprint (2016)",
+        "url": "https://arxiv.org/abs/1603.08639v1",
+        "locator": "Abstract and version history for the earlier formulation."
+      },
+      {
+        "citation": "M. Hutchings and M. Sullivan, The periodic Floer homology of a Dehn twist, Algebr. Geom. Topol. 5 (2005)",
+        "url": "https://arxiv.org/pdf/math/0410059",
+        "locator": "Equation (1) and §2, p. 305, identification of irreducible periodic orbits with embedded circles tangent to the suspension flow."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The hyperbolic portion of the count alone gives isolated cycles, avoiding questions about isolation of elliptic trajectories."
 }

@@ -23,14 +23,20 @@
     "note": "Davydov gives a finite classification for the boundary of the closure of a generic reachable set on a closed surface."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For generic systems in dimension two the boundary of the attainable set is smooth apart from isolated singularities on a finite list. This surface result does not supply a classification in arbitrary dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, A. A. Davydov, V. A. Vassiliev and V. M. Zakalyukin, Mathematical Models of Catastrophes. Control of Catastrophic Processes, IIASA RP-06-007 (2006 reprint)",
+        "url": "https://pure.iiasa.ac.at/id/eprint/8095/1/RP-06-007.pdf#page=43",
+        "locator": "PDF p. 43, discussion of attainable sets for two-dimensional systems."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Higher-dimensional boundaries can have singular loci of positive dimension."
 }

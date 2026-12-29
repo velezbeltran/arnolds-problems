@@ -10,18 +10,24 @@
     "page": 37,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks about both the action and subgroup detection without providing a result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search on marked singularities, mixed Hodge structures and monodromy led to Hertling’s μ-constant monodromy groups. Their preservation of the Seifert form and classical monodromy does not specify how the full discriminant-complement group moves the Hodge filtration or which subgroups of π₁ can be recognized.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Hertling, μ-constant monodromy groups and marked singularities, Ann. Inst. Fourier 61 (2011)",
+        "url": "https://doi.org/10.5802/aif.2789",
+        "locator": "Abstract, automorphisms arising from μ-constant families and the marked moduli problem."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The stabilizer of the Hodge filtration could distinguish loops with similar actions on the intersection lattice."
 }

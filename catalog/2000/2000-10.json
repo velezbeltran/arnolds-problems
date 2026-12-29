@@ -1,7 +1,7 @@
 {
   "id": "2000-10",
   "title": "Phase transitions in optimal control",
-  "statement": "Determine how the optimal long-time average of a smooth objective can lose smoothness as a compact control system varies, with the initial point fixed or optimized.",
+  "statement": "How do optimal controls and the maximal long-time mean of a smooth objective lose smoothness in families with compact state and control manifolds, for a fixed initial state or when optimizing over it?",
   "topics": [
     "optimal control",
     "dynamical systems"
@@ -24,14 +24,20 @@
     "note": "Sevryuk points to Arnold’s work on mean optimization and the example that motivated it. The comment does not give a classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes jumps in the first or second derivative of the optimal mean for generic one-parameter families with restricted strategies. He explicitly cautions that even on the circle this need not describe optimization over all controls. This leaves the general strategy and value singularities for fixed or optimized initial conditions unresolved by that result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Optimization in Mean and Phase Transitions in Controlled Dynamical Systems, Funct. Anal. Appl. 36 (2002), 83–92",
+        "url": "https://doi.org/10.4213/faa186",
+        "locator": "Theorem 2 and the discussion on p. 90 limiting its scope to special admissible strategies."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The circle case already tests whether allowing arbitrary controls changes the list of singularities."
 }

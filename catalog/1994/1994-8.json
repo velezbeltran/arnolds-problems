@@ -21,14 +21,25 @@
     "note": "Tabachnikov reports upper bounds in terms of HOMFLY and Kauffman polynomials for links in the plane’s contact-element space."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the plane’s contact-element space, identified with the contact solid torus J¹(S¹), the Kauffman bound is tb(L) ≤ −degₐ F_L in Lavrov and Rutherford’s conventions. Chmutov, Goryunov and Murakami also bound the minimum Bennequin–Tabachnikov number for regular representatives via HOMFLY. These results do not supply a formula for every base surface.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Lavrov and D. Rutherford, Generalized normal rulings and invariants of Legendrian solid torus links, Pacific J. Math. 258 (2012)",
+        "url": "https://msp.org/pjm/2012/258-2/pjm-v258-n2-p08-s.pdf",
+        "locator": "§2, equation (2.4), attribution and degree convention for the solid torus."
+      },
+      {
+        "citation": "S. Chmutov, V. Goryunov and H. Murakami, Regular Legendrian knots and the HOMFLY polynomial of immersed plane curves, Math. Ann. 317 (2000), 389–413",
+        "url": "https://doi.org/10.1007/s002080000057",
+        "locator": "Theorem 5.4, regular representatives in ST*ℝ²."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A general surface formulation has to accommodate nontrivial knot homology and the framing convention."
 }

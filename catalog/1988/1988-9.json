@@ -21,14 +21,25 @@
     "note": "Vassiliev identifies the stable limit with the loop space of Sᵏ for fixed codimension k ≥ 2 via jet embeddings."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "In the stabilization sense specified by Vassiliev, for k ≥ 2 the jet map from monic real polynomials without a real root of multiplicity at least k + 1 to ΩSᵏ induces isomorphisms on homotopy groups in a range growing with degree. Kozlowski and Yamaguchi classify the finite-degree models. This concerns convergence in each fixed dimension, without eventual equality of the entire finite-degree homotopy types. The earlier publication date is from Vassiliev’s attribution.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1989,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, comment on 1988-9, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 471–472, stable range and reference [4], Topology of spaces of functions without compound singularities, Functional Analysis and Its Applications 23 (1989), 277–286."
+      },
+      {
+        "citation": "A. Kozlowski and K. Yamaguchi, Topology of complements of discriminants and resultants, J. Math. Soc. Japan 52 (2000)",
+        "url": "https://doi.org/10.2969/jmsj/05240949",
+        "locator": "Abstract, finite-dimensional models for sphere loop spaces from monic polynomials avoiding n-fold real roots."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The growth of the stable range provides a quantitative comparison between polynomial spaces and the limiting loop space."
 }

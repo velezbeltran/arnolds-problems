@@ -32,14 +32,20 @@
     "note": "Bogatyi surveys the equihedral tetrahedron theorem and its history. The statement itself suggests a development of the faces."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Hajja and Saidi prove Bang’s theorem for a nonplanar tetrahedron. The congruent faces give the three opposite-edge equalities. They identify a proof by Brown in 1926, which supplies an upper bound without dating Bang’s original result.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1926,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "M. Hajja and F. Saidi, A Note on Bang’s Theorem on Equifacial Tetrahedra, Journal for Geometry and Graphics 8 (2004), 163–169",
+        "url": "https://www.heldermann-verlag.de/jgg/jgg08/j8h2hajj.pdf",
+        "locator": "P. 166, Corollary 2 after Theorem 1. Reference [1] identifies B. H. Brown, A theorem of Bang, isosceles tetrahedra, American Mathematical Monthly 33 (1926), 224–226."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The result depends on dimension. Equal facet measures allow incongruent facets in higher dimensions."
 }

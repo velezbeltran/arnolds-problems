@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment on p. 377 identifies Arnold and Oleinik’s Problem 9 and gives no calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Lönne’s 2006 preprint presents the fundamental group of the projective discriminant complement by generators and relations. Beauville determines the integral middle-dimensional monodromy image in even and odd dimensions. This answers the question in terms of the group and its homological image. I have not verified publication or priority for the presentation.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2006,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Lönne, Fundamental Groups of Spaces of Smooth Projective Hypersurfaces, preprint (2006)",
+        "url": "https://arxiv.org/abs/math/0608346",
+        "locator": "Theorem 1.1 and Main Theorem, projective parameter space and graph presentation."
+      },
+      {
+        "citation": "A. Beauville, Le groupe de monodromie des familles universelles d’hypersurfaces et d’intersections complètes, Lecture Notes in Math. 1194 (1986), 8–18",
+        "url": "https://math.univ-cotedazur.fr/u/beauvill/pubs/mono.pdf",
+        "locator": "Introduction and §§2–3, integral middle homology in even and odd dimensions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Comparing generators with their action on vanishing cycles isolates information lost in homology."
 }

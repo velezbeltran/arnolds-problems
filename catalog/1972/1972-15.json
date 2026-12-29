@@ -9,18 +9,24 @@
     "page": 13,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes an equivalence without specifying the acting group or supplying a proof."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for simple orbits, adjacency and modality located Greuel and Nguyen’s description via dimensions of quotients of strata for algebraic group actions. This detects nearby families with moduli. I could not verify that the proposed criterion using codimensions of individual orbits and their unions is equivalent in the intended setting.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G.-M. Greuel and H. D. Nguyen, Right simple singularities in positive characteristic, arXiv preprint (2012)",
+        "url": "https://arxiv.org/pdf/1206.3742",
+        "locator": "Definition 2.1 and Remark 2.2, modality and closure of unions of strata."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The dimension of a family of orbits can exceed the dimension of every orbit it contains."
 }

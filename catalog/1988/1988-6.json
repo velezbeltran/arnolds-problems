@@ -42,14 +42,20 @@
     "note": "Kozlovskii gives an analytic torus diffeomorphism whose circle intersections exceed any prescribed sequence along a subsequence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kozlovskii constructs an analytic diffeomorphism of the two-torus for which one circle and its iterates have intersection counts exceeding a prescribed sequence along a subsequence. This rules out any exponential majorant. The example does not assert a lower bound for every sufficiently large iterate.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1992,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "O. S. Kozlovskii, The dynamics of intersections of analytic manifolds, Dokl. Math. 45 (1992), 425–427",
+        "url": "https://www.mathnet.ru/eng/dan5565",
+        "locator": "Theorem 1, Russian original p. 823. The construction sets both test curves equal to the same coordinate circle."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The mechanism allows rapid intersection growth even with the two test circles identical."
 }

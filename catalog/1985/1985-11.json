@@ -20,14 +20,25 @@
     "note": "Vassiliev’s comment on 1979-4 explains that vanishing first Chern class implies existence of a spin structure, while the converse fails."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Under Vassiliev’s interpretation, vanishing c₁ suffices for a spin structure while w₂ can vanish without c₁ vanishing. On a Riemann surface the choice of a spin structure can be expressed through a square root of the canonical bundle. This does not establish a correspondence for Khesin’s alternative orientation by a meromorphic form in polar homology.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. A. Khesin and V. A. Vassiliev, comment on 1979-4, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 370–371, separate polar and characteristic-class interpretations."
+      },
+      {
+        "citation": "G. Buss, Families of Line Bundles over Riemann Surfaces, their Sections, and their Degenerations, MPI preprint 72 (2009)",
+        "url": "https://webdoc.sub.gwdg.de/ebook/serien/e/MPI_Math_Nat/preprint2009_72.pdf",
+        "locator": "Pages 12–13, square roots of the canonical factor and spin structures."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An obstruction to existence and a choice of spin lift carry different information."
 }

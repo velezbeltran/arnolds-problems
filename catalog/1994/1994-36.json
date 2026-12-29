@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The five-wave example illustrates the Hamiltonian. The comment cites an earlier formulation without answering either question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Maltsev’s dihedral symmetry result allows open level lines at at most one energy. Away from it the size bound depends on energy. At the exceptional energy his alternative allows arbitrarily large closed components, with no prescribed interior point. I did not verify his hypotheses on the full phase family for each polygon, or find a uniform bound about the origin or an unbounded orbit for the specified phase.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Ya. Maltsev, On the Novikov problem for dihedral symmetry potentials, arXiv preprint (2025)",
+        "url": "https://arxiv.org/pdf/2505.07657",
+        "locator": "§II, p. 3, irrationality and singularity assumptions, and p. 6 before §III, energy-dependent diameter bound and alternative."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Large loops elsewhere in the plane need not surround the symmetry center."
 }

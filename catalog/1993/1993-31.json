@@ -17,18 +17,24 @@
     "related": [
       "1981-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The cross-reference to Khesin on 1981-18, p. 404, reports ideal L² dynamos on arbitrary manifolds and comments on the disk construction. It does not detail the proposed adaptation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Khesin prove exponential magnetic energy growth for an ideal flow with a stagnation point having a unique positive eigenvalue. Sampling the flow at integers gives the discrete growth in the question. Their local stretching argument addresses the dynamo objective, while a specific extension of Herman’s disk construction to a volume-preserving ball map was not verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998), Chapter V",
+        "url": "https://www.math.toronto.edu/khesin/papers/5dyn.pdf",
+        "locator": "Problem 1.5 and Theorem 1.7 with Remark 1.8, pp. 277–281, discrete formulation and nondissipative growth."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Local exponential energy growth and positive Lyapunov exponents throughout a domain impose different demands."
 }

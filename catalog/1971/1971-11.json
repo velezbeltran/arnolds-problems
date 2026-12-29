@@ -26,14 +26,20 @@
     "note": "Lukatskii surveys upper bounds for maximal attractors of two-dimensional flows, leaving the requested range of lower bounds unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a fixed smooth bounded simply connected planar domain with Dirichlet conditions, a 2025 preprint compares an O(G) global attractor dimension upper bound with examples of order at least G^(2/3) in the standard Grashof number. The fractal upper bound also bounds Hausdorff dimension. The displayed fractal lower bound alone does not imply a Hausdorff lower bound. The forcing parameter scales like the comment’s R on a fixed domain, distinct from a velocity-based Reynolds number. Minimal attractors and general dimensions are outside this comparison.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Kostianko, A. Ilyin, D. Stone and S. Zelik, Multi-vortices and lower bounds on the attractor dimensions for 2D Navier–Stokes equations, preprint (2025)",
+        "url": "https://arxiv.org/abs/2507.04645",
+        "locator": "Pages 5–7, Case I, (1.4)–(1.5) and comparison following them."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Compare unstable manifold lower bounds with Hausdorff estimates under a common forcing normalization."
 }

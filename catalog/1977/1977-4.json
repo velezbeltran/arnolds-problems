@@ -21,14 +21,20 @@
     "note": "Gusein-Zade attributes the classification in the presence of a singular boundary to Lyashko."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gusein-Zade identifies Lyashko’s classification as the solution on p. 347. I verified the original publication for a singular boundary. I could not confirm that the classification applies to every other fixed algebraic subvariety allowed by the parenthetical extension, so the broader scope remains uncertain.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. V. Lyashko, Classification of critical points of functions on a manifold with singular boundary, Functional Analysis and Its Applications 17 (1983), 187–193",
+        "url": "https://www.mathnet.ru/eng/faa1552",
+        "locator": "pp. 187–193, singular-boundary case identified by Gusein-Zade in the comment on 1977-4."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The choice of transformations preserving the boundary controls which nearby functions count as equivalent."
 }

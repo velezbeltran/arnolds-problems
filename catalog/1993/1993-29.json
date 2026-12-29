@@ -20,14 +20,25 @@
     "note": "Glutsyuk reports the planar Markus–Yamabe theorem and counterexamples in every dimension from three onward."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Bernat and Llibre gave an analytic counterexample in dimension four, cited as a 1994 preprint by Cima and collaborators and published in 1996. The 1988 argument of Barabanov had a gap according to Glutsyuk (p. 544). Cima and collaborators give polynomial counterexamples in every dimension at least three, while the plane satisfies the conjecture. The printed “1955” for Glutsyuk’s three-dimensional example conflicts with the surrounding 1995 chronology and is not used.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1994,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J. Bernat and J. Llibre, Counterexample to Kalman and Markus-Yamabe conjectures in dimension larger than 3, Dyn. Contin. Discrete Impuls. Syst. 2 (1996), 337–379",
+        "url": "https://mat.uab.cat/~gsd-uab/published?start=2240&view=publications",
+        "locator": "Four-dimensional counterexample. The 1994 preprint is cited in [2] of the following author manuscript."
+      },
+      {
+        "citation": "A. Cima, A. van den Essen, A. Gasull, E. Hubbers and F. Mañosas, A polynomial counterexample to the Markus-Yamabe conjecture, Adv. Math. 131 (1997), 453–457, author manuscript",
+        "url": "https://www.cs.ru.nl/E.Hubbers/pubs/yamabe.pdf",
+        "locator": "Introduction and [2] for the earlier example, Theorem 1.1 for the continuous system in n ≥ 3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The polynomial examples separate a pointwise Jacobian condition from global control of trajectories even when the eigenvalues are constant."
 }

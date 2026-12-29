@@ -28,14 +28,20 @@
     "note": "Sevryuk explains long-time stability under steepness assumptions and refinements near resonances. These estimates concern restricted time scales and systems."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For analytic near-integrable Hamiltonians with a steep integrable part, Nekhoroshev stability bounds action drift by a positive power of ε over exponentially long times, including off invariant tori. This covers every fixed polynomial time scale in that class. It does not give the proposed comparison with a general order-s evolution equation without the stability hypotheses.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Guzzo, L. Chierchia and G. Benettin, The Steep Nekhoroshev’s Theorem, arXiv (2014)",
+        "url": "https://arxiv.org/abs/1403.6776",
+        "locator": "Theorem 1, confinement of actions and time of stability for n ≥ 3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Steepness gives a benchmark for how long averaging should remain accurate near resonances."
 }

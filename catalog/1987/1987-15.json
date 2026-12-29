@@ -10,18 +10,24 @@
     "page": 62,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The proposed interpretation of the Hopf invariant as a signed zero frequency is itself part of the question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Abbondandolo and Figalli use the Maslov index of transported vertical Lagrangian spaces per unit time for Hamiltonians on cotangent bundles. They obtain an almost-everywhere asymptotic index under integrability assumptions for invariant measures. This supplies a mean oscillation invariant in that setting but does not identify the asymptotic Hopf invariant with signed zero counts.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Abbondandolo and A. Figalli, Invariant measures of Hamiltonian systems with prescribed asymptotic Maslov index, arXiv version (2007, revised 2008)",
+        "url": "https://arxiv.org/abs/0710.0067",
+        "locator": "§2, construction and Theorem 2.1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison would need to specify the reference direction and sign used for normal variational zeros."
 }

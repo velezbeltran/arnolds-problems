@@ -24,14 +24,20 @@
     "note": "Bogaevsky describes light hypersurface singularities for variational systems and normal forms near conic points with generic contact structures."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevskiĭ treats linear short waves in the plane under a hyperbolic variational principle, describing transformation fronts and ray scattering at conic singularities of the characteristic hypersurface. This leaves higher degeneracies and general symmetric hyperbolic systems outside the result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Bogaevskiĭ, Singularities of the propagation of short waves on the plane, Sbornik: Mathematics 186 (1995), 1581–1597",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=84&wshow=paper",
+        "locator": "Abstract on p. 1581 and formal models on p. 1588."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Conic points provide a local model for how multiple characteristic speeds alter propagation."
 }

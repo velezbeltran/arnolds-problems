@@ -30,14 +30,20 @@
     "note": "Arnold credits Varchenko and Karpushkin with progress on oscillatory integrals and Vassiliev and Baryshnikov with saddle-point results."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Greenblatt gives estimates uniform under linear perturbations, including nearly sharp decay for nondegenerate Newton data in a restricted range. These estimates do not determine the largest unavoidable index for every parameter count or provide a general saddle-point extension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Greenblatt, Oscillatory integrals and weighted gradient flows, arXiv manuscript, 2024",
+        "url": "https://arxiv.org/abs/2403.12751",
+        "locator": "Theorem 1.1 and §2, application to Newton-nondegenerate phases with index below 1/2."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Uniformity in linear perturbations controls Fourier decay but leaves more general unfoldings to analyze."
 }

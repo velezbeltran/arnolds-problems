@@ -1,7 +1,7 @@
 {
   "id": "1993-45",
   "title": "Reconstruction from a Lagrangian collar",
-  "statement": "Does the differential near the boundary of a ball containing all critical points determine the manifold, and when can two manifolds share identical functions on such balls?",
+  "statement": "For a Morse function on a connected compact manifold, does its differential on a collar of a ball containing all critical points determine the manifold? Which pairs of manifolds admit functions agreeing on such balls?",
   "topics": [
     "symplectic geometry",
     "Morse theory"
@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment cites the 1993 formulation on p. 272 without answering reconstruction or the question about pairs of manifolds."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for noncritical extensions of Morse germs found Seigneur’s necessary homological condition for filling a sphere collar by a ball when the boundary restriction is Morse. Here the unknown complement of the ball of critical points can have arbitrary topology. I found no classification of such fillings or of pairs sharing the entire critical-point ball.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Seigneur, Extending functions from a neighborhood of the sphere to the ball, preprint (2018)",
+        "url": "https://arxiv.org/abs/1805.06840",
+        "locator": "Introduction and Theorem 3.1, necessary condition for a noncritical extension over a standard ball."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The normal derivative at boundary critical points supplies information about how level sets can change across a filling."
 }

@@ -10,18 +10,29 @@
     "page": 58,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The preceding problem specifies the isotopy class. Neither entry counts components when the Hamiltonian also varies."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnaud proves that an invariant Lagrangian Hamiltonianly isotopic to the zero section for a Tonelli flow is a graph. Dimitroglou Rizell, Goodman and Ivrii establish the needed isotopy in T*𝕋² for closed exact Lagrangians. These results constrain the torus in the exact Tonelli case. I did not verify a component count for the full space of pairs, including nonexact tori and the level constraint along deformations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M.-C. Arnaud, On a theorem due to Birkhoff, arXiv version (2010)",
+        "url": "https://arxiv.org/pdf/1004.0028",
+        "locator": "Introduction, graph theorem under Hamiltonian isotopy and Tonelli hypotheses."
+      },
+      {
+        "citation": "G. Dimitroglou Rizell, E. Goodman and A. Ivrii, Lagrangian isotopy of tori in S² × S² and ℂP², arXiv version (2016)",
+        "url": "https://arxiv.org/abs/1602.08821",
+        "locator": "Abstract, nearby Lagrangian theorem for T*𝕋²."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The deformation must keep the Hamiltonian fibrewise convex and constant on the moving torus."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1982-17",
   "title": "A real harmonic analogue of mixed Hodge theory",
-  "statement": "Find growth conditions or filtrations selecting canonical harmonic representatives of relative homology classes for domains bounded by algebraic hypersurfaces.",
+  "statement": "For domains cut out by generic algebraic hypersurfaces, seek a filtration selecting canonical harmonic representatives of relative homology classes and ask whether a real mixed Hodge structure results. The model is a Dirichlet problem between branches of a hyperbola with a condition at infinity.",
   "topics": [
     "analysis",
     "algebraic geometry"
@@ -19,14 +19,20 @@
     "note": "The editors point to Vainshtein and Shapiro for quadrics, leaving the general algebraic hypersurface problem unassessed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for harmonic representatives on hyperbolic algebraic domains, relative cohomology and growth at infinity led to Vainshtein and Shapiro’s quadric work. The bibliographic record verifies the reference but did not establish which growth or uniqueness theorem applies. No filtration giving the proposed correspondence or real mixed Hodge structure for generic hypersurfaces was verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. D. Vainshtein and B. Z. Shapiro, Higher-dimensional analogs of the theorems of Newton and Ivory, Funct. Anal. Appl. 19 (1985), 17–20",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=faa&option_lang=eng&paperid=1332&wshow=paper",
+        "locator": "pp. 17–20, quadric reference identified on p. 417 of the book. Bibliographic verification only."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Even the hyperbola model requires a condition at infinity to select a solution from boundary data."
 }

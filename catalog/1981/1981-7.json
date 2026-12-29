@@ -20,14 +20,20 @@
     "note": "Ferrand reports weaker lower bounds and Damian’s proof of the full bound under restrictions on the fundamental group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hofer proves a lower bound by the cohomological category for intersections with the zero section on a compact base. That estimate need not give the requested minimum over smooth functions. The search did not establish the unrestricted critical-point bound, including degenerate intersections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Hofer, Lagrangian embeddings and critical point theory, Ann. Inst. H. Poincaré C 2 (1985), 407–462",
+        "url": "https://www.numdam.org/item/AIHPC_1985__2_6_407_0.pdf",
+        "locator": "Abstract, p. 407, lower bound c(M) for the zero section."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Bases where cohomological category falls below the minimum critical count distinguish the conjecture from weaker intersection estimates."
 }

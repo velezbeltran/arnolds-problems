@@ -1,7 +1,7 @@
 {
   "id": "1970-16",
   "title": "Algebraic detection of equilibrium stability",
-  "statement": "Are Lyapunov and asymptotic stability algebraically decidable, and when does an analytic Lyapunov function exist?",
+  "statement": "Are Lyapunov stability and asymptotic stability of an equilibrium of ẋ = v(x) in ℝⁿ algebraically trivial to decide? Does an analytic Lyapunov function exist?",
   "topics": [
     "dynamical systems"
   ],
@@ -14,18 +14,34 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The comment points to Arnold’s 1970 algebraic unsolvability result for Lyapunov stability, also listed at 1971-3. It gives no separate verdict on asymptotic stability or analytic Lyapunov functions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s polynomial family has a nonsemialgebraic stability boundary, obstructing a finite semialgebraic criterion. Ahmadi and El Khadir exhibit a globally asymptotically stable rational-coefficient planar polynomial field without even a local analytic Lyapunov function. The complexity lower bound for asymptotic stability does not by itself settle algebraic triviality for that part.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Algebraic unsolvability of the problem of Lyapunov stability and the problem of topological classification of singular points of an analytic system of differential equations, Functional Analysis and Its Applications 4 (1970)",
+        "url": "https://geodesic.mathdoc.fr/item/FAA_1970_4_3_a0/",
+        "locator": "Pages 173–180, Lyapunov stability result."
+      },
+      {
+        "citation": "A. A. Ahmadi and P. A. Parrilo, Stability of Polynomial Differential Equations: Complexity and Converse Lyapunov Questions, preprint (2013)",
+        "url": "https://arxiv.org/abs/1308.6833",
+        "locator": "Abstract and discussion of Arnold’s degree-five family on p. 7 distinguish complexity from algebraic unsolvability."
+      },
+      {
+        "citation": "A. A. Ahmadi and B. El Khadir, A Globally Asymptotically Stable Polynomial Vector Field with Rational Coefficients and no Local Polynomial Lyapunov Function, preprint (2018)",
+        "url": "https://arxiv.org/abs/1803.06087",
+        "locator": "Abstract, degree-seven example explicitly excludes local analytic functions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Distinguishing semialgebraic criteria from computational complexity clarifies what a negative stability result would need to prove."
 }

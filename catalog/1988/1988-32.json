@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment traces this special case to §3°, II.C of Arnold’s 1988 paper and supplies no orbit count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Cristofaro-Gardiner and Hutchings obtain two embedded orbits whenever the field is a Reeb field or a positive time change of one. Their theorem allows degeneracy. I found no reduction from the volume and acute-angle hypotheses alone to this contact case.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Cristofaro-Gardiner and M. Hutchings, From one Reeb orbit to two, Journal of Differential Geometry 102 (2016)",
+        "url": "https://arxiv.org/pdf/1202.4839",
+        "locator": "Abstract and §1, two embedded Reeb orbits for every contact form on a closed three-manifold."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Positive transversality to the Hopf contact planes does not itself specify a contact form whose Reeb direction is the given field."
 }

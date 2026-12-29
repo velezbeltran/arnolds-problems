@@ -21,14 +21,20 @@
     "note": "Kontsevich describes volume asymptotics of 6j-symbols and distinguishes these from exact geometric formulas."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Roberts proves the tetrahedral asymptotics of the classical 6j-symbol when all labels scale together. The oscillating Euclidean term involves the inverse square root of volume and the dihedral angles. This does not express individual symbols or Clebsch–Gordan coefficients as exact polyhedral volumes or lattice counts.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Roberts, Classical 6j-symbols and the tetrahedron, Geometry & Topology 3 (1999), 21–66",
+        "url": "https://arxiv.org/abs/math-ph/9812013",
+        "locator": "Page 23, Theorem 1, asymptotic formula for scaled admissible labels."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The oscillating sign in the asymptotic formula is an obstacle to a direct interpretation by ordinary lattice point counts."
 }

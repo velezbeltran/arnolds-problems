@@ -22,14 +22,25 @@
     "note": "Sedykh’s comment on 1972-12 gives a low-dimensional classification for the convex hull subproblem and examples with functional moduli."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Givental gives local models for generic obstacle ray systems. Bogaevsky’s preprint describes the convex hull of a generic compact smooth hypersurface in affine four-space, including two new isolated singularity types. Neither result ensures avoidance of infinite degeneracies for the entire minimum-time and reachability program or classifies convex hulls in all dimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian maps, Journal of Soviet Mathematics 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf",
+        "locator": "§6, Theorem 7 and corollary on generic obstacle ray systems."
+      },
+      {
+        "citation": "I. A. Bogaevsky, Singularities of convex hulls of smooth hypersurfaces, arXiv preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0302173",
+        "locator": "Abstract, four-dimensional ambient space and moduli of the two new types."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The appearance of moduli already in dimension four complicates any uniform list of generic singularities."
 }

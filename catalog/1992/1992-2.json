@@ -11,8 +11,8 @@
     "page": 81,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement lists the desired stratified boundary conditions, flag actions, characteristic-polynomial application and ADE extension. It gives no construction, and there is no separate comment."
   },
   "review": {
     "status": "partial",

@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment identifies Problem 9 of the 1976 collection and an addendum to its translation, without reporting a bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a real plane branch González Pérez and Risler report the sharp maximum of μ/2 compact ovals in a smoothing and construct maximal smoothings. This controls the compact part of a regular local level in that setting. It leaves the treatment of critical levels, restrictions on morsifications and general higher-dimensional germs unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. D. González Pérez and J.-J. Risler, Multi-Harnack smoothings of real plane branches, preprint (2008)",
+        "url": "https://arxiv.org/pdf/0808.0157v1",
+        "locator": "Introduction pp. 1–2, Risler’s sharp bound and the multi-parameter construction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Distinguish ovals from components meeting the Milnor sphere when comparing local bounds."
 }

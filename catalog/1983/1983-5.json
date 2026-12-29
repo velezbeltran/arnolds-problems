@@ -22,14 +22,20 @@
     "note": "Chmutov points to a nontrivial upper bound, examples and results for the case where every critical point is real."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a degree-d plane polynomial with isolated critical points Durfee bounds the index of its gradient at infinity by max(1,d−3). In the Morse case this bounds maxima plus minima minus saddles. It constrains the possible counts when all (d−1)² points are real but does not distinguish maxima from minima. I could not verify sharp counts across degrees and dimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. H. Durfee, The index of grad f(x,y), Topology 37 (1998), 1339–1361, preprint (1995)",
+        "url": "https://arxiv.org/pdf/alg-geom/9506002",
+        "locator": "Theorem 7.11, global upper bound for the gradient index."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The split between maxima and minima remains invisible to the planar gradient index."
 }

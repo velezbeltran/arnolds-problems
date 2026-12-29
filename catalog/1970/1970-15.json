@@ -44,14 +44,20 @@
     "note": "The contributors discuss Hurwitz spaces, connected components, braid actions and stratum multiplicities for meromorphic functions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lando and Zvonkine describe the cohomology algebra for a compactification of the rational-function space and relations among classes of its ramification strata. This treats genus zero and does not classify the topology of strata for an arbitrary fixed Riemann surface.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Lando and D. Zvonkine, Counting ramified coverings and intersection theory on spaces of rational functions I (Cohomology of Hurwitz spaces), arXiv preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0303218",
+        "locator": "Abstract and §3.2, stratification of the Hurwitz space."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Cohomology classes give computable incidence constraints even when the homotopy type of an individual stratum is unknown."
 }

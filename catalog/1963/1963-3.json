@@ -25,14 +25,20 @@
     "note": "Sevryuk surveys quantitative KAM estimates and the difficulties in reaching the full mass and distance regimes asked for here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kapela and Simó prove KAM stability around the equal-mass planar figure eight and two rotating eights. This gives positive-measure families near particular bounded three-body motions. It leaves arbitrary masses, general n and a breakup threshold for prescribed frequency unaccounted for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Kapela and C. Simó, Rigorous KAM results around arbitrary periodic orbits for Hamiltonian systems, Nonlinearity 30 (2017)",
+        "url": "https://ww2.ii.uj.edu.pl/~kapela/papers/kamstab.pdf",
+        "locator": "Abstract and §1, three-body applications and positive measure"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The figure eight gives a test for continuation in the mass ratios without assuming a hierarchy of distances."
 }

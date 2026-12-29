@@ -10,18 +10,24 @@
     "page": 100,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold asks about realization, stabilized diagrams, chambers, local-algebra formulas and complexification without giving a classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I searched for bifurcation chambers of parametrized plane germs, Arnold invariants of long curves and real morsifications. Chmutov discusses the Arf congruence for J⁻/2 and an integral extension for divides. That concerns real morsifications of plane equations. I could not verify the corresponding local-algebra formulas, chamber classification or complexification for versal deformations of parametrizations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Chmutov, An integral generalization of the Gusein-Zade–Natanzon theorem, preprint (2002)",
+        "url": "https://arxiv.org/pdf/math/0207238",
+        "locator": "p. 1, distinction between the immersed divide, its knot and the singularity of the defining function."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A first comparison would distinguish chambers of real parametrizations with identical double-point counts."
 }

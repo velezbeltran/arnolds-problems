@@ -20,14 +20,20 @@
     "note": "Vassiliev’s linked account of 1979-6 reports a real and complex codimension discrepancy on intersecting a μ-constant stratum with a fixed-multiplicity locus."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev and Serganova’s matroid construction gives unequal codimensions after intersecting a μ-constant stratum with a fixed-multiplicity locus. Vassiliev’s later account makes the modality conclusion conditional. This restricted discrepancy does not explain the usual equality or the prolonged double loci of the two named surfaces.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev and V. V. Serganova, On the number of real and complex moduli of singularities of smooth functions and realizations of matroids, Math. Notes 49 (1991), 15–20",
+        "url": "https://doi.org/10.1007/BF01137056",
+        "locator": "Matroid example, pp. 15–20. See the author’s qualification in Arnold’s Problems, p. 371, comment on 1979-6."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The example separates codimension in an auxiliary slice from modality in the entire deformation space."
 }

@@ -10,18 +10,24 @@
     "page": 69,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question gives no classification or equivalence conventions for superfunctions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Zakharevich gives a quadratic normal form for even functions near nondegenerate critical subsupermanifolds, including isolated nondegenerate points. Even coordinates carry a signature and odd coordinates occur in pairs. This leaves the list of degenerate simple germs unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Zakharevich, Localization and Stationary Phase Approximation on Supermanifolds, arXiv preprint (2017)",
+        "url": "https://arxiv.org/pdf/1701.01183",
+        "locator": "Theorem 4.2.1, Morse–Bott normal form for even functions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Degeneration of the odd quadratic part introduces cases invisible on the underlying ordinary manifold."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1976-12",
   "title": "Fewnomial topology bounds",
-  "statement": "Bound the topology of real polynomial zero sets in terms of expression complexity such as monomial count, extending Descartes’ rule to several variables.",
+  "statement": "A. G. Kushnirenko asks for bounds on the topology of real polynomial zero sets in several variables from the complexity of their formulas, exemplified by the number of monomials.",
   "topics": [
     "real algebraic geometry"
   ],
@@ -26,14 +26,25 @@
     "note": "The comments point to Khovanskii’s fewnomial bounds and Tabachnikov notes a counterexample to Itenberg and Roy’s proposed multivariate rule."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii bounds the total Betti number in terms of ambient dimension, codimension and monomial count, independent of degrees. This meets the stated goal for the complexity measure suggested by Kushnirenko. It does not assert sharpness or the stronger sign-counting conjecture mentioned in the comments. The monograph supplies an upper date bound only.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1991,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. G. Khovanskii, Fewnomials, Translations of Mathematical Monographs 88 (1991)",
+        "url": "https://doi.org/10.1090/mmono/088",
+        "locator": "Chapter 2, Theorems 4–5, as identified by Yakovenko on p. 376 of Arnold’s Problems."
+      },
+      {
+        "citation": "F. Bihan and F. Sottile, Betti number bounds for fewnomial hypersurfaces via stratified Morse theory, preprint (2008)",
+        "url": "https://arxiv.org/abs/0801.2554",
+        "locator": "Page 1, account of Khovanskii’s bounds in real space and the positive orthant. Theorem 1 treats smooth hypersurfaces in the positive orthant."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The dependence on support size makes the estimates useful even for polynomials of very high degree."
 }

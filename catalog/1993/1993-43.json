@@ -17,18 +17,24 @@
     "related": [
       "1993-41"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies the original question. Entov’s answer on p. 550 covers 1993-41 and 1993-42 without the extra unit-covector condition."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Entov’s Lagrangian collapse example removes cusps by surgery in the full cotangent bundle. Searches on optical Lagrangian cylinders and boundary rigidity did not verify that the replacement stays on |p| = 1 with both collars fixed, for either immersions or embeddings.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Entov, Surgery on Lagrangian and Legendrian Singularities, Geometric and Functional Analysis 9 (1999), 298–352, preprint (1997)",
+        "url": "https://arxiv.org/abs/dg-ga/9706005",
+        "locator": "Example 1.12, Corollary 1.7 and §6 address the unconstrained collapse."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The unit condition restricts the allowable deformations of the cylinder even where the ambient cotangent bundle admits cusp surgery."
 }

@@ -27,14 +27,25 @@
     "note": "Kharlamov reports Marin’s counterexamples using the positions of ovals relative to specially chosen real lines."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Fiedler constructs two maximal septics with the same complex orientation and different rigid isotopy types, distinguished by jumps in a pencil of lines. His proof also credits Marin for a different pair. Contrary to the impression from the book’s comparison with nonmaximal curves, Fiedler explicitly covers M-curves too. Viro cites a 1980 Marin paper rather than the book’s 1986 reference. The earlier priority is not independently established here.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1982,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "T. Fiedler, Pencils of lines and the topology of real algebraic curves, Izv. Akad. Nauk SSSR 46 (1982), English translation Math. USSR-Izv. 21 (1983), 161–170",
+        "url": "https://doi.org/10.1070/IM1983v021n01ABEH001647",
+        "locator": "Theorem 6, its proof and the following remark on Marin, p. 168."
+      },
+      {
+        "citation": "O. Ya. Viro, Progress in the topology of real algebraic varieties over the last six years, Russian Mathematical Surveys 41:3 (1986), 55–82",
+        "url": "https://www.mathnet.ru/eng/rm2078",
+        "locator": "§7, pp. 71–72 and reference [21] to A. Marin, Quelques remarques sur les courbes algébriques planes réelles, Publ. Math. Univ. Paris VII 9 (1980), 51–68."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Incidence with lines detects information lost in the oriented real scheme."
 }

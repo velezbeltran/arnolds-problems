@@ -25,14 +25,20 @@
     "note": "Khesin points to a discussion of Fock’s eigenvalue and eigenfunction asymptotics and comments by Shubin and King."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "On the circle, Faggionato and Gabrielli give an exact invariant density and a vanishing-noise logarithmic rate formula using a primitive on the cover, allowing nonzero drift period. This addresses a multivalued potential in one dimension. The estimates do not give a generic multidimensional limiting distribution with relative well weights and convergence asymptotics.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Faggionato and D. Gabrielli, A representation formula for large deviations rate functionals of invariant measures on the one dimensional torus, arXiv preprint (2010)",
+        "url": "https://arxiv.org/pdf/1001.5160",
+        "locator": "Proposition 2.1, formulas (2.3)–(2.5) and Theorem 2.3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Nonzero periods prevent simply normalizing the exponential of the potential on the manifold."
 }

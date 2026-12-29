@@ -1,7 +1,7 @@
 {
   "id": "1988-27",
   "title": "Magnetic return maps near a flat torus",
-  "statement": "Show that the Poincaré map of positive magnetic motion on a nearly flat torus remains homologous to the identity.",
+  "statement": "For unit-speed motion with prescribed smooth positive geodesic curvature on a Riemannian two-torus, show that the return map on a fixed-angle section is Hamiltonian (“homologous to the identity”) for metrics sufficiently close to flat.",
   "topics": [
     "magnetic flows",
     "symplectic geometry"
@@ -15,18 +15,34 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement gives transversality and the Hamiltonian return map for the flat metric. The comment identifies the source but supplies no argument for nearby metrics."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s “homologous” requires the Hamiltonian property. Ginzburg and Gürel report it for sufficiently low energy, corresponding to a strong field at unit speed. For torus systems invariant under one circle action, Asselle and Benedetti obtain a return shear whose displacement is the derivative of a periodic function when their first integral has no critical points. Neither covers all fixed positive fields at unit speed for arbitrary metrics close to flat.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. L. Ginzburg and B. Z. Gürel, The Conley Conjecture and Beyond, Arnold Mathematical Journal 1 (2015), 299–337",
+        "url": "https://doi.org/10.1007/s40598-015-0017-3",
+        "locator": "Page 324, torus argument using transverse horizontal sections at small energy."
+      },
+      {
+        "citation": "L. Asselle and G. Benedetti, Integrable magnetic flows on the two-torus: Zoll examples and systolic inequalities, preprint (2019)",
+        "url": "https://arxiv.org/abs/1909.13821",
+        "locator": "Page 8, first-return formula preceding Lemma 3.6 and the identity Δ = dS/dI."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1972-33, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 285, footnote 1 clarifies the term homologous to the identity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A flux calculation for metrics breaking the torus symmetry would address the gap between homotopy and Hamiltonian isotopy."
 }

@@ -21,14 +21,20 @@
     "note": "Sedykh’s comment on 1972-3 reports a topological smoothing theorem for generic extrema in arbitrary parameter dimension."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a smooth family in general position on a locally trivial fibration with compact fibre, Matov proves that each maximum germ is topologically regular or Morse. This gives local normal forms in arbitrary parameter dimension. Arbitrary nongeneric maxima and global topology are beyond this result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Matov, The topological classification of germs of the maximum and minimax functions of a family of functions in general position, Russian Math. Surveys 37:4 (1982), 127–128",
+        "url": "https://doi.org/10.1070/RM1982v037n04ABEH003952",
+        "locator": "§2, Theorem 1 on maxima, with the definition of C-Morse."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A topological Morse model for a nonsmooth maximum allows changes in sublevel topology to be studied through local indices."
 }

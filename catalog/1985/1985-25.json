@@ -10,18 +10,24 @@
     "page": 58,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks for the stratification and bifurcation diagrams without describing any strata."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on univalence boundaries, cusps and double points found a tree classification of extremal rational functions univalent on the exterior disk. Maximizing singularities in that finite-dimensional family does not describe the small-codimension strata of holomorphic disk maps or their bifurcations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Lazebnik, N. G. Makarov and S. Mukherjee, Univalent Polynomials and Hubbard Trees, arXiv preprint (2019)",
+        "url": "https://arxiv.org/abs/1908.05813",
+        "locator": "Abstract and §1.2, exterior disk and maximal cusp and double-point assumptions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separate loss of local injectivity at the circle from contact between images of distinct boundary points."
 }

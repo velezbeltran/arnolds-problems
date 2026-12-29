@@ -20,14 +20,25 @@
     "note": "Arnold credits Kushnirenko and Gabrielov with solving the problem on geometric formulas for modality and related invariants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kouchnirenko gives the Newton volume formula for the Milnor number under nondegeneracy and the plane right-modality rule. Kerner explicitly identifies the latter with Arnold’s conjecture and states the count of lattice points on or below the diagram with both coordinates at least two. The date bounds the named formulas, without assigning priority for each invariant suggested by the question.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1976,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. G. Kouchnirenko, Polyèdres de Newton et nombres de Milnor, Invent. Math. 32 (1976), 1–31",
+        "url": "https://doi.org/10.1007/BF01389769",
+        "locator": "Introduction and §1 on Milnor numbers, Proposition 7.2 on modality as identified by Kerner."
+      },
+      {
+        "citation": "D. Kerner, On some generalizations of Newton non-degeneracy for hypersurface singularities, arXiv preprint (2008, revised 2010)",
+        "url": "https://arxiv.org/pdf/0807.5135",
+        "locator": "p. 1, references to Arnold §9.9 and Kouchnirenko, and §5.5, p. 15."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The lattice count makes it possible to compare the number of moduli with the Milnor number directly on a Newton diagram."
 }

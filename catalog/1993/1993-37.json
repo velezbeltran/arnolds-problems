@@ -1,7 +1,7 @@
 {
   "id": "1993-37",
   "title": "Quasiconvexity in projective three-space",
-  "statement": "Must every closed connected nonconvex locally hyperbolic surface in ℝP³ separate two projective subspaces and cross every line joining them exactly twice?",
+  "statement": "Must every smooth closed connected nonconvex surface in ℝP³ with everywhere nondegenerate second fundamental form separate two projective lines and meet every line joining them exactly twice?",
   "topics": [
     "projective geometry",
     "differential geometry"
@@ -18,18 +18,24 @@
       "1987-4",
       "1990-4"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The historical reference and pointers to 1987-4 and 1990-4 do not supply the two-intersection conclusion for projective surfaces."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii and Novikov formulate the two-intersection property in Conjecture 1. Searching for the signature (1,1) projective case led to their affine results. The positive theorem has prescribed conical asymptotics and the counterexample has different ends. Neither settles the closed projective surface question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Khovanskii and D. Novikov, On affine hypersurfaces with everywhere nondegenerate second quadratic form, Moscow Mathematical Journal 6 (2006), 135–152",
+        "url": "https://www.math.toronto.edu/askold/2006-MMJ-1-Khovanskii-Novikov.pdf",
+        "locator": "Conjecture 1 on p. 136 and the affine hypotheses of Theorems 1–3 on p. 137."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Even finding a line on each side leaves the intersection multiplicities of all joining lines to control."
 }

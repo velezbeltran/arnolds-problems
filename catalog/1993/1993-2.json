@@ -1,7 +1,7 @@
 {
   "id": "1993-2",
   "title": "Plane-curve invariants and Wilson loops",
-  "statement": "Do the invariants J⁺ and St relate to the polynomial and exponential dependence of Wilson-loop asymptotics on the areas enclosed by the curve?",
+  "statement": "G. Moore asks how the plane-curve invariants J⁺, J⁻ and St relate to area polynomials and their exponents in the dual asymptotics of Wilson loops.",
   "topics": [
     "plane curves",
     "mathematical physics"
@@ -14,14 +14,25 @@
     "note": "The printed entry credits Polyak with a solution in 1997."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Polyak and Reshetikhin report a relation between two-dimensional Yang–Mills theory with Wilson loops and J⁺. Polyak’s publication list confirms the 1997 chapter. The abstract does not specify the roles of J⁻ and St or identify all the area polynomials and exponents. I could not independently verify the full scope of the book’s attribution.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Polyak and N. Reshetikhin, On 2D Yang-Mills theory and invariants of links, Mathematical Physics Studies 20 (1997), 223–248",
+        "url": "https://www.researchgate.net/publication/2310175_Yang-Mills_Theory_And_Invariants_Of_Links",
+        "locator": "Author abstract, Wilson loops and J⁺."
+      },
+      {
+        "citation": "M. Polyak, Curriculum vitae and publications (2013)",
+        "url": "https://polyak.net.technion.ac.il/files/2021/05/vita13.pdf",
+        "locator": "p. 7, publication 11, authors and chapter details."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The behavior under a single self-tangency or triple point could distinguish which curve invariants enter the area dependence."
 }

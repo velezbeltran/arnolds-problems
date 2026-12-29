@@ -20,14 +20,20 @@
     "note": "Goryunov credits Matov with classifications of both unimodal and bimodal boundary singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Matov’s 1980 note completes the unimodal classification for complex function germs with a marked boundary critical point. It credits Arnold with the case of boundary restriction of corank one, lists stable normal forms at corank two and excludes higher corank. This predates the 1981 papers cited by Goryunov.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1980,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Matov, Unimodal germs of functions on a manifold with a boundary, Funct. Anal. Appl. 14 (1980), 55–57",
+        "url": "https://doi.org/10.1007/BF01078424",
+        "locator": "Introduction and §2, Theorems 1 and 3, on the corank of the boundary restriction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The boundary constrains allowed coordinate changes and creates additional normal forms."
 }

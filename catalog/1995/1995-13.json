@@ -1,7 +1,7 @@
 {
   "id": "1995-13",
   "title": "Jacobi’s four-cusp conjecture",
-  "statement": "Does the first conjugate locus of a point on a typical ellipsoid have exactly four cusps?",
+  "statement": "Does the first conjugate locus of every pole on a typical ellipsoid have exactly four cusps?",
   "topics": [
     "Riemannian geometry",
     "singularity theory"
@@ -30,14 +30,35 @@
     "note": "Arnold gives the lower bound of four for the first caustic on convex surfaces, leaving exact equality on a typical ellipsoid unconfirmed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "The printed “arbitrary” pole includes umbilics. At an umbilic on a triaxial ellipsoid the conjugate locus reduces to the antipodal umbilic, so the universal statement fails. Sinclair cites Klingenberg (1982) for this exception. Jacobi’s usual statement excludes umbilics and was proved by Itoh and Kiyohara in 2004. The date recorded here bounds the exceptional case only.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1982,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "W. Klingenberg, Riemannian Geometry, de Gruyter, 1982",
+        "url": "https://katalog.bibliothek.kit.edu/bib/67487",
+        "locator": "Theorem 3.5.16, identified indirectly by Sinclair for the antipodal umbilic."
+      },
+      {
+        "citation": "R. Sinclair, On the Last Geometric Statement of Jacobi, Experimental Mathematics 12 (2003), 477–485",
+        "url": "https://doi.org/10.1080/10586458.2003.10504515",
+        "locator": "p. 478, historical discussion of the umbilic exception and Klingenberg’s theorem."
+      },
+      {
+        "citation": "J. Itoh and K. Kiyohara, The cut loci and the conjugate loci on ellipsoids, Manuscripta Math. 114 (2004), 247–264",
+        "url": "https://doi.org/10.1007/s00229-004-0455-z",
+        "locator": "Abstract and four-cusp result for ordinary poles, with scope clarified in Waters §1."
+      },
+      {
+        "citation": "T. Waters, Bifurcations of the conjugate locus, J. Geom. Phys. (2017)",
+        "url": "https://doi.org/10.1016/j.geomphys.2017.04.003",
+        "locator": "§1, explicit contrast between the non-umbilic theorem and collapse at an umbilic."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "A single exceptional pole changes the answer even when the ellipsoid has three distinct axes."
 }

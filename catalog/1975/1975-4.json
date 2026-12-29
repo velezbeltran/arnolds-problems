@@ -9,18 +9,24 @@
     "page": 21,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The two questions distinguish an individual normal form from a basis uniform in the higher terms. Only the implication between them is supplied."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For convenient complex plane germs with nondegenerate Newton boundary, Böhm, Marais and Pfister use the above-boundary monomials of a regular basis of the principal part for the normal form. The choice therefore works across higher terms in this setting. I did not verify the same statement for arbitrary dimension and diagram.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Böhm, M. S. Marais and G. Pfister, Classification of Complex Singularities with Non-Degenerate Newton Boundary, arXiv manuscript, 2020",
+        "url": "https://arxiv.org/abs/2010.10185",
+        "locator": "Proposition 3.19, citing Boubakri et al., Corollary 4.6. Compare Theorem 3.20 for the larger family."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Uniformity in higher terms would allow the basis to be computed once for each principal part."
 }

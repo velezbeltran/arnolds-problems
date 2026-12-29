@@ -9,18 +9,24 @@
     "page": 49,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question about generic failure of quadraticity has no separate comment or proposed answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Givental triads, quadraticity and open swallowtails led to Arnold’s ICM account. Its definition imposes first-order tangency along the common hypersurface. The generic normal form within that definition does not classify what happens when the quadratic contact degenerates.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Singularities of Ray Systems, Proceedings of the Warsaw ICM, 1983",
+        "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1983.1/ICM1983.1.ocr.pdf",
+        "locator": "pp. 45–46, definition of a symplectic triad and Givental’s theorem following Example 2."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The first loss of quadratic contact provides a concrete test of the stability of the open swallowtail model."
 }

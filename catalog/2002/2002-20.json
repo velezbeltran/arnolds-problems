@@ -1,7 +1,7 @@
 {
   "id": "2002-20",
   "title": "Statistics of geometric progressions modulo an integer",
-  "statement": "The question concerns randomness in the residue sequence of powers of a fixed integer.",
+  "statement": "For coprime positive integers a and n, in what respects does the sequence aᵗ mod n, t = 1, 2, …, behave randomly?",
   "topics": [
     "number theory",
     "dynamical systems"
@@ -10,18 +10,24 @@
     "page": 149,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 149 gives no criterion or conclusion. Nearby 2002-22 proposes a period comparison for base two."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold compares orbit spacings with random points on a circle. Aicardi’s computations often give a normalized sum of squared spacings near 1.5, below the large-sample random benchmark of 2. Arnold explicitly describes this as experimental. Searches for the stochasticity parameter and residue spacings did not establish a general law for all coprime pairs or for temporal correlations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topology and statistics of formulae of arithmetics, Russian Math. Surveys 58 (2003), 637–664",
+        "url": "https://doi.org/10.1070/RM2003v058n04ABEH000641",
+        "locator": "§2, pp. 641–644, definition of the normalized spacing statistic and report of experiments."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Gap statistics of an unordered orbit and correlations of successive terms measure different kinds of randomness."
 }

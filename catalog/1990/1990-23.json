@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies §6 of Arnold’s Ten Problems as the source. It reports no bound for isolated cycles."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For correspondences given by graphs of rational maps on the sphere, the Fatou–Shishikura inequality bounds nonrepelling cycles in terms of degree, including such cycles on an invariant real circle. That theorem leaves out repelling cycles and needs a single-valued rational map. I found no bound for all isolated cycles of general correspondences in terms of both genera and bidegree.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Epstein, Infinitesimal Thurston Rigidity and the Fatou-Shishikura Inequality, preprint (1999)",
+        "url": "https://arxiv.org/abs/math/9902158",
+        "locator": "Abstract, refined nonrepelling-cycle bound for rational maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A real branch can define a diffeomorphism even when the complex correspondence has several branches, complicating critical-orbit counts."
 }

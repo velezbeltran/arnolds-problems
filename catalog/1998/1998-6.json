@@ -29,14 +29,30 @@
     "note": "Sedykh rules out removing all flattenings by using the closed double lines of the front of tangent planes as an invariant."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh gives a negative answer. His paper proves that a generic curve sufficiently close to the displayed one cannot lose all its flattenings under admissible homotopies. The obstruction counts closed double lines of the tangent-plane front. The abstract and his book comment state the result for the displayed curve, while the formal corollary uses nearby generic curves. An institute preprint also exists, but I could not date its first circulation.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2001,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, Some invariants of admissible homotopies of space curves, Isaac Newton Institute preprint NI00020-SGT",
+        "url": "https://api.newton.ac.uk/website/v0/events/preprints/NI00020",
+        "locator": "Abstract, Definition 1.2, Theorem 2.2 and Corollary 2.8, with the front calculation in §6."
+      },
+      {
+        "citation": "V. D. Sedykh, Some Invariants of Admissible Homotopies of Space Curves, Functional Analysis and Its Applications 35 (2001), 284–293",
+        "url": "https://doi.org/10.4213/faa273",
+        "locator": "Published Russian text, Definition 1.2, Proposition 2.8 and Corollary 2.9 on curves near Γ."
+      },
+      {
+        "citation": "V. D. Sedykh, comment on 1998-6, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 598 states the conclusion for the parametrized curve."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Closed double lines detect an obstruction that the earlier flattening count can miss when Sturmianity vanishes."
 }

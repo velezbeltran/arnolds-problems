@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question continues on p. 97 with the comparison of smooth structures. The note gives the source page without answering that comparison."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for homotopy invariance under exotic smoothings led to contractibility of the space of framed generalized Morse functions and to failure of an unrestricted h-principle for Morse jets. The former adds framings and allows birth–death points. The latter compares formal and actual data. Neither supplies a comparison of the unframed spaces on two smoothings of one compact manifold.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. M. Eliashberg and N. M. Mishachev, The space of framed functions is contractible, preprint (2011)",
+        "url": "https://arxiv.org/abs/1108.1000",
+        "locator": "Abstract, framing and allowed singularities."
+      },
+      {
+        "citation": "A. Chenciner and F. Laudenbach, Morse 2-jet space and h-principle, preprint (2009)",
+        "url": "https://arxiv.org/abs/0902.3692",
+        "locator": "Abstract, obstruction to deforming a formal section to a holonomic one."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Forgetting the negative eigenspace framings changes the problem. The fibres of that forgetful map are a natural place to look for dependence on smooth structure."
 }

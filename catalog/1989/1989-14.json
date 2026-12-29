@@ -24,14 +24,20 @@
     "note": "Vassiliev reports degree bounds for the related polynomial knot problem without a general minimum for prescribed winding."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for winding around the real triple-root locus and polynomial degree led to Katz, Shapiro and Welker’s presentations of fundamental groups for constrained divisors. Their degree parameter is the degree in x. I did not find a minimum total degree or minimum coefficient degree in y for a prescribed index with fixed ends.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Katz, B. Shapiro and V. Welker, Real polynomials with constrained real divisors. I. Fundamental groups, arXiv manuscript, 2019, revised 2023",
+        "url": "https://arxiv.org/abs/1908.07941",
+        "locator": "Abstract, monic real polynomials of degree d and presentations of fundamental groups."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The homotopy class alone does not record the polynomial complexity of a path representing it."
 }

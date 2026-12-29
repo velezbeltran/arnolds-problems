@@ -10,18 +10,24 @@
     "page": 128,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Parts (a)–(c) distinguish local irreducible components from two limits for the complement. None receives an assessment in the statement."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for versal curve strata and stabilization found Vassiliev’s cohomological stability theorem for polynomial embeddings of ℂ into ℂᵏ, k ≥ 3, as degree grows. Its excluded set is the full discriminant in a global polynomial family. I could not verify the local component count for a prescribed simpler stratum, stabilization in ambient dimension, or stabilization with increasing complexity of the starting germ.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Cohomology of spaces of complex knots, preprint (2022)",
+        "url": "https://arxiv.org/pdf/2207.08247",
+        "locator": "Definition of the discriminant on p. 1 and Theorem 1, p. 2, for fixed target dimension and increasing degree."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison between polynomial families and local versal bases would need to preserve the particular excluded stratum."
 }

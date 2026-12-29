@@ -10,18 +10,29 @@
     "page": 133,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement contrasts the reported exponent with the surface-area prediction and cites West, Brown and Enquist without evaluating their proposed explanation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "West, Brown and Enquist obtain three-quarter scaling in a model of space-filling branching transport networks with size-independent terminal units and minimized energy loss. White and Seymour instead report an exponent consistent with two-thirds for mammalian basal metabolism after controlling for confounders. These are a conditional explanation and contrasting interspecies evidence. Neither establishes a universal exponent within a species, as in the human example.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. B. West, J. H. Brown and B. J. Enquist, A general model for the origin of allometric scaling laws in biology, Science 276 (1997), 122–126",
+        "url": "https://doi.org/10.1126/science.276.5309.122",
+        "locator": "Abstract, transport model assumptions and predicted metabolic scaling."
+      },
+      {
+        "citation": "C. R. White and R. S. Seymour, Mammalian basal metabolic rate is proportional to body mass²ᐟ³, PNAS 100 (2003), 4046–4049",
+        "url": "https://doi.org/10.1073/pnas.0436428100",
+        "locator": "Abstract and results on the corrected mammalian basal metabolic rate exponent."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Within-species scaling and interspecies regression need separate empirical tests."
 }

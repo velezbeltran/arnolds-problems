@@ -9,18 +9,24 @@
     "page": 69,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The problem fixes a submanifold and a two-form on it without specifying a local or global conclusion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The relative Moser theorem gives a local symplectomorphism fixing a compact submanifold pointwise when the ambient forms agree there as bilinear forms on the full tangent spaces. Prescribing only the two-form pulled back to the submanifold is weaker. This theorem alone does not give that generality or a global isotopy.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Cannas da Silva, Introduction to Symplectic and Hamiltonian Geometry, IMPA notes (2002, revised 2007)",
+        "url": "https://people.math.ethz.ch/~acannas/Papers/impa.pdf",
+        "locator": "§1.8, Theorem 1.11, pointwise agreement of ambient forms and equivalence on neighborhoods."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The normal bundle records data invisible to the prescribed pullback and may affect relative equivalence."
 }

@@ -21,14 +21,20 @@
     "note": "Sevryuk explicitly calls the unified graded theory unsolved in his comment on 1983-3."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for the problem number, reversible–Hamiltonian supertheory, graded dynamics and formal equivalence led to Martins, who cites this question as motivation. His Theorem A gives generic formal orbital equivalence to a Hamiltonian field near a nonresonant symmetric elliptic or saddle equilibrium under a Hamiltonian third-jet assumption. Local changes of variables and time give a correspondence in that setting. I found no construction assigning reversible and Hamiltonian dynamics the requested even and odd components of a common theory.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. M. Martins, Formal equivalence between normal forms of reversible and Hamiltonian dynamical systems, Communications on Pure and Applied Analysis 13 (2014), preprint arXiv:1103.0333 (2011)",
+        "url": "https://arxiv.org/pdf/1103.0333",
+        "locator": "Preprint pp. 1–2, question 1984-23 and Theorem A. Published version DOI 10.3934/cpaa.2014.13.703."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful framework would explain why invariant-torus results transfer between the two settings while fixed-point arguments can require different global hypotheses."
 }

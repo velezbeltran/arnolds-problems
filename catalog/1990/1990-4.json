@@ -22,14 +22,20 @@
     "note": "Khovanskii and Novikov’s comment on 1987-4 gives a line existence theorem for a related class of convex-concave subsets of projective three-space."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii and Novikov explicitly credit Arnold with the definite case, where the hypersurface avoids a hyperplane and bounds a convex region in the affine chart. They state the stronger projective separation conjecture for mixed signature. Their asymptotically conical affine theorem and the counterexample with different ends do not decide the closed projective case.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Khovanskii and D. Novikov, On affine hypersurfaces with everywhere nondegenerate second quadratic form, Moscow Mathematical Journal 6 (2006), 135–152",
+        "url": "https://www.math.toronto.edu/askold/2006-MMJ-1-Khovanskii-Novikov.pdf",
+        "locator": "Conjecture 1 and definite case on p. 136, affine Theorems 1–3 on p. 137."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Avoiding a pair of subspaces is weaker than demanding the full two-intersection property of 1987-4."
 }

@@ -10,18 +10,24 @@
     "page": 22,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry asks about two equivalence relations on exponent hulls and supplies no result or separate commentary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "For the printed condition on exponents alone, Veselov and Shevchenko’s knapsack examples have 2s vertices with s unbounded. Zolotykh also describes the slack coordinate z = c − ax − by. Its graph gives the same hull up to affine equivalence in the weight-one plane with weights (a/c, b/c, 1/c). Thus already three variables give infinitely many combinatorial and affine types. This application uses no isolated-singularity hypothesis. The survey reports an earlier deposited manuscript, whose date I did not independently verify.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2006,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "N. Yu. Zolotykh, On the number of vertices in integer linear programming problems, survey preprint (2006)",
+        "url": "https://arxiv.org/pdf/math/0611356",
+        "locator": "Page 3, slack variable for knapsacks, and p. 7, Theorem 5 [VS], sharp examples with 2s vertices. The reference [VS] identifies S. I. Veselov and V. N. Shevchenko’s VINITI manuscript 450–79."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The distinction between arbitrary positive weights and weights admitting specific singularities matters for finiteness."
 }

@@ -15,18 +15,34 @@
       "1980-10",
       "1985-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The one-line question on p. 38 specifies neither a cohomology group nor a class of functions. No separate answer appears under this number."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "One local interpretation takes the mixed Hodge structure on reduced Milnor cohomology. For holomorphic functions on separate factors, Saito’s 2026 preprint gives a canonical formula for vanishing cycles of f(x) + g(y) using a modified external product that incorporates monodromy. This applies near the zero fibers after excluding vanishing cycles at other values. For p ∘ φ with φ an abelian branched covering of the plane by a normal surface germ, Némethi and Steenbrink compute spectral pairs. Those numbers omit extension data. Wolfson’s grouped citation gives no general construction for arbitrary superpositions or identification of the cohomology Arnold intended.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Saito, Thom-Sebastiani Theorem for Hodge Modules, preprint arXiv:2605.05782v1 (2026)",
+        "url": "https://arxiv.org/pdf/2605.05782#page=23",
+        "locator": "Theorem 5.3, p. 23, with Theorem 2.5 for the product setup. The vanishing cycles of each input must vanish over nonzero values, after shrinking."
+      },
+      {
+        "citation": "A. Némethi and J. H. M. Steenbrink, Spectral Pairs, Mixed Hodge Modules, and Series of Plane Curve Singularities, New York Journal of Mathematics 1 (1995), 149–177",
+        "url": "https://nyjm.albany.edu/j/1995/1-10.pdf",
+        "locator": "§6.1, pp. 162–164, especially Proposition 6.1 and Examples 6.2–6.3 on ramified abelian coverings."
+      },
+      {
+        "citation": "J. Wolfson, Tschirnhaus transformations after Hilbert, arXiv:2001.06515v2 (2021)",
+        "url": "https://arxiv.org/pdf/2001.06515v2#page=42",
+        "locator": "P. 42, footnotes 12–14. The five numbers are grouped in a historical note. The following discussion distinguishes restrictions on division."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The local Milnor fiber and the global discriminant complement give different cohomology groups. Choosing one fixes what a composition formula must recover."
 }

@@ -22,14 +22,25 @@
     "note": "The statement cites Napolitano’s symplectic duality for even B and C types, including B₄."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Napolitano generalizes the B₄ symmetry to even indices B₂ₖ and C₂ₖ. The result compares Lagrangian strata for two symplectic structures on the versal unfolding. I found no corresponding theorem for all odd indices with the requested contact structure.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Napolitano, Duality between the generalized caustic and Maxwell stratum for the singularities B₂ₖ and C₂ₖ, Comptes Rendus de l’Académie des Sciences I 325 (1997), 313–317",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0764444297839626",
+        "locator": "Abstract, symplectomorphism for paired Lagrangian strata."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1993-24, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 536, Observation 2 describes the B₄ and C₄ models."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Odd-dimensional bases require a contact formulation of the even-dimensional comparison."
 }

@@ -10,18 +10,24 @@
     "page": 16,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question on p. 16 gives no result or restriction to simple germs. There is no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Deligne’s result gives asphericity for simple singularities. Allcock’s extension to unimodal singularities assumes a metric conjecture. These results do not establish asphericity for every finite-multiplicity germ.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Allcock, Completions, branched covers, Artin groups and singularity theory, preprint (2011)",
+        "url": "https://arxiv.org/abs/1106.3459",
+        "locator": "Theorem 1.8 and following paragraph, hypothesis of Conjecture 1.4 and attribution for the simple case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Higher homotopy is invisible in presentations of the local braid group alone."
 }

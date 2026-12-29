@@ -10,18 +10,24 @@
     "page": 47,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text names the ADE examples and asks about H₃ and H₄ for boundary systems without identifying examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Harshman and coauthors give H₃ and H₄ ordering sectors for trapped hard-core particles with collision boundaries and special mass ratios. They explain exact solvability in the Bethe-ansatz sense, with a separate discussion of commuting integrals for H₃. I did not verify both groups in the specific Sklyanin boundary formalism or a proof of Liouville integrability for both.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "N. L. Harshman et al., Integrable families of hard-core particles with unequal masses in a one-dimensional harmonic trap, preprint (2017)",
+        "url": "https://arxiv.org/abs/1704.01433",
+        "locator": "Page 2 distinguishes notions of integrability. Table I and the preceding discussion on pp. 3–4 give the Coxeter families."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing collision walls with reflection equations would clarify which forms of integrability persist for noncrystallographic groups."
 }

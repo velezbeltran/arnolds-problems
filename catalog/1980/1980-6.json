@@ -21,14 +21,25 @@
     "note": "Khovanskii describes the Jacobian problem as open and reports no progress through mixed Hodge structures."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Friedland compares monodromy on affine and compactified fibers and studies monodromy invariants for Jacobian pairs. Searches for Keller maps, fiber purity and mixed Hodge structures did not establish an application of the weight or Hodge filtration to invertibility. The status of the full conjecture alone would not answer the methodological question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. G. Khovanskii, comment on 1980-6, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 386 records the absence of such an application at the time of writing."
+      },
+      {
+        "citation": "S. Friedland, Monodromy, differential equations and the Jacobian conjecture, Annales Polonici Mathematici 72 (1999)",
+        "url": "https://matwbn.icm.edu.pl/ksiazki/apm/apm72/apm7233.pdf",
+        "locator": "§2, p. 228 and Proposition 2.9 contrast affine and compactified fibers. Theorem 5.11 on p. 245 treats invariants for Jacobian pairs."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Compare the monodromy on an affine fiber and its compactification to isolate the contribution from punctures at infinity."
 }

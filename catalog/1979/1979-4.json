@@ -30,14 +30,25 @@
     "note": "Khesin describes polar homology with meromorphic forms and residue boundaries, while Vassiliev proposes vanishing of the first Chern class as an orientation analogue."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Polar homology uses meromorphic forms as orientations and residues as boundaries. For smooth projective n-folds the degree-q group identifies with Dolbeault cohomology of bidegree (n,n−q). This realizes a complex analogue but does not implement the prescribed branched double covering or explain the suggested integer for a loop.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Khesin and A. Rosly, Polar Homology and Holomorphic Bundles, Philosophical Transactions of the Royal Society A 359 (2001), 1413–1427",
+        "url": "https://arxiv.org/abs/math/0102152",
+        "locator": "Abstract, chains and the boundary via residues."
+      },
+      {
+        "citation": "B. Khesin, A. Rosly and R.P. Thomas, A Polar de Rham Theorem, arXiv version (2003)",
+        "url": "https://arxiv.org/abs/math/0305081",
+        "locator": "Abstract, the polar to Dolbeault isomorphism."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The residue boundary gives a concrete test for comparison with a chain theory built from coverings."
 }

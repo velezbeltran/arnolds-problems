@@ -20,14 +20,25 @@
     "note": "Glutsyuk credits Yakobson and Herman with a sharp bound of 2n for trigonometric diffeomorphisms and reports further rational bounds of uncertain sharpness."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For degree n trigonometric circle diffeomorphisms, Glutsyuk reports the sharp bound 2n from Herman and Jakobson. For a degree d rational function restricting to a circle diffeomorphism he reports bounds 2d − 2 or 2d − 1 according to orientation, with sharpness uncertain. I did not verify an optimal trigonometric-rational bound or a corresponding finite bound for arbitrary smooth surjections. Growth by period alone does not count nondegenerate cycles.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. V. Jakobson, Number of periodic trajectories for analytic diffeomorphisms of the circle, Functional Analysis and Its Applications 19 (1985), 79–80",
+        "url": "https://www.mathnet.ru/eng/faa1353",
+        "locator": "Pages 79–80, analytic circle diffeomorphisms."
+      },
+      {
+        "citation": "A. A. Glutsyuk, comment on 1983-7, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 424, sharp trigonometric count, rational bounds, and distinction between the rational formulations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A sharp rational estimate needs to track which critical points of the complex extension can contribute to real cycles."
 }

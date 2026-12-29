@@ -10,18 +10,24 @@
     "page": 85,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The planar node contributes six vanishing inflections in generic coordinates. The special presentation xy hides them. Higher-dimensional counts and bifurcation diagrams are not given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bruce, do Couto Fernandes and Tari give an additive formula for inflections concentrated at plane curve singularities. Two transverse smooth branches contribute six in addition to their individual counts, recovering the generic node example. Their plane-curve calculation does not classify flattenings or their bifurcation diagrams in higher-dimensional fibers.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. W. Bruce, M. A. do Couto Fernandes and F. Tari, On vertices and inflections of singular plane curves, preprint (2025)",
+        "url": "https://arxiv.org/pdf/2505.21601",
+        "locator": "Theorem 3.3(5), contribution of six times the intersection multiplicity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A change of ambient coordinates can remove apparent flattenings, so the embedding of the fiber matters in addition to its singularity type."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1996-11",
   "title": "Exterior lines of a convex curve",
-  "statement": "Determine existence and topology of lines in ℝP²ⁿ through each point of which pass 2n tangent hyperplanes to a given convex curve.",
+  "statement": "For a convex curve in ℝP²ⁿ, do there exist lines through each point of which pass 2n tangent hyperplanes of the curve (osculating hyperplanes in Arnold’s earlier formulation)? Determine the topology of the space of such lines.",
   "topics": [
     "projective geometry",
     "topology"
@@ -14,14 +14,20 @@
     "note": "The printed entry credits Anisov and Gusein-Zade with an affirmative solution without giving the topology explicitly."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s earlier article specifies osculating hyperplanes and deduces existence of exterior lines by duality from the existence of interior codimension-two planes, attributed independently to Anisov and Gusein-Zade. For n = 1 the lines are precisely those missing the oval. I did not verify topological invariants of the whole space of exterior lines in higher dimensions. The book’s affirmative attribution does not spell out this part.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Mathematical Surveys 51 (1996), 1–47",
+        "url": "https://doi.org/10.1070/RM1996v051n01ABEH002734",
+        "locator": "Page 34, definitions of interior planes and exterior lines and the duality argument."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The exterior-line condition can be studied on the dual Grassmannian using interior planes."
 }

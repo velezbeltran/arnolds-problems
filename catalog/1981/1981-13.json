@@ -21,14 +21,25 @@
     "note": "Vassiliev’s comment on 1970-13 gives rational cohomology for some degrees but does not compute the requested general fundamental group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For smooth complex projective plane curves in the full projective parameter space, Lönne’s preprint gives a finite presentation by specializing the hypersurface theorem to n = 2. This is the discriminant complement before taking a quotient by projective coordinate changes. The presentation already appears in the 2006 version. Publication and earliest priority were not independently established.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2006,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Lönne, Fundamental Groups of Spaces of Smooth Projective Hypersurfaces, preprint (2006)",
+        "url": "https://arxiv.org/abs/math/0608346v1",
+        "locator": "Introduction and Main Theorem on p. 2 for the complement Uₙ,𝑑, with n = 2."
+      },
+      {
+        "citation": "M. Lönne, Fundamental Groups of Spaces of Smooth Projective Hypersurfaces, revised preprint (2013)",
+        "url": "https://arxiv.org/abs/math/0608346",
+        "locator": "§1, Main Theorem and description of the graph giving generators and relations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The presentation makes it possible to compare loops of plane equations with their monodromy on the underlying Riemann surface."
 }

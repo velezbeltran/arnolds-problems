@@ -1,7 +1,7 @@
 {
   "id": "1987-4",
   "title": "Projective hypersurfaces of fixed signature",
-  "statement": "Investigate connectedness, separation of projective subspaces and double covering properties for constant-signature hypersurfaces, together with a cone maximum principle for hyperbolic surfaces.",
+  "statement": "For fixed signature (k,l) in real projective space, ask whether the hypersurface space is connected, whether each hypersurface separates a k-plane from an l-plane and whether it double covers ℝPᵏ × ℝPˡ, ideally meeting each joining line twice. For a hyperbolic surface in |z| ≤ 1 tangent to x² + y² = z² along the end circles, prove it avoids x² + y² < z² and extend to other boundary conditions.",
   "topics": [
     "projective geometry",
     "differential geometry"
@@ -25,14 +25,20 @@
     "note": "Khovanskii and Novikov describe a proof of the cone maximum principle and a line existence result for convex-concave sets in projective three-space."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii and Novikov recall separation in the definite case and establish affine separation for closed connected hypersurfaces approaching a standard quadratic cone. They also give an affine counterexample for separated half-cones. Neither example decides the indefinite projective question. I found no general connectedness or double-cover theorem. The adaptation to (d) is reported on p. 457 of the book, without a classification of other boundary conditions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Khovanskii and D. Novikov, On affine hypersurfaces with everywhere nondegenerate second quadratic form, Moscow Mathematical Journal 6 (2006), 135–152",
+        "url": "https://www.math.toronto.edu/askold/2006-MMJ-1-Khovanskii-Novikov.pdf",
+        "locator": "Conjecture 1 and definite case on p. 136, affine Theorems 1–3 on p. 137."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Control at infinity changes the conclusion even for affine surfaces of negative curvature."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1998-3",
   "title": "Splitting multiple parabolic curves",
-  "statement": "How many simple parabolic curves emerge when a parabolic curve of constant multiplicity is perturbed, particularly near the line at infinity of an affine graph?",
+  "statement": "How many simple parabolic curves result from perturbing a constant-multiplicity parabolic curve in projective three-space? Near infinity must generic perturbations of z = 1/(x²+y²) and z = x/(x²+y²) yield at least three and two curves respectively?",
   "topics": [
     "projective geometry",
     "bifurcation theory"
@@ -21,14 +21,25 @@
     "note": "Arnold reports the respective three- and two-curve conclusions for small parameters in generic one-parameter deformations of the two specified examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold reports at least three curves near infinity for z = 1/(x²+y²) and at least two for z = x/(x²+y²), for sufficiently small parameters along generic one-parameter deformations. The original paper is identified, with scope taken from Arnold’s later comment. A count for arbitrary constant multiplicity or all nearby generic surfaces was not verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Remarks on the parabolic curves on surfaces and on the higher-dimensional Möbius–Sturm theory, Funct. Anal. Appl. 31 (1997), 227–239",
+        "url": "https://doi.org/10.1007/BF02466055",
+        "locator": "pp. 227–239, source cited by Arnold for the two model surfaces."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1998-3 in Arnold’s Problems, 2004",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 596, restriction to small parameters in generic one-parameter deformations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A bound along each deformation need not give one uniform neighborhood for all deformations."
 }

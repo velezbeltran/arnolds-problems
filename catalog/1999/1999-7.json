@@ -9,18 +9,24 @@
     "page": 129,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Parts (a)–(c) ask about the geometry, dimension and modality of a stratum defined by orbit codimension. The entry records no results."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I searched for constant orbit codimension, internal modality and semigroups of parametrized curves. Stevens classifies simple parametrizations and shows that (t⁴,t⁵) is simple as a parametrization while its defining function is unimodal. Thus results on the Milnor-number stratum of an equation require care here. I could not verify smoothness, irreducibility, a dimension formula, semicontinuity or equality with modality for the specified orbit stratum.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Stevens, Simple curve singularities, arXiv (2013)",
+        "url": "https://arxiv.org/abs/1306.4612",
+        "locator": "Example 1.3 and Theorem 3.1, comparison of equivalences and classification of simple parametrizations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing curves with the same value semigroup but different orbit dimensions would test how much information the semigroup supplies."
 }

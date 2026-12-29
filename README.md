@@ -12,7 +12,7 @@ The supplied English edition of *Arnold’s Problems* has **772 numbered entries
 
 ## What the book reports
 
-The scan contains **636 comment headings under 526 IDs**. Of these, 316 IDs have signed comments, with 59 contributors in the printed index. Many other notes point to a paper or to a related entry. The absence of a comment gives no information about whether the problem is open.
+The scan contains **637 comment headings under 526 IDs**. Of these, 316 IDs have signed comments, with 59 contributors in the printed index. Many other notes point to a paper or to a related entry. The absence of a comment gives no information about whether the problem is open.
 
 Each **Book** status records the assessment in the volume, including results mentioned in the statement. The **Literature** column reports a separate check of selected sources. An old open question can have a later solution. A partial result may have been superseded. Read the scope and dates before choosing a problem.
 

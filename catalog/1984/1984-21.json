@@ -21,14 +21,20 @@
     "note": "Kontsevich expects non-Gaussian behavior but emphasizes the difficulty of proving such limits."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Belitsky and Ferrari give a one-dimensional example with identical local updates, cellular automaton 184. Under their initial profile convergence and scaling hypotheses the limiting counting profile is obtained by taking minima over intervals. This supplies nonlinear evolution distinct from heat diffusion, without classifying possible equations or treating every choice of initial law.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Belitsky and P. A. Ferrari, Invariant Measures and Convergence for Cellular Automaton 184 and Related Processes, preprint (1998)",
+        "url": "https://arxiv.org/pdf/math/9811103",
+        "locator": "§1, local rule and minimum evolution, and Theorem 3.3 on the hydrodynamic limit."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A conserved particle count gives an observable whose scaling can be compared across different update rules."
 }
