@@ -1,12 +1,12 @@
-# Overnight research on Arnold’s problems
+# Research on Arnold’s problems
 
-**Stopped on 29 December 2026 at the user's request.** The 20 agents reached the usage limit around 10:40 UTC, after approximately 6 hours 26 minutes of research. Local checks already in progress finished by 11:32 UTC. The overnight schedule has been removed.
+**29 December 2026 · [All ten manuscripts and current status](../README.md#research-manuscripts)** · [Catalog](../catalog/README.md)
 
-The catalog checks and all 20 unit tests passed. All ten articles compiled in the last full build. The [checkerboard source](1983-4/paper.tex) has a later revision than its local PDF. All 157 Python runs in the final batch passed. Two research utilities failed in the coordinator's C++ build. The compiler treated signed comparisons in `01-c3.cpp` as errors, and `04-gplp.cpp` had unresolved sparse linear algebra symbols. The threefold-symmetry exclusion for 36 lines remains unconfirmed here.
+Four teams of five AI agents produced these drafts. Each team had a lead, two researchers pursuing separate approaches and two reviewers. Reviewers also read drafts from other teams without using the authors’ derivation notes. None of the papers has been externally refereed or formally verified in full.
+
+The catalog checks and all 20 unit tests passed. All ten PDFs were rebuilt from the accompanying LaTeX sources, including the [revised checkerboard paper](1983-4/paper.pdf). All 157 Python runs in the final research batch passed. Two research utilities failed in the coordinator's C++ build. The compiler treated signed comparisons in `01-c3.cpp` as errors, and `04-gplp.cpp` had unresolved sparse linear algebra symbols. The threefold-symmetry exclusion for 36 lines remains unconfirmed here.
 
 The [torus rerun](1970-6/experiments/00-six.py) regenerated both tables and verified both sign tests. A separate [equal-amplitude extension](1970-6/attempts/18-front.md) was withdrawn after a reviewer found a reversed inequality. The later [dimension estimate](1983-5/proofs/00-coupled.md) did not complete independent review. Neither is counted as an established result.
-
-**29 December 2026 · Working report.** Four teams of five began at 04:14 UTC. Each team has a lead, two independent approaches and two reviewers. Reviewers also change teams to read a fixed manuscript without using its authors’ derivation notes. These are AI-assisted research drafts. A result can survive these checks and still be wrong. None has been externally refereed or formally verified in full.
 
 ## Questions and limits
 
@@ -50,10 +50,14 @@ The team on block permutations moved through 1997-3, 2001-5, 1997-6 and 1988-24 
 
 ## Reproducing the work
 
-Each link in the first column opens a single standalone LaTeX source. From the corresponding directory, run the following command twice. The local PDF and auxiliary files can also be built in a separate output directory.
+The [manuscript index](../README.md#research-manuscripts) links to the PDFs. The first column in the table above links to the corresponding LaTeX sources. To check a build without overwriting the tracked PDF, run these commands from the paper’s directory. If LaTeX requests another pass, repeat the last command.
 
 ~~~sh
-pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error paper.tex
+out=$(mktemp -d)
+pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$out" paper.tex
+pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$out" paper.tex
 ~~~
 
-The subdirectories contain proof attempts, adversarial reports and executable checks. File paths in a paper refer either to the stated repository path or to files beside its source. The article PDFs are local build products covered by the repository’s PDF ignore rule. An experiment establishes only what was tested. The review reports identify their manuscript versions, scope, attempted counterexamples and unresolved assumptions.
+The subdirectories contain proof attempts, adversarial reports and executable checks. File paths in a paper refer either to the stated repository path or to files beside its source. An experiment establishes only what was tested. The review reports identify their manuscript versions, scope, attempted counterexamples and unresolved assumptions.
+
+The research run began at 04:14 UTC on 29 December 2026. The 20 agents reached the usage limit around 10:40 UTC. Local checks already in progress finished by 11:32 UTC. The run has ended.
