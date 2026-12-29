@@ -1,10 +1,12 @@
 # Arnold’s Problems
 
+The goal of this project is to build a complete solutions manual for V. I. Arnold’s *Arnold’s Problems*. This repository [catalogs all 772 numbered problems](catalog/README.md), tracks what the mathematical literature has established, and uses AI to develop candidate proofs and counterexamples.
+
 ## Research manuscripts
 
 **10 manuscripts · [6 candidate answers](#candidate-answers) · [4 partial results](#partial-results) · 29 December 2026**
 
-These AI-generated research drafts have undergone internal checks and await independent human review. The [research report](work/RESEARCH.md) records which arguments were checked, which failed, and what remains uncertain.
+These drafts await independent human review. The [research report](work/RESEARCH.md) records which arguments passed internal checks, which failed, and what remains uncertain.
 
 Select a **title** to read the PDF or a **problem number** to compare the claim with the book and the literature.
 
@@ -88,3 +90,26 @@ python3 -m unittest discover -s tests
 ```
 
 Edit the JSON records, then regenerate the index, year guides, HTML and CSV together. See [rebuilding the manuscripts](work/RESEARCH.md#reproducing-the-work) for the LaTeX workflow. Keep the supplied book scan in this private repository and downloaded papers and OCR working files under the ignored `private/` directory.
+
+## Citing this project
+
+The proposed solutions in these manuscripts were generated entirely by AI. I make no claim to their authorship.
+
+If you’d like to cite the project or the repository, please use the reference below.
+
+> Beltran-Velez, Nicolas (maintainer). 2026. *Arnold’s Problems* [Research repository]. GitHub. [github.com/velezbeltran/arnolds-problems](https://github.com/velezbeltran/arnolds-problems)
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{arnoldsproblems2026,
+  title        = {{Arnold's Problems}},
+  year         = {2026},
+  howpublished = {GitHub research repository},
+  note         = {Maintained by Nicolas Beltran-Velez},
+  url          = {https://github.com/velezbeltran/arnolds-problems}
+}
+```
+
+</details>
