@@ -1,6 +1,6 @@
 # Arnold’s Problems
 
-**[Browse all 772 problems](catalog/README.md) · [Search offline](catalog/catalog.html) · [CSV](catalog/catalog.csv) · [Book and page guide](book/README.md)**
+**[Project handoff](HANDOFF.md) · [Browse all 772 problems](catalog/README.md) · [Search offline](catalog/catalog.html) · [CSV](catalog/catalog.csv) · [Book and page guide](book/README.md)**
 
 The supplied English edition of *Arnold’s Problems* has **772 numbered entries in 42 year groups**, from the [rumpled dollar](catalog/1956/README.md#problem-1956-1) to [finite projective lines](catalog/2003/README.md#problem-2003-12). Each record gives a title, an original synopsis, topic tags and the printed page. The count keeps lettered parts together and retains separate IDs for repeated questions. It replaces the earlier secondary estimate of 861.
 
