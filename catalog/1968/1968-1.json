@@ -10,18 +10,24 @@
     "page": 7,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement defines the alternating counts and asks for their simultaneous realization without giving a criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev’s preprint lists realizable critical point counts by index for plane Morse quartics with nondegenerate leading form. These determine the alternating sums in this case. The tables do not classify all degrees, dimensions or behavior at infinity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², arXiv preprint (2023, revised)",
+        "url": "https://arxiv.org/pdf/2311.11113",
+        "locator": "Theorems 3–5 and pp. 23–24, passport enumeration and realization."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Index counts impose simultaneous restrictions beyond a bound on the total number of critical points."
 }

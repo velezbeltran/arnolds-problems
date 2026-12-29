@@ -18,18 +18,24 @@
       "1971-9",
       "1988-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Sevryuk’s comment on 1988-6, pp. 470–471, groups this with local intersection problems and cites holomorphic dynamics without stating a bound for all smooth germs."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Seigal and Yakovenko give uniform bounds for finite local intersection multiplicities under iterated smooth diffeomorphisms. For an invertible germ the diagonal intersection under id × f models the fixed point. The printed question allows singular derivatives, and a bound on the signed topological index alone would not control local-algebra multiplicity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. L. Seigal and S. Yakovenko, Local dynamics of intersections: V. I. Arnold’s theorem revisited, preprint (2013)",
+        "url": "https://arxiv.org/pdf/1303.0472",
+        "locator": "Theorem 1 and Corollary 2 on smooth invertible germs, with the distinction between index and intersection multiplicity in §1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The noninvertible case requires separating zero eigenvalues from the directions contributing to fixed-point multiplicity."
 }

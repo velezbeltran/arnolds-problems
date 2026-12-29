@@ -27,14 +27,25 @@
     "note": "Lagarias describes a quadratic upper bound for general fixed polygonal knots and a linear one for unknots when curved simplices are allowed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hass, Lagarias and Thurston give a quadratic tetrahedron bound for a convex ball containing a fixed polygon in its one-skeleton. Lemma 2.3 is stated for an unknot. Lagarias explicitly applies its triangulation construction to general fixed knots and cones the boundary for S³. I found no matching general lower bound. Lower bounds on triangles spanning a knot address a different quantity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Hass, J. C. Lagarias and W. P. Thurston, Area Inequalities for Embedded Disks Spanning Unknotted Curves, arXiv preprint (2003, revised 2004)",
+        "url": "https://arxiv.org/pdf/math/0306313",
+        "locator": "Lemma 2.3 and following remark, pp. 8–10, fixed-vertex construction and discussion of optimality."
+      },
+      {
+        "citation": "J. C. Lagarias, comment on 1998-22, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "pp. 610–611, straight and curvilinear cases, extension to S³, distinction from diagrams."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful lower bound must survive the addition of interior vertices."
 }

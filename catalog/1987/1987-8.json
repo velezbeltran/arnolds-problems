@@ -10,18 +10,29 @@
     "page": 61,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The two complement counts are requested separately, with simple singularities as the starting point. No counts are supplied."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev’s preprint gives all local discriminant complement counts for simple real function germs. For the distinct-critical-values bifurcation complement, Entov reports a complete combinatorial parametrization in type A and studies the covering multiplicity on a component for simple germs. I did not verify a count of all bifurcation components in the other types or of both complements beyond simple singularities.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Complements of discriminants of simple real function singularities, arXiv preprint (2021)",
+        "url": "https://arxiv.org/pdf/2109.12287",
+        "locator": "Theorem 1 and Table 1, local component counts."
+      },
+      {
+        "citation": "M. R. Entov, On the real preimages of a real point under the Lyashko-Looijenga covering for simple singularities, Russian Acad. Sci. Izv. Math. 43 (1994)",
+        "url": "https://www.mathnet.ru/eng/im846",
+        "locator": "Introduction and p. 369, Barannikov’s classification by permutations and words for Aμ."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Crossing a zero critical value differs from colliding two values, so the two chamber counts require separate invariants."
 }

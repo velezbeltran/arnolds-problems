@@ -21,14 +21,35 @@
     "note": "Sevryuk’s comment on 1988-6 gives arbitrarily fast component growth and generic exponential bounds, with local invariants treated separately."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kozlovskii’s analytic torus example gives arbitrarily fast growth of intersection component counts, as described by Sevryuk on p. 470. Locally, finite intersection multiplicities stay bounded for biholomorphic germs, whereas Gignac obtains arbitrary subsequential growth for a noninvertible finite map. These results concern specific invariants and do not classify growth of Milnor numbers or other local tangency data under diffeomorphisms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. S. Kozlovskii, The dynamics of intersections of analytic manifolds, Dokl. Math. 45 (1992), 425–427",
+        "url": "https://www.mathnet.ru/eng/dan5565",
+        "locator": "pp. 425–427, analytic example identified in the comment on 1988-6, p. 470."
+      },
+      {
+        "citation": "A. L. Seigal and S. Yakovenko, Local dynamics of intersections: V. I. Arnold’s theorem revisited, arXiv (2013)",
+        "url": "https://arxiv.org/abs/1303.0472",
+        "locator": "Introduction on the invertible holomorphic case and Theorem 1 for formal diffeomorphisms."
+      },
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, preprint (2012)",
+        "url": "https://arxiv.org/abs/1212.5272v1",
+        "locator": "Main Theorem, p. 1, arbitrary subsequential growth for one fixed polynomial map."
+      },
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, Math. Res. Lett. 21 (2014), 713–731",
+        "url": "https://www.intlpress.com/site/pub/files/_fulltext/journals/mrl/2014/0021/0004/MRL-2014-0021-0004-a007.pdf",
+        "locator": "Theorem A, p. 713, holomorphic curve germs with all multiplicities finite."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Invertibility and the choice between a global count and a local multiplicity change the growth question."
 }

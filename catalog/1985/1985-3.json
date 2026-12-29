@@ -10,18 +10,24 @@
     "page": 55,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement names the stability boundary and increment graph without specifying a coefficient space or giving their topology."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold studies the level diagrams of the dominant real part in autonomous linear families, including two-parameter degeneracies caused by competing eigenvalues or Jordan blocks. This gives local models for growth rates. It does not determine the global topology of both sets in the whole space of order-n equations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Lectures on bifurcations in versal families, Russian Math. Surveys 27 (1972)",
+        "url": "https://www.mathnet.ru/eng/rm5111",
+        "locator": "§4, decrement diagrams, in particular Fig. 4.10 for a complex Jordan pair."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Constant coefficients give a tractable setting in which the stability boundary is a level set of the dominant real part."
 }

@@ -26,14 +26,20 @@
     "note": "Mishustin attributes the classification of positive sphere neighborhoods to his 1993 paper."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Mishustin classifies analytic neighborhood germs for positive self-intersection n. He constructs a unique normal form for the transition map with auxiliary framing and describes the equivalence classes after changing the framing by a group action, including a separate prescription for n = 1. I verified publication in 1993 without establishing priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1993,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. B. Mishustin, Neighborhoods of the Riemann Sphere in Complex Surfaces, Functional Analysis and Its Applications 27 (1993), 176–185",
+        "url": "https://doi.org/10.1007/BF01087535",
+        "locator": "Main theorem and ensuing moduli description on pp. 32–33 of the Russian original, Funktsional. Anal. i Prilozhen. 27(3), 29–41."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The change of framing for self-intersection one distinguishes geometric moduli from parameters introduced by coordinates."
 }

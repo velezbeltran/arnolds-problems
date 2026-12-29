@@ -1,7 +1,7 @@
 {
   "id": "1972-27",
   "title": "Hilbert’s thirteenth problem for a septic",
-  "statement": "Can a root of z⁷+az³+bz²+cz+1 be obtained by composing bivariate algebraic functions, and what topological obstructions persist for pseudoalgebraic maps?",
+  "statement": "Can a root of z⁷ + az³ + bz² + cz + 1 = 0 occur as one component of a superposition of bivariate algebraic functions? Seek obstructions from the fundamental group, incidence of strata, monodromy or other invariants. Does nonrepresentability persist for maps topologically or combinatorially equivalent to algebraic ones?",
   "topics": [
     "algebraic geometry",
     "topology"
@@ -23,17 +23,43 @@
       "1985-18"
     ],
     "status": "partial",
-    "note": "Napolitano gives cohomological obstructions to complete superpositions for universal algebraic functions, leaving the specific septic and broader pseudoalgebraic case unaddressed."
+    "note": "On pp. 283–284 Napolitano reports lower bounds on arity for complete superpositions of the universal degree-k function. Arnold obtains k minus the number of ones in the binary expansion of k, and Lin obtains k − 1. Neither bound addresses choosing just one component of the displayed septic or replacing the factors by pseudoalgebraic maps."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold explains the reduction from the general septic to this three-parameter family. A bivariate formula would give complex resolvent degree at most two for degree seven. Edens and Reichstein still list equality to three as conjectural over ℂ. The braid-group result cited by Zusmanovich requires all output values to belong to the target, whereas a component may coexist with extraneous values. Khovanskii gives a local monodromy obstruction for polynomial operations and entire unary algebraic functions, with a quintic example that fails once division is allowed. These restrictions leave the component question, general topological criteria and the pseudoalgebraic conjecture unsettled in the sources checked.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, I. G. Petrovskii, Hilbert’s topological problems, and modern mathematics, Russian Mathematical Surveys 57 (2002), 833–845",
+        "url": "https://doi.org/10.1070/RM2002v057n04ABEH000549",
+        "locator": "Pp. 838–839, especially footnote 5, for the precise septic, the topological variant, reduction and meaning of completeness."
+      },
+      {
+        "citation": "O. Edens and Z. B. Reichstein, Hilbert’s 13th problem in prime characteristic, Documenta Mathematica 31 (2026), 385–399",
+        "url": "https://doi.org/10.4171/DM/984",
+        "locator": "Abstract, Conjecture 1.1 and (1.1), pp. 385–386, for complex coefficients. Theorem 1.2 and §2.1 for positive characteristic and the tower convention."
+      },
+      {
+        "citation": "A. Khovanskii, On Representability of Algebraic Functions by Radicals, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1903.08632#page=7",
+        "locator": "§6, Theorem 18, Corollary 19 and the formula following it, on solvable local monodromy and the role of division."
+      },
+      {
+        "citation": "P. Zusmanovich, On the last question of Stefan Banach, arXiv:1408.2982v6 (2018)",
+        "url": "https://arxiv.org/pdf/1408.2982v6#page=6",
+        "locator": "P. 6, item (iii), and p. 10, [Nap]. The braid-group observation refers back to Napolitano’s comment on complete superpositions."
+      },
+      {
+        "citation": "J. Wolfson, Tschirnhaus transformations after Hilbert, arXiv:2001.06515v2 (2021)",
+        "url": "https://arxiv.org/pdf/2001.06515v2#page=42",
+        "locator": "P. 42, footnotes 12–14. The five numbers are grouped in a historical note. The following discussion distinguishes restrictions on division."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "A useful obstruction would have to survive the extra branches introduced by intermediate equations. Classical radical formulas already illustrate why completeness can fail."
 }

@@ -1,7 +1,7 @@
 {
   "id": "2001-6",
   "title": "Smooth envelopes near a semicubical cusp",
-  "statement": "When do tangent parabolas with prescribed dependence of their vertex curvature radius on that of a cusped curve have a smooth envelope at the cusp, and what changes for other tangent families?",
+  "statement": "At each regular point of a curve with a semicubic cusp, take the parabola with vertex there, axis along the normal toward the curvature center and vertex radius h(R), where R is the curve’s curvature radius, h is smooth, h(0) = 0 and h(R) > 0 for R > 0. When is the additional envelope branch smooth at the cusp, and what changes for other tangent families?",
   "topics": [
     "differential geometry",
     "singularity theory"
@@ -16,17 +16,28 @@
     ],
     "related": [],
     "status": "partial",
-    "note": "The question gives the astroid with radius rule h(R) = 3R as a smooth-envelope example."
+    "note": "The statement gives the astroid with radius rule h(R) = 2R/3 as a smooth-envelope example and notes tangency at the cusp whenever the envelope is smooth."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Capitanio treats tangent families with vanishing curvature radius. Generically the additional envelope branch is another semicubic cusp with the same tangent. The leading radius ratios 2/3 and 3/4 are exceptional, and typical families even there have singular additional branches. These results identify the special nature of the astroid example without giving a full smoothness criterion for all supports and functions h.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Capitanio, On the envelope of 1-parameter families of curves tangent to a semicubic cusp, Comptes Rendus Mathématique 335 (2002), 249–254",
+        "url": "https://doi.org/10.1016/S1631-073X(02)02472-X",
+        "locator": "Theorems 1–4 and Remark 1, especially the exceptional ratios and the comparison with Arnold’s astroid."
+      },
+      {
+        "citation": "G. Capitanio, Cusp singularities of plane envelopes, preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0511511",
+        "locator": "Introduction explicitly distinguishes 2001-6 from the smooth cusped tangential families studied subsequently."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The exceptional ratio 2/3 isolates the higher-order terms that distinguish the astroid from a typical tangent family."
 }

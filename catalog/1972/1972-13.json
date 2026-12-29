@@ -20,14 +20,25 @@
     "note": "Vassiliev applies the Arnold–Varchenko modality result to count basis monomials of weighted degree at least one for Brieskorn germs normalized to degree one."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the complex Brieskorn germ with exponents aᵢ, count integer vectors 0 ≤ kᵢ ≤ aᵢ − 2 with ∑ kᵢ/aᵢ ≥ 1. Vassiliev attributes the lower bound to Arnold and sharpness to Varchenko. The latter paper bounds codimension, hence controls the dimension from above. The date uses that publication as an upper bound.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1982,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. N. Varchenko, A lower bound for the codimension of the μ = const stratum in terms of the mixed Hodge structure, Vestnik Moskov. Univ. Ser. 1 (1982), no. 6, 28–31",
+        "url": "https://www.mathnet.ru/eng/vmumm3584",
+        "locator": "Abstract and pp. 28–31, spectral bound on codimension."
+      },
+      {
+        "citation": "V. A. Vassiliev, comment on 1972-13, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 265, equality and explicit Brieskorn formula including the degree-one terms."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The finite lattice count includes the weight-one boundary, where omitting equality can change the modality."
 }

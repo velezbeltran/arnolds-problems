@@ -28,14 +28,25 @@
     "note": "Grigorchuk reports results under growth conditions on hyperbolic groups and identifies the general finitely generated case as unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Krylov’s two-rotation result concerns individual word spheres. Gekhtman and collaborators obtain homogeneous-space equidistribution under hypotheses excluding compact factors in the adjoint Zariski closure and use Cesàro averages in their connected-closure theorem. This does not establish the arbitrary-group extension. Even groups with bounded sphere sizes need attention under the literal definition on p. 3.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and A. L. Krylov, Uniform distribution of points on a sphere and certain ergodic properties of solutions of linear ordinary differential equations in a complex domain, Dokl. Akad. Nauk SSSR 148 (1963), 9–12",
+        "url": "https://www.mathnet.ru/eng/dan27408",
+        "locator": "Sphere example and §4, question 2 on extension."
+      },
+      {
+        "citation": "I. Gekhtman et al., Equidistribution of hyperbolic groups in homogeneous spaces, Mathematische Annalen (2024, online)",
+        "url": "https://doi.org/10.1007/s00208-024-02845-5",
+        "locator": "Introduction, connected orbit closure theorem and equation (4) for thick combings."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Check the cyclic group acting by an irrational rotation before imposing a sphere growth hypothesis."
 }

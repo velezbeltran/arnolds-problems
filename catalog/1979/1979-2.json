@@ -21,14 +21,20 @@
     "note": "Sedykh’s linked comment on 1972-3 reports the generic smoothing result without explicitly addressing the stronger Morse requirement."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Matov proves precisely the local topological Morse conclusion for the maximum of a generic smooth family on a locally trivial bundle with compact fibre. Negating the family and the value gives the minimum statement. Compact fibres ensure the extrema exist. The result allows arbitrary base dimension and goes beyond smoothability.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1982,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Matov, The topological classification of germs of the maximum and minimax functions of a family of functions in general position, Russian Mathematical Surveys 37:4 (1982), 127–128",
+        "url": "https://doi.org/10.1070/RM1982v037n04ABEH003952",
+        "locator": "p. 127, §§0–2, definition of C-Morse and Theorem 1. The following paragraph credits Bryzgalova for dimension at most six."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The theorem controls singularities even where competing minimizers exchange roles."
 }

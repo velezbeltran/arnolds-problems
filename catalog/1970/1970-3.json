@@ -20,14 +20,25 @@
     "note": "Arnold gives the Kähler case and credits Thurston with showing that the relevant cohomology map can fail to be an isomorphism in general."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the closed symplectic setting of the comment, the rotation class measures the class of contraction with the symplectic form after multiplication by [ω]ⁿ⁻¹ and Poincaré duality. Hard Lefschetz detects exactness in the Kähler case. Thurston’s four-manifold has b₁ = 3, so the alternating pairing in degree one is degenerate. Zero rotation need not imply a single-valued Hamiltonian. The odd Betti number is important here, despite the even example suggested on p. 232.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1976,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "W. P. Thurston, Some simple examples of symplectic manifolds, Proc. AMS 55 (1976), 467–468",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/thurstonsimple.pdf",
+        "locator": "Torus bundle over the two-torus and computation of the first Betti number."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1970-3, Arnold’s Problems (2005)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 232, equivalent cohomological formulation and Kähler case."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The cup-product kernel measures which flux classes are invisible to the rotation class."
 }

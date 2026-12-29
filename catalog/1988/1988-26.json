@@ -1,7 +1,7 @@
 {
   "id": "1988-26",
   "title": "High-dimensional covering and packing radii",
-  "statement": "For N equal balls covering or packed inside a unit Euclidean ball, does the limiting ratio of optimal radii as N grows approach √2 in high dimensions?",
+  "statement": "For N equal balls, divide the minimum covering radius of the Euclidean unit ball by the maximum radius for a disjoint packing inside it. Determine the high-dimensional behavior after taking N → ∞ at fixed dimension. Is the suggested limit √2?",
   "topics": [
     "metric geometry",
     "convex geometry"
@@ -21,14 +21,25 @@
     "note": "Leontovich derives bounds from packing and covering densities that rule out the suggested limit √2 while leaving the exact asymptotic undetermined."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Leontovich identifies the fixed-dimension limit with (Θₙ/Δₙ)^(1/n), where Θₙ and Δₙ are the optimal covering and packing densities. The covering factor tends to one after taking roots. The Kabatiansky–Levenshtein exponent recalled by Cohn and Zhao puts the lower limit at least at 2^0.5990, strictly above √2. The bounds reviewed allow an upper limit of 2 and do not determine the exact asymptotic.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. M. Leontovich, comment on 1988-26, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 485–488, density identity and estimates (4′), (8′) and item 8."
+      },
+      {
+        "citation": "H. Cohn and Y. Zhao, Sphere packing bounds via spherical codes, arXiv preprint (2012)",
+        "url": "https://arxiv.org/pdf/1212.5966",
+        "locator": "Introduction, equation (1.1) and adjoining lower bound for Euclidean packings."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The unresolved exponential rate for optimal packing controls the gap left after the covering contribution disappears."
 }

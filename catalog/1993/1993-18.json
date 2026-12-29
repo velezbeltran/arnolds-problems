@@ -10,18 +10,24 @@
     "page": 88,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement questions the novelty of the 1993 note on both pendulums without providing a comparison result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The authors’ longer treatment uses flatness to design feedback for averaged dynamics. For the single pendulum it derives a stable periodic response near a prescribed tilted position. For the double pendulum it gives a nonflatness argument, an averaged flat system and simulation. This documents more than upright stabilization, but does not determine priority for each claim of the 1993 note.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Fliess, J. Lévine, P. Martin and P. Rouchon, Flatness and defect of nonlinear systems: introductory theory and examples, Int. J. Control 61 (1995), 1327–1361",
+        "url": "https://cas.minesparis.psl.eu/~rouchon/publications/PR1995/IJC95.pdf",
+        "locator": "The Kapitsa pendulum, (19)–(23) and Fig. 8, and The inverted double pendulum, Figs. 11–12."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Tracking tilted setpoints and passively stabilizing the vertical position are different control objectives."
 }

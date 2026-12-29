@@ -10,18 +10,24 @@
     "page": 49,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Both map germs and second-order equations appear as examples without a reported result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kruglikov proves rationality for algebraic actions of connected pseudogroups transitive on the base of an irreducible algebraic differential equation and calculates the series for general second-order ODEs under point transformations. This does not verify rationality for all the specified map-germ strata with functional moduli or for arbitrary analytic equivalence problems.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Kruglikov, Poincare function for moduli of differential-geometric structures, arXiv version (2018)",
+        "url": "https://arxiv.org/abs/1802.01322",
+        "locator": "Theorem 1 and §3.1.1, general second-order equations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between generic jets and strata selected by singularity type matters when counting functional moduli."
 }

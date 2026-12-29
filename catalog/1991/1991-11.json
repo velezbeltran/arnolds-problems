@@ -1,7 +1,7 @@
 {
   "id": "1991-11",
   "title": "Statistics and periodicity of lattice sails",
-  "statement": "Study statistics of integer hulls in three-dimensional cones and characterize periodicity of their labeled boundaries by eigenplanes of lattice automorphisms.",
+  "statement": "Study vertex degrees, face sizes and lattice points on edges of the integer hull in x,y > 0, z > ax + by for arbitrary a,b > 0. Seek a Gauss law for trihedral cones and characterize eigencones of SL(3,Z) by topological periodicity of the sail colored by affine lattice types of vertex neighborhoods.",
   "topics": [
     "number theory",
     "convex geometry"
@@ -27,14 +27,25 @@
     "note": "Moussafir reports universal statistics for some invariants of almost all simplicial cones and a periodicity theorem for hyperbolic eigencones."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For irrational three-dimensional cones, German and Lakshtanov characterize hyperbolic symmetry by a chain unbounded both ways with periodic affine types of unions of stars along triples and quadruples. They flag the 1994 formulation credited to Korkina in the book as inaccurate and unproved there. Kontsevich and Suhov report exponential bounds for face vertex counts in dimension three and a divergent mean count of lattice points per cell. Their random-lattice law does not give the edge and vertex averages for every printed pyramid, which has two rational walls.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. N. German and E. L. Lakshtanov, On a multidimensional generalization of Lagrange’s theorem on continued fractions, Izvestiya Mathematics 72 (2008), 47–61",
+        "url": "https://doi.org/10.1070/IM2008v072n01ABEH002391",
+        "locator": "End of §1 and reference 5 on Korkina. §2, Definitions 3–4 and Theorem 5, on periodic chains in irrational cones in dimension three."
+      },
+      {
+        "citation": "M. L. Kontsevich and Yu. M. Suhov, Statistics of Klein polyhedra and multidimensional continued fractions, Pseudoperiodic Topology, AMS Translations 197 (1999), 9–27",
+        "url": "https://www.ihes.fr/~maxim/TEXTS/Klein%20polyhedra.pdf",
+        "locator": "§3, Theorems 2–3, equations (3.6)–(3.7), on lattice points per cell and the number of vertices of a face."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The two coordinate walls distinguish the original family from generic cones. The choice of neighborhood radius also controls what the periodic coloring records."
 }

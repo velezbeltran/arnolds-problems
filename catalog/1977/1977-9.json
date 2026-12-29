@@ -20,14 +20,20 @@
     "note": "Arnold distinguishes nondegeneracy of a weight system from minimal deformation dimension and gives counterexamples to related numerical criteria."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Silva determines the topology of a generic transverse section from weights and degrees for corank-one finitely determined quasihomogeneous maps from the plane to three-space. This classifies a section invariant, leaving the requested classification of nondegenerate maps in both source dimensions unverified. The comment also uses examples with target dimension two.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. N. Silva, On the topology of the transversal slice of a quasi-homogeneous map germ, Math. Proc. Cambridge Philos. Soc. 176 (2024), 339–359",
+        "url": "https://doi.org/10.1017/S0305004123000464",
+        "locator": "Abstract, hypotheses and embedded topological type of the section."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The distinction between finite and minimal deformation dimension affects which maps a weight classification should include."
 }

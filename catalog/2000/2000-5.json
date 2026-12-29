@@ -1,7 +1,7 @@
 {
   "id": "2000-5",
   "title": "A scaling law for volcanic eruptions",
-  "statement": "Can one justify the reported inverse three-halves power law relating eruption counts and volume at Piton de la Fournaise?",
+  "statement": "Can one justify the reported growth like V^(−3/2) as V decreases for the number of Piton de la Fournaise eruptions emitting less than volume V?",
   "topics": [
     "mathematical physics",
     "scaling laws"
@@ -10,18 +10,24 @@
     "page": 133,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement cites a proposed empirical scaling and asks for its explanation. The printed less-than threshold conflicts with the stated direction of growth."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lahaie and coauthors model threshold-driven magma transfer and fit simulated cumulative volumes to 76 eruptions from 1920–1992. This gives a proposed mechanism for power-law behaviour. The scan says volume less than V, whose count cannot increase when V decreases. Neither the threshold direction nor a derivation of the stated −3/2 exponent for that count is supported by the fit.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Lahaie, J.-R. Grasso, P. Marcenac and S. Giroux, Modélisation de la dynamique auto-organisée des éruptions volcaniques, C. R. Acad. Sci. Paris IIa 323 (1996), 569–574",
+        "url": "https://www.persee.fr/doc/cras_1251-8050_1996_num_323_7_27262?pageId=T2_570",
+        "locator": "English summary on p. 570 and Fig. 3, cumulative volume distribution and simulation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A density, an exceedance count and a lower cumulative count have different scaling interpretations. Identifying the measured quantity comes first."
 }

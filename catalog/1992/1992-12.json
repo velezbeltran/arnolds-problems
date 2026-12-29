@@ -19,18 +19,29 @@
       "1988-6",
       "1992-13"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "open",
+    "note": "The unsigned comment points to 1988-6 and 1992-13. On p. 470 Sevryuk explicitly singles out 1992-12 as still open to his knowledge. Kaloshin’s periodic-point discussion concerns diffeomorphisms."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Sevryuk explicitly calls the extension open at the time of the book. Seigal and Yakovenko mention exponential growth for generic smooth maps in their introduction, but their result is local and concerns invertible holomorphic actions. I could not verify an almost-everywhere bound for an arbitrary fixed smooth noninvertible A with the test manifold varying. Genericity in A and counting isolated intersections are each different from the requested formulation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. L. Seigal and S. Yakovenko, Local dynamics of intersections: V. I. Arnold’s theorem revisited, Israel Journal of Mathematics 201 (2014), 813–833",
+        "url": "https://doi.org/10.1007/s11856-014-1065-4",
+        "locator": "Abstract and §§1.1–1.2, distinction between global iteration counts and the local multiplicity theorem."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1988-6, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 470, family of test manifolds and explicit historical assessment of 1992-12."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "For noninjective iterates one must distinguish topology of the image intersection from counts of its preimages."
 }

@@ -27,14 +27,20 @@
     "note": "Ferrand credits Entov and independently Ferrand and Pushkar with the cusp obstruction, while Aicardi suggests a candidate simplest example."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ferrand and Pushkar prove that a Legendrian isotopy class can have no immersed front even though its Legendrian homotopy class admits one. In the plane this gives the required Maslov-zero obstruction. The book calls the problem solved, but Aicardi describes the simpler front only as a candidate. I found no proof of minimal complexity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Ferrand and P. E. Pushkar, Non-cancellation of cusps on wave fronts, C. R. Acad. Sci. Paris Sér. I 327 (1998), 827–831",
+        "url": "https://www.sciencedirect.com/science/article/pii/S076444429980113X",
+        "locator": "Theorem, pp. 828–829, isotopy versus homotopy and the n = 2 case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A minimality proof would need a complexity convention and an exclusion of all smaller front diagrams."
 }

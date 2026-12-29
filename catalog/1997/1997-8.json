@@ -34,14 +34,20 @@
     "note": "Baryshnikov and Garay report stability for Example 4, while Uribe-Vargas cites a modulus at the vertex in the simplest Agrachev example."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the sub-Riemannian model of Example 2, Agrachev and collaborators find moduli at the origin and stability of a reparametrized big wave front. The modulus at the vertex does not rule out the requested normalization, which need only be a homeomorphism there. I found no uniform result for the caustics and circle families of all four examples in both regularity classes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Agrachev, G. Charlot, J.-P. Gauthier and V. M. Zakalyukin, On stability of generic subriemannian caustic in the three-space, C. R. Acad. Sci. Paris 330 (2000), 465–470",
+        "url": "https://doi.org/10.1016/S0764-4442(00)00197-X",
+        "locator": "Abstract, moduli of generic contact caustics and stability of the reparametrized wave front."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The choice of regularity at the vertex determines whether a local modulus obstructs conical stability."
 }

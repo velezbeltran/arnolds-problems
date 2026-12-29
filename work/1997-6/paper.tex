@@ -1,0 +1,858 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\wind}{\operatorname{wind}}
+\newcommand{\Z}{\mathbb Z}
+\title{A single elliptic special point on a parabolic oval\\
+\large Prescribing tangencies on the boundary of a positive Hessian domain}
+\author{Research note for \texttt{catalog/1997/1997-6.json}}
+\date{29 December 2026 \quad Candidate proof}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct a bounded disk in the plane on which the Hessian of a
+smooth function is positive definite. Its boundary is a regular
+parabolic oval with exactly one special point, a focus of index
+$+1$ for the lifted asymptotic field. More generally the construction
+realizes any finite cyclic list of saddles, nodes and foci on one
+such oval. A rational function without real poles suffices, and
+the configuration persists for polynomial graphs. These constructions
+allow further parabolic curves outside the chosen disk. In the smooth case
+we also realize every list with no other parabolic components.
+\end{abstract}
+
+\section{Panov's two questions}
+
+For a real smooth function $f$ on $\R^2$ write $H=\Hess f$ for its
+Hessian matrix and $D=\det H$. The parabolic set of the graph
+projects to $D=0$. At a regular point of this set the matrix has
+rank one. The unique asymptotic line there is $\ker H$. A
+\emph{special point} is a tangency of this line to the parabolic
+curve. Following D.\,A.~Panov's question in
+\cite[problem 1997-6, p.~119]{Book}, we call a special point
+elliptic or hyperbolic according as the singularity of the lifted
+field has index $+1$ or $-1$.
+
+\begin{theorem}\label{main}
+Given any finite cyclic word in the letters saddle, node and focus,
+there is a smooth function on the plane with a bounded component
+$\Omega$ of $\{D>0\}$, diffeomorphic to an open disk, satisfying
+the following conditions.
+\begin{enumerate}
+\item $H$ is positive definite in $\Omega$, and $\partial\Omega$
+is a single smooth simple closed curve with $D=0$ and $\dd D\ne0$.
+\item Its special points in counterclockwise order have exactly
+the listed types, each nondegenerate. The empty word is allowed.
+\end{enumerate}
+The selected disk configuration holds on a nonempty open set in the compact-open
+$C^4$ topology on smooth functions. The functions can be taken
+rational without real poles or polynomial, with regular parabolic
+set and simple special points throughout the plane.
+\end{theorem}
+
+Thus the answer to the existence question is \emph{yes}, even if
+the one elliptic point must be the only special point of either
+sign on that boundary. If other, hyperbolic, special points are
+permitted, their number can be prescribed. The answer to the
+inequality question is \emph{no}. That negative answer was already
+known: F.~Aicardi gave two elliptic points and one hyperbolic point
+\cite[p.~589 and reference on p.~590]{Book},
+\cite[\S4, unnumbered theorem following Theorem~6, Russian p.~276]{Panov}.
+We discuss this construction and the different global question in
+Section~\ref{scope}. Appendix~\ref{global} addresses the stronger
+requirement of a single oval in the entire plane.
+
+Here is the essential idea. First make a graph with a parabolic
+arc carrying the desired singularities. Choose a disk inside the
+positive side which touches this arc only at the selected points.
+At every other boundary point the Hessian on the tangent line is
+strictly positive. Change the normal second derivative there just
+enough to make the Hessian singular. A correction localized by a
+function of a defining equation for the disk does this while
+preserving strict positivity in its interior.
+
+\section{Which sign does a tangency have?}\label{signs}
+
+Use affine coordinates in which the tangency is the origin, the
+tangent is horizontal and the matrix there is
+$\operatorname{diag}(0,c)$, $c\ne0$. Then $f_{xxx}=0$ there
+because $D_x=0$. Put
+\[
+ a=f_{xxy}(0),\qquad b=f_{xxxx}(0).
+\]
+Regularity gives $D_y=ca\ne0$. On the chart of directions with
+slope $p$ the lifted surface has equation
+\[
+ Q=f_{xx}+2p f_{xy}+p^2 f_{yy}=0 .
+\]
+Its characteristic lines annihilate $\dd y-p\,\dd x$ on this
+surface, so a representative vector field in coordinates $(x,y,p)$ is
+\[
+ (Q_p,\ pQ_p,\ -Q_x-pQ_y).
+\]
+It is tangent to $Q=0$ and projects along the specified line
+where $Q_p\ne0$. On $Q=0$, solve for $y$ near the origin.
+Both first derivatives of this solution vanish at the tangency.
+The linearization in $(x,p)$ is therefore
+\begin{equation}\label{matrix}
+ \begin{pmatrix}2a&2c\\-b&-3a\end{pmatrix},\qquad
+ \tr=-a,\qquad \det=2(cb-3a^2).
+\end{equation}
+The determinant sign gives the index. Positive determinant with
+positive or negative characteristic discriminant gives a node or
+a focus respectively. Changing affine coordinates induces a
+diffeomorphism on the bundle of lines, preserving these types:
+the binary form transforms by a nonzero factor in the new chart,
+as does the contact form. The characteristic representative
+therefore changes only by a smooth nonvanishing multiplier.
+
+For a second check, write the parabolic curve as $y=Y(x)$ and
+the kernel slope on it as $p_0=-f_{xy}/f_{yy}$. Since
+$D_{xx}=cb-2a^2$ at the tangency,
+\begin{equation}\label{slope}
+ (p_0-Y')'(0)=\frac{cb-3a^2}{ca}.
+\end{equation}
+In orthonormal coordinates with positive $x$ along the oriented
+boundary and $y$ inward, $ca>0$ for a positive determinant disk.
+In particular a positive-index tangency with $c>0$ must occur
+on a strictly concave arc: $Y''(0)<-a/c<0$.
+
+\paragraph{A noncompact example.}
+Set $q=y+x^2/2$ and
+\[
+ f_0=q^2/2+x^4/24=y^2/2+x^2y/2+x^4/6.
+\]
+Then $D_0=y+x^2$. On its zero parabola the kernel has slope $-x$,
+while the tangent has slope $-2x$. The sole tangency is at zero
+with $(c,a,b)=(1,1,4)$, hence a focus by \eqref{matrix}.
+This example alone would give only an unbounded domain. In the
+next construction the same local data will occur on an oval.
+
+\section{A bounded domain and a rational correction}\label{construction}
+
+\subsection{The starting graph}
+For a nonempty word of length $k$ choose $k$ distinct real numbers
+$x_i$ in increasing order. Let $P$ be a small positive multiple
+of $\prod_i(x-x_i)$ such that $|P|<1$ is a single bounded interval
+$(l,r)$ with $P'(l)P'(r)\ne0$. Indeed choose the multiplier small
+enough that $|P|<1$ between the extreme roots. All derivative zeros
+are between the extreme roots. For the empty word use
+$P=(1+x^2)/2$, which has no real root and has the same interval
+property.
+
+Take a polynomial $W$ and primitives $u,\Phi$ with
+\[
+ u'=P W,\qquad \Phi''=-u .
+\]
+Use interpolation of $W(x_i)=u''(x_i)/P'(x_i)$ to impose
+\begin{equation}\label{choices}
+ u''(x_i)=
+ \begin{cases}
+  1&\text{for a saddle},\\
+  -1/16&\text{for a node},\\
+  -1&\text{for a focus}.
+ \end{cases}
+\end{equation}
+For the empty word take $W=1$. There is no condition on additional
+stationary points of $u$. With $q=y+x^2/2$ put
+\begin{equation}\label{base}
+ f_0=q^2/2+\Phi(x),\qquad v=q-u(x),\qquad
+ H_0=\begin{pmatrix}v+x^2&x\\x&1\end{pmatrix},\qquad D_0=v.
+\end{equation}
+Thus the kernel along $v=0$ is spanned by $(1,-x)$ and is tangent
+there precisely at the stationary points of $u$.
+At a selected point $z_i=(x_i,u(x_i)-x_i^2/2)$ use the affine
+coordinates $X=x-x_i$, $Y=y-y_i+x_i X$. Then
+$q=u(x_i)+Y+X^2/2$, and the data for \eqref{matrix} are
+\[
+ c=a=1,\qquad b=3-u''(x_i).
+\]
+The trace is $-1$, the determinant $-2u''(x_i)$ and the characteristic
+discriminant $1+8u''(x_i)$. These are the prescribed types.
+
+Set
+\begin{equation}\label{oval}
+ R=1-P(x)^6-(1-v)^2,\qquad \Omega=\{R>0\},\qquad C=\{R=0\}.
+\end{equation}
+In the global coordinates $(x,v)$ the two branches
+$v=1\pm\sqrt{1-P^6}$ join at $l,r$ with $\dd R\ne0$ there.
+Away from the joins $R_v\ne0$ on the branches.
+This is one regular oval bounding a disk. Its interior has $v>0$,
+and its closure meets $v=0$ only at the $z_i$, in the stated order
+along the lower branch. The matrix $H_0$ is positive definite on
+the closed disk except at those contacts.
+
+\subsection{Solving the boundary equation}
+
+Write $n=\nabla R$ and $T=(-R_y,R_x)$. The quadratic form on
+the level tangent is
+\[
+ A=T^\mathsf{T}H_0T=n^\mathsf{T}(\adj H_0)n
+   =(R_x-xR_y)^2+v R_y^2 .
+\]
+Subtracting $Fnn^\mathsf{T}$ from $H_0$ changes its determinant
+to $v-FA$. Thus the desired boundary coefficient is $v/A$
+away from the contacts. We need a smooth extension through the
+indeterminate points where both vanish. Define
+\begin{align}
+ L&=(1-v)W+3P^4P',\qquad A=4\big(P^2L^2+v(1-v)^2\big),\notag\\
+ B&=4\big((2-v)L^2+P^4(1-v)^2\big),\qquad
+ F=\frac{v A^3+P^4 B^3}{A^4+B^4+R^2}.\label{formula}
+\end{align}
+The displayed formula for $A$ uses $R_x-xR_y=-2PL$. Directly
+\begin{equation}\label{cancel}
+ vB-P^4 A=4RL^2,\qquad
+ v-FA=R\,\frac{vR+4B^3L^2}{A^4+B^4+R^2}.
+\end{equation}
+The denominator is everywhere positive. Indeed on $C$ either
+$A>0$ or the point is a contact, where $B=8W(x_i)^2>0$.
+Inside the closed disk $0\le v\le2$ and $A,B,F$ are nonnegative.
+At each contact $v,A,P$ vanish, so $F$ vanishes to order at
+least four. The quotient multiplying $R$ on the right in
+\eqref{cancel} is strictly positive at every contact.
+
+\subsection{Strict positivity inside}
+
+For $\epsilon>0$ set
+\begin{equation}\label{example}
+ \chi(t)=\frac{t^2}{2(1+t+t^2)},\qquad
+ K(R)=\epsilon^2\chi(R/\epsilon),\qquad
+ \boxed{\ f=f_0-F K(R).\ }
+\end{equation}
+For the one-focus example one simply takes $P=x$, $W=-1$,
+$u=-x^2/2$ and $\Phi=x^4/24$. These choices give precisely the
+noncompact starting graph in Section~\ref{signs}.
+The expression \eqref{example} is rational with no real poles
+on the entire plane. It remains to show that for all sufficiently
+small $\epsilon$ it has the claimed positive determinant component.
+
+We have $K(0)=K'(0)=0$, $K''(0)=1$. For $R\ge0$,
+\begin{equation}\label{bounds}
+ \begin{split}
+ 0\le K'&\le C_0\min(R,\epsilon),\qquad
+ 0\le K\le C_0\min(R^2,\epsilon^2),\\
+ |K''|&\le C_0,\qquad
+ 1-K''\ge\tfrac12\min(R/\epsilon,1).
+ \end{split}
+\end{equation}
+Indeed $\chi'=(2t+t^2)/(2(1+t+t^2)^2)$ and
+$\chi''=(1-3t^2-t^3)/(1+t+t^2)^3\le1/(1+t)$ for $t\ge0$.
+Also $K,K',K''$ tend uniformly to zero on compact subsets of
+$R>0$. The Hessian is
+\begin{align*}
+ H&=H_0-F K''nn^\mathsf{T}+E,\\
+ E&=-K'\big(F\Hess R+\nabla F\,n^\mathsf{T}
+                    +n\,\nabla F^\mathsf{T}\big)-K\Hess F.
+\end{align*}
+All quantities other than $K$ and its derivatives here are fixed
+smooth functions on a compact set. The matrices without $E$ are
+uniformly bounded, as is $E$. The determinant is Lipschitz on
+this bounded set. Consequently a fixed constant $C_1$ satisfies
+\begin{align}
+ D&=(v-FA)+FA(1-K'')+\mathcal E,\label{split}\\
+ |\mathcal E|&\le C_1\big[
+  (|F|+|\nabla F|)\min(R,\epsilon)
+       +|\Hess F|\min(R^2,\epsilon^2)\big].\notag
+\end{align}
+
+Near the contacts, $v-FA\ge c_1 R$ for some $c_1>0$ by
+\eqref{cancel}. Shrinking those neighborhoods independently of
+$\epsilon$ makes $|\mathcal E|\le c_1 R/2$ since $F$ and
+$\nabla F$ vanish there at the contacts and $\Hess F$ is bounded.
+The second term of \eqref{split} is nonnegative. On the compact
+remainder of the oval $FA=v>0$. Hence in a neighborhood of this
+remainder we have $FA\ge c_2>0$. There the first term is
+nonnegative on the closed disk by \eqref{cancel}, and
+\[
+ D\ \ge\ (c_2/2-C_2\epsilon)\min(R/\epsilon,1)
+\]
+for $\epsilon\le1$, by \eqref{bounds}--\eqref{split}. The remaining
+compact interior is handled by uniform convergence to $H_0$.
+Thus $D>0$ in $\Omega$ and $D=0$ on $C$ with strictly positive
+inward derivative. In particular $\Omega$ is a component of
+$\{D>0\}$. Its Hessian is positive definite by connectedness and
+positivity at any fixed interior point for small $\epsilon$.
+
+On $C$ we have $H=H_0-Fnn^\mathsf{T}$ and so
+$T^\mathsf{T}HT=A$. Away from contacts this is positive,
+excluding any special point. At a contact $FK(R)$ vanishes to
+order at least six, preserving the full fourth jet of $f_0$.
+Thus the special points and their lifted types are exactly those
+of \eqref{choices}. This completes the direct construction.
+
+
+\section{Stability, genericity and polynomials}\label{generic}
+
+\paragraph{Stability of the selected oval.}
+Choose a compact tubular neighborhood of $C$ so thin that the
+derivative of $D$ in the inward normal coordinate stays positive,
+and the two edges have strictly opposite signs of $D$. In the
+rest of the closed disk $H$ is uniformly positive definite.
+Under sufficiently small $C^4$ perturbations on this compact
+disk and collar, the new determinant has a unique zero in each
+normal fiber. These zeros give a nearby $C^2$-close oval by the
+implicit function theorem. The interior stays positive and the
+matrix has rank one on the oval. The kernel and tangent lines
+on the oval are $C^1$-close to their previous positions. Their
+coincidences are simple by \eqref{slope}, hence persist uniquely
+in small disjoint intervals with no new ones on the complement.
+The strict linearization tests \eqref{matrix} persist as well.
+This proves the open-set assertion. In particular further smooth
+genericity requirements given by dense residual conditions can
+be imposed within this open set.
+
+\paragraph{Generic parabolic data everywhere.}
+We spell out the jet argument so the construction need not
+assume any regularity of the rational example away from the
+chosen disk. The following bad conditions on fourth jets are
+contained in a countable union of smooth submanifolds of
+codimension at least three.
+\begin{itemize}
+\item Rank zero of $H$ imposes the three second derivative equations.
+\item Rank one with $\dd D=0$ imposes one second derivative
+condition and two independent third derivative conditions. Indeed
+in an adapted orthonormal frame these last two are
+$f_{xxx}=f_{xxy}=0$.
+\item At rank one and a regular tangency, meaning $D=0$,
+$\dd D\ne0$ and the kernel tangent to the curve, the first two
+conditions on the jet are rank one and $f_{xxx}=0$. Here $a\ne0$.
+Vanishing determinant in \eqref{matrix} or a repeated eigenvalue
+each imposes one further independent condition on $b$.
+\end{itemize}
+Frames for these tests may be chosen smoothly in local charts
+of the rank-one matrix locus. The counts thus concern the original
+jet space.
+
+Let $\mathcal V$ be the $15$-dimensional space of polynomials of
+degree at most four. For a fixed smooth multiplier $\rho$ nonzero
+on an open set $U$, use perturbations $\rho P_4$, $P_4\in\mathcal V$.
+At each point of $U$ their fourth jets range over the full fiber by
+Taylor expansion and invertibility of multiplication by the jet of
+$\rho$. Consequently in $U\times\mathcal V$ the inverse images
+of the bad sets under jet evaluation have dimension at most $14$.
+Their projections have measure zero in $\mathcal V$ by Sard's
+theorem, also for noncompact $U$ by countable charts.
+For the rational graph take $U=\R^2\setminus C$ and $\rho=R^5$.
+This fixes all fourth jets on $C$. Arbitrarily small generic
+parameters preserve the disk by stability and give the asserted
+regularity everywhere.
+
+\paragraph{Polynomial graphs.}
+On a compact neighborhood of the closed disk the rational expression
+in \eqref{example} can be approximated in $C^4$ by polynomials.
+For example write the denominator as a strictly positive polynomial
+$B_0$ and use
+\[
+ \frac1{B_0}=\frac1M\sum_{j\ge0}(1-B_0/M)^j,\qquad M>\max B_0
+\]
+on that compact set. The geometric series converges there with all
+derivatives through order four, by uniform geometric decay times
+a polynomial in $j$. After approximating, add
+$\delta\operatorname{Re}(x+iy)^L$ with $L$ larger than the
+approximating degree and four, and $\delta\ne0$ sufficiently small.
+Finally apply the preceding perturbation argument with $\rho=1$
+on the whole plane. This keeps the leading term, gives generic
+parabolic data and proves Theorem~\ref{main}. The highest term has
+$L$ distinct real projective linear factors. Its Hessian determinant
+is
+\[
+ -\delta^2 L^2(L-1)^2 (x^2+y^2)^{L-2},
+\]
+so the entire parabolic locus of the polynomial is compact, with
+hyperbolic exterior.
+
+\section{Prescribing the oval itself}\label{fixed}
+
+The local curvature restriction from \eqref{slope} is sharp for
+smooth graphs. We include a separate construction because the
+rational formula above chooses the oval together with its points.
+
+\begin{theorem}\label{fixedcurve}
+Let $\Omega$ be a prescribed bounded smooth disk in the plane.
+Mark any finite set of distinct points of its boundary with types
+as in Theorem~\ref{main}. Such data are realized on that exact
+boundary by a smooth graph with positive definite Hessian in
+$\Omega$ if and only if each node or focus is at a point of
+strictly negative inward curvature. The parabolic boundary is
+required to be regular and the special points simple.
+\end{theorem}
+
+\begin{proof}
+Necessity was proved in Section~\ref{signs}. For sufficiency start
+with $|X|^2/2$ in the plane and use disjoint orthonormal coordinate
+rectangles about the marked points. In each the initial function is
+$(x^2+y^2)/2$ up to an affine summand. Use $y=g(x)$ for the
+boundary, $g(0)=g'(0)=0$, with the inside above. Write
+$\kappa=g''(0)$. Choose $\lambda>0$ so that
+$\lambda+\kappa>0$ for a saddle or $\lambda+\kappa<0$ for a
+positive point. In the latter case require also that $9\lambda+8\kappa$
+be positive for a node, negative for a focus. Both choices are
+possible when $\kappa<0$.
+
+Take $h(0)=h'(0)=0$ and $h''=\lambda^2x^2-\lambda g(x)$.
+Choose $H_*>0$ small with $2\lambda H_*<1/2$ and a smooth cutoff
+$\zeta(y)$ between zero and one, equal to one for $|y|\le H_*$
+and zero for $|y|\ge2H_*$, within the vertical chart.
+Choose an even smooth compactly supported function $\psi$ with
+$|\psi''|\le1$ and $\psi''=1$ exactly on $[-1,1]$.
+For this take an even nonnegative cutoff with that plateau, subtract
+disjoint broader even bumps of equal total integral and height
+at most one, and integrate twice from $-\infty$. Both moments
+of orders zero and one vanish, which gives the required support
+and evenness. Let $\eta$ be a compactly supported smooth cutoff
+equal to one near the support of $\psi$. For a sufficiently small
+$w>0$, add in the rectangle
+\[
+ \zeta(y)\big[(\lambda y-1)P_w(x)+\eta(x/w)h(x)\big],
+ \qquad P_w(x)=w^2\psi(x/w).
+\]
+The support fits in the rectangle, and $|P_w'|\le |x|$ by evenness.
+For $|y|\le H_*$ and $x/w$ in the support of $\psi$ the $yy$
+entry is one and the determinant is
+\[
+ (1-P_w'')(1-\lambda y)
+ +\lambda(y-g(x))+\lambda^2\big(x^2-(P_w')^2\big).
+\]
+All terms are nonnegative in the closed disk there. Equality holds
+exactly on the boundary arc $|x|\le w$. On this arc the kernel
+is $(1,-\lambda x)$ and the determinant in the central strip is
+$\lambda(y-g(x))$. Thus the only tangency for small $w$ is at the
+origin. Formula \eqref{matrix} has $c=1$, $a=\lambda$,
+determinant $-2\lambda(\lambda+\kappa)$ and characteristic
+discriminant $\lambda(9\lambda+8\kappa)$, as required.
+
+Elsewhere in $|y|\le H_*$ the only possible correction to the
+Hessian is $O(w^2)$ because $h$ vanishes through order three.
+In the transition $H_*\le|y|\le2H_*$ on the support, the closed
+disk has $y\ge H_*$ for small $w$. The diagonal entries are then
+bounded below by $\lambda H_*-O(w^2)$ and $1-O(w^2)$ and the
+mixed entry is $O(w)$. This follows by differentiating the fixed
+$y$ cutoff and using $P_w=O(w^2)$, $P_w'=O(w)$. The resulting
+starter $f_*$ therefore has positive definite Hessian throughout
+the closed disk except on the chosen arcs. On their union $K_0$
+its determinant $D_*$ vanishes with strictly positive inward
+derivative.
+
+To finish, take an inward signed distance coordinate $t$ on a
+tubular neighborhood of the boundary, and set
+$A_*=(\nabla t)^\mathsf{T}\adj(\Hess f_*)\nabla t$.
+On the boundary it is the unit tangential Hessian. Define $F_*$
+there by $D_*/A_*$ off the marked points and zero at them.
+This is smooth and nonnegative: $A_*>0$ except at the marked
+points and the ratio vanishes identically along each chosen arc
+where defined. Extend it constantly in the normal direction.
+In the collar subtract
+\[
+ F_*\epsilon^2\chi(t/\epsilon)
+\]
+with a fixed smooth cutoff equal to one near $t=0$, zero before
+either edge of the collar. This preserves the germs at the marked
+points. At $t=0$ the determinant is now zero everywhere, and no
+additional tangencies occur by positivity of the tangential Hessian.
+
+For clarity, the proof of strict positivity for this last step
+uses \eqref{split} with $R=t$, $v=D_*$, $F=F_*$ and $A=A_*$.
+The expansion and error bound are unchanged wherever the cutoff
+is one. Near $K_0$ the difference $D_*-F_*A_*$ vanishes on the
+boundary and has uniformly positive inward derivative on $K_0$.
+Thus it is bounded below by a positive multiple of $t$ in a small
+inside neighborhood of $K_0$. There $F_*A_*\ge0$, while $F_*$
+and its gradient vanish on $K_0$, giving the same small error
+estimate as before. On the compact remainder of the boundary
+$F_*A_*$ is strictly positive. In a thin collar there,
+$D_*-F_*A_*\ge -C t$ by smoothness. The positive term bounded
+below by $c\min(t/\epsilon,1)$ dominates this loss and the
+error in \eqref{split} by first making the collar thin and then
+$\epsilon$ small. Off this collar the perturbation tends to zero
+in $C^2$ on the remaining compact interior, including the cutoff
+transition. These estimates again give strict inward derivative
+and interior positivity. When the marked set is empty only the
+away-from-$K_0$ argument is needed.
+
+For global generic parabolic data as in Section~\ref{generic},
+take the multiplier $\rho$ there to vanish on the closed disk and
+be positive in the exterior, using $e^{-1/t^2}$ just outside the
+boundary and smoothly continuing it as a positive function.
+This changes no jet on the prescribed disk.
+\end{proof}
+
+
+\section{One boundary versus the entire parabolic locus}\label{scope}
+
+There is a useful obstruction if one adds global hypotheses.
+For an oriented oval let $P_+$ and $P_-$ be the numbers of positive
+and negative special points. Set
+\[
+ Z=f_{xx}-f_{yy}+2i f_{xy}.
+\]
+On any rank-one parabolic arc $Z$ is nonzero. It is also nonzero
+where $H$ is indefinite.
+
+\begin{proposition}\label{proper}
+Suppose a bounded positive determinant disk has regular boundary
+$C$ with only simple special points. If $C$ is the \emph{entire}
+parabolic locus and $\nabla f\colon\R^2\to\R^2$ is proper, then
+$P_+-P_-\le -2$.
+\end{proposition}
+\begin{proof}
+Orient $C$ counterclockwise. A line of angle $\theta$ is represented
+by $e^{2i\theta}$. On $C$ the kernel is represented by $Z/|Z|$
+up to a constant sign, by diagonalizing the rank-one matrix.
+The tangent line has degree two by the turning theorem for a
+simple closed plane curve. The degree of the quotient of these
+two line maps counts the signed preimages of $1$. By
+\eqref{slope}, since $ca>0$ with the inward coordinate, these
+signs are exactly the lifted indices. Hence
+\begin{equation}\label{winding}
+ \wind_C Z=2+P_+-P_- .
+\end{equation}
+
+In the whole exterior $D<0$ by regularity and connectedness.
+Choose $M>\max_{\overline\Omega}|\nabla f|$. The inverse image
+of the closed target disk of radius $M$ is compact, with smooth
+boundary because the gradient map is locally invertible on the
+level. The component containing $\overline\Omega$ has an outer
+boundary circle $\Gamma$ enclosing $C$. With counterclockwise
+orientation it maps by $\nabla f$ onto the target circle by a
+covering of degree $-d$, $d\ge1$. Indeed the map is a local
+diffeomorphism reversing orientation and carrying the interior
+side of the level to the interior side of the target circle.
+Thus the image velocity has winding $-d$.
+
+On the other hand that velocity is $H$ applied to the tangent
+velocity of $\Gamma$. Identifying vectors with complex numbers,
+\[
+ H w=\tfrac12\big((\tr H)w+Z\bar w\big).
+\]
+Indefiniteness gives $|Z|>|\tr H|$, so deleting the trace term
+by linear homotopy does not change the winding. The velocity
+winding is therefore $\wind_\Gamma Z-1$. As $Z$ is nonzero
+throughout the closed annulus between the curves,
+\eqref{winding} gives $P_+-P_-=-d-1$.
+\end{proof}
+
+For a polynomial of degree at least two with only simple real
+linear factors of its leading homogeneous part, the gradient
+is proper. Indeed a zero of the leading gradient on the unit
+circle would, by Euler's identity, be a zero of that form with
+zero angular derivative, contradicting simplicity. Compactness
+then gives uniform growth of the gradient. In particular the
+single-focus polynomial examples of Section~\ref{generic}
+necessarily have additional parabolic components. One can check
+this directly from \eqref{winding}: the selected oval has winding
+three, whereas on a large circle the leading harmonic gives
+$Z$ of winding $2-L$.
+
+\paragraph{Comparison with earlier results.}
+The exterior turning calculation has a direct antecedent in
+Arnold's reduced index argument \cite[Theorems~5--8 and example,
+Russian pp.~13--16]{Turning}. In the model with exterior
+gradient $\bar z^m$, the exterior index is $1-m$, while a single
+outer oval contributes $2+P_+-P_-$. Our proof uses a large target
+circle under the properness assumption.
+
+
+In her comment on problem 1997-6, Aicardi starts from a projective
+cubic written in an affine chart as
+$z=p(x,y,1)/(1+x^2+y^2)$. She chooses elliptic domains of the
+same signature with zero and one special point, the latter
+hyperbolic. Panov's strip construction joins them while adding
+two elliptic special points. See \cite[pp.~589--590]{Book},
+which cites her November 1997 letter to Panov, and
+\cite[\S4, Russian p.~276]{Panov}. This already contradicts
+$P_-\ge P_+$ for one boundary. The related comment on problem
+1995-3 \cite[pp.~572--573]{Book} uses three strips in a different
+construction with twelve special points.
+
+Guadarrama-Garc\'ia's Corollary~1 \cite[pp.~2--3]{GG}
+assumes a generic polynomial graph, simple real factors in the
+leading form, a connected compact parabolic locus and an unbounded
+hyperbolic set. Its obstruction to a sole positive special point
+is consistent with Proposition~\ref{proper}. Theorem~1 there uses
+projective hypotheses, and Theorem~2 gives a global count under
+transversality and an Euler characteristic inequality involving
+the leading real factors. The index formula in \cite[\S7,
+Theorem~4 and \S8]{GGpre} uses the projective region and its
+boundary contributions together. These conclusions cannot be
+applied to a selected oval while ignoring other components.
+We use the explicit hypotheses of the theorems when interpreting
+the broader introductory statements.
+
+\paragraph{Verification and limits.}
+The question and sign definition were checked on p.~119 of the
+English scan. The rational example works for all sufficiently
+small positive $\epsilon$ by uniform estimates, with no numerical
+root count required. Independent variants and audits are recorded
+in \path{work/1997-6/attempts/} and \path{work/1997-6/proofs/}.
+No assertion about the minimum degree of a polynomial example
+is made. We distinguish local persistence of a selected oval from control
+of the entire unbounded exterior in the following construction.
+
+\appendix
+\section{A single oval in the entire plane}\label{global}
+
+\begin{theorem}
+For smooth functions all words in Theorem~\ref{main} can also be
+realized with $\{D=0\}=\partial\Omega$ and $D<0$ everywhere outside
+$\overline\Omega$. The oval can be chosen star-shaped and the
+gradient bounded.
+\end{theorem}
+
+\begin{proof}
+Start with a radial function and replace it on disjoint narrow
+sectors, one per letter. In each sector a projective change of
+coordinates puts infinity on a finite edge, so even very small
+Hessian determinants there can be controlled. We first construct
+the function in these coordinates.
+
+\paragraph{One sector.}
+Fix $e=1/50$ and $\delta=1/1000$. Choose a large constant $C$
+and then a small $b>0$ as specified below. On $X\ge0$ we seek a
+function $F(X,Y)$ equal outside $[0,3]\times[-Ub,Ub]$ to
+\[
+ F_*=(X-be)^3/6+C Y^2/(2b)
+\]
+for some $U>0$. Its Hessian determinant is to cross strictly
+from negative to positive as $X$ increases through a graph
+$X=q(Y)$, with $0<q<1$. We want just one kernel tangency.
+
+Put $u=Y/b$, use primes for $u$ derivatives, and take even
+profiles $a,B,H,K,L$ with $B,L\ge0$. Write $d=H'$ and impose
+\[
+ BL=b d^2,\qquad K''=L-d'B-a''B^2/2+b a d'+2b a'd.
+\]
+Set $t=X+b a$ and $F_1=t^3/6+b X H+bK$. Direct differentiation gives
+\begin{align*}
+ (F_1)_{XX}&=t,\quad (F_1)_{XY}=a't+d,\quad
+ (F_1)_{YY}=(a')^2t+(a''t^2/2+Xd'+K'')/b,\\
+ b\det\Hess F_1&=(t-B)\big[L+d't+a''t(t+B)/2\big].
+\end{align*}
+On $X=q=B-ba$ with $B>0$, the kernel slope $\dd X/\dd Y$
+minus $q'(Y)$ (here differentiated in $Y$) is
+\begin{equation}\label{stripSlope}
+ -d/B-B'/b .
+\end{equation}
+
+\paragraph{Profiles.}
+Specify them for $u\ge0$, extending $d$ oddly. Let $\sigma=-1$
+for a focus or node, $+1$ for a saddle. On $[0,\delta]$ take
+$d=\sigma w$ where $w$ increases weakly from zero to one, equals
+$u/\delta$ near zero and equals one near $\delta$. Keep $d=\sigma$
+to $7\delta$, then decrease its magnitude smoothly to zero by
+$8\delta$ and leave it zero. Choose $H$ zero on the tails.
+All transitions can be made smooth with flat ends by integration
+of smooth bump functions.
+\begin{itemize}
+\item Up to $3\delta$ use $a(0)=e$, $a'=-k d$, where $k=3,10,0$
+for a focus, node, saddle respectively. Between $3\delta$ and
+$4\delta$ blend the affine continuation into the constant $-e$
+by a smooth cutoff. Thus $-e\le a\le e+40\delta<1/4$. Fix
+$M\ge1$ bounding $|a''|$ on this transition.
+\item For a focus or node take $B=1$ up to $\delta$ and then
+decrease it to $b$ by $2\delta$. For a saddle use $B=b$ throughout
+this first part. Keep $B=b$ until $5\delta$, then decrease it to
+$b/C$ by $6\delta$, using a fixed smooth cutoff. Thereafter
+$B=b d^2/C$. Use $L=b d^2/B$ through $6\delta$ and $L=C$
+thereafter, subject to a tail adjustment beyond $9\delta$.
+\end{itemize}
+Hence $0<q<1$ for small $b$. In particular $a=-e$ wherever $B<b$.
+
+\paragraph{Preserving positivity through the transition of $a$.}
+Take $0<\eta<1/10$ so small that $6M\eta^2<1/2$. Let
+$0\le\chi(X)\le1$ vanish up to $\eta$ and equal one from $2\eta$
+onwards. Take an even smooth $G$ vanishing for $|u|\le2\delta$
+and $|u|\ge7\delta$, with $G''\ge0$ up to $6\delta$ on the
+positive half and $G''\ge10M$ on $[3\delta,4\delta]$. Integrate
+a nonnegative bump supported in $(2\delta,5\delta)$ twice with
+zero initial data and cut off between $6\delta$ and $7\delta$.
+Choose $C>2+\sup|G''|+4\sup|d'|$. Put
+\[
+ F_2=F_1+b\chi(X)G(u).
+\]
+Where the correction can be active, $q\le b(1+e)<\eta$. We check
+the determinant signs on $0\le X\le3$, taking $u\ge0$.
+
+On $[0,\delta]$ we have $t\ge be$. For a focus or node the
+bracket in the determinant is
+$b d^2+(-d')t(k(t+1)/2-1)>0$. For a saddle it is
+$d^2+d't>0$. On $[\delta,2\delta]$ it is $b/B>0$.
+From $7\delta$ to $8\delta$ the bracket is $C+d't>0$, and
+later it is $L$, kept positive in the tail adjustment.
+
+For $2\delta\le u\le7\delta$ one has $L\ge1$, $d'=0$. Up to
+$X=\eta$ the bracket exceeds $1/2$, since where $a''\ne0$,
+$B=b$, $|t|\le3\eta$ and $|t+B|\le4\eta$ for small $b$.
+On $\eta\le X\le3$ we have $(F_2)_{XX}=t+O(b)\ge\eta/2$,
+$(F_2)_{XY}=O(1)$ and
+\[
+ b(F_2)_{YY}=L+a''(t^2-B^2)/2+\chi G''+O(b).
+\]
+The $a''$ term is bounded below by $-1/2$ up to $2\eta$ by
+the same smallness estimate, and by $-9M$ thereafter, where
+$\chi G''\ge10M$ on its support in this range of $u$.
+Negative $G''$ occurs only where $L=C$. The right side
+exceeds $1/4$ for small $b$. Thus the Hessian is positive
+definite here. Elsewhere in the strip the factorization gives
+the required signs and strictly positive determinant derivative
+in $X$ at the crossing, with $t>B$ on the positive side.
+
+\paragraph{Matching the background.}
+Choose $K'(0)=0$. The discrepancy
+$\int_0^\infty(K''-C)\,\dd u$ is bounded uniformly in $b$ by
+the formulas. Cancel it by adding to $L$ a multiple of a fixed
+smooth bump of integral one beyond $9\delta$, broad enough that
+$L\ge C/2$ there. This preserves $BL=b d^2$. Adjust the additive
+constant of $K$ so that $K=Cu^2/2$ on both tails. Thus $F_2=F_*$
+for $|u|\ge U$ with $U$ fixed, and $H,K$ are uniformly bounded
+in $C^2$ on $[-U,U]$.
+
+Set $F=F_*+\zeta(X)(F_2-F_*)$, where $\zeta$ is one minus the
+square of a smooth step increasing from zero to one on $[2,3]$.
+There $|\zeta'|\le C_0\sqrt{1-\zeta}$. Both Hessians have $XX$
+entries bounded above and away from zero and bounded mixed
+entries. The Schur complement $F_{YY}-F_{XY}^2/F_{XX}$ for
+$F_*$ is $C/b$ and for $F_2$ it is at least a fixed $c_0>0$.
+Indeed the preceding estimates give this directly away from the
+central range, and there $t-B\ge1/2$, with the bracket at least
+a constant times $b$ by $\min_{[0,\delta]}(d^2+|d'|)>0$
+and $b/B\ge b$ on the next interval.
+
+The difference $F_2-F_*$ and its first $X$ derivative are $O(b)$
+on the transition, and its $Y$ derivative is $O(1)$. Compared
+to the convex combination of Hessians, the $XX,XY,YY$ errors
+are therefore $O(b),O(\sqrt{1-\zeta}),0$. By convexity of
+$v^2/w$ for $w>0$, the resulting complement is at least
+\[
+ \zeta c_0+(1-\zeta)C/b-C_1(b+\sqrt{1-\zeta})
+ \ \ge\ \zeta c_0+(1-\zeta)C/(2b)-O(b)>0 .
+\]
+This completes the matching. All constants and then $b$ can be
+chosen in common for the three types.
+
+\paragraph{The special point.}
+Where $B=d=0$ the kernel is horizontal in $(X,Y)$ and hence
+transverse. For $u>0$, $B>0$, expression~\eqref{stripSlope}
+is positive for a focus or node, since $B'\le0$ and $d<0$.
+For a saddle it is negative. Indeed $B'=0$ up to $5\delta$,
+then $d=1$ and $|B'|/b$ is bounded while $1/B\ge1/b$ up to
+$6\delta$. Subsequently $d/B=C/(bd)$ dominates
+$|B'|/b=2|dd'|/C$. Thus symmetry leaves just the central tangency.
+
+With horizontal coordinate $Y$ and inward coordinate $X-q(0)$,
+put $c=B(0)$, $A=F_{YYX}$ at the tangency. By the factorization
+and \eqref{stripSlope},
+\[
+ A=(d'+a'')/b=(1-k)d'/b,\qquad
+ \text{relative slope derivative}=-d'/(bc)
+\]
+at zero. Section~\ref{signs} gives trace $-A$ and determinant
+$-2A d'/b$, since the determinant of the lift is $2cA$ times
+that relative derivative. It is negative for $k=0$. For $k=3,10$
+the discriminant is $(k-1)(k-9)(d'/b)^2$, with positive
+determinant. These are precisely the three prescribed types.
+
+\paragraph{Returning to the plane.}
+For $r\ge1/4$ set
+\[
+ f_{\rm rad}=r V(1/r),\qquad V(v)=C/(b\lambda^2)+(v-be)^3/6
+\]
+with $\lambda>0$ small. The radial and tangential Hessian
+eigenvalues for $v=1/r$ are $v^3(v-be)$ and $v(V-vV')$,
+the latter positive for $0<v\le4$. Extend strictly convexly
+inside. Indeed choose a positive smooth second radial derivative
+on $[0,1/4]$ agreeing with the existing one near $1/4$, constant
+near zero, with integral the existing positive first derivative
+at $1/4$. Use a short matching interval, a small positive
+baseline and an interior bump. Integrate with initial derivative
+zero and adjust the additive constant. This gives a smooth
+quadratic near zero.
+
+For each letter rotate axes to its chosen ray, and on $x>0$ add
+to this radial function the term
+\[
+ x(F-F_*)(X,Y),\qquad X=1/x,\qquad Y=y/(\lambda x).
+\]
+It vanishes for $x\le1/3$ in the chart and for $|Y|\ge Ub$,
+so extends smoothly by zero. The sectors are disjoint for small
+$\lambda$. If $f=x\widetilde F(X,Y)$, then
+$\Hess f=x J^\top(\Hess\widetilde F)J$ for the coordinate
+Jacobian $J$, by cancellation since $xX,xY$ are affine.
+This preserves inertia, regular crossings and kernel tangencies.
+The induced map on lines preserves the contact planes and the
+lifted surface. Hence it preserves the types in \eqref{matrix},
+since the restricted contact form dualized by a local area form
+defines the characteristic vector field up to a smooth nonzero
+factor.
+
+On the compact sector rectangle, with the harmless constant
+$C/(b\lambda^2)$ subtracted, the representative $f/x$ is
+\[
+ F-F_*+\frac{C Y^2}{b(\sqrt{1+\lambda^2Y^2}+1)}
+ +\frac{(X-be\sqrt{1+\lambda^2Y^2})^3}{6(1+\lambda^2Y^2)} .
+\]
+It tends to $F$ in $C^4$ even at $X=0$. Thus the strictly
+crossing graph persists by the implicit function theorem, with
+strict signs elsewhere by compactness and the same unique simple
+tangency by Section~\ref{signs}. Enlarge $U$ slightly so there
+are open radial collars at the sides. Along each affected ray,
+$Y$ is fixed and $X$ decreases outward from the positive side to
+the negative side. Outside the rectangles the original radial
+crossing is the only possible one, and for $|Y|\le Ub$ it lies
+inside the rectangle at $X=be\sqrt{1+\lambda^2Y^2}$. This gives
+one smooth star-shaped oval and exactly the listed points.
+The empty word uses just the radial background. The gradient is
+bounded since the projective representatives and their first
+derivatives are bounded near $X=0$ in each sector, and the radial
+derivative is bounded at infinity.
+\end{proof}
+
+This assertion about the entire parabolic set persists in the fine
+$C^4$ topology. Near the oval use compact stability, and elsewhere
+prescribe pointwise second-jet tolerances preserving the strict
+determinant signs. The tolerances may shrink at infinity.
+The gradient is nonproper, as required for a single focus by
+Proposition~\ref{proper}. The strip construction and additional
+checks are recorded in \path{work/1997-6/attempts/13-global.md}.
+
+\begin{thebibliography}{9}
+\bibitem{Book}
+V.~I.~Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS,
+English edition, problem 1997-6, p.~119, comment pp.~589--590,
+and problem 1995-3, pp.~109--110, comment pp.~572--573.
+\href{../../book/arnolds-problems.pdf\#page=134}{Question}
+and \href{../../book/arnolds-problems.pdf\#page=603}{comment}
+in the repository scan.
+\bibitem{Turning}
+V.~I.~Arnold,
+\href{https://doi.org/10.4213/faa488}{Remarks on the parabolic curves
+on surfaces and on the higher-dimensional M\"obius--Sturm theory},
+\emph{Funktsional. Anal. i Prilozhen.} \textbf{31}:4 (1997), 3--18,
+English translation \emph{Funct. Anal. Appl.} \textbf{31}:4, 227--239.
+\bibitem{Panov}
+D.~A.~Panov,
+\href{https://www.mathnet.ru/eng/tm647}{Parabolic curves and gradient mappings},
+\emph{Trudy Mat. Inst. Steklova} \textbf{221} (1998), 271--288,
+English translation \emph{Proc. Steklov Inst. Math.} \textbf{221},
+261--278.
+\bibitem{GG}
+M.~A.~Guadarrama-Garc\'ia,
+\href{https://doi.org/10.1007/s40590-026-00885-2}{On the non-existence
+of certain real algebraic surfaces},
+\emph{Bol. Soc. Mat. Mex.} \textbf{32} (2026), article 59.
+\bibitem{GGpre}
+M.~A.~Guadarrama-Garc\'ia, same title,
+\href{https://arxiv.org/pdf/2510.04025v1}{arXiv:2510.04025v1}
+(2025), especially pp.~1--3 and 10--12.
+\end{thebibliography}
+\end{document}

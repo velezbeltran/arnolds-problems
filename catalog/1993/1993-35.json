@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment identifies an earlier statement on p. 265 of Arnold’s 1993 paper. It gives no growth estimate."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pajitnov bounds the unsigned counts by C Dᵏ at deck displacement k for a C⁰-dense set of gradients of each fixed circle-valued Morse map. Theorem D asserts density only. The generic rationality result concerns signed counts. Neither quantifier gives the stated conclusion for a generic function with its prescribed gradient.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Pajitnov, Incidence coefficients in the Novikov complex for Morse forms: rationality and exponential growth properties, arXiv preprint (1996)",
+        "url": "https://arxiv.org/pdf/dg-ga/9604004",
+        "locator": "Introduction, part 5, Theorem D, p. 5, and proof in §4."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The key distinction is between perturbing a gradient field in C⁰ and varying a potential at fixed metric."
 }

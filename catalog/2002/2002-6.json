@@ -17,18 +17,24 @@
     "related": [
       "2000-11"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement gives a threshold rule for the optimal density, choosing the upper bound above the threshold and the lower bound below. It singles out even-dimensional logarithmic terms as an obstacle to describing transitions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s variational paper treats the spatial mean under pointwise density bounds. It reports topological causes of nonsmooth transitions and logarithmic singularities in even dimension. I did not verify a classification of the generic changes when the objective and both bounds vary together, including regularization of those logarithmic terms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, On a Variational Problem Connected with Phase Transitions of Means in Controllable Dynamical Systems, Nonlinear Problems in Mathematical Physics and Related Topics I (2002), 23–34",
+        "url": "https://doi.org/10.1007/978-1-4615-0777-2_2",
+        "locator": "Abstract and pp. 23–34, density bounds and logarithmic singularities in the parameter dependence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A critical value crossing the optimal threshold changes the geometry of the region carrying the upper density."
 }

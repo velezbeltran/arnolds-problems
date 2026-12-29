@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies Problem 15 in Arnold’s 1976 article and a later comment in translation. It gives no construction in this volume."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Looijenga’s treatment of triangle singularities gives a version of the missing construction for certain smooth deformation bases. A meromorphic automorphic form defines the discriminant, with divisor supported on an arrangement. The argument concerns smoothing components and imposes restrictions on the triangle data. I found no extension to every quasihomogeneous surface built from automorphic forms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, Compactifications defined by arrangements II. Locally symmetric varieties of type IV, preprint (2002)",
+        "url": "https://arxiv.org/abs/math/0201218",
+        "locator": "§10, pp. 42–45, especially the final paragraph on the smooth-base cases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Hyperplane arrangements in period domains offer a concrete comparison with the ADE reflection discriminants."
 }

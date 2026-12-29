@@ -21,14 +21,25 @@
     "note": "Arnold proves the six-pole bound for odd generalized first-degree spherical functions and reports the smoothing question open even for rational examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold reports at least six logarithmic poles for odd generalized first-degree spherical functions, which satisfy Δu + 2u = 0 almost everywhere. That condition restricts the class further than hyperbolicity of the spherical second differential. His comment calls the smoothing question open even for rational examples. Searches on odd hyperbolic spherical functions and parabolic curves did not verify a later general pole bound or an eight-curve theorem.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, comment on 1998-4, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 596–597, eigenfunction subclass, pole bound and status of the smoothing question."
+      },
+      {
+        "citation": "V. I. Arnold, Remarks on the parabolic curves on surfaces and on the higher-dimensional Möbius–Sturm theory, Functional Analysis and Its Applications 31 (1997)",
+        "url": "https://doi.org/10.1007/BF02466055",
+        "locator": "Pages 227–239, source cited for the special pole bound in the author’s comment on p. 596."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between the trace condition on the spherical Hessian and its signature matters for extending the pole bound."
 }

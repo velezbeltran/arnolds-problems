@@ -23,14 +23,25 @@
     "note": "Vassiliev reports no results known to him on this invariance question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Nguyen exhibits a bi-Lipschitz right trivial family x⁴ + tx²y⁶ + y⁹ whose Thom–Boardman symbols differ at zero and nonzero parameter. Even this stronger equivalence fails to preserve the full symbol. The example circulated in 2020 before publication in 2022. This addresses membership in Σᴵ, without a claim about characteristic classes of global cycles.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2020,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "N. Nguyen, Bi-Lipschitz contact invariance of rank, preprint (2020)",
+        "url": "https://arxiv.org/pdf/2001.04739",
+        "locator": "Version 2, p. 6, counterexample to right invariance of the Boardman symbol."
+      },
+      {
+        "citation": "N. X. V. Nhan, Bi-Lipschitz contact invariance of rank, Dalat University Journal of Science 12(2) (2022), 40–47",
+        "url": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/886/435/3832",
+        "locator": "Example 3.3, p. 44, displays both symbols and states right triviality."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The example distinguishes the full sequence from the first rank invariant."
 }

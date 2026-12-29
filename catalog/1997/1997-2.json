@@ -21,14 +21,25 @@
     "note": "Aicardi counts unrestricted chamber choices and presents numerical evidence that Matov selectors become rare."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The chamber convention gives n^(n!) unrestricted choices according to Aicardi. For selectors already represented by min and max, restriction to a two-element chain determines the lattice term function. Gurvich’s criterion recognizes the read-once case when all variables are essential and every minterm meets every maxterm in one variable. Arbitrary chamber choices need not define lattice terms. I did not verify a general Matov count or a converse to the generic Morse property.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Couceiro and J.-L. Marichal, Polynomial functions over bounded distributive lattices, arXiv version (2009)",
+        "url": "https://arxiv.org/abs/0901.4888",
+        "locator": "Lemma 2 and (8), determination by Boolean restriction on a bounded chain."
+      },
+      {
+        "citation": "M. Karchmer, N. Linial, I. Newman, M. Saks and A. Wigderson, Combinatorial characterization of read-once formulae, Discrete Math. 114 (1993), 275–282",
+        "url": "https://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/KLNSW93/paper.pdf",
+        "locator": "Theorem 1.1, Gurvich criterion for monotone Boolean functions depending on every variable."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Testing generic Morse behavior on continuous selectors that fail the minterm criterion isolates the geometric converse."
 }

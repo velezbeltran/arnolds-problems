@@ -12,18 +12,24 @@
     "related": [
       "1993-46"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies the minimum over generic functions on the total space but gives neither a value nor a construction for the differentials."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian represents the Euler number of a circle bundle over a closed surface by singularities of the restrictions of a generic function to its fibres. This realizes a characteristic number relevant to transgression and applies to the base ℂP¹. Global coincidences of critical values can enter such formulas. They do not by themselves identify the least worst individual critical multiplicity on the Hopf bundles or model arbitrary higher differentials.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. È. Kazarian, The Chern-Euler number of circle bundle via singularity theory, Math. Scand. 82 (1998), 207–236",
+        "url": "https://doi.org/10.7146/math.scand.a-13834",
+        "locator": "Abstract and introduction, p. 207, global singularity formulas over surfaces."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Coincidences of distinct critical values must be separated from a high multiplicity at a single point when extracting a minimax bound."
 }

@@ -23,14 +23,25 @@
     "note": "Gusein-Zade reports existence results for finite sums and almost all pseudoperiodic functions together with published density bounds."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Esterov establishes existence of Betti densities for closed quasiperiodic subanalytic sets, including sublevel sets of finite trigonometric sums. Arnold gives Harnack-type bounds in the quasicrystalline setting. The precise scope of the bounds for each of maxima, Betti numbers and Euler characteristic in terms of harmonic count alone was not verified. Spatial rescaling makes the frequency normalization important.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. I. Esterov, Densities of topological invariants of quasi-periodic subanalytic sets, Izv. Math. 73 (2009)",
+        "url": "https://doi.org/10.1070/IM2009v073n03ABEH002458",
+        "locator": "Abstract, existence of densities for closed sets."
+      },
+      {
+        "citation": "V. I. Arnold, The longest curves of given degree and the quasicrystallic Harnack theorem in pseudoperiodic topology, Funct. Anal. Appl. 36 (2002), 165–171",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=faa&option_lang=eng&paperid=199&wshow=paper",
+        "locator": "Russian text pp. 1–8, Harnack estimates and final comparison with the classical bound."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The harmonic count and Newton polyhedron capture different aspects of spatial scale. Density bounds must specify which data are fixed."
 }

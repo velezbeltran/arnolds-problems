@@ -1,0 +1,29 @@
+[1970-6](../../../catalog/1970/1970-6.json) · 29 December 2026 · Internal check
+
+I reviewed [17-trio](../attempts/17-trio.md) 3b1c9292, [17-trio.cpp](../experiments/17-trio.cpp) 846140ad, [17-collar.py](../experiments/17-collar.py) 5b8d5f61 with 20-grid.h f916d662, 17-positive.py 84072da8, 18-deltoid.py 5f348295 and 16-diagonal.py 907952df. Scope is the hexagonal cell on $n\equiv1\bmod6$ for $0.32\le\omega\le0.49$, with the stipulated zero traces. I use the position series and diagonal inequality in the cited companion proofs as inputs. I find no blocker to this comparison.
+
+### Scalar pieces
+
+At the center the stated bracket has magnitude below $0.00084$ by $r\ge2.995$. Even $1-1.5(0.045)/(1.49)^2>0.969$, leaving room for the factor $R/B$ and the trace constant. Smooth nonzero modes vanish at the center. On the saddle side the negative orders have subtracted multiplier at most 1. On the positive adverse side, in the collar notation,
+$$
+ E_0 u'/u=-w,\qquad E_0 t'=-wt(1+t).
+$$
+These give the listed $-wQ_0/1000$ and $2(w-1)$ terms with the indicated signs. The upper limit on $zt$ grows with frequency and shrinks with order. At the interface $t>0.45$ for 7 from $u>10.21$, hence the largest permitted cost is below $0.05565(4.2-0.45)<0.21$. The other costs likewise suffice. At the zero of the denominator the simple-pole flux times squared zero trace vanishes. Near the saddle the negative orders require only bounded coefficients and logarithmic period growth.
+
+The Python interval check floors the quadratic vertex in units of $1/S$, after which the enlarged upper endpoint may clamp it. For the lower polynomial the lost value at the minimum is at most $J_{\min}/S^2$ by this rounding, smaller than the code's margin. The decimal endpoint for $r$ is integral in those units. I obtained 66 boxes.
+
+### Coupled panel
+
+* The gradient expressed in $(h_x,i h_\theta)$ has upper mixed entry $-iB_*$. Its inverse after reservation therefore has $+iB_*$ in the numerator. The coefficient of $e^{-6ij\theta}$ required for matrix position $(l,k)$ has $6j=n_l-n_k$. The odd mixed sign used by End agrees with this and with traversal reversal. The $1/121$ reservation pays all other orders, including the smallest omitted positive 13.
+* Direct differentiation using $m'=m(1-m)J$ gives the jets for the AGM and $q$. In the product arrays the first excluded exponents are $6L+5,6L+7$. In Bound they are 125 and 127. The polynomially weighted tails decrease by a factor below one half. The residual inverse uses all coefficients up to twice the inverse cutoff. Larger output shifts of the numerator itself are covered by the product tail since $a_*<1$. The reciprocal jet has positive denominator by the interval division check. The majorant needs absolute coefficient sums only, so no cancellation is assumed.
+* Twice the sum over nonnegative shifts in a block covers every row of node errors. Linear interpolation of the padded matrix is valid in quadratic form by the blockwise second derivative bound and Young's inequality. The fractional coordinates at intermediate addresses are exact, with the remaining single rounding covered by six dyadic units. The potential denominator is made positive on each traversal and the actual length is used twice in its second derivative estimate. The frequency substitution on the right of resonance still increases the positive-order potential even though the denominator there is negative.
+* For the control residual, rounding the first product costs at most six units per entry. The next product amplifies this by at most the combined column-sum bound $u+v$, adding another six units. Reflecting the upper triangle therefore costs at most $18(1+u+v)$ units in operator norm. Expansion of the affine Gram terms, the radial quadratic perturbation and the final linear correction gives the tested cost without relying on accuracy of the preliminary solve.
+* The adverse strip loss follows by integrating the squared radial estimate from the zero of the first coefficient. Using full strip width to bound the remaining trace credit is valid because the corrected radial lower bound is positive. The other two endpoint jumps have the stated opposite signs in the matrix. Positivity of all interval pivots certifies the exact symmetric form. No continuity of controls or of the derivative of $S$ is needed between steps, only continuity of the corrected $S$ on each traversal.
+
+I rebuilt the supplied program locally using the indicated Clang C++20 flags, assertions enabled and nonrecovering undefined-behavior sanitizer. It completed all 878 bands with minimum pivot reported as 0.111293.
+
+### Extension to residues 2 and 3
+
+I checked the last section of 338ec444 and the corresponding changes to 6d0d14a1 and e6a21b77. I find no new obstruction. The reserve denominators 100 and 81 are used in the residual, interpolation, norm and potential calculations, and the Fourier differences still have step six. For residue two the resonance is at $\omega/2$, so the first-order pole argument needs no further factor. On the other two retained orders the loss $2\sup M$ in the strip gives a correction $2h\sup M$ to the jump coefficient and twice that on the left trace by integrating from the left. The collar cost at 8 is below $.05565(4.2-.34)<.22$. The negative comparisons at $-3,-9$ cover the omitted lower magnitudes in the applicable rows. For residue three no coupled pole occurs. In the exterior flux the scaled coefficients are $z^2C_0$ and $zC_0'$ as required, and the lower frequency bound maximizes the trace cost for 3 including its sign. The polynomial flux at zero frequency is harmless by the same logarithmic saddle limit.
+
+With the original sanitizer and optimization flags and the two requested macros I obtained respectively 75 bands, minimum pivot 2.94753, and 49 bands, minimum pivot 0.181096. The Python checks returned 66 and 326.

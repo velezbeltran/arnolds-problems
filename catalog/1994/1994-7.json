@@ -14,14 +14,25 @@
     "note": "The statement credits Giroux with invariance and distinguishes the separate question of connectedness of the contactomorphism group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Giroux’s Theorem 1 includes the interior of the disk and would supply the connectedness argument suggested in the book. Giroux and Massot later invalidate that proof, including Lemma 19 used for the interior. They retain the disk result relative to the boundary, sufficient for contactomorphisms supported away from infinity. I could not confirm the book’s independent attribution for unrestricted maps or a corrected argument at infinity.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Giroux, Sur les transformations de contact au-dessus des surfaces, arXiv version (2001)",
+        "url": "https://arxiv.org/pdf/math/0102009",
+        "locator": "Theorem 1, disk case pp. 10–12 and interior argument on p. 14."
+      },
+      {
+        "citation": "E. Giroux and P. Massot, On the contact mapping class group of Legendrian circle bundles, arXiv version (2015)",
+        "url": "https://arxiv.org/pdf/1506.01162",
+        "locator": "§2, disk base case on p. 9, and §3.1 erratum on Proposition 10, Lemma 19 and Theorem 1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The issue at infinity is absent for maps supported in a compact solid torus."
 }

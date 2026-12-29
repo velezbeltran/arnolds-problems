@@ -14,7 +14,19 @@ Determine the simple singularity types of functions on supermanifolds.
 
 [Statement p. 69](../../book/arnolds-problems.pdf#page=84) · [JSON](1989-1.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The question gives no classification or equivalence conventions for superfunctions.
+
+**Literature · partial · 2026-12-29**
+
+Zakharevich gives a quadratic normal form for even functions near nondegenerate critical subsupermanifolds, including isolated nondegenerate points. Even coordinates carry a signature and odd coordinates occur in pairs. This leaves the list of degenerate simple germs unverified.
+
+- [V. Zakharevich, Localization and Stationary Phase Approximation on Supermanifolds, arXiv preprint (2017)](<https://arxiv.org/pdf/1701.01183>) — Theorem 4.2.1, Morse–Bott normal form for even functions.
+
+**Research priority · medium**
+
+Degeneration of the odd quadratic part introduces cases invisible on the underlying ordinary manifold.
 
 singularity theory · supergeometry
 
@@ -63,6 +75,16 @@ Compute π₂ of the real swallowtail’s A₃ stratum complement in dimensions 
 
 Vassiliev reports Makhlin’s circle and wedge models in low dimensions and stabilization to π₂ = ℤ starting at degree nine.
 
+**Literature · solved · published · 2026-12-29**
+
+Using the comment’s convention of excluding all real roots of multiplicity at least three, π₂ vanishes below degree six and is the direct sum of copies of ℤ indexed by ℤ in degrees six through eight, from the universal cover of S¹ ∨ S². From degree nine it is ℤ. Hirata and Yamaguchi attribute the wedge to Makhlin in 1990 via Vassiliev’s monograph. The date below bounds the published account checked directly.
+
+- [K. Hirata and K. Yamaguchi, Spaces of polynomials without 3-fold real roots, J. Math. Kyoto Univ. 42 (2002), 509–516](<https://doi.org/10.1215/kjm/1250283847>) — Theorems 1.1–1.2 and Lemma 2.4 (Makhlin, 1990), including reference [13] to Vassiliev’s monograph.
+
+**Research priority · medium**
+
+The fundamental group acts by shifting the lifted two-spheres, explaining the infinite rank before stabilization.
+
 Related questions · [1990-18](../1990/README.md#problem-1990-18)
 
 singularity theory · algebraic topology
@@ -77,7 +99,19 @@ Determine the cohomology rings of complex Aₖ bifurcation complements, their st
 
 [Statement p. 69](../../book/arnolds-problems.pdf#page=84) · [JSON](1989-4.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The statement identifies the complement as a K(π,1) for the second braid group. It supplies no ring or stabilization calculation.
+
+**Literature · unclear · 2026-12-29**
+
+Looijenga identifies the complement for simple singularities, including Aₖ, with a classifying space of a braid subgroup via the critical-value covering. Searches for second braid group cohomology and stabilization of bifurcation complements did not verify the requested ring computation, stabilization or description through stratum diagrams.
+
+- [E. Looijenga, The complement of the bifurcation variety of a simple singularity, Inventiones Mathematicae 23 (1974), 105–116](<https://doi.org/10.1007/BF01405164>) — Introduction, pp. 105–106, critical-value map and braid subgroup
+
+**Research priority · medium**
+
+The covering identifies the group whose cohomology must be compared across successive ranks.
 
 algebraic topology · singularity theory
 
@@ -91,7 +125,19 @@ Characterize the functions on a manifold that occur as Jacobian determinants.
 
 [Statement p. 69](../../book/arnolds-problems.pdf#page=84) · [JSON](1989-5.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The question does not specify the map class, target or volume data and gives no criterion.
+
+**Literature · partial · 2026-12-29**
+
+Under the interpretation of a smooth orientation-preserving self-diffeomorphism on a closed connected oriented manifold with reference volume μ, Moser’s theorem realizes every smooth positive f with ∫fμ = ∫μ as the Jacobian. The statement does not specify the map class. The volume-form result does not characterize sign-changing or vanishing Jacobians of arbitrary maps.
+
+- [J. Moser, On the volume elements on a manifold, Transactions of the AMS 120 (1965), 286–294](<https://web.ma.utexas.edu/users/dafr/M392C-2018-MorseTheory/Readings/Moser.pdf>) — p. 286, theorem on equivalence of volume elements of equal total volume, applied to μ and fμ.
+
+**Research priority · medium**
+
+The zero set marks the transition from the volume-form problem to constraints on singular maps.
 
 differential topology · analysis
 
@@ -105,7 +151,19 @@ Establish a relative Moser theorem with a submanifold and a two-form on it held 
 
 [Statement p. 69](../../book/arnolds-problems.pdf#page=84) · [JSON](1989-6.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The problem fixes a submanifold and a two-form on it without specifying a local or global conclusion.
+
+**Literature · partial · 2026-12-29**
+
+The relative Moser theorem gives a local symplectomorphism fixing a compact submanifold pointwise when the ambient forms agree there as bilinear forms on the full tangent spaces. Prescribing only the two-form pulled back to the submanifold is weaker. This theorem alone does not give that generality or a global isotopy.
+
+- [A. Cannas da Silva, Introduction to Symplectic and Hamiltonian Geometry, IMPA notes (2002, revised 2007)](<https://people.math.ethz.ch/~acannas/Papers/impa.pdf>) — §1.8, Theorem 1.11, pointwise agreement of ambient forms and equivalence on neighborhoods.
+
+**Research priority · medium**
+
+The normal bundle records data invisible to the prescribed pullback and may affect relative equivalence.
 
 symplectic geometry
 
@@ -123,6 +181,17 @@ Bound spatial densities of maxima, Betti numbers and Euler characteristics of in
 
 Gusein-Zade reports existence results for finite sums and almost all pseudoperiodic functions together with published density bounds.
 
+**Literature · partial · 2026-12-29**
+
+Esterov establishes existence of Betti densities for closed quasiperiodic subanalytic sets, including sublevel sets of finite trigonometric sums. Arnold gives Harnack-type bounds in the quasicrystalline setting. The precise scope of the bounds for each of maxima, Betti numbers and Euler characteristic in terms of harmonic count alone was not verified. Spatial rescaling makes the frequency normalization important.
+
+- [A. I. Esterov, Densities of topological invariants of quasi-periodic subanalytic sets, Izv. Math. 73 (2009)](<https://doi.org/10.1070/IM2009v073n03ABEH002458>) — Abstract, existence of densities for closed sets.
+- [V. I. Arnold, The longest curves of given degree and the quasicrystallic Harnack theorem in pseudoperiodic topology, Funct. Anal. Appl. 36 (2002), 165–171](<https://www.mathnet.ru/php/archive.phtml?jrnid=faa&option_lang=eng&paperid=199&wshow=paper>) — Russian text pp. 1–8, Harnack estimates and final comparison with the classical bound.
+
+**Research priority · medium**
+
+The harmonic count and Newton polyhedron capture different aspects of spatial scale. Density bounds must specify which data are fixed.
+
 Related questions · [1972-26](../1972/README.md#problem-1972-26)
 
 real algebraic geometry · topology
@@ -137,7 +206,19 @@ Characterize the multivalued Jacobian data of a generic degree-one sphere map th
 
 [Statement p. 70](../../book/arnolds-problems.pdf#page=85) · [JSON](1989-8.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The statement gives the vanishing centroid criterion when the map has no singularities. It leaves the multivalued case untreated.
+
+**Literature · partial · 2026-12-29**
+
+In the convex case the classical Minkowski existence criterion for a surface area measure is zero centroid and absence of concentration on a great subsphere. Positive smooth density is the single-sheet setting. Searches for immersed-sphere Gauss map realization and nonconvex Minkowski problems did not yield conditions for a multivalued Jacobian across folds.
+
+- [F. Dorrek, Minkowski Endomorphisms, Geometric and Functional Analysis 27 (2017), 466–488](<https://doi.org/10.1007/s00039-017-0405-z>) — p. 475, statement of the classical Minkowski existence theorem for the surface area measure.
+
+**Research priority · medium**
+
+The total area measure does not record how individual inverse branches join along a fold.
 
 differential geometry
 
@@ -151,7 +232,20 @@ Classify flags in symplectic vector spaces and simple symplectic quivers.
 
 [Statement p. 70](../../book/arnolds-problems.pdf#page=85) · [JSON](1989-9.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Page 70 gives no field, definition of simplicity or classification. There is no separate comment.
+
+**Literature · partial · 2026-12-29**
+
+Complete complex flags up to the symplectic group are indexed by fixed-point-free involutions. Derksen and Weyman classify finite-type symmetric quivers and their indecomposable symplectic representations by Dynkin data. The book does not define ‘simple symplectic quivers’, so the match with that finite-type formulation is uncertain.
+
+- [A. Bertiger, The Orbits of the Symplectic Group on the Flag Manifold, preprint (2014)](<https://arxiv.org/abs/1411.2302>) — §§1–2, orbit labels and their closure order for complete flags.
+- [H. Derksen and J. Weyman, Generalized quivers associated to reductive groups, Colloq. Math. 94 (2002)](<https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/7/497/files/2020/12/A.I.a.11.pdf>) — Theorem 2.6 and §3, symmetric quivers of finite type and symplectic indecomposables.
+
+**Research priority · medium**
+
+A definition of simplicity is needed to compare quiver classifications with flag orbits.
 
 symplectic geometry · representation theory
 
@@ -168,6 +262,17 @@ Describe rays and wavefronts of hyperbolic variational problems near generic sin
 **Book · partial**
 
 Bogaevsky describes front and ray singularities in two spatial dimensions and remaining questions involving parabolic degeneracies.
+
+**Literature · partial · 2026-12-29**
+
+Bogaevsky treats ray scattering and front transformations for conic singularities of the light hypersurface in the plane. His later paper also gives front singularities and transitions in three dimensions. This extends the examples in the commentary but does not establish an exhaustive three-dimensional classification of rays and fronts including parabolic degeneracies.
+
+- [I.A. Bogaevsky, Singularities of the propagation of short waves on the plane, Sbornik: Mathematics 186 (1995), 1581–1597](<https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=84&wshow=paper>) — p. 1581, abstract on conic singularities and ray scattering.
+- [I.A. Bogaevsky, New singularities and perestroikas of fronts of linear waves, Moscow Mathematical Journal 3 (2003), 807–821](<https://doi.org/10.17323/1609-4514-2003-3-3-807-821>) — Abstract, selected front singularities in two and three dimensions.
+
+**Research priority · medium**
+
+In three spatial dimensions the initial data can meet the singular set itself, changing the projected ray geometry.
 
 Related questions · [1978-17](../1978/README.md#problem-1978-17) · [1988-3](../1988/README.md#problem-1988-3)
 
@@ -211,7 +316,19 @@ Bound period-n orbits born near a finite-order oval diffeomorphism under perturb
 
 [Statement p. 70](../../book/arnolds-problems.pdf#page=85) · [JSON](1989-12.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement distinguishes uniform perturbation bounds from the first approximation. Neither version receives a separate comment.
+
+**Literature · unclear · 2026-12-29**
+
+Kozlovski’s infinitesimal cyclicity results concern attracting periodic trajectories for perturbations of rotations by periodic functions. The search for algebraic correspondences of fixed bigenus and bidegree did not identify a comparable theorem for all period-n orbits, even to first order. Generic infinite cyclicity in larger function spaces does not refute a uniform bound in this family.
+
+- [O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory Dynam. Systems 33 (2013), 1502–1518](<https://wrap.warwick.ac.uk/id/eprint/56897/1/WRAP_Kozlovski_-ETS-ETS33_05-S0143385713000242a.pdf>) — §§1–2 and Theorem A, perturbations of rotations and attracting cycles.
+
+**Research priority · unranked**
+
+The first variation of the return map isolates the effect of the algebraic constraints on possible periodic orbits.
 
 dynamical systems · algebraic geometry
 
@@ -225,7 +342,19 @@ Determine the asymptotics of obstacle avoidance when the obstacle is replaced by
 
 [Statement p. 70](../../book/arnolds-problems.pdf#page=85) · [JSON](1989-13.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement proposes replacing a hard obstacle by a steep potential without specifying the profile or a limiting formula.
+
+**Literature · partial · 2026-12-29**
+
+Rapoport, Rom-Kedar and Turaev give hard-wall asymptotics for steep Hamiltonian potentials. Their finite-collision convergence allows regular reflections and nondegenerate tangencies, with stronger differentiable estimates for regular reflections. The result does not cover the full bypass geometry of an extremal following the boundary for a positive time.
+
+- [A. Rapoport, V. Rom-Kedar and D. Turaev, Approximating multi-dimensional Hamiltonian flows by billiards, preprint (2005)](<https://arxiv.org/pdf/nlin/0511071>) — Theorems 1–2, p. 9, and subsequent approximation estimates.
+
+**Research priority · medium**
+
+The transition from an isolated tangency to motion along the boundary is the test case for extending these estimates.
 
 mechanics · asymptotic analysis
 
@@ -243,6 +372,16 @@ Find the least polynomial degree realizing a prescribed winding of a coefficient
 
 Vassiliev reports degree bounds for the related polynomial knot problem without a general minimum for prescribed winding.
 
+**Literature · unclear · 2026-12-29**
+
+A search for winding around the real triple-root locus and polynomial degree led to Katz, Shapiro and Welker’s presentations of fundamental groups for constrained divisors. Their degree parameter is the degree in x. I did not find a minimum total degree or minimum coefficient degree in y for a prescribed index with fixed ends.
+
+- [G. Katz, B. Shapiro and V. Welker, Real polynomials with constrained real divisors. I. Fundamental groups, arXiv manuscript, 2019, revised 2023](<https://arxiv.org/abs/1908.07941>) — Abstract, monic real polynomials of degree d and presentations of fundamental groups.
+
+**Research priority · medium**
+
+The homotopy class alone does not record the polynomial complexity of a path representing it.
+
 Related questions · [1970-13](../1970/README.md#problem-1970-13) · [1990-12](../1990/README.md#problem-1990-12)
 
 real algebraic geometry · topology
@@ -257,6 +396,20 @@ Determine the largest numbers of nodal domains and maxima of a degree-n spherica
 
 [Statement p. 71](../../book/arnolds-problems.pdf#page=86) · [JSON](1989-15.json) · [p. 500 · Unsigned](../../book/arnolds-problems.pdf#page=514)
 
+**Book · partial**
+
+The statement reports quadratic upper and lower estimates for nodal domains on S², without exact maxima for either requested count.
+
+**Literature · partial · 2026-12-29**
+
+Leydold proves sharp nodal-domain counts on S² through degree six. For positive odd n in this range the maximum is (n+1)²/2 and for positive even n it is n(n+2)/2. He presents the general formula as a conjecture. I did not verify sharp counts in all degrees or a general maximum for the number of local maxima.
+
+- [J. Leydold, On the number of nodal domains of spherical harmonics (1993)](<https://doi.org/10.57938/438350df-da97-47f5-a7e6-a795048f9bd6>) — Equation (5) and the following theorem restricting the proof to degrees at most six.
+
+**Research priority · medium**
+
+Separated spherical harmonics provide an explicit benchmark for the two extremal questions.
+
 spectral theory · real algebraic geometry
 
 [Back to 1989](#top)
@@ -268,6 +421,20 @@ spectral theory · real algebraic geometry
 Count deformation classes of homogeneous quadratic vector fields on ℝⁿ whose only zero is the origin.
 
 [Statement p. 71](../../book/arnolds-problems.pdf#page=86) · [JSON](1989-16.json) · [p. 500 · Unsigned](../../book/arnolds-problems.pdf#page=514)
+
+**Book · partial**
+
+The statement gives two classes for n = 3 and describes the deformation problem for four quadrics, allowing degenerate forms. The note on p. 500 gives the earlier source.
+
+**Literature · partial · 2026-12-29**
+
+Vassiliev gives the rational Poincaré polynomial for systems of k real ternary quadrics without a nonzero common zero. For k = 3 there are exactly two components, distinguished by mod-two degree. The calculation varies the number of forms while keeping three input variables. It leaves quadruples in four variables and the general equal-dimension count.
+
+- [V. A. Vassiliev, Homology groups of spaces of non-resultant quadratic polynomial systems in ℝ³, arXiv preprint (2014)](<https://arxiv.org/pdf/1412.8194>) — Theorem 1 and Example 1, pp. 1–2, k = 3.
+
+**Research priority · medium**
+
+Testing which homotopy invariants distinguish quadruples of quadrics is the first step beyond the two ternary classes.
 
 real algebraic geometry · topology
 
@@ -313,6 +480,13 @@ Find asymptotics for the number of bridge orderings realized by a simple river c
 
 Lando’s comment on 1986-7 explicitly includes these permutations and says the leading term is unknown.
 
+**Literature · open · 2026-12-29**
+
+Belousov’s 2026 preprint revision explicitly identifies the growth rate of ordinary meanders as conjectural. The printed initial terms match open meanders A005316 with n crossings, including n = 0. The fixed southwest and northeast ends, taken literally, would exclude even n. The sequence identifies the intended convention. Neither finite counts nor the predicted critical exponent for closed meanders give the requested equivalent. The printed lower bound with base 4 also conflicts with Lando’s conjectural base near 3.5 per crossing.
+
+- [Y. Belousov, Singular Meanders, arXiv:2512.23091v2 (2026), preprint](<https://arxiv.org/pdf/2512.23091>) — Introduction, p. 1, on Arnold’s original meander problem before tangencies are introduced.
+- [OEIS Foundation, A005316, open meanders](<https://oeis.org/A005316>) — Initial terms, indexing and reference to Arnold’s manuscript.
+
 Related questions · [1986-7](../1986/README.md#problem-1986-7)
 
 combinatorics
@@ -331,6 +505,16 @@ Does the least Hausdorff dimension of a minimal Navier–Stokes attractor grow w
 
 Lukatskii’s comment on 1971-11 discusses upper bounds on maximal attractors, which do not imply growth of minimal attractor dimensions.
 
+**Literature · unclear · 2026-12-29**
+
+Searches for minimal Navier–Stokes attractors, Reynolds growth and the torus Kolmogorov flow found dimension estimates for the global attractor. Ilyin’s attractor attracts all bounded sets, and a lower bound using unstable directions at a stationary flow does not establish growth of the least Hausdorff dimension among minimal attractors.
+
+- [A. A. Ilyin, Lieb–Thirring integral inequalities and their applications to attractors of the Navier–Stokes equations, Sbornik: Mathematics 196 (2005)](<https://doi.org/10.1070/SM2005v196n01ABEH000871>) — §5, definition after (5.1), Theorem 5.1 and ensuing dimension estimate for the Kolmogorov problem.
+
+**Research priority · medium**
+
+Unstable directions can enlarge a global attractor while trajectories approach much smaller invariant sets.
+
 Related questions · [1971-11](../1971/README.md#problem-1971-11)
 
 fluid dynamics · dynamical systems
@@ -348,6 +532,17 @@ In Kostov’s problem, classify singularities of the parameter locus where two r
 **Book · partial**
 
 Kostov reports a description for generic polynomial families with one or two parameters.
+
+**Literature · partial · 2026-12-29**
+
+Kostov explicitly identifies his 1990 Stokes hypersurface paper as covering the equal-real-part condition for generic one- and two-parameter families. Sabbah also cites this work on Stokes singularities. This is indirect evidence for the low-dimensional case. I did not verify the original classification tables or find a result in arbitrary parameter dimension.
+
+- [V. P. Kostov, comment on 1989-20, Arnold’s Problems, English second edition (2004)](<https://openlibrary.org/books/OL3314443M>) — P. 502, report on his On the stratification and singularities of the Stokes hypersurface of one- and two-parameter families of polynomials, Adv. Soviet Math. 1 (1990), 251–271.
+- [C. Sabbah, Équations différentielles à points singuliers irréguliers en dimension 2, Ann. Inst. Fourier 43 (1993), 1619–1688](<https://www.numdam.org/item/10.5802/aif.1386.pdf>) — Introduction on singularities of the Stokes surface and reference [6], corroborating the scope of Kostov’s paper.
+
+**Research priority · medium**
+
+The first additional parameters allow several independent coincidences of root projections to interact.
 
 singularity theory · complex analysis
 

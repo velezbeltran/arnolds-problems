@@ -10,18 +10,24 @@
     "page": 79,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement gives no specified operator topology or description of a singular stratum."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for singular loci of normal matrices and commuting Hermitian pairs led to McCarthy’s dimension count. For a normal matrix written as a pair of commuting Hermitian parts, the locus with p distinct eigenvalues of the first part and prescribed multiplicities has real dimension n²+p. This stratification of one part does not identify the singular locus of the pair or classify general normal operators.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. E. McCarthy, Random commuting matrices, manuscript dated May 13, 2025",
+        "url": "https://johnmccarthymath.com/wp-content/uploads/2025/05/RandomCommutingMatrices_13May20254.pdf",
+        "locator": "Definition 4.1 and Proposition 4.2, specialization to two Hermitian matrices."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A repeated eigenvalue of one Hermitian part need not be a repeated joint eigenvalue. Local models should distinguish these collisions."
 }

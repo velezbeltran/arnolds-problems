@@ -20,14 +20,25 @@
     "note": "Vassiliev derives irreducibility from degenerate quadratic forms and describes one to three singular-locus components using the quadratic and cubic terms."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "In the complex versal-deformation setting Vassiliev deduces irreducibility from the degenerate quadratic forms. For non-Morse germs he counts one, two or three components of the singular variety via the common zero cone of the quadratic and cubic terms, with three possible only in corank two. Gabrielov supplies the discriminant parametrization. I could not date the full count to that earlier paper.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, comment on 1979-8, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 372, argument for irreducibility and final paragraph on the component count."
+      },
+      {
+        "citation": "A. M. Gabrielov, Bifurcations, Dynkin diagrams, and modality of isolated singularities, Functional Analysis and Its Applications 8 (1974)",
+        "url": "https://www.math.purdue.edu/~gabriea/BifurcationsDynkinDiagramsModality.pdf",
+        "locator": "Theorem 1 and preceding description of the caustic and equal-critical-value locus."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The cubic restricted to the null directions of the quadratic part controls the exceptional three-component case."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1976-5",
   "title": "Symplectic helicity and Lagrangian rotation",
-  "statement": "Construct a symplectic or contact analogue of asymptotic helicity and measure average motion of a Lagrangian tangent subspace under a Hamiltonian flow.",
+  "statement": "Construct a symplectic or contact analogue of asymptotic helicity. On a Hamiltonian level H = h with ω restricted to the level equal to dα, the proposed Hopf integral is ∫_{H=h} α ∧ ωⁿ⁻¹ in ambient dimension 2n. How can one measure the mean rate of motion of a Lagrangian tangent plane under the flow?",
   "topics": [
     "symplectic geometry",
     "Hamiltonian dynamics"
@@ -29,14 +29,25 @@
     "note": "Khesin calls the proposed analogue open and Tabachnikov describes a related asymptotic Bennequin invariant."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Contreras and coauthors measure Lagrangian rotation by the Maslov index per unit time. Given a reference Lagrangian distribution and their boundedness condition, the rate exists almost everywhere for an invariant probability measure, is integrable and is independent of the initial plane at the point. For the linking question, Kotschick and Vogel give Hopf integrals for Hamiltonian and Reeb trajectories linking a chosen closed oriented codimension-two submanifold null-homologous over ℝ, on a closed manifold with b₁ = 0. This auxiliary submanifold differs from the energy hypersurface. These results leave a general asymptotic interpretation of the displayed energy-level integral unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Contreras, J.-M. Gambaudo, R. Iturriaga and G. P. Paternain, The asymptotic Maslov index and its applications, Ergodic Theory Dynam. Systems 23 (2003), 1415–1443",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/paternain.pdf#page=8",
+        "locator": "§2, pp. 1422–1423, equation (3), Lemma 2.1 and Proposition 2.2 on the angular rate and its average."
+      },
+      {
+        "citation": "D. Kotschick and T. Vogel, Linking numbers of measured foliations, Ergodic Theory Dynam. Systems 23 (2003), 541–558, arXiv:math/0111209v3",
+        "url": "https://arxiv.org/pdf/math/0111209v3#page=9",
+        "locator": "Preprint pp. 9–10, Theorem 7 and Examples 8–9 give the linking formula and its symplectic and contact specializations."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The Maslov index tracks rotation of the linearized flow. Asymptotic linking instead concerns the spatial trajectories themselves."
 }

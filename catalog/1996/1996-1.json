@@ -10,18 +10,24 @@
     "page": 112,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement gives the index formula as motivation and asks about further characteristic data in both real and complex settings."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ebeling and Gusein-Zade localize Chern numbers of a smoothing using collections of one-forms on complex complete intersections with isolated singularities. For analytic forms the local contributions are dimensions of quotient algebras. These algebras use the chosen collections. The result does not reconstruct general characteristic classes from the original algebra alone or give the requested real theory.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Ebeling and S. M. Gusein-Zade, Indices of vector fields or 1-forms and characteristic numbers, preprint (2003)",
+        "url": "https://arxiv.org/pdf/math/0303330",
+        "locator": "Theorems 3 and 4, pp. 5–6, and the qualification for vector fields following Theorem 4."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The real version would need to retain sign information lost in complex algebra dimensions."
 }

@@ -10,18 +10,24 @@
     "page": 50,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement singles out a space curve as the model example without listing its singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for bypassing obstacles, caustics and higher codimension led to Arnold’s discussion of a plane curve and a bounding surface in three-space. Both are hypersurfaces. I found no classification there for the proposed curve obstacle in three-space.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Mathematical Methods of Classical Mechanics, second edition, Springer, 1989",
+        "url": "https://www.math.toronto.edu/khesin/biblio/arnold_Math_Methods89.pdf",
+        "locator": "Appendix 16, singularities of ray systems, discussion of Shcherbak’s theorem and obstacle boundaries."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A curve in three-space lacks the local division into sides used in the hypersurface model."
 }

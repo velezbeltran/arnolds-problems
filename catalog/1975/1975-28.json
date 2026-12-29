@@ -21,14 +21,20 @@
     "note": "Arnold lists twelve sources on envelopes and wave fronts. These pointers alone leave the breadth of the classification unclear."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Reeve and Zakalyukin classify local envelopes of chords for a generic curve and surface in three-space. In both transverse propagation settings away from the original submanifolds they obtain A₂, A₃ and A₄ caustics. Arbitrary dimensions and general families of submanifolds lie outside that classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. M. Reeve and V. M. Zakalyukin, Propagations from a space curve in three space with indicatrix a surface, Journal of Singularities 6 (2012)",
+        "url": "https://doi.org/10.5427/jsing.2012.6k",
+        "locator": "Theorems 1.4 and 1.6 on transverse chord envelopes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The chord model isolates the effect of transversality on the list of wave-front singularities."
 }

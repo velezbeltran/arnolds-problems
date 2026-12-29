@@ -26,14 +26,25 @@
     "note": "Yakovenko identifies Khovanskii’s fewnomial bounds in Chapter 2, Theorems 4 and 5, as answering the oval-count question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii’s real fewnomial bounds control the zeroth Betti number and hence the number of oval components. For plane curves the ambient dimension and codimension are fixed, leaving a bound in terms of the number of terms alone. The later positive-orthant improvement has a narrower domain. The original publication date of the estimate may precede the monograph.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1991,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. G. Khovanskii, Fewnomials, Translations of Mathematical Monographs 88 (1991)",
+        "url": "https://doi.org/10.1090/mmono/088",
+        "locator": "Chapter 2, Theorems 4–5, as identified by Yakovenko on p. 376 of Arnold’s Problems."
+      },
+      {
+        "citation": "F. Bihan and F. Sottile, Betti number bounds for fewnomial hypersurfaces via stratified Morse theory, preprint (2008)",
+        "url": "https://arxiv.org/abs/0801.2554",
+        "locator": "Page 1, account of Khovanskii’s bounds in real space and the positive orthant. Theorem 1 treats smooth hypersurfaces in the positive orthant."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The planar case allows direct comparison of general Betti bounds with constructions having many compact components."
 }

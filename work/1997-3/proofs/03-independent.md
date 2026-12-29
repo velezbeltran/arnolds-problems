@@ -1,0 +1,27 @@
+[1997-3](../../../catalog/1997/1997-3.json) · 2026-12-29 UTC · Independent verification of a candidate counterexample
+
+I checked `paper.tex` at SHA-256 `142ee1582489fe3a6f7aeb7952635b8d4e104ec2010f3086d014090419338c0d`. The disk assertion is false as printed. The orientability classification and prescription of the conormal pass under the usual smooth, Hausdorff, second-countable manifold convention. One locator correction is needed in this version. I also checked the connection with the earlier Martinet conjecture below. I make no claim of priority or of having determined what extra assumptions the proposers might have intended.
+
+### Reading and an independent construction
+
+The English volume, p. 118, scan 133, entry 1997-3, agrees with `book/locations.csv` and has no listed comment. The only nondegeneracy imposed on the one-form is at the boundary. A nonzero ambient covector killing the tangent line of the circle is the consistent reading. A nonzero pullback there would contradict tangency. An ambient two-form vanishes at a point if its value on every basis there is zero. Reinterpreting the question as a statement on its boundary pullback would make the claimed contrast impossible by dimension.
+
+Before consulting the draft I obtained the same example by area and angle coordinates. On the punctured disk write $s=x^2+y^2$, $\theta=\arg(x+iy)$, and set
+$$
+ \beta=s\,d\theta,\qquad \alpha=A(s)\,d\theta + B(s)\,ds .
+$$
+Then $d\alpha=\alpha\wedge\beta$ is exactly $A'=sB$. Taking $A=s^2(1-s)$ gives $B=2-3s$. Both forms extend polynomially since $s\,d\theta=x\,dy-y\,dx$. In Cartesian coordinates $d\beta=2\,dx\wedge dy$ everywhere, including the origin and circle. At the circle $\alpha=-ds$ evaluates to $-2$ on the outward unit normal and vanishes on tangents. Inside, a positive coefficient of $d\theta$ rules out any zero except the origin, where the coefficient map has derivative $4\operatorname{Id}$. The polynomial identities therefore meet every printed condition even if interior zeros must be simple. Requiring no interior zeros would make the hypotheses unsatisfiable by the degree-one normal map argument in the draft.
+
+### All connected surfaces with nonempty boundary
+
+An everywhere nonzero two-form orients the surface, including at boundary points. In the other direction, the interior is connected and homotopy equivalent to the surface by a collar. It cannot be compact since it is a proper dense subset of a Hausdorff space. Ordinary top homology with real coefficients vanishes there, and the real universal coefficient and de Rham isomorphisms give exactness of any smooth area form. This uses ordinary cohomology, with no support or relative condition. In [May's revised text](https://math.uchicago.edu/~chicagotopology2/ConciseRevised.pdf) I checked the vanishing theorem at Ch. 20 §4, pp. 158–160 and the topological collaring theorem with its interior equivalence at **Ch. 21 §4**, p. 169. The frozen draft says §3 in the latter citation. The construction uses the smooth collar available on smooth manifolds.
+
+For a fixed primitive $\beta$, expanding $d(dh+h\beta)-(dh+h\beta)\wedge\beta$ leaves precisely $h\,d\beta$. Thus the stated local correction kills the error in the differential equation exactly. In collar coordinates $(t,u)$ with $\omega=J\,dt\wedge du$, the preliminary form is $-t^2aJ\,du/2$ near zero. Its error divided by $\omega$ is $-ta+O(t^2)$ with a smooth remainder after division by $t^2$. At the boundary the correction gives $a\,dt$ with no tangential component. The global cutoff supported within the collar justifies extension by zero even for noncompact boundary. The proof allows interior open zero sets on other surfaces. This is permitted by the printed hypotheses. A universal contrast covering nonorientable surfaces is impossible.
+
+### Further consequence for the cited 1995 conjecture
+
+I checked [Zelenko and Zhitomirskii, Duke Math. J. 79 (1995)](https://people.tamu.edu/~zelenkotamu/zelzhit.pdf), §§1.1–1.5, pp. 285–286, conditions (G1), (G2) at the start of §2 on p. 289, and the conjecture with notes 5 and 6 on p. 294. The conjecture concerns closed admissible curves in the Martinet surface avoiding its tangency points and having no return points, with contractibility tested in that surface. Their example on p. 293 passes through saddles.
+
+The draft's lift $\eta=dz+\alpha+z\beta$ actually gives a counterexample under those two stated conditions. Indeed $\eta\wedge d\eta=2z\,dz\wedge dx\wedge dy$ has a simple zero all along the plane, giving (G1). On the plane write $\alpha=P\,dx+Q\,dy$. The only tangency is the origin. The characteristic vector field $(Q,-P)$ has linearization $(4y,-4x)$ there, with eigenvalues $\pm4i$, so no tangency is parabolic, giving (G2).
+
+One can check bracket generation directly. Write $\beta=a\,dx+b\,dy$ and take $X=\partial_x-(P+za)\partial_z$, $Y=\partial_y-(Q+zb)\partial_z$. Then $[X,Y]=-2z\partial_z$, and bracketing this with X or Y gives $2P\partial_z$ or $2Q\partial_z$ respectively. At the origin one further X bracket gives $8\partial_z$. This covers every point of $\mathbb R^3$. The ordinary once-traversed unit circle in the plane is embedded, avoids the sole tangency, and is everywhere tangent to the kernel. It has no return point as defined in note 6 and bounds a disk in the plane. The contraction can pass through the origin since contractibility is in the Martinet surface itself. No assertion about a restricted class requiring the contraction to avoid tangencies is implied.

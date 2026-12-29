@@ -10,18 +10,24 @@
     "page": 70,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes replacing a hard obstacle by a steep potential without specifying the profile or a limiting formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Rapoport, Rom-Kedar and Turaev give hard-wall asymptotics for steep Hamiltonian potentials. Their finite-collision convergence allows regular reflections and nondegenerate tangencies, with stronger differentiable estimates for regular reflections. The result does not cover the full bypass geometry of an extremal following the boundary for a positive time.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Rapoport, V. Rom-Kedar and D. Turaev, Approximating multi-dimensional Hamiltonian flows by billiards, preprint (2005)",
+        "url": "https://arxiv.org/pdf/nlin/0511071",
+        "locator": "Theorems 1–2, p. 9, and subsequent approximation estimates."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The transition from an isolated tangency to motion along the boundary is the test case for extending these estimates."
 }

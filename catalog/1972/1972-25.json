@@ -10,18 +10,24 @@
     "page": 14,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text proposes a test involving the centrality of a power of the value loop but supplies no proof or separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for central monodromy and vanishing cycles in discriminant complements found Lönne’s presentations for Brieskorn–Pham singularities. I could not verify that these determine the action of the specified central loop for the restricted deformation f(z) − p·z, or imply Mᴺ = 1.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Lönne, Fundamental group of discriminant complements of Brieskorn–Pham polynomials, C. R. Math. 345 (2007)",
+        "url": "https://doi.org/10.1016/j.crma.2007.05.022",
+        "locator": "Abstract, braid monodromy and finite presentations."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The linear perturbation family may have a different discriminant complement from a full versal deformation."
 }

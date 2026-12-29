@@ -10,18 +10,24 @@
     "page": 52,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes a real analogue of mixed de Rham structures without specifying the filtration or giving a construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on real de Rham filtrations, Martinet singularities and singular Pfaffian forms found jet-based singularity strata and stability results. The survey checked defines loci of a given singular type but does not identify a mixed filtration near a real singularity as requested.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Golubitsky and D. Tischler, A survey on the singularities and stability of differential forms, Astérisque 59–60 (1978), 43–82",
+        "url": "https://www.numdam.org/article/AST_1978__59-60__43_0.pdf",
+        "locator": "Opening discussion of generic Σ-singularities and transversality, PDF p. 4"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first issue is to specify the filtered objects and their invariance under local changes of coordinates."
 }

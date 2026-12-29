@@ -21,14 +21,25 @@
     "note": "Shapiro’s comment on 1984-1 identifies generic boundary singularities for disconjugate equations with sections of a real flag variety’s nontransversality locus."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the interpretation in the book, namely disconjugate scalar linear equations of fixed order on an interval, Shapiro identifies the boundary singularities in generic parameter families with generic sections of the same parameter dimension of the nontransversality hypersurface of a flag. This concerns the generic list, without claiming a classification of arbitrary nongeneric families.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1989,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "B. Z. Shapiro, Linear differential equations and real flag manifolds, Functional Analysis and Its Applications 23 (1989), 82–83",
+        "url": "https://staff.math.su.se/shapiro/Articles/LinDif.pdf",
+        "locator": "p. 83, §12 corollary on generic sections of the train."
+      },
+      {
+        "citation": "B. Shapiro, Disconjugate linear ordinary differential equations, flag varieties and classification of symplectic leaves in several Kac-Moody and Gelfand-Dikii algebras, doctoral dissertation, Stockholm (1990)",
+        "url": "https://staff.math.su.se/shapiro/Articles/SweDiss.pdf",
+        "locator": "Abstract, first paper on boundary singularities and Schubert cells."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The theorem converts the generic boundary question to sections of a finite-dimensional flag variety."
 }

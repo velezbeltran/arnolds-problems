@@ -27,14 +27,25 @@
     "note": "Ferrand reports the general problem open and Shapiro reduces minimization for tree-like plane curves to discrete optimization."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Shapiro gives a criterion and bounds for tree-like plane curves. His 2026 preprint claims an exact finite minimum for normalized inflections in that case and lower bounds for general planar shadows, with a further result for tree–necklace shadows. This does not give unrestricted minimization on all the surfaces asked for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Shapiro, Tree-like curves and their inflection points, AMS Translations (2) 190 (1999), 113–129, preprint 1997",
+        "url": "https://arxiv.org/abs/dg-ga/9708009",
+        "locator": "Abstract, inflection-free criterion and bounds."
+      },
+      {
+        "citation": "B. Shapiro, Combinatorics of Inflection Points of Plane Curve Shadows, arXiv preprint (2026)",
+        "url": "https://arxiv.org/abs/2605.27471",
+        "locator": "Theorem 6.1 and §7, finite coorientation minimum and algorithm. Theorem 8.2 gives the general lower bound."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The role of global compatibility around cycles of blocks is visible even before passing to surfaces with nontrivial topology."
 }

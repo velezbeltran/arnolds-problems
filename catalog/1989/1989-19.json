@@ -21,14 +21,20 @@
     "note": "Lukatskii’s comment on 1971-11 discusses upper bounds on maximal attractors, which do not imply growth of minimal attractor dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for minimal Navier–Stokes attractors, Reynolds growth and the torus Kolmogorov flow found dimension estimates for the global attractor. Ilyin’s attractor attracts all bounded sets, and a lower bound using unstable directions at a stationary flow does not establish growth of the least Hausdorff dimension among minimal attractors.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Ilyin, Lieb–Thirring integral inequalities and their applications to attractors of the Navier–Stokes equations, Sbornik: Mathematics 196 (2005)",
+        "url": "https://doi.org/10.1070/SM2005v196n01ABEH000871",
+        "locator": "§5, definition after (5.1), Theorem 5.1 and ensuing dimension estimate for the Kolmogorov problem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Unstable directions can enlarge a global attractor while trajectories approach much smaller invariant sets."
 }

@@ -21,14 +21,20 @@
     "note": "Arnold’s comment on 1995-13 gives the first-caustic lower bound on convex surfaces and the rth bound sufficiently near a sphere for each fixed r."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Waters proves the four-cusp lower bound for the first conjugate locus of a generic point on a convex surface by a rotation-index argument. The paper discusses higher loci separately and does not establish the claim for every order and arbitrary metrics on S².",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Waters, The conjugate locus on convex surfaces, preprint (2018)",
+        "url": "https://arxiv.org/pdf/1806.00278",
+        "locator": "§3, especially pp. 8–9, and discussion of higher loci on p. 11."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Controlling the rotation index beyond the first conjugate point is the key obstacle for this approach."
 }

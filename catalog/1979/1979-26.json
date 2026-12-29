@@ -26,14 +26,20 @@
     "note": "Yakovenko cites Gavrilov’s bound of two cycles for generic cubic Hamiltonians and explains the remaining gap between integral zeros and cyclicity in degenerate cases."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gavrilov and Iliev bound the cyclicity of a nondegenerate Hamiltonian two-saddle loop by three under arbitrary quadratic perturbations. This counts actual cycles at a singular level. They conjecture that two suffices there. The result does not cover all level components of systems with nonpolynomial first integrals.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Gavrilov and I.D. Iliev, Perturbations of quadratic Hamiltonian two-saddle cycles, Annales de l’Institut Henri Poincaré C 32 (2015), 307 ff.",
+        "url": "https://www.numdam.org/item/AIHPC_2015__32_2_307_0/",
+        "locator": "Abstract and Theorem 1, with the conjecture following Theorem 5."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A separatrix loop tests what counting zeros of first-order Abelian integrals can miss."
 }

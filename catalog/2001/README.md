@@ -107,6 +107,16 @@ Characterize plane curves arising as the non-Morse parameters of first-harmonic 
 
 Arnold identifies necessary conditions and relates the four-cusp constraint to wave front reversal. A sufficiency criterion is still sought.
 
+**Literature · partial · 2026-12-29**
+
+Arnold derives a signed curvature-radius formula, zero alternating length and at least four cusps for generic caustics. With exactly four cusps their positions form a parallelogram. These give necessary conditions. I did not verify a converse for unparametrized curves or the extensions to simultaneous vanishing through derivative 2n, polynomial restrictions on other curves and exact Lagrangian inputs.
+
+- [V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Mathematical Surveys 56 (2001), 1019–1083](<https://www.mathnet.ru/eng/rm452>) — Opening section on caustics of periodic functions, Theorems 2–4 and 6.
+
+**Research priority · medium**
+
+The signed radius formula suggests isolating the reconstruction problem for curves with a prescribed tangent-angle parametrization.
+
 Related questions · [2002-12](../2002/README.md#problem-2002-12) · [2002-13](../2002/README.md#problem-2002-13)
 
 singularity theory · differential geometry
@@ -117,11 +127,24 @@ singularity theory · differential geometry
 
 **Chambers of the trigonometric discriminant**
 
-Describe the topology and incidence of singular strata of regions defined by critical-point counts for trigonometric polynomials with a fixed leading harmonic.
+For cos((n+1)φ) plus arbitrary real sine and cosine terms of frequencies 1 through n, describe the topology and boundary singularities of the regions with 2, 4, …, 2n+2 critical points off the non-Morse discriminant.
 
 [Statement p. 140](../../book/arnolds-problems.pdf#page=155) · [JSON](2001-5.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The continuation on p. 141 describes a convex polyhedral model for the 2n+2 critical point region. It presents the affine Coxeter models for all regions as conjectural.
+
+**Literature · partial · 2026-12-29**
+
+For n = 1 Arnold identifies the discriminant as an astroid parametrized by a double critical point. Its interior gives four critical points and its exterior two. The maximal-count domain in higher degree has the polyhedral model cited in the statement. I could not verify analogous models or complete incidence data for all intermediate counts.
+
+- [V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Math. Surveys 56 (2001), 1019–1083](<https://doi.org/10.1070/RM2001v056n06ABEH000452>) — §9, Theorem 1, p. 1053, family A cos φ + B sin φ + cos 2φ.
+- [V. I. Arnold, Arnold’s Problems (2004)](<https://doi.org/10.1007/b138219>) — Page 141, maximal chamber and 1997 cyclic serpents reference.
+
+**Research priority · medium**
+
+The intermediate chamber for a fixed third harmonic tests how boundary incidence changes when some critical points cease to be real.
 
 singularity theory · topology
 
@@ -131,13 +154,24 @@ singularity theory · topology
 
 **Smooth envelopes near a semicubical cusp**
 
-When do tangent parabolas with prescribed dependence of their vertex curvature radius on that of a cusped curve have a smooth envelope at the cusp, and what changes for other tangent families?
+At each regular point of a curve with a semicubic cusp, take the parabola with vertex there, axis along the normal toward the curvature center and vertex radius h(R), where R is the curve’s curvature radius, h is smooth, h(0) = 0 and h(R) &gt; 0 for R &gt; 0. When is the additional envelope branch smooth at the cusp, and what changes for other tangent families?
 
 [Statement p. 141](../../book/arnolds-problems.pdf#page=156) · [JSON](2001-6.json) · [p. 622 · Unsigned](../../book/arnolds-problems.pdf#page=636)
 
 **Book · partial**
 
-The question gives the astroid with radius rule h(R) = 3R as a smooth-envelope example.
+The statement gives the astroid with radius rule h(R) = 2R/3 as a smooth-envelope example and notes tangency at the cusp whenever the envelope is smooth.
+
+**Literature · partial · 2026-12-29**
+
+Capitanio treats tangent families with vanishing curvature radius. Generically the additional envelope branch is another semicubic cusp with the same tangent. The leading radius ratios 2/3 and 3/4 are exceptional, and typical families even there have singular additional branches. These results identify the special nature of the astroid example without giving a full smoothness criterion for all supports and functions h.
+
+- [G. Capitanio, On the envelope of 1-parameter families of curves tangent to a semicubic cusp, Comptes Rendus Mathématique 335 (2002), 249–254](<https://doi.org/10.1016/S1631-073X(02)02472-X>) — Theorems 1–4 and Remark 1, especially the exceptional ratios and the comparison with Arnold’s astroid.
+- [G. Capitanio, Cusp singularities of plane envelopes, preprint (2005)](<https://arxiv.org/abs/math/0511511>) — Introduction explicitly distinguishes 2001-6 from the smooth cusped tangential families studied subsequently.
+
+**Research priority · medium**
+
+The exceptional ratio 2/3 isolates the higher-order terms that distinguish the astroid from a typical tangent family.
 
 differential geometry · singularity theory
 

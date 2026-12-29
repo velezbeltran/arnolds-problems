@@ -1,7 +1,7 @@
 {
   "id": "1985-24",
   "title": "Extending symplectic structures from swallowtails",
-  "statement": "Classify extensions to a full discriminant of symplectic structures making an open swallowtail inside it Lagrangian.",
+  "statement": "An open swallowtail occurs in a discriminant as a multiple self-intersection or a high-multiplicity A stratum. Classify extensions over the whole discriminant of symplectic structures making that swallowtail Lagrangian.",
   "topics": [
     "symplectic geometry",
     "singularity theory"
@@ -18,18 +18,24 @@
       "1993-24",
       "1996-4"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note directs readers to 1993-24 and 1996-4. The former describes equivalences of individual caustic and Maxwell strata without classifying extensions over their ambient discriminant."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I searched for symplectic extensions from open swallowtails, multiple-root strata and discriminants. Givental proves stability in a fixed characteristic class for nearby symplectic germs making a singular set Lagrangian. I found no classification requiring equivalences to respect the entire discriminant for either embedding of the swallowtail.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian maps, Journal of Soviet Mathematics 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf",
+        "locator": "Theorem 1 on stability and §6 on the open swallowtail model."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A local equivalence on the Lagrangian stratum may fail to respect the other strata of the discriminant."
 }

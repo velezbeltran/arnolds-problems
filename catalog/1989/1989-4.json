@@ -10,18 +10,24 @@
     "page": 69,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement identifies the complement as a K(π,1) for the second braid group. It supplies no ring or stabilization calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Looijenga identifies the complement for simple singularities, including Aₖ, with a classifying space of a braid subgroup via the critical-value covering. Searches for second braid group cohomology and stabilization of bifurcation complements did not verify the requested ring computation, stabilization or description through stratum diagrams.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, The complement of the bifurcation variety of a simple singularity, Inventiones Mathematicae 23 (1974), 105–116",
+        "url": "https://doi.org/10.1007/BF01405164",
+        "locator": "Introduction, pp. 105–106, critical-value map and braid subgroup"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The covering identifies the group whose cohomology must be compared across successive ranks."
 }

@@ -23,14 +23,20 @@
     "note": "Arnold cites Vinberg’s example separating real and complex modality for algebraic group actions and leaves questions about M-singularities unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Böhm, Marais and Steenpaß determine the real right-equivalence classes and matching normal-form parameters for rational input in the corank-two unimodal case. This distinguishes real forms in a restricted class. I found no general comparison of modalities, criterion for M-singularities or test for complexification of whole stratifications.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Böhm, M. S. Marais and A. Steenpaß, The Classification of Real Singularities Using Singular. Part III: Unimodal Singularities of Corank 2, preprint (2015)",
+        "url": "https://arxiv.org/abs/1512.09028",
+        "locator": "Abstract, input conditions and enumeration of real representatives."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing real representatives within one complex type is a first step toward understanding which strata survive over the reals."
 }

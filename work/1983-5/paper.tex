@@ -1,0 +1,2542 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ind}{\operatorname{ind}}
+\title{Local maxima of real polynomials\\
+\large Sharp plane bounds and constructions with all critical points real}
+\author{Research note for \texttt{catalog/1983/1983-5.json}}
+\date{29 December 2026 \quad Candidate proof and partial results}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the plane, a real polynomial of degree $d\ge2$ has at most
+$\lceil(d-1)^2/2\rceil$ strict local maxima. This bound is
+sharp except for cubics, whose maximum is one. All these
+counts are attained with $(d-1)^2$ real Morse critical points.
+In degree five the upper bound eight is attained with sixteen
+real Morse points. We also determine the sharp bound for
+each number of real directions among leading forms with simple
+complex projective roots in degrees at least four, allowing
+their positions to vary.
+Our constructions use homogeneous terms on separated scales,
+with overlapping layers in odd degree. In three variables
+we attain the upper bound fourteen for quartics and realize at least
+$35d^3/96-O(d^2)$ maxima in general, with all $(d-1)^3$
+critical points real Morse. In four variables we prove
+$38\le M_4(4)\le41$ and construct examples with at least
+33 maxima under full reality. For each fixed $n$ the appendix gives
+a lower bound $T_n d^n-O_n(d^{n-1})$ under full reality,
+where $T_n^{1/n}$ tends to approximately $0.80693$ as $n$
+increases.
+\end{abstract}
+
+\section{Counting conventions and results}
+
+Problem 1983-5 in \cite[p.~50]{Book} asks how many maxima a
+real polynomial of degree $d$ can have in two or more variables,
+with particular interest in the plane when all $(d-1)^2$
+critical points are real. We count \emph{strict local maxima}.
+This is equivalent here to counting isolated local maxima.
+Indeed a point of equal value sufficiently close to a local
+maximum is itself a local maximum. Conversely a strict maximum
+is isolated even among critical points, since the polynomial
+is constant on each of the finitely many connected components
+of its critical set, by semialgebraic piecewise smooth path
+connectivity. Unrestricted weak local maxima need not be finite:
+$-x_1^2$ has an entire hyperplane of global maxima. These
+conventions also distinguish the question from maximizing
+the number of points attaining a common global value.
+
+Write $M_n(d)$ for the greatest count in $n$ variables, and
+$M_n^{\rm real}(d)$ for the greatest count under the additional
+requirement of $(d-1)^n$ distinct simple real critical points. The degree is exact.
+Constants and affine functions have no strict maxima in
+positive dimension. Below $d\ge2$.
+
+\begin{theorem}\label{plane}
+For $d\ge2$,
+\[
+ M_2^{\rm real}(d)=M_2(d)=
+ \begin{cases}
+  1& d=3,\\
+  \lceil (d-1)^2/2\rceil & d\ne3.
+ \end{cases}
+\]
+\end{theorem}
+
+More precisely, for a binary leading form with simple complex
+projective roots, let $k$ denote the number of its real
+projective roots. Thus $0\le k\le d$ and $d-k$ is even.
+The following existence statements allow the positions of the
+directions to vary. The separate argument in
+\path{proofs/14-prescribed.md} studies why specifying the
+whole leading form can be more restrictive, using quintics
+near $x(x^2+y^2)^2$. We do not use it here.
+\begin{theorem}\label{types}
+The number of local maxima plus local minima for Morse
+polynomials of this leading type is at most
+\[
+ E(d,k)=\frac{(d-1)^2+1-k}{2}.
+\]
+This also bounds the total of strict extrema without the Morse
+hypothesis. The following counts of maxima and minima occur,
+with all $(d-1)^2$ critical points real Morse:
+\[
+\begin{array}{c|cc}
+ &\text{maxima}&\text{minima}\\ \hline
+d\text{ even}&E(d,k)&0\\
+d\text{ odd}&(d-1)(d-2)/2&(d-k)/2 .
+\end{array}
+\]
+For $d$ even and $k=0$ the examples have negative definite
+leading form. For $d$ even and $k=d$ any prescribed such
+leading form can be used. In particular the maximum for
+$k=d$ is sharp in \emph{every} degree.
+\end{theorem}
+
+The odd row provides a simple family for the induction.
+Theorem~\ref{all} improves it to $E(d,k)$ maxima and no
+minima for every odd $d\ge5$.
+
+\paragraph{Upper bounds and the full count.}
+Let $H$ be the leading form with simple complex projective roots.
+Its two partial derivatives have no common projective zero by
+Euler's formula. The projective closures of the gradient
+equations of the full polynomial $f$ thus have no intersection
+at infinity, and no common component, since any projective
+curve meets the line at infinity. By B\'ezout the total
+complex count with multiplicities is $(d-1)^2$.
+
+Conversely even if one assumes merely $(d-1)^2$ distinct
+isolated \emph{real} critical points, the same simplicity
+conclusions follow. Put $m=d-1$. If the two partials have
+a common factor of greatest degree $r>0$, at most $(m-r)^2$
+points are off this factor. The square-free part of the common
+factor has degree $s\le r$ and its isolated real zeros are
+singular, numbering at most $s(s-1)$ by intersection with a
+generic directional derivative. The sum is strictly below
+$m^2$. This includes one identically zero partial, when the
+other has degree $m$ and there are no points off the factor.
+With relatively prime partials, B\'ezout now forces both degrees
+to be $m$, every intersection simple and none at infinity.
+In particular $H$ has simple complex projective roots and the
+points are Morse. Counting a degenerate point repeatedly by
+algebraic multiplicity would be a different condition.
+
+On a large circle the degree of the normalized gradient is
+$1-k$. Indeed in the rotating orthonormal frame of radial and
+angular vectors the leading gradient on the unit circle has
+coordinates $(dH,\partial_\theta H)$, nonvanishing. Its
+winding is $-k$ by counting the increasing zeros of $H$ as
+negative crossings of the positive vertical ray. The frame
+adds one, and the lower terms do not affect the degree on
+sufficiently large circles. Thus in the Morse case the number
+of extrema minus the number of saddles is $1-k$, proving the
+bound. Equality holds precisely under the full real count.
+For strict extrema choose finitely many pairwise disjoint closed
+balls with strict boundary gaps. Each retains an interior
+extremum under small perturbation. Arbitrarily small linear
+perturbations suffice for the Morse property by Sard's theorem
+applied to the gradient. For unrestricted leading forms first
+perturb to simple complex projective roots, possible by density,
+then use $k\ge0$ in even degree and $k\ge1$ in odd degree.
+A cubic has at most one strict maximum by restriction to a
+line through two such points.
+
+\section{Adding critical points on a larger scale}
+
+\begin{lemma}\label{scale}
+Suppose a degree $d-1$ plane polynomial $P$ has $(d-2)^2$
+real Morse critical points and leading form $A$. Take a
+degree $d$ binary form $B$, both forms having simple projective
+roots and no common root. On $\RP^1$ form
+\[
+ R=(-1)^{d-1}\frac{A^d}{B^{d-1}} .
+\]
+If $2d-3$ distinct stationary points of $R$ are found off
+the zeros and poles, then $P+\epsilon B$ has the full real
+Morse count for every sufficiently small $\epsilon>0$.
+The old types persist. Each of the new points is a maximum
+for a positive local maximum of $R$, a minimum for a negative
+local minimum, and a saddle in the other cases.
+\end{lemma}
+\begin{proof}
+In coordinates $(x,y)=(r,rt)$ with signed $r\ne0$ write
+$a(t)=A(1,t)$, $b(t)=B(1,t)$. For $A+B$ the nonzero
+radial stationary point at a direction with $ab\ne0$ is
+\[
+ r=-\frac{(d-1)a}{db}.
+\]
+The value there is $(d-1)^{d-1}R/d^d$. In the radial direction
+the second derivative times $r^2$ equals $-d(d-1)$ times that
+value. The Schur complement of the radial entry in the Hessian
+is the second derivative of the stationary value, by implicit
+differentiation. These calculations apply in either chart.
+Off the zeros and poles the angular critical equation is
+$d a'b-(d-1)ab'=0$, the restriction up to sign of the
+Jacobian determinant of $A,B$, a binary form of degree $2d-3$.
+It is nonzero since $R$ is nonconstant. Thus the listed
+points are all simple, and the Hessian test gives the types.
+
+The original points persist by the implicit function theorem.
+In the new variables $z=\epsilon(x,y)$ the polynomial
+$\epsilon^{d-1}(P+\epsilon B)(z/\epsilon)$ tends in $C^2$
+on compact sets to $A+B$. The new points therefore persist
+and escape to infinity in the original variables. Finally
+$(d-2)^2+2d-3=(d-1)^2$.
+\end{proof}
+
+Multiplication by a positive scalar allows us to normalize
+the new leading form to exactly $B$. When forcing stationary
+points below we use only strict comparisons of values. Once
+the degree count is reached, simplicity follows from the lemma.
+
+\section{Even steps}
+
+Assume we have constructed a polynomial of degree $d-1$
+with $(d-2)^2$ real Morse points, no minima and fully
+split leading form $A$, where $d$ is even and $d\ge4$. We
+construct the polynomial in the even row of Theorem~\ref{types}.
+The induction starts separately in degree two with an indefinite
+quadratic for $k=2$ or a negative definite one for $k=0$.
+
+First suppose $k\ge2$. Start with a degree $k$ form $B_0$
+having $k$ distinct real roots. Compress the $d-1$ directions
+of $A$ into a single open interval of $B_0<0$. This uses
+an invertible linear substitution in the old polynomial:
+choose a projective chart avoiding its finitely many roots
+at infinity and then an affine contraction in the chart.
+In the chosen interval there are $d-2$ gaps between successive
+roots of $A$. Without any further factors in $B_0$ these
+give positive peaks of $-A^d/B_0^{d-1}$ if $k=d$.
+
+Put $h=(d-k)/2$. In one open interval between an endpoint
+of the chosen negative interval and its nearest $A$ root
+place $h$ distinct centers $c_i$. Multiply $B_0$ by the
+positive quadratic factors $(t-c_i)^2+\eta^2$ in a local
+affine chart, homogenizing each. Denote the product by $B$.
+For small $\eta>0$, $R$ tends to positive infinity at each
+center, with bounded values at fixed intermediate points.
+Along this interval, from the pole to the zero of $R$, this
+forces $h$ peaks and $h$ troughs: for $h>0$ take a comparison point
+between the pole and the first center as well as between
+successive centers. The other $d-2$ gaps still have one
+positive peak each. On each of the $k-1$ other intervals
+between consecutive real roots of $B$, the values diverge at
+both ends with the same sign and never vanish. Each therefore
+gives a saddle in Lemma~\ref{scale}. The count is
+\[
+ 2h+(d-2)+(k-1)=2d-3 .
+\]
+For $h=0$ there was no constraint on the chosen fully split $B_0$.
+
+For $k=0$ take $B$ equal to minus a product of $d/2$ such
+positive quadratic factors, with distinct centers in a single
+gap between successive roots of $A$ on $\RP^1$. Here $R$
+is positive off the zeros. In that gap there are at least
+$d/2$ peaks and $d/2-1$ troughs by the same comparison, with
+zero values at the two ends. Each of the other $d-2$ gaps gives
+another peak. Again the count is $2d-3$ and there are no new
+minima of the plane polynomial.
+
+\section{Odd steps}
+
+Let $d=2s+1$, $s\ge1$. By the even construction we can
+prescribe the fully split form $A$ of degree $2s$. In an
+affine projective chart choose centers $c_i=i$, $1\le i\le s$,
+put $\rho=\epsilon^4$ with $\epsilon>0$ small, and take
+\[
+ a(t)=\prod_{i=1}^s(t-c_i)(t-c_i-\epsilon),
+ \qquad b(t)=t\prod_{i=1}^s Q_i(t).
+\]
+To obtain $k$ real roots of $B$ take $(k-1)/2$ of the factors
+to be $(t-c_i-\rho)(t-c_i-2\rho)$ and the remaining factors
+to be $(t-c_i)^2+\rho^2$. All projective roots are simple and
+$A,B$ are coprime. The negative intervals of $R=a^d/b^{d-1}$
+are precisely the short gaps $(c_i,c_i+\epsilon)$, excluding
+any poles inside them.
+
+On each short gap, a nonreal pair in $Q_i$ forces a negative
+minimum between the zeros. A real pair instead gives a negative
+maximum between two poles tending to negative infinity. These
+supply $s$ stationary points, of which $(d-k)/2$ give minima
+of the new polynomial.
+
+On the positive side immediately to the left of each $c_i$,
+\[
+ R(c_i-\rho)\asymp
+ \epsilon^d\rho^{2-d}=\epsilon^{8-3d}\longrightarrow+\infty .
+\]
+Indeed the two local numerator factors have product comparable
+to $\rho\epsilon$ while the local denominator pair has size
+comparable to $\rho^2$. All distant factors stay bounded above
+and away from zero. At every fixed $t$ away from $0,c_1,\ldots,c_s$
+the limiting expression is
+\[
+ \frac{\prod_{i=1}^s(t-c_i)^2}{t^{2s}}.
+\]
+Thus on each of the $s-1$ intervals from $c_{i-1}+\epsilon$
+to $c_i$ there are at least two positive maxima and a positive
+minimum. Indeed choose a fixed interior point with positive
+limiting value and then another one closer to $c_i$ with strictly
+smaller limiting value. The latter lies before the high value
+at $c_i-\rho$ and the final zero. On $(0,c_1)$ the infinite
+limit at the pole $0$, a bounded intermediate value, the high
+value at $c_1-\rho$ and the terminal zero force another trough
+and peak. We have counted
+\[
+ s+3(s-1)+2=4s-1=2d-3
+\]
+stationary points, of which $2s-1=d-2$ add maxima. First
+fix the forms at a sufficiently small $\epsilon$, then use
+a separate small coefficient in Lemma~\ref{scale}.
+For $k=d$ the new polynomial has no minima, as needed for
+the next even step. This completes the induction and proves
+Theorem~\ref{types}, hence Theorem~\ref{plane} for even
+degrees and for cubics.
+
+
+\section{The exact quintic maximum}\label{seven}
+
+\begin{theorem}\label{five}
+In degree five $M_2^{\rm real}(5)=M_2(5)=8$.
+For leading forms with simple roots and $k=1,3,5$ real
+directions respectively, the sharp counts are $8,7,6$,
+all attained with sixteen real Morse critical points.
+\end{theorem}
+
+The upper bounds and the split case follow from
+Theorem~\ref{types}. To attain eight we glue two groups
+of four maxima, using different dilation rates on the two axes.
+
+\subsection{Four inner maxima}
+Set
+\[
+ G(x,Y)=Y^3/3+p(x)Y+q(x),\qquad
+ p=-x((x-1)^2+.026),\quad q(0)=0,
+\]
+\[
+ q'=2.61567655-8.18438995x+8.02702120x^2
+             -1.72731065x^3-.73350954x^4.
+\]
+All decimals are exact. At $p<0$ the derivatives of the
+restricted values on the critical branches
+$Y=\mp\sqrt{-p}$ are respectively
+\[
+ L=q'-p'\sqrt{-p},\qquad U=q'+p'\sqrt{-p}.
+\]
+Here are signs by rational substitution, with
+$N=LU=(q')^2+p(p')^2$.
+\[
+\begin{array}{c|rrrrrrrr}
+100x&6&76&127&166&189&191&202&257\\\hline
+p'&-&+&-&-&-&-&-&-\\
+q'&+&+&-&-&-&-&-&-\\
+N&+&-&-&+&-&+&-&+
+\end{array}
+\]
+Thus $L$ alternates starting positive and $U$ changes
+from positive to negative between the first and last
+samples. These give eight roots of $N$ counted with
+multiplicity, since a shared root contributes both orders.
+As $\deg N=8$, each branch zero found is simple on its branch.
+The transverse Hessian entry $2Y$ and the reduced second
+derivative yield four maxima and three saddles on the negative
+branch, one saddle on the positive branch.
+
+The highest terms for weights $(3,5)$ are
+$Y^3/3-.146701908 x^5$. Set $\kappa=.07/.146701908$ and put
+\[
+ P(x,y)=\kappa^{-9}G(\kappa^2x,\kappa^3y),\qquad
+ H=y^3/3-.07x^5 .
+\]
+Now the part of weight fifteen of $P$ is exactly $H$.
+
+\subsection{Four outer maxima}
+Consider
+\[
+ F=y^3/3+y^4 A(x/y)+y^5 B(x/y),
+\]
+where $\deg A=2$, $\deg B=5$. These are polynomials after
+expansion. Take coefficients in ascending order as follows:
+\[
+\begin{aligned}
+ A:\quad &\left(\tfrac{6161931}{8457445},\tfrac{14567366}{1691489},
+                     \tfrac{295910539}{33829780}\right),\\
+ B:\quad &\left(\tfrac{16190279}{42287225},\tfrac{14567366}{1691489},
+ \tfrac{6897051291}{84574450},\tfrac{2107455173}{169148900},
+ \tfrac{1164422}{42287225},-\tfrac7{100}\right).
+\end{aligned}
+\]
+For verification, in coordinates $(z,t)=(1/y,x/y)$ the
+critical equations are
+\[
+ z^2+4Az+5B=0,\qquad zA'+B'=0 .
+\]
+These are linear in the coefficients and the displayed
+coefficients solve them at each of the four rows below.
+At such a point the negative Hessian in these coordinates
+times $z^6$ is
+\[
+ D=\begin{pmatrix} 2z+4A&-zA'\\-zA'&-z(zA''+B'')\end{pmatrix}.
+\]
+For ease of checking, direct substitution gives the integer parts
+\[
+ \begin{array}{rr|rr}
+ t&z&\lfloor D_{11}\rfloor &\lfloor\det D\rfloor\\\hline
+ -8&-3&1960&1318262\\
+ 0&-1&0&58\\
+ 1&-8&56&34\\
+ 2&-11&189&215
+ \end{array}
+\]
+Thus $D$ is positive definite in each case (a zero diagonal
+entry is impossible with positive determinant).
+The lowest weight part of $F$ is $H$:
+even $x^2y^2$ has weight sixteen. Consequently
+\[
+ f_\epsilon= F-H+\epsilon^{15}P(x/\epsilon^3,y/\epsilon^5)
+\]
+has degree five, tends smoothly on compact sets to $F$,
+and after substitution $(x,y)=(\epsilon^3 u,\epsilon^5 v)$
+and division by $\epsilon^{15}$ tends smoothly to $P(u,v)$.
+For small positive $\epsilon$ all eight maxima persist in
+disjoint neighborhoods on these two scales. If necessary
+perturb slightly to a Morse polynomial with simple leading
+roots. By Theorem~\ref{types}, $8\le E(5,k)$ forces $k=1$,
+no minima and the full real count. An exact rational
+example with $\epsilon=\kappa\,10^{-8}$ is certified directly
+in \path{proofs/00-eight.md} by \path{experiments/00-eight.py}.
+
+\subsection{Seven maxima at three real directions}
+
+We first modify the inner model, now using weights $(1,2)$.
+Write $b=-.95$, $c=1-b^2=.0975$, $\lambda=2b^3-6b=3.98525$.
+For sufficiently small $\delta>0$ in $G$ replace $p$ by
+$p(1+\delta x)$ and $q'$ by $q'+\lambda\delta^{3/2}x^5$.
+The preceding eight sign tests persist. At positive infinity
+$L$ is positive, with asymptotic coefficient
+$(\lambda+4)\delta^{3/2}$ on $x^5$. At negative infinity
+$U$ is positive, with coefficient
+$(\lambda-4)\delta^{3/2}$ on $x^5$, whereas at $-1/\delta$
+the new $q'$ is negative because the quartic term dominates.
+These comparisons are within intervals of negative new $p$
+except at this final endpoint, where both branches extend
+continuously. This gives eight zeros of $L$ and two of $U$,
+exhausting the degree of the new $N$ as before:
+four maxima and six saddles.
+
+Replace the modified $G(x,Y)$ by $\delta^{-3/2}G(x,\sqrt\delta\,Y)$
+and then substitute $Y=-y-bx^2$. The resulting polynomial
+$P$ has ordinary degree at most five and top weight-six part
+\[
+ H=-y^3/3-bx^2y^2+cx^4y
+\]
+because $\lambda/6=b^3/3-b$. For the outer polynomial take
+\[
+ F=h(y)+x^2y^2(.95+5y)+cx^4y,\qquad
+ h'=y^2(-1-4y-.01y^2),\quad h(0)=0.
+\]
+Both nonzero axis roots of $h'$ are below $-.19$, with one
+maximum and one saddle. For $-.19<y<0$ the branches
+$x^2=-y(.95+5y)/(2c)$ have $F_{xx}<0$ and reduced derivative
+\[
+ y^2\big[-1-4y-.01y^2-(.95+5y)(2.85+25y)/(4c)\big].
+\]
+The bracket has signs $-,+,-$ at $-.19,-.15,0$, giving two
+maxima and two saddles. The leading form
+$y(cx^4+5x^2y^2-.002y^4)$ has three real directions and simple
+roots. Now $F-H+\epsilon^6P(x/\epsilon,y/\epsilon^2)$
+for small $\epsilon$ after fixing $\delta$ preserves both
+groups, since the part of lowest weight in $F$ is $H$.
+The leading type persists by openness. This completes
+Theorem~\ref{five}. For a separate rational example of seven
+maxima at $k=1$ see \path{proofs/00-seven.md} and
+\path{experiments/00-seven.py}.
+
+\subsection{The role of symmetry}
+
+In particular one cannot find seven by imposing reflection
+symmetry. The precise obstruction is as follows.
+\begin{proposition}
+For quintics invariant under a nonidentity affine reflection
+the maximum is six. Within this class for $k=1,3,5$ the
+respective sharp numbers are $6,6,5$, attainable with all
+sixteen critical points real Morse.
+\end{proposition}
+\begin{proof}
+Choose coordinates for the reflection $(x,y)\mapsto(-x,y)$.
+Perturb generically within this symmetry. After an affine
+change normalizing the nonconstant coefficient of $x^4$,
+write
+\[
+ f=h(y)+a(y)x^2-yx^4,\qquad N=4y^2 h'+2yaa'-a^2.
+\]
+Assume $a$ cubic, $a(0)\ne0$, $h'$ quartic with simple roots
+disjoint from the roots of $ya$, and $N$ sextic with simple
+roots. These are open algebraic conditions, with nonemptiness
+verified below. The normalization is available whenever
+the $x^4y$ coefficient is nonzero. The boundary gap argument
+applies within the symmetric class since all critical points
+after perturbation are isolated.
+
+On the axis there are at most two maxima, by the Hessian
+entries $2a,h''$ at roots of $h'$. Off the axis,
+$x^2=a/(2y)$ and the reduced value $h+a^2/(4y)$ has derivative
+$N/(4y^2)$. Here $f_{xx}=-4a$. Thus maxima come in pairs at
+downward crossings of $N$ with $y>0,a>0$. As $N(0)<0$, three
+such crossings require six positive roots. This is impossible
+because $N'(0)=0$, whereas $N'(0)/N(0)$ would then be the
+negative sum of six positive reciprocals.
+
+For $k=5$, the form $y(-x^4+A x^2y^2+C y^4)$ requires
+$A>0,C<0$. If six maxima occur then by Theorem~\ref{types}
+there are no minima and all sixteen points are real. In
+particular $h'$ has four real roots $t_1<\cdots<t_4$.
+Both axis maxima are needed, so $a(t_2),a(t_4)<0$, and
+$a(t_1),a(t_3)>0$ to avoid minima. The cubic $a$ has
+positive leading coefficient and would have a fourth root
+above $t_4$, a contradiction.
+
+For attainment take $a$ monic, $h'$ with leading coefficient
+$b$ and the following roots.
+\[
+\begin{array}{c|r|r|r}
+ k&\text{roots of }a&\text{roots of }h'&b\\\hline
+1&2,100,1000&-1,1,900,950&-3/2\\
+3&-1,1000,1200&-10,400,1001,1002&3\\
+5&10,500,10000&-8500,-10,490,11000&-4/5
+\end{array}
+\]
+Here $A=1,C=b/5$. Direct integer substitution after clearing
+denominators gives
+\[
+\begin{array}{c|r|c}
+ k&\text{successive arguments}&\text{signs of }N\\\hline
+1&-1000,-10,0,2,10,100,1000,1200,2000&-+--+--+-\\
+3&-2,-1,0,10,200,700,995,1000&+--+-+-+\\
+5&-1000,0,10,20,200,500,10000,15000,40000&+--+-++-+
+\end{array}
+\]
+In each row the six changing gaps have $a/y>0$ throughout.
+This verifies simplicity and reality. Two positive crossings
+are downward in each row. The axis adds respectively two,
+two and one maxima by the diagonal test.
+\end{proof}
+
+\section{Odd degrees by overlapping homogeneous layers}\label{odd}
+
+\begin{theorem}\label{all}
+For odd $d\ge5$ and each odd $1\le k\le d$ there is a
+degree-$d$ polynomial with simple leading type $k$ and
+$E(d,k)$ maxima, no minima and all $(d-1)^2$ critical points
+real Morse. Thus
+$M_2^{\rm real}(d)=M_2(d)=(d-1)^2/2$ for all these degrees.
+\end{theorem}
+
+We count \emph{witnesses}: disjoint compact neighborhoods
+on each of which some interior value strictly exceeds the
+boundary values. These survive small uniform perturbations
+and positive rescalings. In particular a strict local maximum
+gives one, as does a graph of strict radial maxima with a
+strict peak in its reduced value. For the one-variable analytic
+functions below, strict comparisons forcing an interior peak
+suffice by analyticity. Once the target count is achieved,
+a small Morse perturbation preserves the witnesses and the
+simple leading type. The index argument of Section~1 then
+forces full reality.
+
+The construction starts with the four inner maxima of
+Section~\ref{seven}. Each increase from $n-2$ to $n$
+contributes $n-1$ maxima in a first layer. The return to a
+two-monomial weighted leading form contributes $n-1$ more
+in a second layer. On alternate steps we combine this second
+layer with the next first layer. In the last first layer,
+introducing an extra pair of real directions costs one maximum.
+
+\subsection{Angular models}
+
+Fix odd $n\ge5$ and put $t=x/y$. Consider
+\[
+ \begin{split}
+ F_n&=y^{n-2}/(n-2)+y^{n-1}A(t)+y^n B(t),\\
+ G_n&=y^n B(t)+y^{n+1}C(t)-y^{n+2}/(1+2/n).
+ \end{split}
+\]
+Here $\deg B=r=2j+1\le n$, with negative leading
+coefficient, and $\deg A,\deg C\le j$. All witnesses will
+avoid $y=0$. While $r<n$ the homogeneous form $y^nB(x/y)$
+can have a multiple direction at infinity. We require simple
+leading type only for the completed form with $r=n$. The goal is $r-1$ witnesses in each function.
+Multiplication of $B$ by any positive constant is harmless:
+adjust $A,C$ by its square root and rescale $y$ by reciprocal
+factors in the two models. Likewise one can prescribe the
+magnitudes of the first and last homogeneous terms independently
+in either model by adjusting the middle term. Positive
+dilations of $t$ are also allowed.
+
+
+\paragraph{Initial cubic.}
+Write $\delta=1/n,\ \alpha=1-\delta,\ s=11/12-2\delta$,
+$b=10/s,\ a=(2+2\delta/s)/\alpha$. Use
+\[
+ nA=a+bt,\qquad nB=1+2\delta/s+b(t+25t^2/8-5t^3/12).
+\]
+The cubic has one simple real root: at the negative stationary
+point in $(-.16,-.15)$ the expression in parentheses exceeds
+$-.08$ since $t+25t^2/8\ge-.08$ and $-5t^3/12>0$.
+As $s+2\delta=11/12>10\cdot .08$, even the local minimum
+of $B$ is positive.
+In coordinates $z=1/y,t$, the critical equations of $F_n$ are
+\[
+ z^2+(n-1)Az+nB=0,\qquad z A'+B'=0 .
+\]
+At $(t,z)=(0,-1),(1,-6)$ both hold. The first entry of
+the negative Hessian times $z^{n+1}$ in order $z,t$ is
+$2z+(n-1)A$, giving $2\delta/s,(5/6+12\delta)/s$.
+The determinants of that matrix are
+$25\delta^2/s^2,\delta(375/2-900\delta)/s^2$, both positive.
+
+For $G_n$ replace $y$ by $-y$ at fixed $x$ to use instead
+a positive last coefficient and the cubic $B_0(t)=-B(-t)$.
+It has a negative local minimum at $t_*$ and leading
+coefficient $-c<0$. Write $\beta=1+1/n$. For the transformed
+middle coefficient take $a_0+b_0 t$ where $b_0=-\sqrt M$,
+$M$ large. The radial and angular equations are
+\[
+ R=y^2+\beta(a_0+b_0t)y+B_0=0,\qquad b_0 y+B_0'=0 .
+\]
+Substituting $y=-B_0'/b_0$ yields
+\[
+ M R=B_0'(J-\beta b_0 a_0),\qquad
+ J=B_0'+M(B_0/B_0'-\beta t).
+\]
+At such a root the radial second derivative has sign of
+$(MB_0-(B_0')^2)/(b_0 B_0')$, and the determinant has
+sign of $J'$ by differentiating $R$ along the angular equation.
+Choose $\beta b_0 a_0=J(t_1)$ with $t_1=-M/(6c)$. Then
+\[
+ J(t_1)\sim M^2(6\beta-5)/(36c),\qquad
+ MB_0(t_1)/B_0'(t_1)^2\to2/3,\qquad
+ J'(t_1)\sim M(1/3-1/n).
+\]
+This gives a maximum. At $t=t_*-v/M$ we have
+$J/M^2\to -B_0(t_*)/(vB_0''(t_*))$ smoothly for $v>0$.
+This positive decreasing reciprocal gives another crossing
+with $J'>0$ and radial second derivative negative since
+$B_0,B_0'$ are both negative there. Thus we have both seeds.
+
+If only $F_n$ is needed we may instead choose a cubic with
+three simple real roots and a large negative constant $A$.
+At the positive local maximum of $B$ the larger root $z$
+of the radial equation is positive, giving a maximum since
+$2z+(n-1)A>0$, $-zB''>0$ and $A'=0$. This costs one witness.
+
+
+\subsection{Growing the angular degree}
+
+\paragraph{First layer, one pair.}
+Write $P_\rho(t)=(1+t)^2+\rho t^2$. Normalize the leading
+coefficient of $B$ to $-1$. To increase $r=2j+1$ by two,
+$r+2\le n$, replace
+\[
+ B\mapsto\ell^r B(t/\ell)P_\rho(t),\qquad
+ A\mapsto\ell^{r/2} A(t/\ell)+\eta t^{j+1}.
+\]
+At $t=\ell v,\ y=\ell^{-r/2}w$, after multiplication by
+$\ell^{r(n-2)/2}$, the old model returns as $\ell\to0^+$.
+On the fixed scale the limiting angular polynomials are
+$\eta t^{j+1}$ and $t^r p(t)$ with $p=-P_\rho$.
+We show this gives two extra witnesses for small positive
+$\rho$, one if $\rho$ is small negative (two more real
+directions).
+
+Put $L=rp+tp'$, $k_0=(n-1)/(j+1)$ and $h=(j+1)^2\eta^2$.
+Eliminate $z$ by the angular equation to get
+\[
+ z=-t^j L/((j+1)\eta),\quad
+ z^2+(n-1)Az+nB=t^{2j}W(t)/h,\quad
+ W=L^2-ht(k_0 L-np).
+\]
+For $tL\ne0$ at a simple zero of $W$ the tests for a maximum
+are
+\[
+ -LW'>0,\qquad t^j(k_0ht-2L)/\eta>0.
+\]
+Indeed the determinant of the matrix $-z^{n+1}\operatorname{Hess} F_n$
+is $z A'$ times the derivative of the radial equation along
+the angular one, with $zA'=-t^{2j}L$. The second test is
+positivity of the first diagonal entry.
+
+
+Choose $\operatorname{sign}\eta=(-1)^{j+1}$ and $h$ large.
+At $\rho=0$ we have
+\[
+ L=-(t+1)((r+2)t+r),\quad
+ k_0L-np=-(t+1)((\gamma+2k_0)t+\gamma),\quad
+ \gamma=k_0r-n>0 .
+\]
+Thus $W'(-1)=2k_0h$ and $W(-1)=0$. For small $\rho>0$
+the nearby root has $L<0$ since
+$L(k_0-L/(ht))=np$. The second test holds by the sign
+of $\eta$. For another root put $t=v/h$. The limiting
+equation as $h\to\infty$ is $r^2+\gamma v=0$. For large
+finite $h$ this gives a simple negative root with $W'>0$,
+$L$ close to $-r$ and
+\[
+ k_0ht-2L\ \longrightarrow\ r(k_0r-2n)/\gamma<0 .
+\]
+Both tests hold here and persist for either sign of small
+nonzero $\rho$. Fix $h$ large, then $\rho$, then $\ell$
+small. The new witnesses are away from $t=0$. The angular
+factor may be centered at $-a$ instead by using $P_\rho(t/a)$
+and coefficient $\eta/\sqrt a$ in the added term, as is seen
+at $t=a v,\ y=a^{-r/2}w$.
+
+\paragraph{Simultaneous growth for both layers, two pairs.}
+Suppose $j$ odd, $r+4\le n$. Replace
+\[
+ B\mapsto\ell^r B(t/\ell)P_{\rho_1}(t/a)P_{\rho_2}(t),
+ \qquad 0<\ell\ll a\ll1 .
+\]
+Unless specified otherwise both $\rho_i$ are small positive.
+The two first-layer steps are compatible: add to
+$\ell^{r/2}A(t/\ell)$ the terms
+\[
+ (\eta_1/\sqrt a)t^{j+1}
+ +(\sqrt{1+\rho_1}/a)\eta_2 t^{j+2}.
+\]
+
+Use the model choices for $j,j+1$ respectively. Indeed
+after taking $\ell\to0$, at $t=a v$ the second angular
+factor tends to one and the second added middle term in
+scaled coordinates is $O(\sqrt a)$. At fixed $t$ normalize
+$B$ by $a^2/(1+\rho_1)$ and $A$ by its square root:
+the second step remains while the first added middle term
+vanishes. This also works with either pair split if only
+the first layer is needed.
+
+For the second layer replace
+\[
+ C\mapsto\ell^{r/2}C(t/\ell)+hV(t),\qquad
+ V=t^{j+1}(1+t/c),\quad 0<c\ll a,\quad h\gg1 .
+\]
+The old model returns at $t=\ell v,\ y=\ell^{r/2}w$
+after division by $\ell^{r(n+2)/2}$. We prove there are
+four further witnesses on setting $\ell=0$, so that
+$B_*=-t^rP_{\rho_1}(t/a)P_{\rho_2}(t)$ and $C_*=hV$.
+
+First put $y=u/h$ and multiply by $h^n$. The limit is
+$u^n(B_*+uV)$. At $t=-s$, $s>c$, $V<0$, $B_*>0$.
+The nonzero radial critical point is a strict radial maximum,
+with reduced value a positive constant times
+\[
+ J(s)=s^{jn+r}P_{\rho_1}(-s/a)^{n+1}P_{\rho_2}(-s)^{n+1}/(s/c-1)^n .
+\]
+At $s=a v$, up to a positive scalar depending on $a,c$,
+this tends as $c/a,a\to0$ to
+$v^{(j-1)n+r}P_{\rho_1}(-v)^{n+1}$ locally on $v>0$.
+This has a witness in $(0,1)$ for small $\rho_1$ by comparison
+with $\rho_1=0$. At scale one after normalization the limit
+is $s^{(j-1)n+r+2(n+1)}P_{\rho_2}(-s)^{n+1}$, giving
+another peak in the same way.
+
+
+Next put $y=hu$ and divide by $h^{n+2}$. The limit
+$u^{n+1}(V-u/(1+2/n))$ has a positive maximum at a
+positive peak of $V$ on $(-c,0)$ and the nonzero radial
+critical point, since $j+1$ is even.
+
+Finally put $t=h^2 s,\ y=h^{2j+5}u$. After positive
+rescaling the limit is
+\[
+ u^n(-K s^{2j+5}+u s^{j+2}/c-u^2/(1+2/n)),\qquad K>0 .
+\]
+It has a witness with $s,u>0$. The bracket is positive
+somewhere for small $s>0$ by its quadratic discriminant,
+negative for large $s$, and positivity forces
+$0<u<\mathrm{const}\,s^{j+2}$. Thus the positive part tends
+uniformly to zero as $s\downarrow0$. Take a compact rectangle
+inside the quadrant around a positive maximum.
+
+All arguments use compact witnesses. First fix the two
+$\eta_i$ and small $\rho_i$, then $a$ small, $c$ sufficiently
+small, $h$ large and finally $\ell$ small. This gives
+simultaneous angular solutions in all degrees $r\equiv3\bmod4$
+up to $n$. If only the first layer is needed, every single
+pair can also be chosen separately, split or unsplit.
+
+\subsection{Joining two consecutive layers}
+
+Suppose $n=4m+1\ge5$, $j=(n-3)/2$ odd, $N=n+2$.
+For $F_n$ take a simultaneous solution through $r=n-2$,
+then add the last pair. For $G_N$ take a simultaneous
+solution through $r'=N-4=n-2$, then add the last two pairs.
+We construct the intervening function of degrees $n,n+1,N$
+at once. Its bottom form must be the top of $F_n$ and
+its top form the bottom of $G_N$, up to positive factors
+and changes of axes. Its target is $(n-1)+(N-1)$ witnesses.
+We can also stop at this intervening function, when only
+first-layer constructions are needed on the $N$ side and
+pairs there may be split.
+
+
+\paragraph{Four central witnesses.}
+Use $t=x/y$ and consider
+\[
+ y^n\big[-t^{n-2}P_\rho(t)+yhV(t)-y^2 E(t)\big],
+ \quad V=t^{j+1}(1+t/c),\quad E=(t-1)^2+\sigma.
+\]
+Here $\rho>0$ is small and $\sigma$ small nonzero. We obtain
+four witnesses for $\sigma>0$ and three if $\sigma<0$.
+All avoid $t=0$. As before fix $c>0$ small, then $h$ large.
+
+At $y=u/h$, the same small radial branch as before has
+a peak at $t=-s$, $c<s<1$, since now the rescaled reduced
+profile tends for $c\to0$ to
+$s^{(j-1)n+n-2}P_\rho(-s)^{n+1}$. At $y=hu$ the large
+branch has profile proportional to $V^{n+2}/E^{n+1}$
+where $V,E>0$. This has a peak in $(-c,0)$ and for $\sigma>0$
+a peak near $1$, by the spike there compared to $1/2,3/2$.
+The latter comparison holds uniformly for sufficiently small
+$c$ by multiplying $V$ by $c$ on this interval.
+Finally at $t=h^2s,\ y=h^{n-2}u$ the limit after positive
+rescaling is
+\[
+ u^n\big[-(1+\rho)s^n+u s^{(n+1)/2}/c-u^2s^2\big].
+\]
+As before the bracket is positive somewhere in the positive
+quadrant and positivity forces bounded $s$ and
+$u<s^{(n-3)/2}/c$. This gives the fourth witness.
+
+\paragraph{Recovering both ends.}
+Use a second frame $X=y,\ Y=-x,\ v=X/Y=-1/t$.
+In it the same central model is
+\[
+ Y^n\big[(v-1)^2+\rho+Y h v^{j+2}(v-1/c)-Y^2 v^n P_\sigma(v)\big].
+\]
+We now give the actual coefficients, each homogeneous term
+being specified in the more convenient frame.
+
+Write $B_0,C_0$ for the angular data at degree $r=n-2$
+in $G_n$, and $B_1,A_1$ for those at degree $r$ in $F_N$.
+Normalize $B_i$ to leading coefficient $-1$. With
+$a,\ell,\mu$ small positive use the sum
+\[
+\begin{split}
+ &y^n \ell^r B_0(t/\ell)P_\rho(t)\\
+ &+y^{n+1}\big[hV(t)+d_0\,\ell^{r/2}C_0(t/\ell)\big]\\
+ &+Y^{N-1}d_1\big[\mu^{r/2}A_1(v/\mu)
+                              +(\eta/\sqrt a)v^{j+1}\big]\\
+ &+Y^N\frac{a^2}{1+\nu}\mu^r B_1(v/\mu)P_\nu(v/a)P_\sigma(v).
+\end{split}
+\]
+Here $\nu$ is another small nonzero parameter, positive unless
+we elect to split this pair in the last layer. Choose $\eta$
+as in the first-layer step at $j$, and set
+\[
+ d_0=\sqrt{(1+\sigma)(1+2/n)},\qquad
+ d_1=a\sqrt{n(1+\rho)/(1+\nu)} .
+\]
+These factors adjust the middle term by the geometric mean
+of the changes to the two outside coefficients. The two
+outer forms have exactly the prescribed pair structure.
+The first agrees with the last single-pair step for $F_n$,
+the last with the paired step for $G_N$ at centers $-a,-1$.
+
+First choose all angular model constants $\eta$ for the
+individual first-layer steps and sufficiently small nonzero
+pair parameters $\rho,\nu,\sigma$. Next fix $c,h$ for the
+central witnesses. Take $a$ sufficiently small, then $\ell$
+sufficiently small, then $\mu$ sufficiently small. The extra
+choices for the paired second layer $G_N$ are made after
+fixing $a$ and before choosing $\mu$. We check the limits
+in the reverse order, always on compact sets in the indicated
+coordinates.
+
+
+\begin{itemize}
+\item At fixed $t\ne0$, letting $\mu,\ell,a$ successively
+tend to zero recovers the central model. In particular after
+$\mu\to0$ the last term in the $y$ frame is
+$-y^N E(t)(1-2at/(1+\nu)+a^2t^2/(1+\nu))$.
+\item At $t=\ell s,\ y=\ell^{r/2}w$ divide by $\ell^{rN/2}$.
+After $\mu\to0$ and then $\ell\to0$ one obtains the old
+$G_n$ with data $B_0,C_0$ and adjusted last coefficient
+$-(1+\sigma)$. Indeed $V=O(t^{j+1})$ and the middle term
+in the opposite frame has angular order at least $j+3$ in
+this frame.
+\item At $v=a s,\ Y=a^{-n/2}w$ multiply by $a^{n^2/2}$.
+After $\mu,\ell,a\to0$ in order the three angular coefficients
+become
+\[
+ 1+\rho,\qquad
+ \sqrt{n(1+\rho)/(1+\nu)}\,\eta s^{j+1},\qquad
+ -s^r P_\nu(s)/(1+\nu).
+\]
+Indeed the central middle term is $O(v^{j+2})$, so its
+scaled contribution is $O(\sqrt a)$. These are precisely
+the adjusted first-layer single-pair coefficients for $F_N$.
+\item At $v=\mu s,\ Y=\mu^{-r/2}w$ multiply by
+$\mu^{rn/2}$. At fixed $a,\ell$ the limit as $\mu\to0$
+has bottom coefficient $1+\rho$ and top coefficient
+$a^2B_1(s)/(1+\nu)$. Its middle coefficient is $d_1A_1(s)$
+since every other middle term has angular order at least
+$j+1>r/2$ at $v=0$. This gives the old $F_N$.
+\end{itemize}
+
+
+Thus the old $G_n$ and $F_N$ each supply $n-3$ witnesses,
+the single-pair step supplies two and the central model four.
+The count is $2n$ as required. These neighborhoods separate
+by the indicated scales. Only the new witnesses need
+to stay away from zero in their own angular charts. If we
+stop here, each split pair at degree $N$ costs one witness:
+a split in the old $F_N$, or $\nu<0$ in the single step,
+or $\sigma<0$ at the central spike. This gives simple leading
+form of any requested odd type, since the roots of distinct
+factors are separated by scale. For the same reason new
+factors and old polynomials in all the angular steps have no
+common roots for sufficiently small parameters.
+
+\subsection{Assembly}
+
+Use the following two gluing rules. With highest weighted
+part $H$ of weight $w$ in a polynomial $P$ for positive
+integer weights $(a,b)$, and lowest weighted part $H$ in
+$F$, the polynomial
+\[
+ F-H+\epsilon^w P(x/\epsilon^a,y/\epsilon^b)
+\]
+retains both sets of witnesses, provided those from $F$
+avoid the origin. This follows on the two scales as in the
+quintic construction. Ordinary homogeneous gluing takes
+$a=b=1$. The other use is with $a=n-2,b=n$ and
+\[
+ H=y^{n-2}/(n-2)-Kx^n,\qquad K>0 .
+\]
+For $\deg B=n$ and negative leading coefficient $-K$, this
+is the lowest weighted part of $F_n$. Indeed the weight of
+$y^{n-1}t^i$ is $n(n-1)-2i>n(n-2)$ for $i\le(n-1)/2$.
+
+
+Start at $n=5$ with the four inner maxima of
+Section~\ref{seven}, whose top weighted part has the required
+form after positive changes of scale. Proceed in blocks
+$n=5,9,13,\ldots$, putting $N=n+2$.
+\begin{enumerate}
+\item Attach $F_n$ by weighted gluing. If $d=n$ use the
+first layer alone with the desired final root type and stop.
+\item Otherwise attach the intervening function by ordinary
+gluing along its degree-$n$ part. The resulting leading form
+of degree $N$ is untouched. If $d=N$ stop with the desired
+type.
+\item Otherwise attach $G_N$ by ordinary gluing in the
+$(X,Y)$ frame along the degree-$N$ part. For weights
+$(N+2,N)$ the resulting polynomial has top weighted part
+$-K' X^N-K''Y^{N+2}$ with $K',K''>0$.
+Indeed $Y^{N+1}C(X/Y)$ has weight at most
+$N(N+1)+N-1$, and all terms of ordinary degree below $N$
+have lower weight as well. In the new coordinates
+$(x,y)=(Y,-X)$ this is the required top for the next block
+$n'=N+2$, up to positive rescalings. The last part of the
+current block has ordinary degree $N+2$, as needed.
+\end{enumerate}
+All small gluing parameters are chosen after fixing the
+corresponding models. The degrees never exceed the target.
+Weighted gluing leaves the ordinary degree-$n$ part of
+$F_n$ exactly unchanged. Indeed the scaled old top cancels
+$H$, and every monomial of ordinary degree at least $n$
+has weight at least $n(n-2)$. Hence the next homogeneous
+match is exact.
+
+Before any splitting, the count at $d=5$ is $4+4=8$.
+The passage from $n$ to $N$ adds $2n$; the next passage
+from $N$ to $N+2$ adds $(N-1)+(N+1)=2N$. This is exactly
+the increment of $(d-1)^2/2$. The final cost is $(k-1)/2$,
+leaving $E(d,k)$ witnesses. This proves Theorem~\ref{all}.
+
+
+\section{A bound in arbitrary dimension}
+
+\begin{theorem}\label{upper}
+For $n\ge 1$ we have
+$M_n(d)\le\lceil (d-1)^n/2\rceil$.
+More precisely suppose the leading form $H$ has no gradient
+zero on the unit sphere. If $U=\{u\in S^{n-1}:H(u)>0\}$
+and $b$ denotes the sum of ordinary Betti numbers over any
+one field, then the number $M$ of strict local maxima satisfies
+\[
+ 2M\le (d-1)^n+1-b(U).
+\]
+\end{theorem}
+\begin{proof}
+First take $g=-f$ Morse with distinct critical values.
+By compactness on the sphere $|\nabla g|\ge c|x|^{d-1}$
+outside a ball, so there are finitely many critical points.
+Their number $C$ is at most $(d-1)^n$ by affine B\'ezout,
+since they are simple even after complexification.
+Alternatively perturb the system slightly to generic degree
+$d-1$ equations and apply projective B\'ezout.
+
+For large $T$ the sublevel $g\le-T$ has the homotopy type
+of $U$. Indeed $g_s=-H+s(g+H)$ satisfies the same gradient
+growth estimate uniformly for $0\le s\le1$. Choose $T$ so
+$g_s\le -T+1$ avoids the exceptional ball for every $s$.
+The field
+\[
+ V_s=-\frac{(g+H)\nabla g_s}{|\nabla g_s|^2}
+\]
+cut off smoothly to zero on $g_s\ge-T+1$ and unchanged on
+$g_s\le-T$ is bounded, since $\deg(g+H)<d$. Its flow in
+both directions identifies these sublevels at $-T$, keeping
+$g_s$ constant there. For $-H$ the sublevel consists of rays
+$r\ge(T/H(u))^{1/d}$ over $U$.
+
+The sublevel filtration now attaches one cell per critical
+point, ending in the homotopy type of $\R^n$. For clarity
+about noncompactness, in the proofs of \cite[\S3, Theorems
+3.1--3.2]{Milnor}, compact value strips are used to guarantee
+the requisite flows. Here the descending field
+$-\nabla g/|\nabla g|^2$ is bounded on every closed strip
+without critical points and descends at unit speed. The
+single-critical-point argument modifies the function only
+in a compact Morse neighborhood, so the identical bounded-flow
+argument applies on the modified critical-free strip and
+the local cell attachment is unchanged. Above the last critical
+value the same descent retracts the entire space onto a
+sublevel by flowing for finite time depending continuously
+on the starting point.
+
+Each attachment either adds one homology generator or kills
+one, by the exact sequence of the pair over a field.
+Every minimum of $g$ adds one. Thus if $p$ steps add one,
+\[
+ 1=b(U)+2p-C,\qquad M\le p .
+\]
+This proves the more precise bound. For general $g$ with this
+leading condition, perturb the linear part for the Morse
+property and then for distinct values. The derivative of
+each critical value with respect to a linear perturbation
+is the critical position, so ties can be removed. Compactness
+and the uniform gradient estimate exclude new points during
+the second step. Strict maxima are protected by the boundary
+gaps as before. For arbitrary $H$ first perturb to a form
+with smooth complex projective zero set, possible by density,
+and use $b(U)\ge0$ and integrality.
+\end{proof}
+
+For cubics $M_n^{\rm real}(3)=M_n(3)=1$ in any dimension,
+by restriction to a line and the example
+$\sum_i (x_i^3-3x_i)$. In one variable the exact bound
+$\lfloor d/2\rfloor$ follows by alternation, with attainment
+by a signed Chebyshev polynomial. Summing polynomials in
+disjoint sets of variables multiplies both the full critical
+counts and the numbers of maxima, by the block Hessian.
+Thus in even dimension $n$ the plane construction already gives
+\[
+ M_n^{\rm real}(d)\ge 2^{-n/2}d^n-O_n(d^{n-1}).
+\]
+In odd dimension we can improve on adding a single univariate
+summand by the following construction.
+
+
+\section{Smoothing a plane arrangement in three variables}
+
+\begin{theorem}\label{three}
+For $d\ge4$ and $m=\lfloor d/2\rfloor$, one can realize
+$(d-1)^3$ real Morse critical points with at least
+\[
+ m\,J_d+m\binom m2+2\binom m3
+ =\frac{17}{48}d^3+O(d^2)
+\]
+local maxima, where $J_d=((d-1)^2+1)/2$ for even $d$ and
+$J_d=\binom{d-1}2$ for odd $d$. The examples have at least
+$\binom{m-1}3$ local minima.
+Thus the combined count reaches at least $3d^3/8-O(d^2)$.
+In particular, for odd $n\ge3$,
+\[
+ M_n^{\rm real}(d)\ge
+ \frac{17}{48}\,2^{-(n-3)/2}d^n-O_n(d^{n-1}).
+\]
+\end{theorem}
+
+The last assertion follows by adding plane examples.
+For the construction start with a polynomial
+\[
+ f=-Q(x,y,z)^2+\tau P(x,y),\qquad
+ \deg Q=m,\quad \deg P=d .
+\]
+The key is to smooth a union of $m$ planes in a way that
+controls the restricted height $P$ near all the intersections.
+Every Morse critical point of $Q$ at nonzero value persists
+for $f$ when $\tau>0$ is small. Each Morse critical point
+of $P$ restricted to the regular part of $Q=0$ gives one for
+$f$ with one additional negative Hessian direction. Indeed use
+$Q$ as a normal coordinate, solve the normal critical equation,
+then divide the reduced function by $\tau$. It tends smoothly
+to the restriction and the normal second derivative stays
+negative. We only use this locally at finitely many points.
+For odd $d$ two more scales will be needed for full reality.
+
+\subsection{Choice of planes and smoothing}
+
+We need a plane polynomial $P$ with $(d-1)^2$ real Morse
+points including $J_d$ maxima, such that on a line $y=c$
+it has $d-1$ real Morse points including $m$ maxima.
+In odd degree take the fully split example of
+Theorem~\ref{types}. Choose axes with $P_d(1,0)<0$ for its
+leading form $P_d$, and $c>0$ large: $c^{-d}P(cu,c)$ tends
+to $P_d(u,1)$ with $d$ simple real roots.
+In even degree perform that same choice for the degree
+$d-1$ split predecessor, then take the final negative definite
+step of Section~3 with sufficiently small coefficient. The
+$d-2$ simple real derivative roots on the line persist, and
+there is one further simple real root since the derivative
+now has degree $d-1$ and the remaining degree is one.
+Its leading sign is negative, giving $m$ maxima.
+In either case adjust $c$ slightly so the line misses all
+critical points of $P$, hence $P_y$ is nonzero at the restricted
+critical points. Add a constant to avoid zero critical values.
+Fix $x_0$ with
+$p=P_x(x_0,c)\ne0$.
+
+Take $\lambda_i=2^i$, $1\le i\le m$, and small $t>0$.
+Define
+\[
+ \ell_i=z-t\lambda_i(y-c)-t^2\lambda_i^2(x-x_0)-t^3\lambda_i^3,
+ \qquad L_I=\prod_{i\notin I}\ell_i,\quad L=L_\varnothing .
+\]
+The planes are in affine general position by Vandermonde.
+The $ij$ intersection line has
+\[
+ y-c=-t(\lambda_i+\lambda_j)(x-x_0)
+ -t^2(\lambda_i^2+\lambda_i\lambda_j+\lambda_j^2).
+\]
+The triple with index $k$ occurs at
+$x=x_0-t(\lambda_i+\lambda_j+\lambda_k)$.
+Thus for small $t$ the plane critical points avoid pair lines,
+and on every pair line the $d-1$ Morse points with $m$ maxima
+persist, away from triples. Put
+\[
+ s_{ij}=(x_0-x)/t-\lambda_i-\lambda_j,\qquad
+ \delta_{ij}=-(\lambda_i-\lambda_j)^2(s_{ij}-\lambda_i)
+                                      (s_{ij}-\lambda_j),
+\]
+\[
+ Q=L-\epsilon^2\sum_{i<j}\delta_{ij}L_{ij}
+       -\epsilon^3\sum_{i<j<k}\delta_{ijk}L_{ijk}.
+\]
+Subscripts on $L$ denote the omitted set. The $\delta_{ijk}$
+are constants fixed below. At the selected line critical points
+$\delta_{ij}<0$, while at the triple $s_{ij}=\lambda_k$.
+All choices are for fixed $d$, first $t$ small, then
+$\epsilon$ small, then $\tau$ small, all positive.
+
+\subsection{Restrictions to the regular zero surface}
+
+Off the lines the surface is locally a small deformation
+of a plane. This accounts for $m(d-1)^2$ restricted critical
+points including $mJ_d$ maxima.
+
+\paragraph{Two points over each line critical point.}
+Use coordinates $x,\ell_i,\ell_j$ and set
+$(\ell_i,\ell_j)=\epsilon(u,v)$. Near the chosen point,
+\[
+ Q/(\epsilon^2L_{ij})=uv-\delta_{ij}(x)+O(\epsilon)
+\]
+smoothly on compact sets. On the surface with $u\ne0$ the
+restricted $P$ becomes
+\[
+ P_{\rm line}(x)+\epsilon\big(g_i(x)u+g_j(x)\delta_{ij}(x)/u\big)
+      +O(\epsilon^2),
+\]
+where $g_i,g_j$ are its derivatives in the two normal
+coordinates $\ell_i,\ell_j$ along the line, at fixed $x$.
+They are opposite and nonzero near the selected point since
+$P$ is independent of $z$ and $P_y\ne0$. Thus
+$g_i g_j\delta_{ij}>0$. The first variation in $u$ has two
+Morse points, one maximum and one minimum. After division
+of the $u$ equation by $\epsilon$, the limiting system has
+invertible triangular derivative. The signs of the two
+second variations persist by the Schur complement. This gives
+$2(d-1)\binom m2$ points including $m\binom m2$ maxima.
+
+\paragraph{Two additional saddles per line.}
+At either simple zero of $\delta_{ij}$ we are off all triples
+and $P_{\rm line}'\ne0$, since $x\to x_0$ as $t\to0$.
+Now put $u=\ell_i,v=\ell_j$ without rescaling, and write
+\[
+ Q/L_{ij}=uv-\epsilon^2 C(x,u,v,\epsilon),\qquad
+ C(x,0,0,0)=\delta_{ij}(x).
+\]
+Let $x_*(\epsilon)$ be the nearby root of $C(x,0,0,\epsilon)$.
+Substitute $x=x_*(\epsilon)+\epsilon^2 X$,
+$(u,v)=\epsilon^2(U,V)$ and divide by $\epsilon^4$.
+The limiting equation
+$UV=C_x X+C_u U+C_v V$ at the original root has $C_x\ne0$
+and is a graph over $U,V$. After subtracting the value at
+the shifted center and dividing by $\epsilon^2$, the restricted
+height tends smoothly to a quadratic with mixed coefficient
+$P_{\rm line}'/C_x\ne0$, no square terms and possibly affine
+terms. Its unique saddle persists.
+
+\paragraph{Six points per triple.}
+At the triple let $g_i$ denote the derivative of $P$ in
+$\ell_i$ holding $\ell_j,\ell_k$ fixed. Interpolating the
+quadratic differential $\dd\ell(\lambda)$ gives
+\[
+ D_i=(\lambda_i-\lambda_j)(\lambda_i-\lambda_k),\qquad
+ g_i=\frac{-P_x/t^2+(\lambda_j+\lambda_k)P_y/t}{D_i}.
+\]
+With $G=|p|/t^2$ we have $\delta_{ij}g_i g_j/G^2\to1$
+as $t\to0$, since $\delta_{ij}=D_iD_j$ at the triple.
+Choose
+\[
+ \delta_{ijk}=-G^3/(g_i g_j g_k),\qquad
+ (X,Y,Z)=(g_i\ell_i,g_j\ell_j,g_k\ell_k)/(\epsilon G).
+\]
+Divide $Q$ by $\epsilon^3 G^3/(g_i g_j g_k)$ times the
+nonzero value of $L_{ijk}$ at the triple. As $\epsilon\to0$
+for fixed $t$, the result tends to $XYZ+1$ plus linear
+terms with coefficients tending to $-1$ as $t\to0$. Indeed
+only the three incident pairs and this triple contribute in
+addition to $L$. The height $(P-P_{\rm triple})/(\epsilon G)$
+tends to $X+Y+Z$. All convergences on compact sets are smooth.
+Consequently we can first fix small $t$, then small $\epsilon$,
+to retain the following nondegenerate points of the model
+\[
+ H=XYZ-X-Y-Z+1=0,\qquad h=X+Y+Z.
+\]
+The three permutations of $(1,0,0)$ are constrained saddles:
+at the displayed point the second variation on
+$\dd X+\dd Y+\dd Z=0$ is $2\,\dd Y\,\dd Z$.
+There are also $(r,r,r)$ for $r^3-3r+1=0$, with one root
+in each of $(-2,-1),(0,1),(1,2)$. The constrained Hessian
+of $h$ on the same tangent plane is $r/(r^2-1)$ times the
+Euclidean metric. Exactly the first two are maxima. All six
+are regular points of the level surface.
+
+\subsection{Off the zero surface}
+
+The plane arrangement has $\binom{m-1}3$ bounded chambers.
+Indeed for three planes there are none, and when adding a
+plane to an arrangement whose normals span, the increase is
+the number of bounded regions cut on that plane. To see this,
+a cut in an unbounded region has bounded section precisely
+when only one of the two resulting pieces is unbounded.
+This follows by intersecting its pointed recession cone with
+the parallel linear plane. A bounded region cut in two
+contributes one in either count. The same argument for lines,
+starting with two lines, gives $\binom{j-1}2$ bounded regions
+on a plane with $j\ge2$ lines, proving the formula.
+In each bounded chamber $|L|$ attains an interior maximum
+and $\log |L|$ has negative definite Hessian
+$-\sum_i (\dd\ell_i)^2/\ell_i^2$. Thus we get
+$\binom{m-1}3$ minima of $-Q^2$.
+
+On the $ij$ line off triples the normal Hessian of $L$ has
+zero diagonals and off-diagonal $L_{ij}\ne0$. Solving the
+two normal equations for $Q$ gives $\ell_i,\ell_j=O(\epsilon^2)$.
+The reduced function divided by $-\epsilon^2$ tends smoothly
+to $\delta_{ij} L_{ij}$ on the line. This is a degree $m$
+polynomial in $x$ with $m$ distinct real roots, the $m-2$
+triples and the two additional zeros of $\delta_{ij}$.
+Hence the derivative has $m-1$ simple real roots off the
+zeros, giving that many Morse points of $Q$ at nonzero
+values per line. Finally the rescaled triple function $H$
+itself has two Morse points $(1,1,1),(-1,-1,-1)$, both at
+nonzero values, giving two more per triple.
+
+These off-surface contributions sum to
+\[
+ \binom{m-1}3+(m-1)\binom m2+2\binom m3=(m-1)^3.
+\]
+All points can be taken in disjoint neighborhoods by fixing
+the parameters in order. In particular points of $Q$ at
+nonzero values and points on $Q=0$ need only be separated
+after fixing $\epsilon$ and before choosing $\tau$.
+In total we have now obtained
+\[
+ S=(m-1)^3+m(d-1)^2+2d\binom m2+6\binom m3
+\]
+real Morse points of $f$, with the required maxima and minima.
+For $d=2m$, $S=(d-1)^3$.
+
+
+\subsection{Completion of the real count in odd degree}
+
+Let $d=2m+1$. The missing count is
+\[
+ (d-1)^3-S=(m-1)(3m-1)+(d-1)^2 .
+\]
+We exhibit these two groups successively.
+
+\paragraph{Scale $\tau^{-1}$.}
+After substituting $(x,y,z)/\tau$ in $f$ and multiplying
+by $\tau^{2m}$ we get the limit $-q^2+P_d$, where $q$ is
+the degree-$m$ part of $Q$, monic in $z$. At $\epsilon=0$
+the roots in $z$ of $q$ are
+$a_i=t\lambda_i y+t^2\lambda_i^2 x$. At a projective
+direction $[x:y]$ only one pair at most can coincide since
+the pair sums are distinct. Thus $q_z$ has $m-1$ distinct
+real roots by Rolle, even at a double root of $q$. This
+persists uniformly for small $\epsilon$, by compactness on
+the unit circle.
+
+Near a coincidence use $x=1$, $b=y+t(\lambda_i+\lambda_j)$
+and $w=z-(a_i+a_j)/2$. Divide $q$ by the product of the
+other $z-a_h$, nonzero nearby. The resulting expression is
+\[
+ w^2-\tfrac14t^2(\lambda_i-\lambda_j)^2 b^2+
+ \epsilon^2(\lambda_i-\lambda_j)^2/t^2+
+ O(\epsilon^2(|w|+|b|)).
+\]
+Indeed the triple terms do not contribute to $q$ and the
+constant correction is from the quadratic term of $\delta_{ij}$.
+At $(w,b)=\epsilon(W,B)$ divide by $\epsilon^2$. The limiting
+expression and its $W$ derivative vanish transversely at
+$W=0,\ B=\pm 2/t^2$. Thus $q=q_z=0$ has two points with
+distinct directions near each coincidence. There are no others,
+since the monic $z$ discriminant is homogeneous of degree
+$m(m-1)$ and nonzero at a fixed direction away from all
+coincidences for small $\epsilon$.
+
+Choose a small closed interval $I$ around $[1:0]$ free of
+roots of $P_d$, taking $t$ sufficiently small that all the
+coincidences lie in its interior and then $\epsilon$ sufficiently
+small that all the new directions do as well. On $I$ each
+of the $m-1$ ordered sheets of $q_z=0$ contains a zero of
+$q$. Indeed at $\epsilon=0$ the order of the $a_i$ reverses
+between the two endpoints. For each $1\le j<m$ some pair
+must exchange ranks $j,j+1$ since the set of the first $j$
+indices changes. Its double root is the $j$th root of $q_z$,
+and the two continued coincidences stay on this sheet.
+
+Take a smooth unit representative $v=(x,y)$ over either
+interval, $I$ or its complementary arc. Write $z_j(v)$ for
+a sheet and $q_j=q(v,z_j(v))$. In coordinates $r(v,w)$
+with signed radius $r\ne0$, eliminate $w$ and $r$ off
+$q_jP_d=0$. The solution is
+\[
+ w=z_j(v),\qquad r=(d-1)q_j^2/(dP_d(v)).
+\]
+The two equations have invertible derivative in these variables
+since $q_j q_{zz}\ne0$ and the radial solution is simple.
+The reduced value is a positive constant times
+$-q_j^{2d}/P_d^{d-1}$. Between successive zeros of $q_j$
+on $I$ we obtain a negative minimum. On the complementary
+arc between successive poles each sheet gives a negative
+maximum, since the reduced value tends to negative infinity
+at each end. No global ordering of the sheets around
+$\RP^1$ is needed. The count is at least
+\[
+ m(m-1)-(m-1)+(m-1)(d-1)=(m-1)(3m-1).
+\]
+Each comparison persists: choose a compact subinterval of
+the open gap with an interior value strictly beyond both
+end values. The two eliminations continue along that interval
+under small smooth perturbations, by compactness and the
+implicit function theorem. The strict comparison still gives
+a stationary point. We need no simplicity assumption on the
+angular equation. These points escape all earlier neighborhoods
+as $\tau\to0$.
+
+\paragraph{Last scale.}
+Fix $t,\epsilon,\tau$ in this order. Replace the term
+$\tau P_d$ in $f$ by $\tau P^{\rm hom}(x,y,\eta z)$, where
+$P^{\rm hom}$ is the ordinary degree-$d$ homogenization of $P$.
+This is a small perturbation on the previous compact
+neighborhoods. Put
+\[
+ z=\eta^{-d}r,\qquad x=\eta z u,\qquad y=\eta z v .
+\]
+After multiplication by $\eta^{d(d-1)}$ the smooth limit as
+$\eta\to0^+$ is $-r^{d-1}+\tau r^d P(u,v)$ since
+$q(0,0,1)=1$ and the remaining lower terms of $P(x,y)$
+disappear. At each of the $(d-1)^2$ Morse points of $P$
+the radial solution $r=(d-1)/(d\tau P)$ is simple and
+nonzero. The mixed terms of the Hessian there vanish and the
+angular block is nonsingular. These points persist on a
+scale escaping all the others.
+
+In both parities make a final arbitrarily small generic
+perturbation to ensure smooth projective leading form
+and Morse critical points. The finitely many disjoint Morse
+neighborhoods and strict angular comparisons are preserved.
+The $ (d-1)^3$ points exhaust the B\'ezout count.
+This proves Theorem~\ref{three}.
+
+
+
+\subsection{The exact maximum for ternary quartics}
+
+\begin{theorem}\label{fourteen}
+$M_3^{\rm real}(4)=M_3(4)=14$.
+\end{theorem}
+
+The general bound gives fourteen. To attain it we impose
+invariance under rotation through $2\pi/3$. Take a real
+variable $u$ and polar coordinates $x+iy=re^{i\theta}$ in
+the other two variables. Put
+\[
+ A=u^2+3u+26/3,\quad D=9(u^2+1),
+\]
+\[
+ P'=-288u^2-\tfrac{1688}3 u-\tfrac{533}2
+       -(u-30)^2/400-u^3/500000 .
+\]
+Here $0<A<D$ on the line by the two quadratic discriminants.
+The quartic is
+\[
+ f=P(u)+2(A-D)r^2+
+ 8r^3(u\cos3\theta+\sin3\theta)-r^4.
+\]
+Indeed $r^3\cos3\theta$ and $r^3\sin3\theta$ are the
+real and imaginary parts of $(x+iy)^3$.
+The axis has three Morse points, two maxima, since $P'$
+has signs $+,-,+,-$ at $-\infty,-3,-1,0$
+and the transverse Hessian is $4(A-D)I$.
+
+Off the axis, maximize the angular factor at each $u$.
+It has three nondegenerate maxima of value $\sqrt D/3$.
+At the three angular minima the radial derivative
+$4r[A-(r+\sqrt D)^2]$ is negative since $A<D$.
+At the angular maxima the radial derivative is $4r[A-(r-\sqrt D)^2]$.
+Consequently $r_\pm=\sqrt D\pm\sqrt A$ are both positive,
+with $r_+$ the radial maximum. Substitution gives
+one-variable functions with derivatives
+\[
+ L_\pm=U\pm\sqrt{A/D}\,V,\quad
+ U=P'+2A'(A+D)+2D'(A-D/3),\quad
+ V=4DA'+\tfrac43 D'A .
+\]
+The following signs involve only rational arithmetic.
+\[
+\begin{array}{c|rrrrrrrr}
+ u &-\infty &-9 &-3&-1&4&12&30&+\infty\\ \hline
+ U & +&+&+&+&-&-&-&-\\
+ V & -&-&-&-&+&+&+&+\\
+ DU^2-AV^2 & +&-&+&-&-&+&-&+\\
+ L_+ & +&-&+&-&+&-&+&-\\
+ L_- & +&+&+&+&-&-&-&-
+\end{array}
+\]
+At either end use the cubic leading coefficients
+$-32-1/500000$ and $96$ of $U,V$, respectively.
+There are at least seven zeros of $L_+$ and one of $L_-$.
+Since $D L_+L_-=D U^2-A V^2$ is a nonzero polynomial
+of degree at most eight, all are simple. At each root the
+three angular choices give Morse points by successive
+elimination of the angular and radial variables. Indeed
+their nonzero second derivatives give the two pivots, and
+the remaining Schur complement is $L_\pm'$. The four
+downward crossings of $L_+$ give twelve more maxima.
+Together with the axis this makes $27$ real Morse points
+and fourteen maxima. All thirteen saddles have index two.
+
+For completeness the leading form is smooth projectively
+over $\C$. With $s=x+iy,\ t=x-iy$ it is
+\[
+ -u^4/2000000-16u^2st+4u(s^3+t^3)-s^2t^2 .
+\]
+At $u=0$ vanishing of the three partial derivatives would
+give $st=0$ and $s^3+t^3=0$, impossible projectively.
+At $u=1$ the $s,t$ equations multiplied by $s,t$ imply
+$s^3=t^3$. Write $s=\omega w,\ t=\omega^{-1}w$ with
+$\omega^3=1$. The restricted form is
+$-1/2000000-w^2(w-4)^2$, with no common root with its
+derivative. Thus there are no critical points at infinity
+and the affine count exhausts B\'ezout.
+See \path{proofs/00-fourteen.md} for this check and the
+rational sign certificate.
+An independent construction using a two-sheeted hyperboloid
+is in \path{proofs/13-fourteen.md}.
+
+\section{Four variables and a lift in even degrees}
+
+\subsection{A quartic with thirty-eight maxima}
+
+\begin{proposition}
+$38\le M_4(4)\le41$. The example for the lower bound has
+75 real Morse points and six nonreal simple critical points.
+\end{proposition}
+
+The upper bound follows from the general inequality.
+We arrange cancellation to third order on the radial maximum
+branch. All decimals in this section denote exact rationals.
+
+\paragraph{A rational function with twelve maxima.}
+Write $D_0=1+x^2$, and set
+\[
+\begin{aligned}
+ A&=x^2+1.866318x+1.742461,\\
+ p&=-2x^2-1.866298x-1.878186,\qquad q=y^2+p,\\
+ J'&=-8.000035x^3-16.796787x^2-17.663438x-6.744283,\quad J(0)=0,\\
+ H&=J+3Aq-q^3/D_0.
+\end{aligned}
+\]
+Here $A>0$ and $p<-\sqrt{AD_0}$. Indeed $p<0$ and
+\[
+ p^2-AD_0=x^2(3x^2+5.598874x+3)
+ +5.253351224804x^2+5.144191550856x+1.785121650596,
+\]
+with both quadratics positive. Away from $y=0$ use $(x,q)$
+as coordinates. Both branches $q=\pm\sqrt{AD_0}$ lift twice,
+with $H_{qq}=-6q/D_0$. The reduced derivatives are
+\[
+ L_\pm=J'\pm(3A'D_0+AD_0')\sqrt{A/D_0}.
+\]
+On the axis put $K=H(x,0)$, with transverse Hessian entry
+$6(A-p^2/D_0)<0$ and zero mixed entry. Direct substitution
+gives these signs, comparing absolute values by squaring.
+\[
+\begin{array}{c|rrrrrrrr}
+ x&-15&-10&-3&-2.4&0&1.15&2&30\\
+ L_+&+&-&+&-&+&-&+&-\\\hline
+ x&-100&-50&-1.5&-1&2.4&3&6&60\\
+ D_0^2 K'&+&-&+&-&+&-&+&-
+\end{array}
+\]
+The latter polynomial has degree at most seven. Also
+$L_-$ has opposite signs at the ends of the line, with
+negative cubic leading term, and $D_0L_+L_-$ is a polynomial
+of degree eight. The roots counted are therefore simple
+on each branch and exhaust the possibilities. This gives
+eight maxima and eight saddles off the axis, and four maxima
+and three saddles on it. See \path{experiments/00-profile.py}
+for a rational check.
+
+\paragraph{Three angular copies.}
+For small $h>0$, put $\lambda=16/147$, $\delta=\lambda h^2$,
+and write $u+iv=re^{i\theta}$. Define
+\[
+\begin{aligned}
+ D&=x^2+(1+hy)^2,\qquad Q=q+3D,\qquad a=D/9+\delta Q,\\
+ B&=-\tfrac{32}9\delta DQ-4\delta^2 Q^2
+       +\tfrac92\delta^3(J+3Aq+9q^2+27Dq+27D^2),\\
+ F&=B+2(a-D)r^2+\tfrac83r^3(x\cos3\theta+(1+hy)\sin3\theta)-r^4 .
+\end{aligned}
+\]
+As before, this is polynomial. At the three angular maxima,
+for $D,r>0$, the radial derivative is $4r(a-(r-\sqrt D)^2)$.
+The reduced height at $r=\sqrt D+\sqrt a$ is
+\[
+ B+a^2+2aD-D^2/3+\tfrac83a\sqrt{aD}.
+\]
+On bounded sets in $(x,y)$ the terms after $B$ sum to
+$\tfrac{32}9\delta DQ+4\delta^2Q^2-\tfrac92\delta^3Q^3/D
++O(\delta^4)$ smoothly. Since $(Q^3-q^3)/D=9q^2+27Dq+27D^2$,
+division of the reduced height by $9\delta^3/2$ gives limit
+$H$. Both eliminated directions have negative curvature,
+so we have 36 maxima and 33 saddles of index three.
+
+\paragraph{The axis and an escaping maximum.}
+On $r=0$, $9B/(32\delta)$ tends to $-D_0(y^2+R)$, where
+$R=p+3D_0$. The cubic $(D_0R)'$ has positive leading
+coefficient and discriminant between $-281$ and $-280$.
+Thus $y=0$ gives one simple maximum and two simple nonreal
+points. Here $D_0\ne0$, so the transverse Hessian tends
+to $-32D_0 I/9$.
+
+Four more simple complex points occur at $D_0=y^2+R=0$,
+where the factors have independent differentials. In local
+coordinates $(D,Q)$ the two stationary equations $B_D=B_Q=0$
+give $Q=O(\delta^2)$ and $D=(243/64)\delta^2 A(\pm i)+o(\delta^2)$.
+Indeed at $h=0$, $x$ is independent of $Q$ in these coordinates,
+so the $Q$ derivative of the last parenthesis in $B$ tends
+to $3A(\pm i)$. Hence the transverse entry
+$4(\delta Q-8D/9)$ is nonzero. The mixed block always
+vanishes on the axis.
+
+Now keep $V=hy$ fixed, $t=1+V$, so $D=x^2+t^2$,
+$\delta Q\to\lambda V^2$ and
+\[
+ B\longrightarrow -\tfrac{32}9\lambda V^2 D-4\lambda^2 V^4 .
+\]
+At $x=0$, $V<0$, the limiting derivative in $V$ has the
+sign of $(1+V)(1+2V)+9\lambda V^2/4$. Its simple zeros
+$-7/10,-7/11$ give a maximum and an index-three saddle:
+the $x$ curvature is negative and $\lambda V^2<8t^2/9$
+at both, with zero mixed entries.
+
+\paragraph{The remaining points.}
+In this last limit take the smaller radial root
+$r=\sqrt D\,s$, with $b=\lambda V^2/D$ and
+$s=1-\sqrt{1/9+b}$ in $(0,2/3)$. Direct substitution
+gives height $D^2U(b)$,
+\[
+ U=(s-4/3)^3(8/3-3s),\qquad U_b=-6(s-4/3)^2.
+\]
+Its derivative in $D$ with $V$ fixed is
+$\tfrac43 D(s-4/3)^3<0$, giving negative $x$ curvature
+at $x=0$ and zero mixed derivative there. Along $x=0$,
+$-1<V<0$, the $V$ derivative is
+\[
+ 4t^3(s-4/3)^3\left(\tfrac23-3t(s-2/3)/V\right).
+\]
+At $V=-147/206$, $s=20/177$, the parenthesis vanishes
+with positive derivative, since $s$ increases and
+$[t(s-2/3)/V]^2=\lambda(s-2/3)/(s-4/3)$ decreases.
+This adds three index-three saddles by the positive radial
+and negative angular curvatures. All limits used here
+are smooth near the indicated points, so the counts persist.
+The $75+6$ simple points exhaust B\'ezout. Even a point
+on an additional projective component could be made a simple
+point by perturbing the four equations independently through
+that point, contradicting the bound since the others persist.
+
+The restriction of this quartic to $y=2x-9.3$ also has
+fourteen maxima. Along this line the derivative of $H$ alternates in sign
+starting positive at
+$-2,-1.37,2,2.5,4,5,30,40$, and the derivative of
+$-D_0(y^2+R)$ does likewise at $0,1,2.8,3$ by substitution.
+The same degree tests and bounded limits give twelve maxima
+off the axis and two on it.
+
+\subsection{Increasing dimension with a plane curve}
+
+\begin{proposition}\label{lift}
+Suppose a polynomial $P(s,t)$ of degree $d=2m\ge4$ in
+$n\ge2$ variables has $U$ strict maxima and its restriction
+to $t=0$ has $V$. Then in dimension $n+1$ we can attain
+at least $mU+\binom m2 V$, with at least $U$ maxima
+for its restriction to a hyperplane.
+If both input counts are attained with the full real Morse
+counts, so are the output lower bounds.
+\end{proposition}
+
+Perturb slightly so that the chosen points are Morse in
+both spaces and the selected full critical points miss the
+hyperplane. Indeed generic small linear terms suffice by
+Sard, protecting strict boundary gaps in both spaces and
+avoiding the image of $t=0$ under the gradient. The restricted
+points then have nonzero $P_t$ and continue smoothly for
+$t$ in a small interval about zero with unchanged signatures
+and derivative signs. Shrink the interval to exclude the
+selected full critical values of the coordinate $t$.
+
+In the $(t,w)$ plane choose lines $\ell_i=w-a_it-b_i$
+for $0\le i<m$ with distinct slopes and no triple intersection.
+Set $\ell_0=w-t$ and $b_i=(1-a_i)t_i$ for $i>0$, with
+$t_i$ increasing and the signs of $1-a_i$ alternating.
+These open conditions allow general position.
+Dilate about zero to place all crossings $p_{ij}$ in the
+chosen interval in $t$. Write $D_{ij}=\prod_{k\ne i,j}\ell_k$.
+The signs of $D_{0j}(p_{0j})$ agree since the factors are
+$(1-a_k)(t_j-t_k)$. Choose $c$ of that sign and put
+\[
+ R=\prod_i\ell_i+\delta\left(c+
+ \sum_{1\le i<j<m}c_{ij}D_{ij}\right)
+\]
+for small positive $\delta$. Make the parenthesis divided
+by $D_{ij}$ positive at every crossing by choosing the
+$c_{ij}$ independently. On $w=t$ we have $R=\delta c$.
+
+At each selected full critical $t$ the curve $R=0$ has
+$m$ simple real roots in $w$. Near $p_{ij}$ divide by
+$D_{ij}$ and scale both centered coordinates by
+$\sqrt\delta$. After division by $\delta$ the limiting
+equation is $(W-a_iT)(W-a_jT)+c'=0$, $c'>0$. This supplies
+two simple folds, a local minimum and maximum of $t$, which
+persist. Off the curve, $R$ has a Morse saddle near each
+crossing with nonzero critical value by the nonvanishing
+perturbation there. It has a persisting Morse point in
+each bounded chamber of the original lines, since the
+absolute product vanishes on the boundary and its logarithm
+has negative definite Hessian inside. There are
+$\binom{m-1}2$ bounded chambers (each successive line adds
+as many regions as its position in the list, with $2m$
+unbounded regions in total), all within the specified interval
+in $t$. This gives $(m-1)^2$ off-curve points.
+
+Take $F=-R^2+\tau P$ with small $\tau>0$. On $R=0$,
+the restriction of $P$ supplies $m$ copies of each full
+point. At a fold $t=t(w)$, each continued restricted point
+has its old Hessian block and the additional entry $P_t t''$,
+without mixed entries.
+Thus each pair contributes one maximum per selected
+restricted maximum. All these points gain one negative
+normal direction: solve the normal equation in coordinate
+$R$ and divide the reduced function by $\tau$ to recover
+the restriction smoothly in the limit. At the off-curve
+points solve both normal equations in $t,w$ using the
+invertible block $-2R\operatorname{Hess}R$, subtract the
+unperturbed value and divide by $\tau$. The limit is $P$
+at the fixed $t$, giving all the continued restricted points.
+
+With full reality this counts
+\[
+ m(d-1)^n+[m(m-1)+(m-1)^2](d-1)^{n-1}=(d-1)^{n+1}
+\]
+real Morse points. On $w=t$ the function is exactly
+$\tau P-\delta^2 c^2$. This proves Proposition~\ref{lift}.
+In particular, for quartics we obtain successive unrestricted
+lower bounds $14,38,90,218,\ldots$ starting in dimension
+three, each after the first two twice the previous plus
+its predecessor.
+
+\paragraph{A separate starting pair for full reality.}
+We show that $14$ and $5$ can be attained simultaneously
+in dimensions three and two with full reality. Thus the
+same recurrence gives $14,33,80,193,\ldots$ starting in
+dimension three. Use the hyperboloid construction of
+\path{proofs/13-fourteen.md} with the section from
+\path{proofs/15-quartic.md}. Set $c=13.48$, $b=5.97$,
+$e=c^2+b^2$ and
+\[
+ p'(z)=-4.01z^3-40.12z^2-19.79z+55.66,\quad
+ G=p(z)+\Re((x+iy)^3(z+c+ib)).
+\]
+Take $-(z^2-x^2-y^2-1)^2+\epsilon G$ with $\epsilon>0$
+small. On the hyperboloid $z^2-x^2-y^2=1$, the poles
+are maxima of $G$ since $p'(\pm1)/(\pm1)<0$.
+Elsewhere put $w=1/z$, $(x+iy)/z=\sqrt{1-w^2}\,e^{i\theta}$.
+At the three angular maxima the reduced derivative is
+\[
+ w^{-5}\left[
+ 4.01+40.12w+19.79w^2-55.66w^3
+ -(4+7cw+(3e-1)w^2-cw^3)
+ \sqrt{\frac{1-w^2}{1+2cw+ew^2}}\right].
+\]
+The bracket alternates from positive for $1000w$ in $-1000,-500,-56,-43,0,80,300,800,1000$, by squaring
+to compare magnitudes. Clearing the radical gives degree
+at most eight, so the eight roots are simple. Four give
+maxima for each angular choice. These $26$ points gain
+a negative normal direction, and the saddle at the origin
+persists, as in the proof of Proposition~\ref{lift}.
+
+Restrict to $x+iy=v e^{i\phi}$, $v$ real,
+$e^{3i\phi}=(2491+300i)/2509$. On $v^2=z^2-1$ the two
+poles remain Morse maxima. Elsewhere $G=p(z)+v^3B(z)$
+with $2509B=2491(z+c)-300b$, so the product of the two
+derivatives in $z$ is
+\[
+ (p')^2-(z^2-1)[3zB+(z^2-1)B']^2 .
+\]
+Its signs alternate starting positive on each of the lists
+$-100,-20,-12,-5,-1$ and $1,1.1,1.5$. Thus six simple
+roots give six more Morse points. On each of the two
+components the height tends to minus infinity at both
+ends since $4.01/4>2491/2509$. The eight points therefore
+include five maxima. Adding the negative normal direction
+and the persisting saddle gives the required section.
+
+
+\paragraph{Further candidate bounds.}
+Two separate arguments, reviewed here but not used in the
+theorems above, would improve the finite ternary counts.
+For sextics, \path{proofs/13-flag.md} smooths a hyperboloid
+and a plane at intersecting scales, giving $52$ maxima with
+$13$ for the plane restriction, both under full reality.
+Proposition~\ref{lift} would then give $195$ in dimension
+four with full reality. For $d=4k$, \path{proofs/13-quadrics.md}
+smooths $k$ nearby quadrics and obtains the ternary all-real
+lower bound
+\[
+ k(d^2-d+2)+(2d+4)\binom{k}{2}+16\binom{k}{3}.
+\]
+Both rely on the angular construction in
+\path{proofs/13-sextic.md}. They are supplementary claims,
+without the full independent review of the preceding proofs.
+
+\section{Scope and antecedents}
+
+The comment by S.~V.~Chmutov \cite[p.~423]{Book} lists
+\cite{Count,Dur,Sh}, specifically referring to \cite{Sh}
+for the all-real question. It does not give a formula for
+the maximum. Durfee \cite[Theorem~7.11]{Dur} bounds the
+large-circle gradient index by $\max(1,d-3)$ for isolated
+critical points. The distinction between index and maxima
+is essential: e.g.\ for Morse functions the index measures
+extrema minus saddles. His discussion on preprint p.~4
+also gives the index for a simple leading form and describes
+Shustin's realization results.
+
+Itenberg and Shustin \cite[pp.~62, 91]{IS} attribute an
+asymptotically complete planar classification to \cite{Sh}.
+This is relevant prior work for the asymptotics here. Their
+Theorem~4.1 is for generic $T$-polynomials in three variables,
+a restricted class. Yomdin \cite[p.~452]{Y} discusses the
+upper estimate $d^n/2+O(d^{n-1})$ and cites examples with
+lower coefficient $13/36$ in dimension three for extrema
+combined. Theorem~\ref{three} separates the types and includes
+a full real count. It gives a combined coefficient of at least
+$3/8$.
+
+The full texts of \cite{Count,Sh,Glue} were not independently
+verified for this note. In particular we do not infer exact
+finite-degree boundary cases from an asymptotic description,
+or attribute to \cite{Sh} the tentative interpretation of
+its \S3.1.6 in the \href{https://mathoverflow.net/questions/447167/}
+{MathOverflow discussion of quintics}. A universal lower
+bound of two on the number of minima for all-real quintics
+would contradict Theorem~\ref{types} already at $k=5$.
+The constructions above are independent proofs, with no
+claim of priority. Supporting calculations and separate
+checks are recorded under \path{work/1983-5/attempts/}
+and \path{work/1983-5/proofs/}.
+
+The sharp counts in general dimension $n\ge3$ are not
+determined by these arguments. Theorem~\ref{fourteen}
+settles the case $n=3,d=4$. A separate construction with
+thirteen maxima under two reflection symmetries is given
+in \path{proofs/15-thirteen.md}.
+
+
+\appendix
+\section{An all-real lower bound in every dimension}\label{flag}
+
+\begin{theorem}\label{any}
+Define ordinary power series $T,D$ by
+\[
+ T(z)=\frac{1+z^2/8}{1-D(z)},\qquad
+ D(2z)=D(z)+\frac{(1+z^2/8)D(z)}{1-D(z)},\qquad D(z)=z/2+O(z^2).
+\]
+For fixed $n\ge1$ and both parities of $d$,
+\[
+ M_n^{\rm real}(d)\ \ge\ T_n d^n-O_n(d^{n-1}),
+ \qquad T_n=[z^n]T(z).
+\]
+The coefficients in dimensions two through five are
+$1/2,35/96,65/224,37727/161280$.
+Moreover $T_n\sim K\gamma^n$ for constants $K>0$ and
+$0.80692<\gamma<0.80694$.
+\end{theorem}
+
+The argument takes the degree large at fixed dimension. It
+gives no uniform error estimate as the dimension varies.
+The main construction is a negative square plus a small
+height. To count maxima on the zero set of the square root
+we use critical points of coordinate projections. These too
+are obtained recursively by a negative square. We give
+a degree adjustment that preserves all the real counts used
+in the recursion.
+
+\subsection{Simultaneous requirements}
+
+For a degree-$d$ polynomial $f$ in $N$ ordered variables
+consider each suffix, setting all earlier variables to zero.
+Also, on its top form $H$, keep any consecutive interval
+of variables, setting the rest to zero. Call the charts with
+the last or the first retained variable set to one the
+\emph{last} or \emph{first} charts respectively.
+Write $r$ for the number of free variables and $z$ for the
+first free variable. Use the following tests on every affine
+suffix and every last chart, writing $f$ locally for the
+polynomial being tested.
+\begin{enumerate}
+\item Require $(d-1)^r$ Morse critical points of $f$.
+\item For $r>0$ require $d(d-1)^{r-1}$ Morse points of
+$z$ on the regular part of $f=0$.
+\item For $r>0$, $p=1,1/2$, require $d(d-1)^{r-1}$
+Morse points of $|z|^p f$ off $z=0$.
+\end{enumerate}
+All requirements are lower bounds, all points are real,
+and the value of the indicated function must be nonzero.
+Use $0^0=1$ and count a point in zero dimensions as Morse.
+On first charts require only test 1. Also require positivity
+of the original $f$ at the origin and of $H$ at the
+coordinate unit vectors.
+
+We need quantitative information in test 2. Put
+$s_r=(-1)^r$. The height $z$ at the selected points must
+have sign $s_r$. Call a projected point \emph{preferred}
+if the product of its height and its height Hessian is
+negative definite. Write $N_f$ for the Hessian matrix in
+the variables other than $z$. At a projected point the
+height Hessian is $-N_f/f_z$. We require leading fractions
+$U_r$ of preferred points and $a_r$ of preferred points
+with $N_f$ negative definite. A fraction $u$ guarantees
+at least $u d^r-O_N(d^{r-1})$ points. For $r=1$ count all
+roots as preferred, using $zf_z<0$ in place of the matrix
+condition for $a_1$. Define
+\[
+ U_1=1,\qquad a_1=a_2=U_2=1/2,\qquad D_j=2^{-j}U_j.
+\]
+For $r\ge3$ define
+\begin{equation}\label{pr}
+ U_r=2^{1-r}U_r+\sum_{j=1}^{r-1}D_j a_{r-j},
+ \qquad a_r=(1-2^{-r})U_r .
+\end{equation}
+Use induction on ambient dimension, then degree. We finish
+each construction with successive translations
+\[
+ f(X)=f^0(X_1-s_N L_1,\ldots,X_N-s_1 L_N)
+\]
+where $L_i>0$ are taken sufficiently large in that order.
+In dimension one take any simple split polynomial with
+positive leading coefficient and translate the roots to
+the negative side. The claims follow by alternation and
+interlacing. For test 3 insert zero as another endpoint.
+The numerator $zf'+pf$ has degree $d$, so the points
+thus obtained are simple. Interlacing also gives tests
+1--3 for any polynomial with simple real nonzero roots.
+
+\subsection{Arranging the top and suffixes}
+
+\paragraph{Degree adjustment.}
+Given an input $f$ of degree $d$ in $r=N$ variables with
+top $H$, let $J$ be homogeneous of degree $d+1$. Set
+\[
+ J_\eta=J(\eta^{N-1}x_1,\eta^{N-2}x_2,\ldots,x_N),
+ \qquad f_{\rm new}=f+\tau J_\eta
+\]
+with $\eta>0$ small then $\tau>0$ small. We only require
+the old full affine tests 1 and 2, the old last charts
+on initial intervals for tests 1 and 3 with $p=1$, and
+test 1 on first charts of $J$ on suffixes. In this step
+we ignore all sign conditions except nonvanishing of
+selected values and nonzero axis coefficients.
+The old finite points persist. On scaling
+the input by $1/\tau$ and the value by $\tau^d$, the limit
+is $H+J_\eta$. In any directional chart with signed
+radius $b$ this becomes $b^d(H+bJ_\eta)$.
+For test 1 eliminate the nonzero simple radial stationary
+point $b=-dH/((d+1)J_\eta)$. This leaves, up to constant
+and local sign, $H^{d+1}/J_\eta^d$.
+In test 2 the radial equation instead gives $b=-H/J_\eta$
+with nonzero radial derivative, so the projection is
+$-zH/J_\eta$.
+
+For $1\le j\le r$ set the $j$th coordinate to one,
+keep earlier coordinates free and put $x_i=\eta^{i-j}u_i$
+for $i>j$. After constant rescaling, the forms limit to
+\[
+ H(x_1,\ldots,x_{j-1},1,0,\ldots,0),\qquad
+ J(0,\ldots,0,1,u_{j+1},\ldots,u_r).
+\]
+They depend on disjoint variables. The second supplies
+$d^{r-j}$ points, the first $(d-1)^{j-1}$ for test 1.
+For test 2 the first supplies one point for $j=1$
+and $d(d-1)^{j-2}$ for $j>1$, by a positive power test
+of exponent $1$. At nonzero
+values the products have nonsingular Hessians. Distinct
+charts separate by the last nonzero coordinate in the
+limiting direction. The new points persist for small $\eta$
+then small $\tau$, and the added counts are respectively
+\begin{align*}
+ \sum_{j=1}^r d^{r-j}(d-1)^{j-1} &=d^r-(d-1)^r,\\
+ d^{r-1}+\sum_{j=2}^r d^{r-j}d(d-1)^{j-2}
+ &=(d+1)d^{r-1}-d(d-1)^{r-1}.
+\end{align*}
+
+The old projected and stationary points carry their
+previous Hessian types, sufficient for leading fractions.
+For ordinary stationary counts alone we can omit the
+old tests 2 and 3 entirely.
+
+\paragraph{Homogenization.}
+Use for $J$ the homogenization in the last coordinate of
+the lower-dimensional shifted polynomial $P$ in the new
+degree $q=d+1$. Intervals ending before the last coordinate
+inherit both endpoint charts from its top, and last charts
+on suffixes use the affine suffix tests. Positive diagonal
+dilations do not affect the assertions.
+
+On the first chart of a suffix starting at $i<N$, let
+$u_i,\ldots,u_{N-1}$ be the corresponding affine suffix
+variables of $P$, of free dimension $r=N-i$.
+Projective inversion at $u_i$ gives the chart polynomial
+$P/u_i^q$. After constant normalization the extra factor
+tends smoothly to one near the selected stationary points
+as the shift of $u_i$ tends to infinity. This uses the
+positions before this shift, keeping all prior shifts
+fixed. The later translations are simply changes of
+variables. It gives the required first-chart stationary
+counts, away from $u_i=0$. When $i=N$ use $P(0)>0$.
+
+\paragraph{Translation.}
+Suppose the unshifted polynomial $f^0$ in degree $q$
+has the full affine tests 1 and 2 and top a positive
+dilation and multiple of such a $J$. We explain how to
+restore all suffix tests. For the quantitative part on
+the full space itself, it suffices that the counted
+fractions before translation have height Hessian of sign
+$-s_N$ and, for $a_N$, negative definite $N_{f^0}$.
+After shifting, all projected heights have sign $s_N$
+without changing the Hessians.
+
+Take a proper suffix starting just after $i$, of dimension
+$r=N-i$. Before its own shifts, and after earlier inputs
+are set to their prescribed constants, rescale the suffix
+coordinates by $-s_{r+1}L_i=s_r L_i$, and divide values by
+$L_i^q$. The limit for large $L_i$ is $s_r^q$ times
+the first chart just considered, up to positive dilations
+and a positive factor. Thus test 1 holds.
+
+For $r>1$ the projection in the original suffix
+coordinates, apart from a positive factor, becomes
+$s_r u_{i+1}/u_i$. In constructing $P$, its shift of
+$u_{i+1}$ with sign $s_{r-1}$ may be taken as large as
+needed after that of $u_i$. On dividing the projection
+by the magnitude of this shift and using the old local
+variables, it tends smoothly to $-1/u_i$. At the old
+projections this has positive derivative as a function
+of the height $u_i$. So the projected points persist
+with unchanged ordinary height Hessian signs. The defining
+function has acquired a factor of sign
+$\operatorname{sgn}(s_r/u_i)^q=+1$ there. On the tangent
+space of its zero set its Hessian at fixed projected value
+therefore has the same signature in the limit. Indeed one
+can write $\dd f=\mu\,\dd z$ at a projected point. Under
+a height reparametrization with positive derivative and a
+positive change of defining factor the multiplier keeps
+its sign, and the tangent matrix $N_f$ is $-\mu$ times
+the height Hessian. All these comparisons persist for
+finite sufficiently large successive shifts. After the
+new shift all heights have sign $s_r$, as required.
+For $r=1$ the chart itself splits by inversion of the
+lower line input, so the assertion follows by interlacing.
+The first-chart conditions on $P$ used here are ensured
+when its own shifts are made, before fixing the new
+degree-adjustment scales. Later shifts of free variables
+never alter earlier comparisons.
+
+Finally, in any suffix of dimension $r$, shift its first
+coordinate by $s_r L$ after fixing all earlier ones.
+For test 3 the ordinary stationary points persist in
+their old coordinates by the constant-factor limit of
+the weight. In the new coordinates put $z=Lb$ and the
+remaining variables equal to $L(b-s_r)v$, before their
+own translations. The limit after positive normalization
+is $|b|^p(b-s_r)^q$ times the first chart of the suffix
+top. Use $b=p s_r/(p+q)$ with each of its $(q-1)^{r-1}$
+stationary points. The separated Hessians are invertible
+and the values nonzero. This gives the remaining count.
+The final shift ensures positivity at the origin by the
+last axis sign.
+
+For bounded starting degrees we may ignore leading
+fractions and use single degree increases from a linear
+polynomial with positive axis coefficients, translating
+at each step. In degree one the positive counts in tests
+1--3 are only on points and lines.
+
+\subsection{A plane input with oriented projections}
+
+In dimension two we need to arrange the second derivative
+sign in test 2. We give a direct construction using a
+triangulation, motivated by patchworking for the Ragsdale
+conjecture \cite{Ite}. Use degree $d$ before one final
+degree increase. Our variables are $x,y$ with projection
+to $x$.
+
+\paragraph{Mesh.}
+In the triangle of exponents $i,j\ge0$, $i+j\le d$,
+write lattice coordinates in the basis
+$u=(1,1),v=(1,2)$. The lifting function
+$h(pu+qv)=p^2+q^2-pq$ gives on the full lattice the
+triangular mesh with neighbors $\pm u,\pm v,\pm(u+v)$.
+Indeed on $0,u,u+v$ the supporting plane is $p$, strictly
+below every other lattice height by the integer inequality
+$p^2+q^2-pq-p>0$ there. Use symmetry and translation.
+On truncation all inner triangles persist, and every
+lattice point remains exposed by strict convexity.
+
+Call a point special if both original coordinates are
+even and it avoids fixed sufficiently wide strips along
+the boundary and along lines through zero parallel to
+any segment between vertices or center of the neighbor
+hexagon. There are $d^2/8+O(d)$ such points.
+Their closed hexagons are disjoint except for possible
+common vertices. Raise every special center by one.
+Each hexagon becomes a lower face by the common plane at
+its six neighbors, strictly below every outside point.
+
+Put $e_1=u,e_2=v,e_3=-u-v$. We want each special
+center $c$ connected just to $c+e_i$, $1\le i\le3$.
+Choose a linear form $a$ nonzero on all $e_i$. Perturb
+the heights at the six neighbors $c\pm e_i$ by
+\[
+ \epsilon\exp(a(c\pm e_i))/\cosh(a(e_i))
+\]
+with $\epsilon>0$ sufficiently small for the fixed mesh.
+This is consistent at shared vertices by the distinct
+nonzero parities modulo two. After subtracting a common
+constant the changes locally are
+$\pm\epsilon\exp(a(c))\tanh(a(e_i))$.
+The sum of the three hyperbolic tangents equals minus
+their product by the addition formula, hence is nonzero.
+Choose the sign of $a$ to make this sum negative.
+Thus the changes $h_i$ at $c+e_i$ have negative sum
+and those at $c-e_i$ equal $-h_i$ after normalization.
+The triangle on the former vertices is a strict lower
+face with the center temporarily omitted. At $c-e_1$
+the interpolated change is $(-h_1+2h_2+2h_3)/3<-h_1$,
+and cyclically. The other three vertices each cut off
+a triangle. Lower the center just below the central
+triangle plane to subdivide that triangle into three.
+The local subdivisions hold simultaneously since
+the inequalities against outside vertices were strict.
+
+Raise the origin sufficiently high that
+$(0,0),(1,0),(0,1)$ is a lower triangle. Perturb
+generically by an arbitrarily small amount, keeping all
+points exposed and the specified triangles intact. The
+resulting lower triangulation is unimodular by Pick's
+formula. Only $O(d)$ triangles are outside the periodic
+interior region, by area and bounded widths of the strips.
+There are no horizontal edges in that region. In
+particular no triangle at a special center has such an
+edge, as its neighbors have second-coordinate offsets
+$1,2,-3$.
+
+\paragraph{All points real.}
+With $h$ now the final lifting, take
+\[
+ f=\sum_{a=(i,j)}\sigma_a t^{h(a)} x^i y^j,\qquad
+ \sigma_a=\begin{cases}
+ -1 & i,j\text{ even and }a\text{ not special},\\
+ 1 &\text{otherwise},
+ \end{cases}
+\]
+for small $t>0$. At each triangular face of slope $g$
+put $(x,y)=(t^{-g_1}X,t^{-g_2}Y)$ and normalize by a
+positive factor so just the three vertex terms survive
+smoothly on compact sets off the axes. Different slopes
+give disjoint neighborhoods in the original plane.
+We also use slopes midway between adjacent face slopes.
+
+For ordinary stationarity, each triangle without an edge
+collinear with the origin gives one Morse point with
+nonzero value. In logarithmic derivative equations the
+three terms must be proportional to the barycentric
+coordinates of zero, all nonzero. Their ratios give
+unique nonzero real arguments by unimodularity. After
+division by the value, the logarithmic Hessian has
+determinant the product of the barycentric coordinates,
+by taking the Schur complement in the sum of outer
+products of $(i,j,1)$ weighted by these coordinates.
+
+An interior edge on a radial line joins $l a,(l+1)a$
+for a primitive vector $a$ and $l\ge1$. Use its midway
+slope and unimodular monomial coordinates $U,V$ in
+which $U=X^{a_1}Y^{a_2}$ and the opposite vertices have
+second exponents $1,-1$. The two opposite terms have
+equal positive slack $\nu$ above the edge plane and are
+the lowest terms off the edge line. Indeed along the
+slope segment the slacks change linearly at rates
+proportional to the signed second exponent, so each
+side's other off-line terms start strictly higher at
+the respective triangle plane and increase at least as
+fast. The edge coefficients are opposite by the exclusions
+on special vertices, and both opposite coefficients are
+positive by unimodularity. The $U$ equation limits to
+stationarity of $\pm U^l(1-U)$ at $U=l/(l+1)$. The
+logarithmic $V$ equation divided by $t^\nu$ limits to
+$U^b V-U^c/V=0$ for integers $b,c$. Thus two simple
+real solutions persist, with triangular invertible
+limiting Jacobian. The only triangle with two radial
+edges is the prescribed corner. The axes remove
+$2d-1$ triangles, giving $(d-1)^2$ stationary points.
+
+For projections solve $f=Yf_Y=0$ in the scaled coordinates.
+On a triangle with three distinct second exponents the
+term values have sum and first moment zero in those
+exponents. They alternate in sign in increasing order
+and again give one unique nonzero real solution. The
+first moment in the other coordinate is nonzero by affine
+independence. The second moment is nonzero with the sign
+of the extreme terms, since one may first subtract the
+middle exponent from all three. Thus this is a simple
+regular projection and the extreme sign gives the sign
+of $f_{yy}$.
+
+An interior horizontal edge joins $(i,j),(i+1,j)$ for
+$j\ge1$ with opposite vertices $(p,j+1),(q,j-1)$.
+None of these four vertices is special. At the midway
+slope divide the normalized polynomial by $Y^j$. Its
+zero equation limits off the axes to
+$X=\xi=-\sigma_{i,j}/\sigma_{i+1,j}$. Its logarithmic
+$Y$ derivative after the same slack normalization as
+above gives at this root
+\[
+ \sigma_{p,j+1}\xi^p Y-\sigma_{q,j-1}\xi^q/Y=0 .
+\]
+For even $j$, $\xi=1$ and both coefficients before
+subtraction are positive. For odd $j$, $\xi=-1$ and
+both are negative. Again there are two simple real
+solutions. Only the bottom edges remove triangles, so
+we obtain $d(d-1)$ regular Morse projections.
+
+\paragraph{Choosing the sign.}
+In the periodic interior all coefficients are positive.
+Each triangle has three distinct parity classes. With no
+even-even vertex, the product of its three term values
+at the projection is positive by parity. Hence the
+extreme terms are negative. With an even-even vertex
+the latter term is positive, so $f_{yy}>0$ exactly
+when this vertex is extreme in second coordinate. Only
+the triangle $c,c+u,c+v$ at each special center has
+this property. Its terms are proportional to $1,-2,1$
+with a positive multiplier, giving $XY<0$, $XY^2>0$
+and $X>0$. Thus $f_x<0$ by the first moment $-2+1$.
+Consequently all but $O(d)$ of the points with
+$f_{yy}>0$ have positive height Hessian $-f_{yy}/f_x$.
+
+The binary top splits simply. Each consecutive segment
+of the hypotenuse exposes two terms giving one simple
+real root, at distinct scales by strict convexity along
+the edge. Hence the projective curve is smooth at
+infinity, and smooth in the affine plane by the full
+ordinary count at nonzero values and B\'ezout.
+The projected extrema alternate on its real locus cut
+at the $d$ points at infinity. There are $O(d)$ open
+arcs and the uncut circles give zero discrepancy, since
+$f=f_y=0$ already exhausts the projection count.
+Thus $d^2/2+O(d)$ points have negative height Hessian,
+and all but $O(d)$ of these have negative $f_{yy}$.
+This supplies the required signs before the shifts
+since $s_2=1$. The split top gives all the old chart
+requirements for one degree increase by interlacing.
+That increase and the translations above complete
+dimension two, with errors of order $d$.
+
+\subsection{The square step in dimension three and higher}
+
+For target degree $d$ sufficiently large take the largest
+even $e=2m<d$. Choose $Q$ in dimension $N$ of degree $m$
+and $P$ in dimension $N-1$ of degree $e$, both with
+the simultaneous requirements and projection guarantees.
+Set
+\[
+ R=-Q^2+\tau B,\qquad
+ B=P(x_1/\delta_1,\ldots,x_{N-1}/\delta_{N-1}),
+ \qquad\delta_i=-\lambda^{N-i}.
+\]
+Take $\lambda>0$ small and then $\tau>0$ small. We will
+raise degree once or twice as above, followed by shifts.
+We need only the affine tests 1 and 2 on the full space
+and tests 1 and 3 with $p=1$ on the last charts of initial
+intervals. Use the same letters on such a chart with $r$
+free variables, or in the full space with $r=N$.
+In a last chart $Q$ is the old chart
+polynomial, and $B$ uses the top of $P$ on the scaled
+input, setting the chart coordinate to one before scaling
+if it occurs. Thus $B$ may use all the free variables.
+For $r\ge2$ we first verify stationary counts.
+
+\paragraph{Stationary points.}
+For $p=0$ or $1$, the points of $|z|^p R$
+off $Q=0$ needed here persist from $|z|^{p/2}Q$ by squaring
+at nonzero values. On $Q=0$ use the constrained height
+$|z|^p B$. Each Morse point of nonzero value, off $z=0$
+for nonzero powers, gives a Morse point with one additional
+negative direction. Indeed solve the normal equation in
+the coordinate $Q$ and divide the restricted function by
+$\tau$. This also gives agreement of the signs of the values.
+
+For $1\le l\le r$ put $j=r-l+1$. Set the first $l-1$
+variables to zero and take the $m(m-1)^{j-1}$ projections
+on $Q=0$ onto $x_l$. Write $w=(x_{l+1},\ldots,x_r)$
+and solve $x_l=b(w)$ near each of them, still with preceding
+variables zero. The function $b$ has a Morse point of
+nonzero value, just a simple inverse root when $j=1$.
+
+If $l=r$ in the full space, vary the earlier variables
+by $x_i=\delta_i V_i$ and solve for $x_r$. The height
+becomes $|V_1|^p$ times the full polynomial $P$, up to a positive factor. In all other cases set
+\[
+ x_i=(\delta_i/\delta_l)b(w)V_i\qquad(i<l)
+\]
+and solve for $x_l$, which tends smoothly to $b(w)$.
+Then $\delta_l^e B$ tends to $b(w)^e E(V)$, where
+$E$ is the top of $P$ with coordinate $l$ set to one,
+earlier coordinates within this interval $V_i$, and all
+others zero. Later coordinates disappear by the scale
+ratios. Up to positive normalization the limiting height is
+\[
+ |b(w)|^{e+p}|V_1|^p E(V).
+\]
+For $l=1$ omit the $V$ factor and take the axis coefficient
+for $E$. The two Hessian blocks are nonsingular at the
+selected points since values are nonzero and $e+p\ne0$.
+Distinct $l$ separate by the first nonzero coordinate in the
+limit. For the same $l$ separate first by projection point,
+then by $V$. Thus for $p=0$ we obtain
+\[
+ (m-1)^r+\sum_{j=1}^r m(m-1)^{j-1}(e-1)^{r-j}=(e-1)^r.
+\]
+For $p=1$ we obtain
+\begin{equation}\label{pc}
+ 2m(m-1)^{r-1}+
+ \sum_{j=1}^{r-1}m(m-1)^{j-1}e(e-1)^{r-j-1}
+ =e(e-1)^{r-1}.
+\end{equation}
+
+On an initial last chart with one free variable the roots
+of the square split in real pairs by the first-axis sign
+of $P$ and the ordered scales. Interlacing then suffices.
+All axis coefficients of the top of $R$ are nonzero by
+dominance of the square.
+
+\paragraph{Projections in the full space.}
+At every selected projection of $Q=0$ onto $z$, $B>0$
+for sufficiently small $\lambda$ by its first-axis sign
+and $z\ne0$. The two sheets $Q=\pm\sqrt{\tau B}$ each
+have a persisting projection, with unchanged height sign
+and Hessian signature. The signs of $R_z$ are opposite by
+the leading term $-2QQ_z$. Hence each preferred point
+gives two preferred points, one with negative definite
+$N_R$ and the other with positive definite $N_R$.
+
+For the other points impose $Q=B=0$. At a Morse point
+of $z$ on this regular intersection write
+\[
+ \dd z=\alpha\,\dd B+\beta\,\dd Q .
+\]
+If $\alpha\ne0$, use local coordinates including $B,Q$
+and set $B=U^2$, $Q=\sqrt\tau\,U$. At $\tau=0$ the
+added Hessian entry for $z$ is $2\alpha$, without mixed
+terms. Thus a Morse projection persists. Furthermore
+$R_z/\tau\to1/\alpha$, by evaluating $\dd R=R_z\dd z$
+on the coordinate vector varying $B$ alone. Consequently
+every definite point obtained this way has negative
+definite $N_R$.
+
+Use now $2\le l<r$ in the preceding charts. In the
+limit impose $E(V)=0$ and take each regular Morse
+projection onto $V_1$ of nonzero value $\rho$. The
+limiting rescaled height is $b(w)V_1$. Its Hessian
+separates into $b$ times the old height Hessian and
+$\rho b''$. For the rescaled constraint $b^e E=0$ the
+coefficient corresponding to $\alpha$ is
+$b^{1-e}/\partial_1 E$, nonzero. These calculations
+persist for small $\lambda$ by regularity, with the
+same signs since all normalizations are positive.
+For $j=r-l+1$ take preferred projections of $Q$ on that
+suffix, and for $k=r-j$ take the points of $E$ counted
+by $a_k$. Then $b b''$ is negative definite and
+$\rho\partial_1 E<0$ also when $k=1$. The height $b\rho$
+has sign $s_j s_k=s_r$. Both Hessian blocks when present
+have sign $-s_r$, as does $\alpha$, so we have a preferred
+projection with negative definite $N_R$.
+
+For $l=r$ use $P$ in place of $E$, for each of the $m$
+simple inverse roots. Now the projection after positive
+rescaling is $-V_1$ since $\delta_1<0$. The coefficient
+for the new direction is $-1/\partial_1 P$. At the
+points counted by $a_{r-1}$ this has the same sign as
+the reflected height Hessian. The projected value has
+sign $-s_{r-1}=s_r$, so these also contribute preferred
+points with negative definite $N_R$.
+These intersection points separate as before, also from
+the two sheets since $B$ was positive at their centers.
+The total projection count is precisely \eqref{pc}, with
+the first term for the two sheets.
+
+\paragraph{Estimates.}
+The preferred subfamilies just counted all have height Hessian of
+sign $-s_r$ before the shifts. The sheets give fraction
+$2^{1-r}U_r$, and the intersections give
+$\sum_{j=1}^{r-1}2^{-j}U_j a_{r-j}$, since $m=d/2+O(1)$.
+Only half the sheet contribution is omitted for
+$a_r$. This proves the recurrence \eqref{pr}.
+To make the errors explicit, let $L_r(d)$ bound the
+normalized shortfall of the full preferred count from
+$U_r$, dividing counts by $d^r$.
+Only the sheet counts use a previous bound of equal rank.
+The old shortfall contributes at most twice itself before normalization, since each old point gives two.
+Products of lower-rank guarantees cost $O_N(1/d)$ by the
+induction, and new top charts come from smaller ambient
+dimension. Thus we may take
+\[
+ L_r(d)\le 2^{1-r} L_r(m)+K_N/d.
+\]
+For large $d$ the coefficient $2^{1-r}d/m$ is below
+$3/4$, so strong induction gives $L_r(d)=O_N(1/d)$.
+The same order then follows for $a_r$ directly from
+the sheet and intersection counts.
+
+\subsection{Choosing the final height}
+
+For the target polynomial we require just the full real
+stationary counts with nonzero values on the whole affine
+space and on both endpoint charts of every top interval,
+and a nonzero constant term. We require $T_r d^r-O_N(d^{r-1})$
+maxima in the full affine space and in last charts of
+\emph{initial} intervals, $r$ denoting the free dimension.
+Require positive values at the counted maxima, and a
+positive first-axis coefficient of the top. Take
+$T_0=1$, $T_1=T_2=1/2$.
+Dimension one follows by interlacing. In dimension two
+use the fully split case of the plane construction, making
+the first-axis coefficient positive and both axes
+nonroots by a linear change. Raise the constant to make
+all affine maxima positive. Interlacing gives the chart counts.
+
+For dimension $n\ge3$ use $R=-Q^2+\tau B$ as before,
+with the full projection input $Q$ and the present
+weaker requirements for $P$ in dimension $n-1$. The
+unweighted stationary argument applies on the whole space
+and the initial last charts. Indeed it uses only $P$
+itself and its initial last charts. On the full space a
+positive maximum of the smaller height $E$ gives maxima whenever
+$b b''$ has sign opposite to its value, using the
+limit $b^e E$ and the extra negative normal direction.
+For $j>1$ all preferred projections work, and for $j=1$
+every inverse root works. This gives
+\[
+ T_n=\sum_{j=1}^n D_j T_{n-j}\qquad(n\ge3)
+\]
+with loss $O_n(d^{n-1})$, inductively in dimension.
+
+It remains to raise degree once or twice, giving the new
+top charts with their own maximum guarantees. For an
+increase to degree $q$, homogenize in the last coordinate
+a lower-dimensional target $P$ of degree $q$, first
+translating it to
+$P(x_1-L_1,\ldots,x_{n-1}-L_{n-1})$ with $L_i$ chosen
+successively large and positive. For intervals ending
+before $n$ use the top of $P$. For the full last chart
+use the translated $P$ itself. More generally, on a
+suffix beginning at $i>1$, first consider
+\[
+ P(-L_1,\ldots,-L_{i-1},x_i,\ldots,x_{n-1}).
+\]
+Scaling the remaining coordinates by $-L_{i-1}$ and
+dividing by $(-L_{i-1})^q$ gives in the limit the first
+chart of the top of $P$ on the interval from $i-1$
+to $n-1$. This proves the last-chart counts even for
+$i=n$. For any $i<n$, including $i=1$, the stationary
+points so obtained persist on multiplying in the old
+coordinates by $L_i^q/(x_i+L_i)^q$, which tends smoothly
+to one on compact sets. This gives the first chart by
+projective inversion. Later translations are immaterial.
+The ordinary degree-raising argument on the full space
+uses precisely the old initial last charts and the new
+first charts on suffixes. Hence the old maxima persist
+with the required new top. A generic upward constant shift
+completes the induction. The full affine Morse count and
+B\'ezout give the required full reality.
+
+\subsection{Evaluating the coefficients}
+
+Use ordinary power series denoted by the letters of
+their coefficients, with zero constant terms except
+$T_0=1$. From \eqref{pr}
+\[
+ a(z)=D(2z)-D(z)+z^2/8,\qquad D(2z)-2D(z)=D(z)a(z),
+\]
+since the first relation of \eqref{pr} holds also for
+$r=2$. This gives the doubling equation of the theorem.
+Since $D_2=1/8$, the recurrence for $T$ gives
+$(1-D)T=1+z^2/8$.
+
+All coefficients of $D$ of positive index are positive
+and $U_j\le1$ by the projection counts. Thus $D$ is
+analytic for $|z|<2$. There is a unique $r\in(0,2)$
+with $D(r)=1$ by monotonicity and the first two terms.
+At every other point on $|z|=r$ strict triangle inequality
+gives $|D(z)|<1$. Subtracting the simple pole of $T$
+now gives $\gamma=1/r$, $K=(1+r^2/8)/(rD'(r))$.
+For a reproducible bracket, at $x=1/0.80694$ and
+$1/0.80692$ start with the interval
+$[u/2,u/2+u^2/(1-u)]$ for $D(u)$, $u=x/2^{50}$.
+Apply $v\mapsto v+(1+u^2/8)v/(1-v)$ to the endpoints fifty times,
+doubling $u$ after each application and
+rounding outwards to multiples of $2^{-160}$ after each
+step. The final intervals lie below and above one,
+respectively. This proves Theorem~\ref{any}.
+
+
+
+\paragraph{Two supplementary estimates.}
+For the particular coefficients $T_n$ above, the ratios
+$T_{n+1}/T_n$ increase strictly to $\gamma$ for $n\ge2$, and
+\[
+ T_n>K\gamma^n,\qquad
+ K>0.68321118050,\qquad\gamma>0.80692744577110.
+\]
+The supplementary proof in
+\href{proofs/00-ratios.md}{\texttt{proofs/00-ratios.md}}
+continues $T$ through its first two poles using the doubling
+equation. Squaring the roots twice in a polynomial approximation
+certifies the pole count and gives a remainder estimate proving
+strict log-convexity from index 32 on. The
+\href{experiments/00-ratios.py}{exact checks} include the smaller
+indices. The prefactor $K$ is optimal for this sequence.
+
+There is also a way to improve the lower bound itself.
+One may replace the numerator $1+z^2/8$ of $T$ by
+\[
+ 1+z^2/8+0.0034\,z^3/16 .
+\]
+This keeps the same exponential rate. The three
+supplementary notes
+\href{proofs/11-wedge.md}{\texttt{11-wedge.md}},
+\href{proofs/14-radial.md}{\texttt{14-radial.md}} and
+\href{proofs/11-radial-transfer.md}{\texttt{11-radial-transfer.md}}
+give the construction.
+The plane input uses a subdivision along primitive
+lattice rays. Reversing selected coefficients in disjoint
+angular sectors preserves full reality and increases the
+combined count of preferred projections with negative
+numerator and negative local maxima beyond the leading
+fraction $1/2$. Both kinds contribute in dimension three.
+The projections enter the intersection count, while
+the negative maxima lift to negative maxima of the new
+projection polynomial $Q$. The latter give additional
+maxima of $-Q^2$ away from $Q=0$ in the terminal construction.
+The combined gain survives in the higher-dimensional
+recurrence. These estimates still leave a gap to the
+general upper bound.
+
+\begin{thebibliography}{9}
+\bibitem{Book}
+V.~I.~Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS,
+English edition, \href{../../book/arnolds-problems.pdf\#page=65}
+{problem 1983-5}, p.~50, \href{../../book/arnolds-problems.pdf\#page=437}
+{comment}, p.~423.
+\bibitem{Count}
+A.~Durfee, N.~Kronenfeld, H.~Munson, J.~Roy and I.~Westby,
+\href{https://doi.org/10.1080/00029890.1993.11990398}
+{Counting critical points of real polynomials in two variables},
+\emph{Amer. Math. Monthly} \textbf{100} (1993), 255--271.
+\bibitem{Dur}
+A.~H.~Durfee, \href{https://arxiv.org/pdf/alg-geom/9506002}
+{The index of grad $f(x,y)$}, \emph{Topology}
+\textbf{37} (1998), 1339--1361.
+\bibitem{Sh}
+E.~Shustin, \href{https://cris.tau.ac.il/en/publications/critical-points-of-real-polynomials-subdivisions-of-newton-polyhe/}
+{Critical points of real polynomials, subdivisions of Newton
+polyhedra and topology of real algebraic hypersurfaces},
+\emph{Amer. Math. Soc. Transl. Ser. 2} \textbf{173}
+(1996), 203--223.
+\bibitem{Glue}
+E.~Shustin, \href{https://doi.org/10.1016/S0040-9383(97)00008-6}
+{Gluing of singular and critical points},
+\emph{Topology} \textbf{37} (1998), 195--217.
+\bibitem{Ite}
+I.~Itenberg,
+\href{https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Itenberg/Itenberg9.pdf}
+{Contre-exemples \`a la conjecture de Ragsdale},
+\emph{C. R. Acad. Sci. Paris S\'er. I}
+\textbf{317} (1993), 277--282, Theorem~1 and proof.
+\bibitem{IS}
+I.~Itenberg and E.~Shustin,
+\href{https://www.academia.edu/57429509/Critical_Points_of_Real_Polynomials_and_Topology_of_Real_Algebraic_T_Surfaces}
+{Critical points of real polynomials and topology of real
+algebraic $T$-surfaces}, \emph{Geom. Dedicata}
+\textbf{101} (2003), especially pp.~62, 80, 91.
+\bibitem{Milnor}
+J.~Milnor, \href{https://luis.impa.br/aulas/topdif/Milnor_MorseTheory.pdf}
+{\emph{Morse Theory}}, Princeton University Press, 1963.
+\bibitem{Y}
+Y.~Yomdin, \href{https://journalofsingularities.org/volume25/yomdin.pdf}
+{Smooth rigidity and Remez inequalities via topology of
+level sets}, \emph{J. Singularities} \textbf{25} (2022),
+especially p.~452.
+\end{thebibliography}
+\end{document}

@@ -17,18 +17,29 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies Problem 4 in the 1979 Arnold–Oleinik paper. It supplies no extremal bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For any ambient dimension n ≥ 3 and any one index, Arnal constructs asymptotically maximal projective hypersurfaces whose corresponding real Betti number exceeds the matching Hodge number in leading order. These lower examples include the component count. They leave sharp maxima, alternating partial sums and local Morse counts undetermined.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Arnal, Patchworking real algebraic hypersurfaces with asymptotically large Betti numbers, arXiv:2010.13827 (2020), preprint version",
+        "url": "https://arxiv.org/abs/2010.13827",
+        "locator": "Theorem 1.3, proof in §5, individual Betti numbers for n ≥ 3"
+      },
+      {
+        "citation": "C. Arnal, Patchworking real algebraic hypersurfaces with asymptotically large Betti numbers, Journal of Topology (2022)",
+        "url": "https://doi.org/10.1112/topo.12251",
+        "locator": "Abstract, asymptotic excess over the Hodge number for a specified index."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The construction rules out a natural termwise Hodge bound and gives concrete lower targets for any improved inequality."
 }

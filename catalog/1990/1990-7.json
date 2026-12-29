@@ -20,14 +20,25 @@
     "note": "Kozlovskii finds unbounded orbit counts and first-order multiplicities but explicitly leaves the actual multiplicity problem open."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the sine perturbation with small nonzero amplitude, Banerjee proves that a multiple periodic point occurs on the boundary of a rational tongue and has parabolic multiplicity one, i.e. a double zero of the return displacement. This bound is independent of the rotation parameter. Kozlovski’s generic infinite cyclicity in an analytic strip concerns the number of attracting cycles. It supplies no unbounded multiplicity at an individual point. The checked results leave the question for general analytic f undecided.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Banerjee, Boundaries of the Arnol’d tongues and the standard family, arXiv:1402.4756 (2014)",
+        "url": "https://arxiv.org/pdf/1402.4756#page=7",
+        "locator": "§3, p. 7, definition of parabolic multiplicity and Proposition 3.3 with its proof for the standard family."
+      },
+      {
+        "citation": "O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory and Dynamical Systems (2013)",
+        "url": "https://arxiv.org/pdf/1303.4245#page=2",
+        "locator": "§2, Definition 1 and §2.1, Theorem A, pp. 2–3, specify what is counted and in which topology."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "An unbounded number of distinct periodic attractors need not produce a high-order zero of any one return map."
 }

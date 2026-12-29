@@ -23,14 +23,20 @@
     "note": "Khesin and Lukatskii describe limits with invariant tori or curl eigenfields and question whether generic relaxation has such a limit."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Enciso and Peralta-Salas rule out topological equivalence to any magnetohydrostatic equilibrium for a locally generic family in analytic axisymmetric toroidal domains. This obstructs relaxation preserving field-line topology. It does not distinguish a singular limit, loss of topology at the limit or failure to converge for a specified evolution.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Enciso and D. Peralta-Salas, Obstructions to Topological Relaxation for Generic Magnetic Fields, Archive for Rational Mechanics and Analysis (2024)",
+        "url": "https://doi.org/10.1007/s00205-024-02078-5",
+        "locator": "Abstract, analytic toroidal domains and the locally generic obstruction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Field-line invariants obstruct possible endpoints even without long-time estimates for the flow."
 }

@@ -21,14 +21,25 @@
     "note": "Aicardi cites Joets and Ribotta’s analysis in dimension four and higher-dimensional observations, leaving the proposed universal minimality unconfirmed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Joets and Ribotta study the caustic for a three-dimensional ellipsoidal hypersurface in ℝ⁴. Lopes, Sotomayor and Garcia describe the umbilic and partially umbilic loci and curvature foliations of ellipsoids in that ambient dimension. These related data do not give a full higher-dimensional list or prove Zakalyukin’s proposed lower bounds for other hypersurfaces and Lagrangian collapses.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Joets and R. Ribotta, Caustique de la surface ellipsoïdale à trois dimensions, Experimental Math. 8 (1999), 49–55",
+        "url": "https://projecteuclid.org/euclid.em/1047477111",
+        "locator": "Pp. 49–55, the four-dimensional ambient case, as summarized by Aicardi on p. 561 of Arnold’s Problems."
+      },
+      {
+        "citation": "D. Lopes, J. Sotomayor and R. Garcia, Umbilic Singularities and Lines of Curvature on Ellipsoids of ℝ⁴, preprint (2014)",
+        "url": "https://arxiv.org/abs/1405.2537",
+        "locator": "Abstract, principal curvature configurations for all three-dimensional ellipsoids."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Repeated principal curvatures locate possible coincidences of focal sheets. Universal lower bounds require an additional topological argument."
 }

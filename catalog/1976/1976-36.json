@@ -30,14 +30,25 @@
     "note": "Kharlamov reports complete classification through degree seven and a few unresolved arrangements in degree eight."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Orevkov rules out two real schemes for algebraic M-curves of degree eight. His full degree-eight classification concerns the more flexible pseudoholomorphic setting. Its constructions alone do not prove algebraic realizability. In a separate paper he realizes one of the outstanding algebraic schemes, leaving six undecided at that time. No all-degree classification was verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Yu. Orevkov, Classification of flexible M-curves of degree 8 up to isotopy, Geometric and Functional Analysis 12 (2002)",
+        "url": "https://www.math.univ-toulouse.fr/~orevkov/m8.pdf",
+        "locator": "pp. 723–724, Theorem 1.1 on algebraic exclusions and the ensuing pseudoholomorphic classification."
+      },
+      {
+        "citation": "S. Yu. Orevkov, New M-Curve of Degree 8, Functional Analysis and Its Applications 36 (2002), 247–249",
+        "url": "https://www.math.univ-toulouse.fr/~orevkov/m711.pdf",
+        "locator": "Opening statement and Figure 1, construction with seven exterior ovals and nested groups of two and eleven."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A concrete test is whether an arrangement constructed by symplectic methods admits an algebraic representative."
 }

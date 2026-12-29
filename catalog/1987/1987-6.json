@@ -21,14 +21,25 @@
     "note": "Vassiliev derives π₃ = ℤ for the complex cuspidal edge complement and gives stable ranges for the broader homotopy questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For complex monic polynomials excluding triple roots, the jet comparison to double loops gives π₃ = ℤ in the stable range, including degrees at least six. Vassiliev’s calculation on p. 459 covers the small degrees as well. Jet comparisons also give ranges for higher multiplicities and real-root exclusions, without a uniform computation of all unstable groups.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. A. Guest, A. Kozlowski and K. Yamaguchi, Spaces of polynomials with roots of bounded multiplicity, preprint (1998)",
+        "url": "https://arxiv.org/pdf/math/9807053",
+        "locator": "pp. 1–2, Vassiliev’s real theorem and the complex comparison of Theorems 2.4 and 2.9, multiplicity threshold 3."
+      },
+      {
+        "citation": "K. Hirata and K. Yamaguchi, Spaces of polynomials without 3-fold real roots, J. Math. Kyoto Univ. 42 (2002), 509–516",
+        "url": "https://doi.org/10.1215/kjm/1250283847",
+        "locator": "Theorems 1.1 and 1.2, real connectivity and small-degree homotopy types."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The connectivity threshold separates homotopy groups controlled by loop spaces from low-degree exceptions."
 }

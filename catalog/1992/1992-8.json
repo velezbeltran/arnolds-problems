@@ -21,14 +21,20 @@
     "note": "Khesin describes the symplectic interpretation through flux across a Seifert surface, leaving the assignment of flags to diagrams unspecified."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hamaker, Marberg and Pawlowski identify symplectic group orbits of complete flags by fixed-point-free involutions. On ordered endpoints these are precisely chord pairings, explaining the count at the orbit level. This leaves the choice of a specific flag and the passage from a knot or a cyclic diagram without a marked starting point.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Z. Hamaker, E. Marberg and B. Pawlowski, Fixed-point-free involutions and Schur P-positivity, arXiv preprint (2017)",
+        "url": "https://arxiv.org/abs/1706.06665",
+        "locator": "Abstract, indexing of symplectic orbits on the type A flag variety."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Changing the first endpoint of a chord diagram tests what survives the passage from ordered pairings to cyclic data."
 }

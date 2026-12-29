@@ -1,0 +1,42 @@
+# 2001-1 · Extending the reflection obstruction across singularities
+
+**29 December 2026 · candidate extension of [06-folds](06-folds.md).** A quintic even in one variable after an affine change and removal of an affine summand cannot have fourteen affine Hessian components, **including singular examples**. I use the smooth obstruction of 06-folds and the mirror theorem cited there. The unresolved cases include thirteen and nonsymmetric examples.
+
+## Preliminary smoothing with reflection
+
+Suppose fourteen occur. By [07-affine-bound](07-affine-bound.md) and [06-singular](06-singular.md) there is a geometrically irreducible sextic with four transverse real infinity points on a single projective component \(O\), and eleven real projective components in all. Every singularity must be an isolated affine real ordinary node. Indeed every unit of the genus loss must be recovered by a point missed by the real normalization. Thus all singularities have delta one and two conjugate branches, with distinct tangent lines. Each has a definite quadratic term, and there are no further complex singularities.
+
+Use the normalization of 06-folds, valid by its leading-form argument independently of affine singularities. In particular
+\[
+ M=\begin{pmatrix}P(x)-3xt& y(q'(x)+t)\\ y(q'(x)+t)&q(x)+r(x)t\end{pmatrix},
+ \qquad t=y^2,\quad q=-x^3+\delta x+c,\quad r=3x+b
+\]
+with \(P\) cubic of positive leading coefficient. We first smooth in the larger space of symmetric cubic matrices with diagonal entries even and mixed entry odd in \(y\). By [the cubic interpolation lemma](10-affine.md), prescribe a first-order perturbing matrix at every node, giving determinant sign opposite to the surrounding sign at the old point. At rank one use the adjugate differential, and at rank zero use the determinant of the perturbation itself. At fixed points on the axis the matrix is diagonal and diagonal prescriptions suffice. At reflected pairs use reflected prescriptions. Interpolate the entries and average with the reflection action, conjugating by \(\operatorname{diag}(1,-1)\).
+
+Every sufficiently small positive perturbation in this direction gives a complex smooth curve, with a small real oval at each former node. In fact the spatial critical point near each node continues uniquely even over the complex numbers by the invertible real definite Hessian. Its real critical value has strictly opposite sign to the surrounding sign since even the value at the old point has that sign. Hence it is nonzero. Compactness and smoothness away from the nodes give the assertion elsewhere. In particular the four infinity intersections remain on one oval. This preliminary smoothing makes no claim of integrability.
+
+## Axis signs identify the only possible axis node
+
+Apply the topological portion of [06-folds](06-folds.md) and [09-mirror](09-mirror.md) to these preliminary smoothings. The infinity configuration, including the mirror's two intersections, persists. The sign arguments still apply: if the perturbed matrix has entries \(U,V,W\), the real symmetric matrix with entries \(U(x,iy), iV(x,iy),-W(x,iy)\) has determinant minus the mirror equation. Its homogeneous entries are still cubics. Thus we have three invariant ovals with six axis points, with the original pairings \((1,2),(3,6),(4,5)\) after choosing the mirror gap \((2,3)\), reflecting \(x\) and changing the potential sign if necessary. Pass to a subsequence with this choice fixed. The two perturbed diagonal cubics on the axis have three roots each. Write \(x_1\le\cdots\le x_6\) for the **limits** with the factor labels retained.
+
+Specifically, by [Fiedler's theorem as quoted by Orevkov, Theorem 1.4, p. 17](https://www.math.univ-toulouse.fr/~orevkov/5211e.pdf#page=17) the mirror of each smoothing has three nested ovals. The intervening definite region in the original host gives matching matrix signs just before slot 4 and just after slot 5. Therefore slots 4 and 5 belong to the same factor. On the mirror ring between its outer and middle ovals the definite signs on the axis before slot 1 and between slots 4 and 5 also coincide by the continuous lift on that disk. Hence the first four slots have two roots of each factor and slots 5 and 6 are opposite types. These statements concern the perturbed matrices and so hold for the discrete labels in the limit.
+
+A collision of slots occurs only at a shrinking oval, and any axis node produces such a collision. The only possible equalities are \(x_1=x_2\) or \(x_4=x_5\), since the host cannot shrink. In particular \(x_2<x_3<x_4\), \(x_5<x_6\). The limiting \(q\) has three real roots with no triple root, so \(\delta>0\). Scale to \(\delta=1\).
+
+We exclude the label \(P\) at 4 and 5. If it occurs, the shell sign along \((x_3,x_4)\) is positive since just one \(P\) root precedes it. Then \(x_4\) is strictly negative. To justify this in the limit, at the vertical above \(x_4\) there is a positive definite point of the host shell at some finite \(y>0\). The axis point is strictly inside the surviving host disk. Follow the vertical ray to its first exit, which is finite since the reflection center is exterior. The ray before exit stays in the host disk, so its lift in that disk keeps the same affine sign as along the axis even if it crosses an enclosed oval. Just before exit it is in the host shell, avoiding all enclosed closed disks and isolated points. This works also if the inner oval shrank. Since \(P(x_4)=0\), positivity of the first diagonal forces \(x_4<0\).
+
+At that abscissa the determinant as a function of \(t\) is
+\[
+ t(B_0+C t-t^2),\quad B_0=qq''/2-(q')^2,\qquad C=-3x^2-3bx-2 .
+\]
+Here \(q(x_4)\ne0\), and \(B_0(x_4)<0\) by the logarithmic derivative of a real-rooted cubic even with repetitions. Thus \(C(x_4)>0\), forcing \(b>0\). But the second root \(v\) of \(q\) is in \([x_2,x_3]\), and \(C(v)\le0\). Indeed on the open gap each fixed vertical eventually meets the three nested mirror ovals twice each, forcing three negative \(t\)-roots of the original smoothed determinant, whose leading coefficient is negative. Its quadratic coefficient is negative, giving the weak limit inequality on the closed gap. Since \(v\ge-1/\sqrt3\), the inequality \(C(x_4)>0\) implies \(b>\sqrt3\) by minimizing \(u+2/(3u)\) on \(0<u\le1/\sqrt3\). Now \(C\) is strictly decreasing on \([v,x_4]\), a contradiction.
+
+Thus 4 and 5 are \(q\) roots, and 6 a \(P\) root. The shell sign of the host is negative along \((x_3,x_4)\). As in 06-folds the host cannot be \(O\). For each smoothing the vertical over an interior point of the mirror gap misses the original closed disks. Thus a path from this axis segment to the first chord at infinity within the host shell could only approach it through \(x\to+\infty\), where the matrix is positive definite along both open chords in that lift. This contradicts the negative sign. Hence the oval with endpoints 1 and 2 carries the infinity intersections and cannot shrink. The only possible axis singularity is now a double root of \(q\) at \(x_4=x_5\), with \(P\ne0\) there.
+
+## A second smoothing by actual even Hessians
+
+At most four off-axis pairs of nodes occur, since the preliminary smoothing has four pairs of noninvariant ovals. Their abscissas are distinct. Each singularity at \(y\ne0\) gives a multiple positive \(t\)-root at its abscissa, and a cubic cannot have two different multiple roots.
+
+Add a small constant to \(q\) and simultaneously perturb \(P\) by a cubic, both with the same small parameter. These are genuine even potential variations. Choose the nonzero constant with the sign required at the only possible axis node. At each rank-one off-axis node the coefficient \(q+rt\) of the variation of \(P\) is nonzero. Otherwise the mixed entry would vanish, so \(q'+t=0\), and the first diagonal would be nonzero. Stationarity in \(x\) would then require \(q'+3t=0\), impossible. Thus a scalar value for the cubic variation at that abscissa can give the required sign. At a rank-zero node the perturbing matrix is diagonal with the chosen constant as second entry, so the first entry can again prescribe either determinant sign. At most four independent abscissa values are required, hence ordinary cubic interpolation suffices.
+
+The same definite critical-point argument as before now yields a complex smooth Hessian of an even quintic with fourteen affine components. This contradicts 06-folds. The preliminary smoothing was used only to restrict the discrete possibilities so that the second smoothing stays within the potential family.

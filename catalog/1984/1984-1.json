@@ -26,14 +26,25 @@
     "note": "Shapiro identifies the generic singularities for disconjugate equations on an interval with sections of the nontransversality locus of complete flags."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the book’s disconjugacy formulation on a compact interval, Shapiro proves that the generic boundary germs for a fixed number of parameters are precisely generic sections of the locus of flags nontransverse to a fixed flag. This identifies the singularities by a finite-dimensional model. The result was announced before the longer paper.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1990,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "B. Z. Shapiro, Linear differential equations and real flag manifolds, Functional Analysis and Its Applications 23 (1989), 82–83",
+        "url": "https://staff.math.su.se/shapiro/Articles/LinDif.pdf",
+        "locator": "Corollary 12, equality of the two lists for typical families."
+      },
+      {
+        "citation": "B. Z. Shapiro, Spaces of linear differential equations, and flag manifolds, Izv. Akad. Nauk SSSR 54 (1990), English translation Math. USSR-Izv. 36 (1991), 183–197",
+        "url": "https://www.mathnet.ru/eng/im1111",
+        "locator": "§6, Theorem 6.1 and Corollary 6.2, p. 193 of translation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The endpoint flag replaces a family of differential equations by a finite-dimensional incidence problem."
 }

@@ -22,14 +22,20 @@
     "note": "Sevryuk directs the reader to Arnold and Galkin on resonances and to 1984-16 without specifying a complete classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Galkin relates the power governing resonance width to the Fourier spectrum and the translation. His perturbation analysis predicts thin elliptical annuli for typical Mathieu-type resonances, illustrated numerically. I did not verify a theorem classifying all shapes, including degenerate spectra.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. G. Galkin, Phase-locking for maps of a torus: a computer assisted study, Chaos 3 (1993), 73–82",
+        "url": "https://doi.org/10.1063/1.165966",
+        "locator": "Abstract, width exponent, annular prediction and numerical examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The Fourier support offers a way to predict the first nonzero width before computing an entire resonance boundary."
 }

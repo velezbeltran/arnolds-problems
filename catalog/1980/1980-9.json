@@ -27,14 +27,20 @@
     "note": "Chmutov identifies early applications of mixed Hodge structures to real algebraic topology by Arnold and Kharlamov."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ambrosi and Manzaroli bound individual real Betti numbers near a totally real semistable degeneration by cohomology of complexes built from the strata. With extra purity and torsion conditions the rational ranks recover complex Hodge numbers via limiting mixed Hodge theory. The result does not give general estimates for real morsifications or discriminant topology.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Ambrosi and M. Manzaroli, Betti numbers of real semistable degenerations via real logarithmic geometry, arXiv (2022)",
+        "url": "https://arxiv.org/abs/2211.12134",
+        "locator": "Theorem 1.3.1, assumptions (a)–(c), and §1.4.5 on the limiting Hodge structure."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An estimate for individual Betti numbers would distinguish real smoothings with identical Euler characteristics."
 }

@@ -30,14 +30,25 @@
     "note": "Arnold compares Segre’s cubic count with Panov’s single-curve example, and Aicardi derives an index restriction on the types of special points."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Both inequalities can hold on a generic smooth surface as printed. Kazarian and Uribe-Vargas describe a deformed ovaloid with one hyperbolic island, bounded in the simplest transition by a single parabolic curve with two godrons. The example is spherical. It does not answer the narrower question for perturbations of a projective plane suggested by Aicardi’s comment. The date bounds this example only.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2020,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Kazarian and R. Uribe-Vargas, Characteristic points, fundamental cubic form and Euler characteristic of projective surfaces, Mosc. Math. J. 20 (2020), 511–530",
+        "url": "https://doi.org/10.17323/1609-4514-2020-20-3-511-530",
+        "locator": "Example following Corollary 1 and Figure 3, also §2.5, Figure 10."
+      },
+      {
+        "citation": "M. Kazarian and R. Uribe-Vargas, Characteristic Points, Fundamental Cubic Form and Euler Characteristic of Projective Surfaces, preprint (2020)",
+        "url": "https://arxiv.org/pdf/2005.03481",
+        "locator": "p. 3, ovaloid deformation with two positive godrons. The signed count alone in Theorem 1(b) would not suffice."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The topology of the surface matters. The projective-plane deformation problem is a separate target."
 }

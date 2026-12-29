@@ -20,14 +20,20 @@
     "note": "Bogdanov gives a positive answer for k = 2 for smooth planar diffeomorphism germs of finite modality."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogdanov reports a positive answer for squares of smooth real planar germs of finite modality. I found no general result for real or complex germs or circle maps in searches on roots and commuting involutions. The printed equation Cᵏ = id alone allows the identity. The substantive interpretation requires a nontrivial symmetry.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. I. Bogdanov, Factorization of Diffeomorphisms over Phase Portraits of Vector Fields on the Plane, Funct. Anal. Appl. 31 (1997), 126–128",
+        "url": "https://www.mathnet.ru/eng/faa463",
+        "locator": "Planar factorizations, pp. 126–128. The author specifies the application to k = 2 in Arnold’s Problems, p. 249."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The intended order of the symmetry matters even before comparing formal and smooth roots."
 }

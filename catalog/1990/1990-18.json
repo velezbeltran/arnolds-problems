@@ -21,14 +21,20 @@
     "note": "Vassiliev’s comment on 1989-3 gives the wedge S¹ ∨ S² as the homotopy model in degrees six and eight, determining the common π₂."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Hirata and Yamaguchi identify the centered version by deformation retraction and credit Makhlin (1990) with the model S¹ ∨ S² for degrees 6 through 8. The common π₂ is the direct sum of copies of ℤ indexed by ℤ, one sphere per lift in the universal cover. The 1990 attribution agrees with Vassiliev’s comment on p. 491. I could not establish a first public proof date.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1990,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "K. Hirata and K. Yamaguchi, Spaces of polynomials without 3-fold real roots, J. Math. Kyoto Univ. 42 (2002)",
+        "url": "https://doi.org/10.1215/kjm/1250283847",
+        "locator": "Lemmas 2.1 and 2.4, p. 511, centered polynomials and Makhlin’s wedge model."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The unstable second homotopy group retains the action of the fundamental group."
 }

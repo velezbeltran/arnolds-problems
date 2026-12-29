@@ -28,14 +28,20 @@
     "note": "Vassiliev reports failure of smoothness, irreducibility in suitable larger deformations and cohomological stabilization for invariant closed semialgebraic jet conditions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev’s stable irreducibility theorem gives a sufficiently deep deformation in the holomorphic function setting for a fixed finite-multiplicity singularity. This addresses the second question there. It does not extend all three conclusions to arbitrary group actions, caustics and wave fronts, or identify stabilization for complements of arbitrary nonclosed strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V.A. Vassiliev, Stable cohomologies of complements to discriminant manifolds of singularities of holomorphic functions, Russian Mathematical Surveys 42:2 (1987), 307–308",
+        "url": "https://www.mathnet.ru/eng/rm2458",
+        "locator": "§6, theorem on stable irreducibility in versal bases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between removing a stratum and removing its closure affects which jet-space stability theorems apply."
 }

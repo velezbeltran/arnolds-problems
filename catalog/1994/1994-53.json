@@ -1,7 +1,7 @@
 {
   "id": "1994-53",
   "title": "Periodic orbits near a rotation domain",
-  "statement": "Does every boundary point of a maximal holomorphic annulus of irrational rotation admit arbitrarily close periodic points whose whole orbits stay near the boundary, at least generically?",
+  "statement": "For a holomorphic map near the circle analytically conjugate there to an irrational rotation, suppose the maximal rotation annulus and its boundary lie in the domain. Must every boundary point be approached by periodic points with their full orbits arbitrarily near the boundary, at least generically?",
   "topics": [
     "complex dynamics"
   ],
@@ -16,18 +16,29 @@
     "related": [
       "1972-20"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment refers to 1972-20, which discusses counterexamples for nonlinearizable circle maps and for disks. It gives no explicit resolution for a maximal annulus with closure inside the domain."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for materialization of resonances, maximal rotation annuli and nearby periodic orbits found Pérez-Marco’s example without nearby periodic orbits for a nonlinearizable analytic circle map. It lacks the starting analytic annulus. The Siegel disk example cited by Glutsyuk and Sevryuk concerns a different domain. Neither establishes the boundary statement or its generic variant with the entire periodic orbit confined near the boundary.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Pérez-Marco, Sur les dynamiques holomorphes non linéarisables et une conjecture de V. I. Arnold, Annales scientifiques de l’École Normale Supérieure 26 (1993)",
+        "url": "https://doi.org/10.24033/asens.1681",
+        "locator": "Abstract, analytic circle example without local analytic conjugacy."
+      },
+      {
+        "citation": "A. A. Glutsyuk and M. B. Sevryuk, comment on 1972-20, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 269–270, distinct obstructions for linearization, annulus extension and Siegel disks."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Density of periodic points near a boundary would still leave the confinement of their complete orbits to control."
 }

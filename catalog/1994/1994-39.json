@@ -18,18 +18,24 @@
       "1994-41",
       "1994-42"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note traces the conjecture to §3 of Arnold’s 1994 article. It gives no decision procedure or impossibility result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Arnold’s analytic solvability conjecture and algorithms for polynomial vector fields found algorithms for planar rational first integrals with a supplied degree bound. This restricts the integral as well as the field. It neither decides unrestricted integrability nor proves impossibility under the operations of 1994-38.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Bostan, G. Chèze, T. Cluzeau and J.-A. Weil, Efficient Algorithms for Computing Rational First Integrals and Darboux Polynomials of Planar Polynomial Vector Fields, arXiv version, 2013",
+        "url": "https://arxiv.org/abs/1310.2778",
+        "locator": "Abstract, distinction between field degree d and integral degree bound N."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The distinction between the degree of a vector field and a bound on its integrals is essential for interpreting algorithmic results."
 }

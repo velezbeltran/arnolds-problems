@@ -10,18 +10,24 @@
     "page": 133,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement extends the projective comparison to affine and spatial versions without giving estimates."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For affine arrangements Felsner, Pilz and Schnider contrast 2^Θ(n log n) line types with 2^Θ(n²) types even for approaching pseudolines, which cross pairwise once. This establishes a growth gap in a restricted model. Generic projective noncontractible circles in the statement have no one-crossing condition. The unrestricted projective comparison, prescribed intersection counts for other affine embeddings and spatial knotting bounds require separate treatment.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Felsner, A. Pilz and P. Schnider, Arrangements of Approaching Pseudo-Lines, arXiv version (2020)",
+        "url": "https://arxiv.org/abs/2001.08419",
+        "locator": "Abstract and introduction, affine definition and comparison of numbers of isomorphism classes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Fixing pairwise intersection numbers separates stretchability from complexity caused by repeated crossings."
 }

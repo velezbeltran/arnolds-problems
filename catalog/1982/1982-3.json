@@ -9,18 +9,24 @@
     "page": 47,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement does not specify the map class or give a liftability test."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Houston and Littlestone give generators of the liftable analytic vector fields for stable complex corank-one maps from dimension n to n+1. For minimal cross caps the generators span the fields tangent to the image. This gives a target-side description in a specific class, leaving general singular maps and the diffeomorphism question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Houston and D. Littlestone, Vector fields liftable over corank 1 stable maps, arXiv preprint (2009)",
+        "url": "https://arxiv.org/abs/0905.0556",
+        "locator": "Corollary 3.7 and §4, tangent generators and liftability."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The cross-cap generators provide a test case for comparing infinitesimal liftability with lifting a full group of target symmetries."
 }

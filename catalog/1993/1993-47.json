@@ -17,18 +17,29 @@
     "related": [
       "1992-1"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note refers to 1992-1. Gusein-Zade’s comment there concerns removal by a function perturbation, which does not settle existence of a general embedded Lagrangian filling."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For analytic plane germs the index-zero case corresponds to one real branch. Proskurnin records Gusein-Zade’s existence of deformations with no real critical points there. This gives the local removal case relevant to fillings by graphs of differentials, as discussed at 1992-1. Seigneur’s preprint treats extensions without critical points for Morse boundary data. Neither source decides general embedded Lagrangian fillings that may fail to project as graphs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Proskurnin, Minimal morsifications for functions of two real variables, Chebyshevskii Sbornik 21 (2020), 381–387",
+        "url": "https://doi.org/10.22405/2226-8383-2020-21-1-381-387",
+        "locator": "§1, index formula and paragraph after Definition 1 citing [2,3] for one real branch."
+      },
+      {
+        "citation": "V. Seigneur, Extending functions from a neighborhood of the sphere to the ball, preprint (2018)",
+        "url": "https://arxiv.org/abs/1805.06840",
+        "locator": "Abstract on necessary conditions for extending a function germ without critical points."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The graph condition forces a filling to come from an extension of the function. An embedded filling could have singular projection."
 }

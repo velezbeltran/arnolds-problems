@@ -20,14 +20,20 @@
     "note": "Vassiliev’s comment on 1972-13 gives the semiquasihomogeneous formula and the two-variable Newton result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Böhm, Marais and Pfister identify modality with the number of regular-basis monomials on or above the nondegenerate Newton boundary in two variables. They also give a lattice count for convenient series. This includes plane semiquasihomogeneous examples but does not verify the general higher-dimensional formula.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Böhm, M.S. Marais and G. Pfister, Classification of Complex Singularities with Non-Degenerate Newton Boundary, arXiv version (2020)",
+        "url": "https://arxiv.org/abs/2010.10185",
+        "locator": "Theorems 3.7 and 3.10 with Definition 3.8, and Theorem 6.1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The role of the filtration in choosing a regular basis is essential to interpreting the count."
 }

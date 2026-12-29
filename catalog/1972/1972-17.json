@@ -24,14 +24,25 @@
     "note": "Sevryuk’s comment on 1972-33 credits Conley and Zehnder with both multiplicity and distinct-point bounds for standard symplectic tori."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For the standard torus the center condition gives the Hamiltonian case of Conley and Zehnder. In dimension two the general lower bound is three distinct points and the nondegenerate bound is four. If there are only three, at least one is degenerate, giving four with the usual multiplicity convention. Publication gives an upper bound on the date.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1983,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "C. Conley and E. Zehnder, The Birkhoff-Lewis fixed point theorem and a conjecture of V. I. Arnold, Invent. Math. 73 (1983), 33–49",
+        "url": "https://doi.org/10.1007/BF01393824",
+        "locator": "Torus fixed point theorem specialized to n = 1."
+      },
+      {
+        "citation": "E. Zehnder, The beginnings of symplectic topology in Bochum in the early eighties, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1906.08618",
+        "locator": "pp. 13–14, cup-length and nondegenerate critical point counts."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The gap between the two lower bounds records exactly where degeneracy can reduce the number of distinct fixed points."
 }

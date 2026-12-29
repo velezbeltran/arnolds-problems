@@ -1,0 +1,24 @@
+[1983-5](../../../catalog/1983/1983-5.json) · 2026-12-29 UTC · Integrated draft audit
+
+I checked §§6, 8.5 and Appendix A of `max-staged.tex`, SHA-256 `57dca4e84c698ca1afd84478c4ee7bcb77025a60e071a4a11f0e6a6b3521c618`, including the planar counting convention, weighted quintic seed and flag base case. **No material objection in this scope.** The arbitrary-dimensional construction is a lower bound without full reality. The ternary quartic gives thirteen against a ceiling of fourteen. See [earlier audit](03-three.md) for scan locations.
+
+### Odd layers
+
+* Exact rational substitution reproduces the eight sign triples of the inner quintic. At the second cubic seed point the determinant stays positive even at $n=5$, since $375/2-900/5=15/2$. The transformed second-layer determinant is $-n b_0 y^{2n-1} B_0' J'/M$, so both branches use the positive derivative test, including negative $y$. At $-M/(6c)$ the radial ratio tends to $2/3$ and $J'/M$ tends to $1/3-1/n>0$.
+* The single-pair determinant is $zA'$ times the total derivative of the radial equation, with prefactor $-t^{2j}L$. The limiting roots work since $n\ge 2j+3$ implies $0<k_0r-n<n$. For a split pair only the $1/h$ scale root is needed. At both paired scales the discarded middle terms are of order $\sqrt a$ after normalization. Both small-radial peak exponents are positive even for $j=1$. For each escaping peak a positive bracket bounds $s$ above and bounds $u$ by a positive power of $s$ times a constant. Thus the product vanishes uniformly toward either axis within its positive region.
+* The change $v=-1/t$ takes the central middle term to $h v^{j+2}(v-1/c)$. At scale $a$ its normalized exponent is $j+2-n/2=1/2$. At scale $\ell$ the opposite middle term has angular order at least $j+3$, while at scale $\mu$ the opposite contribution has order above $r/2$. The factors $d_0,d_1$ are the required geometric means. Central neighborhoods avoid both chart axes, and the two small-$v$ scales separate even if an old witness has $v=0$.
+* The combined total is $2(n-3)+2+4=2n$. Weighted gluing leaves the degree-$n$ form unchanged since every such monomial has weight at least $n(n-2)$. The next block recovers the positive lower power by $y=-X$ with $N$ odd. Each split costs one witness for two more real directions. After perturbation the witnesses saturate the §1 index and Bézout bounds, forcing full reality and no minima.
+
+### Ternary quartic
+
+The leading term is two negative squares and $-\eta u^4/4$, strictly negative off zero. In squared active variables the Hessian block is negative definite. In the one-active cases the reduced maxima near the simple roots have opposite unused Hessian signs because $T'>0$ there and the quadratic has opposite slopes. At the vertex the reduced minimum precludes a maximum and the unused entry stays nonzero. On the axis $2u-S'=u+1>0$ near either endpoint, giving both unused signs equal to the sign of $u$. At the middle root they remain negative for small $\tau$ then $\eta$. Thus the strata supply $12+6+6+3=27$ Morse points and $8+2+2+1=13$ maxima.
+
+### Higher-dimensional flags
+
+Differentiating $q_N$ gives the compatible diagonal polynomials. The constrained Hessian factor is $-q_j''/((j-1)q_j')$. Every root beyond the first has a positive reciprocal difference sum for sufficiently separated scales. A zero-dimensional block is vacuous at $j=1$ or $l=0$.
+
+The split plane base gives $m$ positive restricted maxima after scaling by interlacing. Euler gives the positive transverse derivative and a far right point gives the negative derivative at $F_0$. In later dimensions the sign at the origin follows from positive factors and positive $x_1$ derivatives before squaring. The $k=N,j=1$ graph projects regularly onto all preceding coordinates and the old maxima have $u_{N-1}\ne0$.
+
+Otherwise the reciprocal factors $\lambda_i^sD_i$ cancel against those in $r_i^0$, giving the same negative leading product $t p u_l$ even at $l=0$. A subset $J$ in the divided equation contributes an extra power $\epsilon^{|J\setminus I|}$ at fixed $t$, ensuring smooth convergence near the chosen roots. Mixed Hessian entries have order $\epsilon$, so the normal Schur correction is only order $\epsilon^2$. A further negative direction comes from $Q$ for small $\tau$. Distinct intersections separate at fixed $t$ by nonvanishing outside factors and the selected roots within each separate at scale $\epsilon$.
+
+At fixed positive $t$ the divided systems remain smooth with the next coordinate as parameter. The critical value divided by $\tau$ extends smoothly since $Q=O(\tau)$ there. Interpolation gives the sign $(-1)^j$ in the dominant moving coordinate and $(-1)^{k+1}$ in the height. No uniform parameter estimate in $t$ is needed. Exact recursion gives $b_2,b_3,b_4,b_5=3/8,7/24,85/384,161/960$ respectively. Adding $2^{-n-1}$ gives all four printed coefficients. The odd-degree perturbation preserves the selected Morse maxima.

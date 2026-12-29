@@ -10,18 +10,24 @@
     "page": 118,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 118 conjectures undecidability and speculates about modeling knot equivalence. It gives no reduction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Chmutov, Goryunov and Murakami give a HOMFLY invariant unchanged under regular homotopies avoiding direct self-tangency. Distinct values obstruct a path. Searches for a decision algorithm and for complete invariants of such immersions did not establish a converse or prove undecidability.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Chmutov, V. Goryunov and H. Murakami, Regular Legendrian knots and the HOMFLY polynomial of immersed plane curves, Math. Ann. 317 (2000), 389–413",
+        "url": "https://doi.org/10.1007/s002080000057",
+        "locator": "§3.1 and Theorem 3.2, definition and construction of a J⁺-type invariant."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An effective obstruction would decide equivalence only if the surviving cases could also be certified."
 }

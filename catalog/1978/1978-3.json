@@ -23,14 +23,20 @@
     "note": "Sevryuk credits Landis with computing the indices for typical integrable systems of up to three degrees of freedom."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Landis computes steepness indices for classes of tangencies of regular level sets. Generically k₁ ≤ 2n − 1 and for n = 3 also k₂ ≤ 4, with sharp examples. This addresses the low-dimensional calculation. It does not provide the requested stratification in general dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. E. Landis, Tangential singularities, Funct. Anal. Appl. 15 (1981), 103–114",
+        "url": "https://www.mathnet.ru/eng/faa1709",
+        "locator": "Introduction, Theorem 5.5 and §6 on level-set tangencies and the first two steepness indices."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Sharp indices quantify how degeneracies of integrable Hamiltonians affect stability times."
 }

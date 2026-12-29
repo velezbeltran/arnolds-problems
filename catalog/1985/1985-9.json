@@ -10,18 +10,24 @@
     "page": 56,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Arnold reports that the ordinary swallowtail in ℂ³ has been treated. The general rank prescription and classification remain unspecified."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Cadman, Mond and van Straten compute the rank of the period symplectic form on the logarithmic tangent space for irreducible plane curves as twice the drop in δ. The Severi strata are coisotropic, with the δ-constant locus Lagrangian. This handles part of (a) for that form. It gives no classification in (b) of all Poisson structures with specified ranks.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Cadman, D. Mond and D. van Straten, Logarithmic vector fields and the Severi strata in the discriminant, preprint (2016)",
+        "url": "https://arxiv.org/pdf/1609.09305",
+        "locator": "Theorem 5.1 and the ensuing coisotropy argument, pp. 11–12."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The rank formula provides explicit test data for classification on the A₂ₖ series."
 }

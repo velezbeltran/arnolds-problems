@@ -26,14 +26,25 @@
     "note": "Glutsyuk and Sevryuk report Herman’s linearization result and Pérez-Marco’s counterexamples to universal periodic-orbit obstructions, with genericity questions remaining."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The Herman–Yoccoz theorem gives smooth conjugacy for Diophantine rotation numbers, a full-measure set. Pérez-Marco constructs a nonlinearizable analytic circle diffeomorphism with no complex periodic orbits in its analytic extension. This rules out a necessary periodic-orbit obstruction to linearization. The cited results do not settle both extension questions for maximal rotation annuli and Siegel disks.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J.-C. Yoccoz, Centralisateurs et conjugaison différentiable des difféomorphismes du cercle, Astérisque 231 (1995), 89–242",
+        "url": "https://www.numdam.org/item/AST_1995__231__89_0/",
+        "locator": "PDF p. 38, discussion of the Herman theorem and its Diophantine extension."
+      },
+      {
+        "citation": "R. Pérez-Marco, Sur les dynamiques holomorphes non linéarisables et une conjecture de V. I. Arnold, Ann. Sci. ENS 26 (1993)",
+        "url": "https://doi.org/10.24033/asens.1681",
+        "locator": "Abstract, circle counterexample and separate local germ result."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Periodic orbits near a maximal linearization domain probe a different obstruction from local nonlinearity at the center."
 }

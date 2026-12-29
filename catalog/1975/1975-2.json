@@ -9,18 +9,29 @@
     "page": 21,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks separately about the diagram, quasihomogeneous exponents and face terms. It gives no reconstruction rule."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For plane germs admitting a normalized nondegenerate representative, branch characteristic exponents and intersection numbers recover the normalized Newton polygon up to exchanging variables. For a given weighted homogeneous complex polynomial of order at least three with an isolated singularity, the normalized weights are unique. Neither result recovers arbitrary face coefficients or a higher-dimensional diagram independently of coordinates.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Böhm, M. S. Marais and G. Pfister, Classification of Complex Singularities with Non-Degenerate Newton Boundary, preprint (2020)",
+        "url": "https://arxiv.org/pdf/2010.10185",
+        "locator": "Remark 3.29, p. 13, uniqueness under normalization."
+      },
+      {
+        "citation": "S. Brzostowski and T. Krasiński, Isolated homogeneous and semi-homogeneous hypersurface singularities, XXXVII Conference on Analytic and Algebraic Geometry, Łódź (2016)",
+        "url": "https://dspace.uni.lodz.pl/bitstream/handle/11089/16405/Spodzieja%20i%20in._Materia%C5%82y%20na%20XXXVII%20Konferencj%C4%99.pdf?isAllowed=y&sequence=1",
+        "locator": "§2, Proposition 1, pp. 12–13, uniqueness of weights for the specified representative."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "One must distinguish the diagram in chosen coordinates from an invariant of the right-equivalence class."
 }

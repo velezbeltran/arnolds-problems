@@ -9,18 +9,24 @@
     "page": 17,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The italic note identifies semicontinuity of the spectrum and bounds on Morse points as consequences of this line of inquiry. It gives no coexistence criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Steenbrink bounds the combined spectral counts of isolated hypersurface singularities arising in a deformation by those of the original singularity on each interval (t,t+1]. This gives necessary restrictions, without deciding which lists can occur or how to distribute them among distinct critical values.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. H. M. Steenbrink, Semicontinuity of the singularity spectrum, Invent. Math. 79 (1985), 557–565",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf",
+        "locator": "Theorem 2.4, p. 562, on half-open intervals."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The spectral inequalities can screen proposed configurations before one attempts to realize them on specified fibres."
 }

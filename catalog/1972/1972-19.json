@@ -9,18 +9,29 @@
     "page": 13,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question repeats the density issue defined in 1971-5. Neither statement supplies a result or has a separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes in the smooth topology of 1971-5. Kozlovski, Shen and van Strien give density of hyperbolicity for all circle maps, including C∞, and specify the additional generic condition of disjoint critical orbits after taking nondegenerate critical points for structural stability. The theorem appears in their August 2004 preprint, before the 2007 publication. Earlier precedence is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "O. Kozlovski, W. Shen and S. van Strien, Density of hyperbolicity in dimension one, preprint (5 August 2004)",
+        "url": "https://www.ma.imperial.ac.uk/~svanstri/Files/axioma30july.pdf",
+        "locator": "p. 1, Theorem 2 and no-cycle qualification."
+      },
+      {
+        "citation": "O. Kozlovski, W. Shen and S. van Strien, Density of hyperbolicity in dimension one, Annals of Mathematics 166 (2007), 145–182",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n1-p04.pdf",
+        "locator": "§1, Theorem 2 and structural stability criterion before it."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Critical orbits distinguish the endomorphism problem from the diffeomorphism case."
 }

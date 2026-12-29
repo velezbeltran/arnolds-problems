@@ -21,14 +21,20 @@
     "note": "Gusein-Zade and A’Campo obtain real morsifications for plane germs whose zero curve has no conjugate pairs of nonreal branches."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Portilla Cuadrado’s 2026 preprint claims real morsifications for all reduced real plane curve germs, including conjugate nonreal branches excluded from the book’s result. It requires all critical points to be real and Morse, with the saddles at level zero. The theorem does not cover general functions of three or more variables.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Portilla Cuadrado, Real morsifications via the trace map, arXiv preprint (2026)",
+        "url": "https://arxiv.org/pdf/2608.07212",
+        "locator": "Definition preceding Theorem A and Theorem A, p. 1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The plane argument exploits branches of the normalization. Higher-dimensional singularities lack that curve decomposition."
 }

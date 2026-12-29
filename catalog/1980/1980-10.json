@@ -1,7 +1,7 @@
 {
   "id": "1980-10",
   "title": "Hodge methods for superpositions",
-  "statement": "Use information about the dimensions of cycles encoded in mixed Hodge structures to study superpositions of functions.",
+  "statement": "Apply mixed Hodge structures to superposition problems by studying how the dimension of a smooth algebraic cycle is reflected in the classes it produces, for instance on a graph, a discriminant or its complement.",
   "topics": [
     "Hodge theory",
     "algebraic geometry"
@@ -15,18 +15,34 @@
       "1979-10",
       "1985-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "On p. 42 the dimension of an originating cycle motivates a method. The graph, discriminant and complement are suggested settings. The book gives no application under this number."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Némethi and Steenbrink give a local application to p ∘ φ. For an abelian covering φ of a plane germ by a normal surface, the variation off the branch curve has type (0,0). Contributions supported on its punctured branches have type (1,1) and enter the spectral-pair formula as Tate twists of monodromy invariants. This separates contributions from strata of different dimensions in one composition problem. It does not recover the dimension of an arbitrary smooth cycle from its class or give an obstruction to superposition by fewer variables. The braid-group argument cited via Zusmanovich concerns complete superpositions and supplies no such Hodge criterion.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Némethi and J. H. M. Steenbrink, Spectral Pairs, Mixed Hodge Modules, and Series of Plane Curve Singularities, New York Journal of Mathematics 1 (1995), 149–177",
+        "url": "https://nyjm.albany.edu/j/1995/1-10.pdf",
+        "locator": "§6.1, pp. 162–164, especially Proposition 6.1 and Examples 6.2–6.3 on ramified abelian coverings."
+      },
+      {
+        "citation": "J. Wolfson, Tschirnhaus transformations after Hilbert, arXiv:2001.06515v2 (2021)",
+        "url": "https://arxiv.org/pdf/2001.06515v2#page=42",
+        "locator": "P. 42, footnotes 12–14. The five numbers are grouped in a historical note. The following discussion distinguishes restrictions on division."
+      },
+      {
+        "citation": "P. Zusmanovich, On the last question of Stefan Banach, arXiv:1408.2982v6 (2018)",
+        "url": "https://arxiv.org/pdf/1408.2982v6#page=6",
+        "locator": "P. 6, item (iii), and p. 10, [Nap]. The braid-group observation refers back to Napolitano’s comment on complete superpositions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The branch-curve calculation gives a concrete test of how much information about support survives when classes from several strata enter the same cohomology group."
 }

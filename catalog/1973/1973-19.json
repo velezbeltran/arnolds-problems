@@ -21,14 +21,25 @@
     "note": "Vassiliev cites A’Campo’s obstruction to two critical values for nonsimple complex singularities and gives a real obstruction even for a simple type."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev attributes the obstruction to exactly two values for nonsimple complex germs to A’Campo, giving a negative answer to universal realization. He also records the real D⁺₂ₖ obstruction when all critical points must be real. His later discussion distinguishes collisions that preserve Morse points from those producing a degenerate point. I found no general formula for the real minimum.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, comment on 1973-19, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 300, two-value obstruction and reference [1] to A’Campo, ICM Vancouver, pp. 395–404."
+      },
+      {
+        "citation": "V. A. Vassiliev, A Few Problems on Monodromy and Discriminants, Arnold Math. J. 1 (2015), 201–209",
+        "url": "https://armj.math.stonybrook.edu/pdf-Springer-final/015-0011-9.pdf",
+        "locator": "Pages 203–204, Problems 1C and discussion of collisions of neighboring real critical values."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The real forms of a single complex type provide a test of how reality constraints change the minimum number of critical levels."
 }

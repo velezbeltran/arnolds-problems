@@ -10,18 +10,24 @@
     "page": 89,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement cites Dax’s 1992 note and asks whether its classification is covered by existing diagram theory. It gives no comparison of equivalence relations."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching Dax’s French title and normal singular points located references to his 1992 note. Nakai treats several equivalences for convergent diagrams of smooth map germs. I could not verify which changes of the distinguished subspaces Dax allows, or identify his classification of maps of pairs with one of these diagram equivalences.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Nakai, Nice dimensions for the I₀ equivalence relation of diagrams of map germs, Pacific Journal of Mathematics 147 (1991)",
+        "url": "https://msp.org/pjm/1991/147-2/pjm-v147-n2-p10-s.pdf",
+        "locator": "Abstract and introduction, different notions of equivalence for convergent diagrams of smooth germs."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Whether the inclusion maps may vary determines which diagram equivalences can preserve Dax’s data."
 }

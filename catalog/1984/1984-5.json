@@ -19,14 +19,20 @@
     "note": "The editorial calculation locates cubic tangency but gives no uniform cycle bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for uniform cyclicity of products of circle involutions from parabolic level sets found results on perturbations of rotations. Kozlovski counts attracting cycles for a different class of families. I found no estimate covering all periodic trajectories uniformly in the parameter a of the stated correspondences.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory Dynam. Systems 33 (2013), 1502–1518",
+        "url": "https://wrap.warwick.ac.uk/id/eprint/56897/1/WRAP_Kozlovski_-ETS-ETS33_05-S0143385713000242a.pdf",
+        "locator": "§§1–2 and Theorem A, perturbations of rotations and attracting cycles."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The cubic tangency threshold is a natural place to test whether cycles accumulate as the circle maps degenerate."
 }

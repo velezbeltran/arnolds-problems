@@ -12,18 +12,29 @@
     "related": [
       "1999-2"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The two parts ask for resolution graphs and a test for moduli. No examples are worked out beyond the suggestion of marked points on a projective line."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Cabral, Neto and Silva construct plane resolution graphs from the Puiseux data of the branches. Stevens classifies simple parametrizations using a deformation convention allowing larger ambient space, with semigroup notation for monomial examples. These provide a plane procedure and a list of inputs. I found no corresponding graph inventory in arbitrary ambient dimension, criterion for semigroup determination of the analytic type, or equivalence of curve and resolution moduli.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Cabral, O. Neto and P. C. Silva, On the Resolution Graph of a Plane Curve, preprint (2014)",
+        "url": "https://arxiv.org/abs/1409.3948",
+        "locator": "Introduction and §2, especially Theorem 2.1 on the change in Puiseux data under blowup."
+      },
+      {
+        "citation": "J. Stevens, Simple curve singularities, preprint (2013)",
+        "url": "https://arxiv.org/abs/1306.4612",
+        "locator": "Introduction, notation preceding Theorem 3.1 and that theorem’s classification of parametrizations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The positions of marked points on exceptional components can retain data lost in the incidence graph."
 }

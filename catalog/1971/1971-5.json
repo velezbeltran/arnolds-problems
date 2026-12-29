@@ -9,18 +9,29 @@
     "page": 11,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement defines stability by conjugacy under perturbations with derivatives. It gives no density result and has no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Kozlovski, Shen and van Strien prove density of hyperbolic circle endomorphisms including in the smooth topology. Within this open class one can perturb to nondegenerate critical points with disjoint critical orbits, where the structural stability criterion applies. Their manuscript is dated August 2004, before the 2007 publication. I did not establish priority within 2004.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "O. Kozlovski, W. Shen and S. van Strien, Density of hyperbolicity in dimension one, manuscript dated 5 August 2004",
+        "url": "https://www.ma.imperial.ac.uk/~svanstri/Files/axioma30july.pdf",
+        "locator": "Theorem 2, including circle maps."
+      },
+      {
+        "citation": "O. Kozlovski, W. Shen and S. van Strien, Density of hyperbolicity in dimension one, Annals of Mathematics 166 (2007), 145–182",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n1-p04.pdf",
+        "locator": "Theorem 2 with k = ∞ and the no-cycle criterion preceding it."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Allowing folds makes density for diffeomorphisms alone insufficient."
 }

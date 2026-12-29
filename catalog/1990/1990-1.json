@@ -1,7 +1,7 @@
 {
   "id": "1990-1",
   "title": "Growth of local intersection multiplicity",
-  "statement": "For a finite holomorphic germ at the origin of ℂ², are finite intersection multiplicities of iterated curve germs with a fixed curve bounded exponentially?",
+  "statement": "Let A be a finite holomorphic germ fixing 0 in ℂ² and X,Y complex lines or curve germs through 0. If every intersection multiplicity of AⁿX with Y is finite, must they be bounded exponentially in n?",
   "topics": [
     "complex dynamics",
     "singularity theory"
@@ -18,18 +18,29 @@
       "1971-9",
       "1988-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment points to the 1993 formulation and 1988-6. Sevryuk distinguishes the local question from global component counts without giving a verdict here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
-    "first_resolution_year": null,
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Gignac’s finite map (x,y) ↦ (x²−y⁴,y⁴) admits holomorphic curve germs with all intersection multiplicities finite and exceeding any prescribed growth function along a subsequence. This refutes the bound for curves, which suffice for the printed claim. The 2012 preprint already contains the counterexample published in 2014.",
+    "first_resolution_year": 2012,
     "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, preprint (2012)",
+        "url": "https://arxiv.org/abs/1212.5272v1",
+        "locator": "Main Theorem, p. 1, arbitrary subsequential growth for one fixed polynomial map."
+      },
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, Math. Res. Lett. 21 (2014), 713–731",
+        "url": "https://www.intlpress.com/site/pub/files/_fulltext/journals/mrl/2014/0021/0004/MRL-2014-0021-0004-a007.pdf",
+        "locator": "Theorem A, p. 713, holomorphic curve germs with all multiplicities finite."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A restriction to straight lines is stronger than the curve-germ counterexample and would test the role of nonlinear contact."
 }

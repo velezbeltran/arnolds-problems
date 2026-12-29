@@ -10,18 +10,24 @@
     "page": 9,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies completely split curves and analogous hypersurfaces but gives no group calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the nodal interpretation, duality identifies unordered distinct lines without triple concurrency with unordered points having no collinear triple. Das and O’Connor’s preprint gives rational cohomology for five and six points, hence rational homology ranks. This leaves fundamental groups, integral homology in general, other allowed singularities and higher dimensions unaccounted for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Das and B. O’Connor, Configurations of noncollinear points in the projective plane, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1904.11409",
+        "locator": "Corollary 1.2 computes the unordered spaces B₅ and B₆."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Duality makes the no-triple-point case accessible through configuration spaces."
 }

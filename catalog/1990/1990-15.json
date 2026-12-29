@@ -10,18 +10,24 @@
     "page": 75,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The contact structure and first Pontryagin class are suggested ingredients for a formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for a link integral via Chern–Simons forms, signature defects and eta invariants found Klein’s calculation on a quasihomogeneous Milnor fibration. It computes a spectral invariant on the fibration from fibre data. I found no verified expression for the fibre signature as an integral on the three-dimensional link itself.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Klein, The Eta invariant on the Milnor fibration of a quasihomogeneous polynomial, arXiv preprint (2011, revised 2012)",
+        "url": "https://arxiv.org/abs/1101.1371",
+        "locator": "Abstract, manifold carrying the odd signature operator and required data."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A boundary formula would need to account for any dependence on a framing or on additional spectral data."
 }

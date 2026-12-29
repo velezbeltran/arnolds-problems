@@ -1,0 +1,601 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\Disc}{\mathcal D}
+\newcommand{\Herm}{\operatorname{Herm}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\tr}{\operatorname{tr}}
+\title{How many squares does an eigenvalue discriminant require?\\
+\large The codimension question for three matrix spaces}
+\author{Research note for \texttt{catalog/1988/1988-24.json}}
+\date{29 December 2026 \quad Candidate proof}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The proposed two, three and five squares suffice in size two and
+fail in every larger size. This holds for polynomials and power
+series at the zero matrix. A restriction to arrow matrices and
+the parity of the degree of a sphere map give a short obstruction.
+In size three we obtain the exact lengths five, seven and thirteen
+respectively. For real symmetric matrices of size four the exact
+length is also five.
+We give a growing lower bound by varying a double eigenspace,
+and determine at which matrices the proposed number suffices
+for local series. This includes exact local lengths for every
+pattern of simple and double eigenvalues.
+\end{abstract}
+
+\section{The question and the answer}
+
+Let $\F=\R,\C,\HH$, let $d=\dim_\R\F=1,2,4$ respectively, and
+write $V_n=\Herm_n(\F)$, viewed as a real vector space. For
+$A\in V_n$ let
+\[
+ \Disc_n(A)=\prod_{1\le i<j\le n}(\lambda_i-\lambda_j)^2,
+\]
+where the $\lambda_i$ are the $n$ real eigenvalues over $\F$,
+counted with their $\F$-multiplicities. The length of a sum of
+squares is its number of real squares. The question on p.~67
+of \cite{Book} asks whether the discriminant admits the length
+suggested by the codimension of the repeated-eigenvalue locus.
+Write $P(m)$ for the smallest power of two at least $m$.
+
+\begin{theorem}\label{main}
+For $n\ge2$ that codimension is $d+1$. The minimum polynomial
+length equals the minimum length for formal or convergent real
+power series at the origin. Denoting it by $\ell_\F(n)$, we have
+\[
+ \ell_\F(2)=d+1,\qquad \ell_\F(n)\ge 1+d(P(n)-1).
+\]
+In particular the requested lengths fail for all $n\ge3$.
+For $n=1$ the empty product is $1$, with no repeated-eigenvalue
+locus.
+\end{theorem}
+
+\begin{theorem}\label{local}
+At an arbitrary base matrix let $m$ be the greatest multiplicity,
+and $s$ the number of distinct eigenvalues of multiplicity at least
+two. The minimum local length is identical for formal series,
+real analytic germs and smooth germs. It is
+\[
+\begin{array}{c|c}
+\text{pattern}&\text{minimum local length}\\ \hline
+m=1&1\\
+m=2,\ s=1&d+1\\
+m=2,\ s\ge2&2d
+\end{array}
+\]
+and when $m\ge3$ it is at least $1+d(P(m)-1)$,
+improved to $dP(m)$ if $s\ge2$.
+\end{theorem}
+
+Consequently length at most the codimension is possible locally
+exactly when all multiplicities are at most two and, for $\C$ or
+$\HH$, at most one eigenvalue is double. Zero summands allow
+padding to the stated length. Any global real analytic formula
+must in particular work at zero.
+
+\paragraph{Conventions.}
+On the right quaternionic space $\HH^n$ take $\mathrm{SU}(2)$
+in the question to act by simultaneous multiplication by unit
+quaternions on the right (use inverses for a left group action).
+An invariant real quadratic form has a real self-adjoint operator
+commuting with these multiplications by polarization. This is
+precisely a right-linear Hermitian operator, since its real
+adjoint agrees with the quaternionic adjoint. The left module
+convention is equivalent by conjugation. Taking the ordinary
+real characteristic polynomial in the complex or quaternionic
+case would repeat each eigenvalue $d$ times and make its usual
+discriminant identically zero.
+
+The spectral theorem here also follows by maximizing the real
+Rayleigh quotient on the unit sphere and taking the orthogonal
+complement of the resulting $\F$-eigenline, inductively.
+With inner product $\langle A,B\rangle=\operatorname{Re}\tr(AB)$,
+the Gram determinant of $I,A,\ldots,A^{n-1}$ equals $\Disc_n$:
+on a diagonal matrix it is the squared Vandermonde determinant,
+and the inner product is invariant by cyclicity of the real
+trace. In an orthonormal basis the squared maximal minors give
+a polynomial sum of squares by Cauchy--Binet, with at most
+$\binom{\dim_\R V_n-1}{n-1}$ terms by starting the basis with
+$I/\sqrt n$. Thus the question is one of length.
+
+\section{Reduction to clusters}
+
+Let the distinct eigenvalues of the base matrix be $\alpha_i$
+with multiplicities $m_i$. After diagonalization, analytic
+coordinates near it are the entries of the $X_i\in V_{m_i}$
+and of an off-block-diagonal skew-adjoint matrix $K$, via
+\[
+ (K,(X_i))\longmapsto
+ \exp(K)\operatorname{diag}(\alpha_i I+X_i)\exp(-K).
+\]
+The differential is the identity on the block variables, and
+on block $ij$ sends $K_{ij}$ to $(\alpha_j-\alpha_i)K_{ij}$.
+This proves the coordinate assertion by the inverse function
+theorem. The stratum of this multiplicity type is locally the
+condition that each $X_i$ be scalar, since the clusters stay
+separate. Its real codimension is
+$\sum_i(m_i-1+d\binom{m_i}{2})$, minimized for a single double
+eigenvalue among repeated spectra.
+
+In these coordinates
+\[
+ \Disc_n=U^2\prod_i\Disc_{m_i}(X_i),
+\]
+where $U$ is an analytic unit, the product of the cross-cluster
+differences in fixed block order. Indeed this is separately
+symmetric in the eigenvalues of each block, hence polynomial
+in their power sums by Newton's identities, and these are real
+traces of powers. Dividing by the unit and setting $K=0$ reduces
+the length problem to the homogeneous product
+$D=\prod_i\Disc_{m_i}$ in independent variables.
+
+\begin{lemma}\label{initial}
+For a nonzero homogeneous real polynomial $D$ of degree $2h$,
+its formal sum-of-squares length at zero equals its polynomial
+length. Moreover one can use homogeneous summands of degree $h$.
+\end{lemma}
+\begin{proof}
+Take the least order $k$ among the series in a representation.
+Their degree-$k$ parts have nonzero sum of squares as at least
+one is nonzero and all coefficients are real. Hence $k=h$,
+and this sum of squares equals $D$. Conversely polynomials
+provide convergent series.
+\end{proof}
+
+The lemma and the analytic changes of coordinates prove the
+three local categories agree, since taking Taylor expansions
+also sends smooth identities to formal ones. They identify the
+local length exactly with the polynomial length of $D$. Fixing
+all but one block at simple spectra bounds this below by the
+length of that block. Within a block of size $m$ we can also
+pass to a smaller size $k\le m$: restrict to
+$\operatorname{diag}(X,c_{k+1},\ldots,c_m)$ with distinct
+nonzero real constants and take the lowest homogeneous terms
+at $X=0$. The nonzero factor multiplying $\Disc_k$ in that
+degree is a positive constant. In particular lengths are
+nondecreasing in size.
+
+\section{A short obstruction already in size three}
+
+In size two the expression
+\[
+ \Disc_2\begin{pmatrix}r&z\\\bar z&s\end{pmatrix}
+ =(r-s)^2+4|z|^2
+\]
+has length $d+1$ by the rank of the quadratic form and
+Lemma~\ref{initial}. For size three use the family
+\[
+ A=\begin{pmatrix}0_{2\times2}&u\\u^*&t\end{pmatrix},
+ \qquad u\in\F^2,\quad t\in\R .
+\]
+Its eigenvalues are zero and the two roots of
+$z^2-tz-|u|^2$, so $\Disc_3(A)=|u|^4(t^2+4|u|^2)$.
+A vector of cubic summands must have the form $tQ(u)+C(u)$,
+since a higher power of $t$ cannot cancel in a real sum of
+squares. Thus on $S^{2d-1}$, $Q$ and $C/2$ are perpendicular
+unit vectors, respectively even and odd in $u$.
+
+If there were at most $2d$ summands, pad by zeros to obtain
+maps into $S^{2d-1}$. The quarter-circle rotation between
+the two vectors gives a homotopy. The even map has even degree,
+since it factors through the orientable odd-dimensional real
+projective space via its double cover. The odd map has odd
+degree by Borsuk's theorem \cite[Proposition~2B.6]{AT}. This
+contradiction already rules out all three proposed lengths,
+using the size reduction. The next argument improves the
+quantitative statement.
+
+
+\section{A lower bound from moving eigenspaces}
+
+\paragraph{Bundle conventions.}
+We use mod-two cohomology throughout this section. For a real
+vector bundle $E$ of rank $k$ write $w(E)$ for its total
+Stiefel--Whitney class. We use naturality, the Whitney product
+formula and vanishing above the rank, as in
+\cite[Theorem~3.1]{VB}. For $t=w_1$ of the tautological line
+on $\mathbb P_\R(E)$, the classes $1,t,\ldots,t^{k-1}$
+form a free basis over the cohomology of the base, by
+Leray--Hirsch. They satisfy
+\[
+ t^k+w_1(E)t^{k-1}+\cdots+w_k(E)=0
+\]
+by dividing the pulled-back $w(E)$ by $1+t$ for the quotient
+bundle of rank $k-1$.
+
+For a tautological $\F$-line $L$ on $\F\mathbb P^m$ put
+$x=w_d(L)$ on its underlying real bundle. The cohomology ring
+is $\mathbb F_2[x]/(x^{m+1})$ and $w(L)=1+x$. Indeed there
+is one cell in each dimension $0,d,\ldots,md$ by the usual
+affine charts. The projection from $\R\mathbb P^{d(m+1)-1}$
+sending a real line to its $\F$-span pulls $L$ back to $d$
+copies of the tautological real line, by scalar multiplication
+by a fixed real basis of $\F$. Thus $x^m$ pulls back to the
+nonzero power of degree $dm$ of the real projective generator.
+In particular successive choices of orthogonal $\F$-lines
+give injective pullbacks by Leray--Hirsch, using the powers
+of the new class on each projective fiber.
+
+For two such lines $L_i,L_j$, with classes $x_i,x_j$, we have
+\[
+ w(\Hom_\F(L_i,L_j))=1+x_i+x_j .
+\]
+Here the Hom bundle is real of rank $d$. On the product of
+two projective spaces only $x_i,x_j$ can occur in degrees
+one through $d$. Fixing either line gives the other line or
+its real isomorphic adjoint version, proving the formula by
+restriction. This argument includes the quaternionic case.
+
+\paragraph{A varying double root.}
+Over the complete ordered orthogonal flag space of $\F^n$,
+give $L_1,L_2$ one common eigenvalue and the other lines
+fixed mutually distinct eigenvalues different from it.
+The trace-free Hermitian forms on $L_1\oplus L_2$, extended
+by zero on the complement, form a real bundle
+\[
+ E_{12}\cong\R\oplus\Hom_\F(L_1,L_2).
+\]
+If $\Disc_n=\|p\|^2$ for a polynomial map into $\R^r$,
+$p$ vanishes on this family. In the direction of a trace-free
+perturbation $T$ on the double block, the second-order term
+of $\Disc_n$ is a fixed positive multiple of $\tr(T^2)$
+by the size-two formula. Thus the differential of $p$
+embeds $E_{12}$ in the trivial bundle of rank $r$.
+Equivalently, the tautological line on
+$\mathbb P_\R(E_{12})$ embeds there. With class $t$ it follows
+that $t^r=0$ by the map to $\R\mathbb P^{r-1}$. On the other
+hand, with $a=x_1+x_2$,
+\begin{equation}\label{pair}
+ t^{d+1}=a t,\qquad t^{d(j+1)}=a^j t^d\quad(j\ge0).
+\end{equation}
+
+\begin{lemma}\label{flags}
+For $P=P(n)$ and $n\ge2$, $a^{P-2}\ne0$.
+If $n\ge4$, put $b=x_3+x_4$. Then also
+\[
+ h_{P-2}(a,b):=\sum_{j=0}^{P-2}a^j b^{P-2-j}\ne0 .
+\]
+\end{lemma}
+
+\begin{proof}
+We give a coefficient test for classes depending on the first
+$k$ lines. In $(\F\mathbb P^{n-1})^k$ the space of ordered
+mutually orthogonal lines is the transverse zero set of the
+section consisting of the projections $L_i\to L_j$ for $i<j$.
+Indeed moving each earlier line in each later line direction
+independently varies the corresponding entry at an orthogonal
+tuple. By the mod-two Euler class description of a transverse
+zero set, its dual class is
+$\Delta_k=\prod_{i<j}(x_i+x_j)$. Thus if a class times
+$\Delta_k$ is nonzero modulo the individual $x_i^n$, it
+restricts nontrivially to the orthogonal tuple space, by the
+cup product formula for restriction and pushforward. Completing
+the tuple to a flag retains nonvanishing by the injectivity
+above.
+
+Write $P=2m$, so $n\ge m+1$. For $k=2$ the test product is
+$(x_1+x_2)^{2m-1}$, which has coefficient one at
+$x_1^m x_2^{m-1}$ since $2m$ is a power of two.
+For $n=4$, $a=b$ since the four lines sum to a trivial bundle,
+so $h_2(a,b)=a^2\ne0$.
+
+For $n\ge5$ we have $m\ge4$. In $\Delta_4 h_{2m-2}(a,b)$
+test the monomial with exponents $(m,m-1,3,2)$. The Vandermonde
+factor supplies a permutation $(p,q,r,s)$ of $(0,1,2,3)$.
+The remaining pairs of exponents
+\[
+ (m-p,m-1-q),\qquad (3-r,2-s)
+\]
+must be nonnegative and have no shared binary one within each
+pair. This is precisely the odd-binomial test by expanding a
+power of a sum into factors with exponents powers of two.
+For $m\ge8$ any $p>0$ forces the bit $m/2$ in both first
+exponents. With $p=0$ the successful permutations, written
+as strings, are $0132,0231,0312$. For $m=4$ the additional
+ones are $1302,1320,3102,3120$. In both cases the coefficient
+is odd.
+\end{proof}
+
+Equation~\eqref{pair} gives $t^{d(P-1)}\ne0$, proving
+Theorem~\ref{main}. Two independent splittings give more.
+
+\begin{theorem}\label{strong}
+For $n\ge4$ we have $\ell_\F(n)\ge dP(n)$.
+\end{theorem}
+\begin{proof}
+For $d=1$ this is already proved. Give the pairs $12,34$
+two distinct double eigenvalues with the others simple as
+before. Perturb independently along $T\in E_{12}$ and
+$S\in E_{34}$. Since $p$ vanishes when either perturbation is
+zero, its mixed derivative gives a bilinear map whose squared
+norm is a positive constant times $\tr(T^2)\tr(S^2)$ by
+comparison of bidegree $(2,2)$. Thus on the fiber product
+of the two projectivizations the tensor product of their
+tautological lines embeds in $\R^r$. Its class $t+u$ must have
+$(t+u)^r=0$.
+
+The monomials $t^i u^j$, $0\le i,j\le d$, form a free basis.
+In $(t+u)^{dP-1}$ all binomial coefficients are odd. Reducing
+by \eqref{pair} and the corresponding $u^{d+1}=bu$, the
+coefficient of $t^d u^{d-1}$ is precisely
+$h_{P-2}(a,b)$. Indeed the contributing terms have initial
+exponents $d(i+1)$ and $d-1+dj$ with $i+j=P-2$.
+Lemma~\ref{flags} proves the claim.
+\end{proof}
+
+\paragraph{Several clusters.}
+For the homogeneous product in Section~2 choose a largest
+block of size $m\ge2$ with one double eigenvalue and independently
+choose a second repeated block with a fixed double eigenspace
+and all its other eigenvalues simple. Set the remaining blocks
+at simple spectra. The same mixed derivative argument gives
+the class $t+u$ on $\mathbb P_\R(E_{12})\times\R\mathbb P^d$,
+now with $u^{d+1}=0$. In $(t+u)^{dP(m)-1}$ the coefficient
+at $u^{d-1}$ is $t^{d(P(m)-1)}\ne0$. This proves the
+additional lower bound in Theorem~\ref{local}.
+
+For $m=2$ we need only match the bound $2d$. Each double
+block contributes a squared norm in $\R^{d+1}$. Embed this
+space isometrically in the normed algebra of dimension $2d$,
+respectively $\C,\HH$ or the octonions. Their product with
+fixed parentheses has squared norm the product of the squared
+norms. For the last case one may use
+$(a,b)(c,e)=(ac-\bar e b,ea+b\bar c)$ on $\HH^2$.
+Expanding the squared norm cancels the cross terms by cyclicity
+of real trace, proving multiplicativity without associativity.
+This finishes the proof of Theorem~\ref{local}.
+
+
+\section{Exact lengths for size three}
+
+\begin{theorem}\label{three}
+For $n=3$ the minimum numbers of squares for
+$\R,\C,\HH$ are respectively $5,7,13$.
+\end{theorem}
+
+The real size-three minimum is due to Domokos
+\cite[Theorem~7.3]{DomR}. We give a common cubic construction
+for all three cases. For the complex and quaternionic cases
+the lower bound of Theorem~\ref{main} is already sharp.
+
+\begin{proof}
+Subtract a scalar multiple of $I$ so that
+\[
+ A=\begin{pmatrix}s&a^*\\a&B\end{pmatrix},\qquad
+ a\in\F^2,\qquad B\in\Herm_2(\F),\qquad\tr B=0 .
+\]
+This is a linear operation on entries preserving the discriminant.
+On the space of trace-free blocks use the norm from
+$\langle B,C\rangle_0=\tfrac12\operatorname{Re}\tr(BC)$.
+Set
+\[
+ h=\|B\|_0^2,\quad p=a^*a,\quad z=a^*Ba,\quad X=2aa^*-pI.
+\]
+Then $B^2=hI$, $\|X\|_0=p$, and $\langle B,X\rangle_0=z$.
+The reduced characteristic polynomial is
+$(t-s)(t^2-h)-pt-z$. Indeed diagonalize $B$ and make the
+two entries of $a$ real by changing phases. The ordinary real
+determinant now gives this formula even over $\HH$.
+By the cubic discriminant formula,
+\begin{equation}\label{cubic}
+ \Disc_3=4\left|\big((2h-p)I+2sB\big)a\right|^2
+ +\left\|sX-\big(2(s^2-h)+p\big)B\right\|_0^2
+ +27(hp^2-z^2).
+\end{equation}
+For a direct check both sides expand to
+\[
+ s^2(h+p)^2+4(h+p)^3+4s^3(sh-z)
+ -27(sh-z)^2+18s(h+p)(sh-z).
+\]
+
+It suffices to realize $hp^2-z^2$ as the squared norm of a
+cubic vector $W$ perpendicular to both $B$ and $X$. Then add
+$\sqrt{27}\,W$ inside the second norm in \eqref{cubic} and
+omit the last term. In the real case use the ordinary cross
+product of $B,X$ after embedding their Euclidean plane in
+$\R^3$. This uses $2+3=5$ squares.
+
+For $\F=\C,\HH$ fix a unit imaginary scalar $\iota$ and put
+\[
+ W=(Ba)\iota a^*-a\iota(Ba)^* .
+\]
+It is Hermitian since $\bar\iota=-\iota$. To check the other
+properties, if $p>0$ choose an orthonormal basis starting with
+$a/\sqrt p$ in which $Ba$ has real coordinates. This is possible
+since $a^*Ba=z$ is real. Then $B$ is real symmetric by its
+first column, its adjoint symmetry and its real diagonal.
+Also $X$ is real symmetric. The expression defining $W$
+transforms by unitary conjugation because $\iota$ multiplies
+columns on the right. In this basis $W$ is traceless with zero
+diagonal and opposite off-diagonal entries equal up to sign to
+$\iota$ times the real two-by-two determinant of $a,Ba$.
+Consequently $W$ is perpendicular to $B,X$ and
+$\|W\|_0^2=p\,|Ba|^2-z^2=hp^2-z^2$.
+For $p=0$ the assertion is immediate. This gives
+$2d+(d+1)=3d+1$ real squares as required.
+\end{proof}
+
+\paragraph{Spectral origin of the compression.}
+Write $A=\sum_i\lambda_i P_i$ with rank-one orthogonal
+projections and let $e$ denote the distinguished first vector.
+Put $p_i=e^*P_i e$ and $v_i=P_i e-p_i e$. With
+$V=\prod_{i<j}(\lambda_j-\lambda_i)$ the two expressions inside the norms in
+\eqref{cubic} are the lower left and lower right blocks of
+\[
+ V\sum_{\rm cyc}p_i(P_j-P_k)
+ =2s A^2+(-2s^2+2h-p)A-s(2h+p)I.
+\]
+Indeed contracting $I\wedge A\wedge A^2$ first with real
+trace and then with $P\mapsto e^*Pe$ gives both sides by
+expansion in the two bases. Similarly
+$W=V(v_2\iota v_1^*-v_1\iota v_2^*)$ on $e^\perp$, by
+$a=\sum\lambda_i v_i$, $sa+Ba=\sum\lambda_i^2v_i$ and
+$\sum v_i=0$. An independent derivation of the squared norms
+is in \path{work/1988-24/proofs/15-three.md}.
+
+\paragraph{More exact local lengths.}
+When the largest multiplicity is three and there is only one
+repeated eigenvalue, Theorem~\ref{three} gives the local
+minimum by the cluster reduction. In the complex case with
+at least two repeated eigenvalues and maximum three, the
+minimum is eight: pad each length-three or length-seven
+vector into the octonions and multiply. In the quaternionic
+case with one triple and any positive number of doubles,
+the minimum is sixteen. Pad the length-thirteen vector into
+two copies of the octonions and multiply each component
+on the right by the same padded length-five vector for each
+successive double. The lower bounds in both cases follow
+from Theorem~\ref{local}.
+
+
+\section{Size four over the reals and another upper bound}
+
+\begin{theorem}
+The real symmetric four-by-four discriminant has minimum length
+five.
+\end{theorem}
+\begin{proof}
+Subtract the scalar part of $A$ so that $\tr A=0$. On the
+oriented Euclidean space $\R^4$ the self-adjoint operator
+\[
+ D_A(v\wedge w)=Av\wedge w+v\wedge Aw
+\]
+on $\bigwedge^2\R^4$ anticommutes with the Hodge star. Indeed
+in an oriented orthonormal eigenbasis the star interchanges
+complementary pairs up to sign and their eigenvalue sums are
+opposite. Thus $D_A$ sends the self-dual three-plane to the
+anti-self-dual three-plane. In fixed orthonormal bases let $T$
+be this three-by-three block, linear in $A$.
+The eigenvalues of $T^\top T$ are $(\lambda_1+\lambda_j)^2$
+for $j=2,3,4$, by taking the self-dual combinations of the
+complementary pairs. For $\{j,k,l\}=\{2,3,4\}$ we have
+\[
+ (\lambda_1+\lambda_j)^2-(\lambda_1+\lambda_k)^2
+ =(\lambda_j-\lambda_k)(\lambda_1-\lambda_l).
+\]
+Thus $\Disc_4(A)=\Disc_3(T^\top T)$. The size-three formula
+composes to give five squares, and the restriction in Section~2
+gives the reverse inequality.
+\end{proof}
+
+For $\R$ and $\C$ consider the polynomial in a column $x$
+\[
+ K_A(x)=\det(x,Ax,\ldots,A^{n-1}x).
+\]
+For any fixed unit vector $v$, take its directional derivative
+$\partial_v K_A$. Use the inner product on homogeneous
+polynomials in which distinct monomials are orthogonal and
+$\|x^\alpha\|^2=\alpha!$. This is invariant under orthogonal
+or unitary substitutions by identifying the polynomial with
+its symmetric coefficient tensor and multiplying squared
+tensor norm by the factorial of the degree. In an orthonormal
+eigenbasis $K_A$ is $x_1\cdots x_n$ times the Vandermonde and
+a scalar of absolute value one. Differentiation yields
+orthogonal monomials of norm one, so
+\[
+ \|\partial_v K_A\|^2=\Disc_n(A)|v|^2.
+\]
+This gives $\ell_\C(n)\le 2\binom{2n-2}{n-1}$ by taking real
+and imaginary parts. In the real case the derivative is harmonic,
+as the eigenbasis monomials are square-free. For $n=3$ it lies
+in the five-dimensional space of traceless quadratics.
+Consequently a single real cluster of size three or four
+together with any number of doubles has local length exactly
+five. First reduce size four to three if necessary. In the
+identity take $v$ to be the real and imaginary parts of the
+product of the double-block complex numbers $(r-s)+2iz$
+in Section~3, with zero third coordinate. The lower bound follows
+by fixing all doubles at simple spectra.
+
+\section{Sources and scope}
+
+The question is on p.~67 of \cite{Book}. The two comment
+headings are distinct. S.~V.~Duzhin (p.~483) points to
+Ilyushechkin's formulas \cite{Ily1,Ily2}, which concern
+existence with many summands. In the general normal complex
+case one must distinguish the modulus of a discriminant from
+the discriminant itself. M.~B.~Sevryuk (pp.~483--485) discusses
+the three real division-algebra cases and eigenvalue
+multiplicity strata. His reference [4], Arnold \cite[Example~3,
+Theorem~7, Remark~4 and Example~7]{Arn}, addresses the
+quaternionic convention, codimensions and size-two counts.
+
+For real symmetric matrices Domokos \cite[Theorems~6.2, 7.3
+and 8.1]{DomR} gives a harmonic-polynomial bound, the exact
+size-three minimum, and a seven-square upper bound in size four.
+His introduction also credits Watson for the size-three
+identity. For complex Hermitian matrices the determinant
+construction appears in \cite[\S7]{DomC}, with the upper
+bound $2\binom{2n-1}{n-1}$ in Corollary~7.3. Above we used
+one derivative to reduce the coefficient count. Drouot
+\cite[pp.~518, 520 and \S3.4]{Dr} already rules out three
+global smooth squares in complex size at least three, citing a
+five-square lower bound, and uses local reduction at a single
+double eigenvalue. The five-square obstruction follows from
+the real polynomial theorem by Taylor expansion, restriction
+and size reduction. It does not supply the exact complex minimum.
+
+This note determines when the codimension count suffices and
+gives some exact lengths beyond that threshold. It does not
+determine the minima in all sizes or for all mixed clusters.
+The comparison above makes no priority claim. The source scan,
+including the continuation of Sevryuk's comments, and the
+stated matrix conventions were checked separately. Further
+calculations and independent checks are in
+\path{work/1988-24/attempts/} and \path{work/1988-24/proofs/}.
+
+\begin{thebibliography}{9}
+\bibitem{Book}
+V.~I.~Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS,
+English edition, \href{../../book/arnolds-problems.pdf\#page=82}{problem
+1988-24}, p.~67, \href{../../book/arnolds-problems.pdf\#page=497}{comments},
+pp.~483--485.
+\bibitem{Arn}
+V.~I.~Arnold, \href{https://www.mathnet.ru/eng/tm691}{Relatives of
+the quotient of the complex projective plane by complex conjugation},
+\emph{Trudy Mat. Inst. Steklova} \textbf{224} (1999), especially
+Russian pp.~58, 65--66.
+\bibitem{Ily1}
+N.~V.~Ilyushechkin,
+\href{https://www.mathnet.ru/eng/rm2156}{On a certain class of
+smooth matrix-valued functions}, \emph{Russian Math. Surveys}
+\textbf{40}:1 (1985), 223--224.
+\bibitem{Ily2}
+N.~V.~Ilyushechkin,
+\href{https://www.mathnet.ru/eng/mzm4494}{The discriminant of the
+characteristic polynomial of a normal matrix},
+\emph{Math. Notes} \textbf{51} (1992), 230--235.
+\bibitem{DomR}
+M.~Domokos, \href{https://arxiv.org/pdf/1003.0475}{Discriminant of
+symmetric matrices as a sum of squares and the orthogonal group},
+\emph{Comm. Pure Appl. Math.} (2011),
+\href{https://doi.org/10.1002/cpa.20353}{doi:10.1002/cpa.20353}.
+\bibitem{DomC}
+M.~Domokos, \href{https://arxiv.org/pdf/1301.7215}{Hermitian
+matrices with a bounded number of eigenvalues}, arXiv:1301.7215v2,
+especially p.~15.
+\bibitem{Dr}
+A.~Drouot, \href{https://doi.org/10.5802/jep.152}{Ubiquity of
+conical points in topological insulators}, \emph{J. \'Ec.
+polytech. Math.} \textbf{8} (2021), 507--532.
+\bibitem{AT}
+A.~Hatcher, \href{https://pi.math.cornell.edu/~hatcher/AT/AT.pdf}
+{\emph{Algebraic Topology}}, especially \S2.B and the
+Leray--Hirsch theorem in \S4.D.
+\bibitem{VB}
+A.~Hatcher, \href{https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf}
+{\emph{Vector Bundles and K-Theory}}, \S3.1 and the discussion
+of Euler classes in Chapter~3.
+\end{thebibliography}
+\end{document}

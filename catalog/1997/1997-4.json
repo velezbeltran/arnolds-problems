@@ -10,18 +10,24 @@
     "page": 118,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement defines directed reachability and draws a test pair. No transitions are settled there."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Colin, Ferrand and Pushkar rule out positive loops in the Legendrian embedding component of a cotangent fibre in the plane, while constructing positive loops in another component and for Legendrian immersions. These results constrain forward motion but do not enumerate arrows between low-complexity front classes or decide the illustrated two-cusp transition.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Colin, E. Ferrand and P. Pushkar, Positive isotopies of Legendrian submanifolds and applications, arXiv version (2010)",
+        "url": "https://arxiv.org/pdf/1004.5263",
+        "locator": "§1.3, Theorems 1–3 and §4.4, identifying the plane cotangent model with J¹(S¹)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The number of cusps during a positive isotopy is additional information beyond the endpoints."
 }

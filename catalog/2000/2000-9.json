@@ -24,14 +24,25 @@
     "note": "Sevryuk credits Natanzon with extensions of Sturm–Hurwitz to higher genus and tensors. Further constraints on caustics are addressed in 2002-13."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Natanzon’s real trigonometric tensor expansion starting at n gives at least 2n − g zeros on the real ovals under the hypotheses of Theorem 7.3, including n > g/2 for weights 0 and 1. This extends oscillation theory on smooth dividing real curves. It does not by itself count unavoidable caustic singularities, give an alternating length identity, or handle the singular cubic y² = x² + x³.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. M. Natanzon, Trigonometric tensors on algebraic curves of arbitrary genus. An analogue of the Sturm–Hurwitz theorem, Russian Math. Surveys 50 (1995), 1286–1287",
+        "url": "https://doi.org/10.1070/RM1995v050n06ABEH002666",
+        "locator": "Theorem 2, pp. 1286–1287, for curves whose real part separates the complex curve."
+      },
+      {
+        "citation": "S. M. Natanzon, Moduli of real algebraic surfaces, and their superanalogues. Differentials, spinors, and Jacobians of real curves, Russian Math. Surveys 54 (1999), 1091–1147",
+        "url": "https://www.mathnet.ru/eng/rm229",
+        "locator": "Theorem 7.3 and the following remark, pp. 1119–1120."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The nodal rational cubic is a test case for separating effects of the genus from those of singular branches."
 }

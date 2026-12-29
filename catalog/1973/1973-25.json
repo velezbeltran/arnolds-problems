@@ -24,14 +24,20 @@
     "note": "Khesin and Lukatskii give lower bounds from nonzero helicity and certain invariant tori but leave cases such as linked hyperbolic trajectories unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Komendarczyk’s preprint constructs fields in simply connected domains, including the ball, carried by two Hopf links with opposite linking numbers. Despite zero total helicity, the energy minimum stays positive even in the weak closure of the energy-decreasing rearrangements considered there. This uses linked tubes and supplies no conclusion from a lone knotted trajectory or isolated linked hyperbolic orbits.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Komendarczyk, On Woltjer’s force free minimizers and Moffatt’s magnetic relaxation, preprint (2020)",
+        "url": "https://arxiv.org/abs/2001.04616",
+        "locator": "§2, equation (11) and Theorem A, with the tube construction in Appendix A."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An isolated hyperbolic orbit need not have the invariant tube that carries flux in known energy bounds."
 }

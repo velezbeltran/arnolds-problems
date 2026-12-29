@@ -9,18 +9,24 @@
     "page": 47,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks for changes of dual objects at singular parameters without a classification or example of the transitions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Katz treats the pencil Gⁿ + tF = 0 for smooth transverse plane curves under genericity hypotheses. At t = 0 the dual limit includes the dual of G with multiplicity n and a pencil of lines at each base point with multiplicity n−1. This covers one algebraic degeneration, leaving general families of functions and hypersurfaces untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Katz, Tangents to a multiple plane curve, Pacific Journal of Mathematics 124 (1986)",
+        "url": "https://msp.org/pjm/1986/124-2/pjm-v124-n2-p05-s.pdf",
+        "locator": "Proposition (1.2), p. 321, limit of the dual pencil."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The extra pencils show how taking a dual can fail to commute with passage to a singular fiber."
 }

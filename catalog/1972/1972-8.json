@@ -21,14 +21,25 @@
     "note": "Karpushkin interprets probability via maximal component dimension and flags an unproved lemma underlying two proposed theorems."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold proves that in maximal-dimensional unitary equivalence classes of finite-group representations the asymptotic multiplicities are proportional to the irreducible dimensions. This leaves the finite-dimensional orthogonal maximizers in Karpushkin’s interpretation unsettled here. His comment specifically questions the proof of Lemma 5 underlying his Theorems 1 and 3.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Frequent Representations, Moscow Mathematical Journal 3 (2003)",
+        "url": "https://www.mathjournals.org/mmj/vol3-4-2003/abst3-4-2003.html",
+        "locator": "Abstract of Frequent Representations, maximal orbit dimension and asymptotic distribution."
+      },
+      {
+        "citation": "V. N. Karpushkin, comment on 1972-8, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 259, warning on the orthogonal case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The orthogonal stabilizer depends on whether each irreducible has real, complex or quaternionic type."
 }

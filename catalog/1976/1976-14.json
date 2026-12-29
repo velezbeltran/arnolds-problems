@@ -20,14 +20,20 @@
     "note": "Vassiliev’s discussion of 1979-6 gives a codimension discrepancy whose implication for modality depends on additional conjectures."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Serganova and Vassiliev’s matroid construction separates real and complex moduli measured on a constant Milnor number stratum. The paper’s conclusion about modality is disjunctive. Searches for real versus complex modality of singularities did not verify that the gap persists for the maximum over nearby strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. V. Serganova and V. A. Vassiliev, On the number of real and complex moduli of singularities of smooth functions and realizations of matroids, Mathematical Notes (1991)",
+        "url": "https://doi.org/10.1007/BF01137056",
+        "locator": "Three-variable example and discussion comparing modality and the number of moduli."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison has to control neighboring strata that can carry more moduli than the original one."
 }

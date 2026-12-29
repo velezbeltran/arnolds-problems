@@ -21,14 +21,25 @@
     "note": "Gusein-Zade reports that the suggested link with Bott periodicity is unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "The stabilization formula surveyed by Ebeling gives the four-square sign cancellation directly. Brown relates Knörrer and Bott periodicity via relative K-theory for eight real squares and, separately, two complex squares. Neither comparison identifies the integral intersection pairing after four complex squares with real Bott periodicity. A search for this link via Milnor fibers and matrix factorizations was inconclusive.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Ebeling, Distinguished bases and monodromy of complex hypersurface singularities, survey preprint (2019)",
+        "url": "https://arxiv.org/pdf/1905.12435",
+        "locator": "Theorem 13, p. 19, with m = 4."
+      },
+      {
+        "citation": "M. K. Brown, Knörrer periodicity and Bott periodicity, Documenta Math. 21 (2016), 1459–1501",
+        "url": "https://arxiv.org/pdf/1507.03329",
+        "locator": "Theorems 3.32 and 3.33, p. 31 of the preprint, real and complex comparison diagrams."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison must track the pairing on middle homology as well as the degree shift in K-theory."
 }

@@ -10,18 +10,24 @@
     "page": 116,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The Maxwell–Sylvester construction on p. 116 supplies a family of examples but no classification of all Lie group actions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ayzenberg gives a topological model for complexity-one torus representations with weights in general position. On ℂ²ⁿ this gives the required quotient dimension 2n+1 and Euclidean homeomorphism type. The lemma alone does not establish the requested smooth structure or classify representations of arbitrary Lie groups of dimension 2n−1.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Ayzenberg, Torus actions of complexity one and their local properties, preprint (2018)",
+        "url": "https://arxiv.org/pdf/1802.08828",
+        "locator": "Lemma 2.11, replacing the complex dimension in the lemma by 2n."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The quotient’s smooth structure near nonfree orbits is a separate test even when its homeomorphism type is Euclidean."
 }

@@ -21,14 +21,20 @@
     "note": "Chmutov reports classifications for several cyclic and dihedral actions without a general list for arbitrary groups."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For invariant complex function germs with a linear involution, Gusein-Zade and Rauch reduce simplicity up to equivariant stabilization to the simple boundary list. The classification assumes invariance and a specific group. It does not cover general actions or arbitrary functions under commuting coordinate changes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. M. Gusein-Zade and A.-M. Ya. Rauch, On simple Z₂-invariant and corner function germs, arXiv preprint (2019)",
+        "url": "https://arxiv.org/pdf/1907.01087",
+        "locator": "Theorem 1 and its stable formulation on p. 5."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "For larger groups the irreducible summands constrain which coordinate changes can split off quadratic terms."
 }

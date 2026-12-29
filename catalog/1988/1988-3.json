@@ -24,14 +24,25 @@
     "note": "Bogaevsky describes formal contact normal forms and the remaining difficulty of smooth normalization in higher dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevsky distinguishes elliptic and hyperbolic models and reports a modulus in dimension three. His short-wave analysis uses a cone times a plane in five-dimensional contact space and gives a normal form for the associated projection to leading orders. A formal reduction or a projection normal form does not give convergent analytic or full smooth contact equivalence of all cone germs in the two dimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Bogaevskiĭ, Singularities of the propagation of short waves on the plane, Sb. Math. 186 (1995), 1581–1597",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=84&wshow=paper",
+        "locator": "Page 1589, characteristic geometry at the cone, and Lemma 1 on the Legendre projection."
+      },
+      {
+        "citation": "I. A. Bogaevsky, comment on 1988-3, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 464–465, formal models, divergence and limits of smooth reduction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A formal modulus distinguishes models even before one asks whether a normalizing transformation converges."
 }

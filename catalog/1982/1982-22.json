@@ -10,18 +10,24 @@
     "page": 49,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks about exponential separation without specifying a measure or giving an example."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Reeb foliation, tangent divergence-free flows, entropy and Lyapunov exponents located Kotschick and Vogel’s linking calculation for a product of Reeb foliations. It does not establish exponential separation or its impossibility for a flow constrained to the leaves.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Kotschick and T. Vogel, Linking numbers of measured foliations, preprint (2001, revised 2002)",
+        "url": "https://arxiv.org/pdf/math/0111209",
+        "locator": "p. 17, example using the closed torus leaf."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The compact torus leaf and the spiralling open leaves provide different settings for testing whether separation persists along recurrent trajectories."
 }

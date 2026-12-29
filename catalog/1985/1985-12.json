@@ -21,14 +21,25 @@
     "note": "Yakovenko reports that Givental’s hyperelliptic Hamiltonian is positive on intervals of maximal real components, yielding nonoscillation of certain determinants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Givental’s hyperelliptic system is Hamiltonian for the symplectic form induced by intersection. Yakovenko explains how positivity on intervals with g+1 real components gives nonoscillation of certain determinants. This is a positivity result for the Hamiltonian in a special family and does not furnish a general positive Lagrangian for Picard–Fuchs systems.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. B. Givental’, Sturm’s theorem for hyperelliptic integrals, Algebra i Analiz 1:5 (1989), 95–102",
+        "url": "https://www.mathnet.ru/eng/aa43",
+        "locator": "Hyperelliptic case, English translation Leningrad Math. J. 1 (1990), 1157–1163, summarized by Yakovenko."
+      },
+      {
+        "citation": "S. Yakovenko, Commentaries to Arnol’d Problems, author’s manuscript for Arnold’s Problems (2004)",
+        "url": "https://www.researchgate.net/publication/250872080_Selected_commentaries_to_Arnol%27d%27s_problems",
+        "locator": "Page 18, discussion of references [2]–[4], explicit forms, positivity interval and determinant conclusion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The loss of positivity when real components disappear gives a concrete place to test which nonoscillation conclusions persist."
 }

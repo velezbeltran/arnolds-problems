@@ -14,8 +14,8 @@
     "related": [
       "2003-7"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 163 gives Sylvester’s two-generator formula and conjectures a scale and constant for s > 2, with either fixed or sublinear averaging radius. It gives no proof for that range."
   },
   "review": {
     "status": "partial",

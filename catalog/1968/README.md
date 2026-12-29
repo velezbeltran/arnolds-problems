@@ -14,7 +14,19 @@ Which alternating partial sums of counts of critical points by Morse index occur
 
 [Statement p. 7](../../book/arnolds-problems.pdf#page=22) · [JSON](1968-1.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement defines the alternating counts and asks for their simultaneous realization without giving a criterion.
+
+**Literature · partial · 2026-12-29**
+
+Vassiliev’s preprint lists realizable critical point counts by index for plane Morse quartics with nondegenerate leading form. These determine the alternating sums in this case. The tables do not classify all degrees, dimensions or behavior at infinity.
+
+- [V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², arXiv preprint (2023, revised)](<https://arxiv.org/pdf/2311.11113>) — Theorems 3–5 and pp. 23–24, passport enumeration and realization.
+
+**Research priority · medium**
+
+Index counts impose simultaneous restrictions beyond a bound on the total number of critical points.
 
 Morse theory · real algebraic geometry
 
@@ -27,6 +39,10 @@ Morse theory · real algebraic geometry
 Which topological invariants of real or complex polynomials follow from the Newton diagram and coefficient signs?
 
 [Statement p. 7](../../book/arnolds-problems.pdf#page=22) · [JSON](1968-2.json) · [p. 225 · Unsigned](../../book/arnolds-problems.pdf#page=239)
+
+**Book · partial**
+
+Tabachnikov on 1976-12 (p. 331) reports the Li–Wang counterexample to the Itenberg–Roy multivariate Descartes rule. This limits one proposed use of sign data but leaves the broader real and complex invariant question.
 
 **Literature · partial · 2026-12-29**
 

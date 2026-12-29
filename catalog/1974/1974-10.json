@@ -10,18 +10,24 @@
     "page": 20,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes the rank and signature of the Milnor fibre as test invariants. It gives no local algebra construction or separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For isolated complex hypersurface singularities the dimension of the Jacobian algebra recovers the middle Betti number of the Milnor fibre. The account checked does not recover the signature or identify characteristic classes and numbers of a proposed base in the general nonconical setting.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Banagl and L. Maxim, Deformation of Singularities and the Homology of Intersection Spaces, arXiv version, 2011",
+        "url": "https://arxiv.org/pdf/1101.4883",
+        "locator": "p. 12, bouquet of spheres and Jacobian quotient formula for the Milnor number."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Recovering a signature requires more structure than the vector-space dimension of the local algebra."
 }

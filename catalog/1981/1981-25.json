@@ -10,18 +10,29 @@
     "page": 46,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement suggests flags and successive diagrams as a method. It gives no representation or separate assessment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ebeling develops monodromy groups, Milnor lattices and computation of Dynkin diagrams for isolated complete intersection singularities. The survey describes successive fibres and their relative homology, distinguishing a single monodromy operator from the group. I did not verify the proposed sequence of diagrams for arbitrary flags or a theory including nonisolated intersections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Ebeling, The Monodromy Groups of Isolated Singularities of Complete Intersections, Lecture Notes in Mathematics 1293 (1987)",
+        "url": "https://doi.org/10.1007/BFb0078929",
+        "locator": "pp. 21–66, computation of Dynkin diagrams, and pp. 117–130, Milnor lattices and monodromy groups."
+      },
+      {
+        "citation": "W. Ebeling, Monodromy, survey preprint (2005)",
+        "url": "https://arxiv.org/pdf/math/0507171",
+        "locator": "pp. 2, 5–7, scope, exact sequence of the pair and intersection matrices, with reference [51]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A sequence of diagrams must retain the maps between successive relative homology groups."
 }

@@ -10,18 +10,24 @@
     "page": 111,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Maxwell–Sylvester supplies the model pair in the statement. No further examples or singularity classification are given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Katz identifies the real projective parameter space of completely split forms with Symᵈ(RP²) and describes the map induced by quotienting by a quadratic factor. The definite case yields uniqueness, while indefinite quadrics introduce ramification. This describes the parameter space but does not classify all embedded singularities at coinciding factors or give a genuinely different pair with the same global joining-line property.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Katz, Deconstructing Functions on Quadratic Surfaces into Multipoles, preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0508124",
+        "locator": "Theorem 14 and Corollary 15, real symmetric product, ramification and the positive definite case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Repeated factors are the first place to compare the intrinsic topology of the symmetric product with its projective embedding."
 }

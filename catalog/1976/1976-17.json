@@ -1,7 +1,7 @@
 {
   "id": "1976-17",
   "title": "Signature of the Milnor fiber",
-  "statement": "Compute the middle-dimensional intersection signature for Newton-nondegenerate functions in n variables when n is congruent to three modulo four.",
+  "statement": "Compute the signature of the middle-dimensional intersection form on the Milnor fibre of a Newton-nondegenerate function of n variables, for n congruent to three modulo four.",
   "topics": [
     "singularity theory",
     "algebraic topology"
@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note locates this as Problem 6 in Arnold’s 1976 paper and points to a later annotation without stating a signature formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kerner and Némethi compute signatures for Newton-nondegenerate surface families in three variables. They explain why the contribution at monodromy eigenvalue one needs information beyond the spectrum. I did not verify a general formula covering every n congruent to three modulo four.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Kerner and A. Némethi, The Milnor fibre signature is not semi-continuous, arXiv version, 2010",
+        "url": "https://arxiv.org/pdf/0907.5252",
+        "locator": "Introduction and Example 1.1, pp. 1–2, signature under a surface degeneration."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The part of the intersection pairing at eigenvalue one is a useful test of how much information a Newton diagram retains."
 }

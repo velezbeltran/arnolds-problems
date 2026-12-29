@@ -25,14 +25,25 @@
     "note": "Dymarskii lists sufficient transversality criteria and notes a membrane family outside their scope."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lupo and Micheletti give sufficient conditions for persistence strata of the expected codimension under domain variation, as reported by Dymarskii. Failure of a sufficient condition in another family does not refute transversality. The more recent search for the strong Arnold hypothesis also found metric variation on closed manifolds, which does not settle arbitrary membranes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Lupo and A. M. Micheletti, On the persistence of the multiplicity of eigenvalues for some variational elliptic operator depending on the domain, J. Math. Anal. Appl. 193 (1995), 990–1002",
+        "url": "https://doi.org/10.1006/jmaa.1995.1280",
+        "locator": "Domain perturbations, scope verified through Dymarskii’s account of [5]."
+      },
+      {
+        "citation": "Ya. M. Dymarskii, comment on 1972-7 in Arnold’s Problems, English second edition",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "pp. 258–259, sufficient criteria [3,5] and limitation [4]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Simultaneous multiplicities require control of more than one eigenspace under the same deformation."
 }

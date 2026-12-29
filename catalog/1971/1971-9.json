@@ -35,14 +35,20 @@
     "note": "Yakovenko proposes bounding finite residence on algebraic sets and reports a solution by Novikov and Yakovenko for dimension-preserving polynomial maps."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "One algebraic analogue bounds the time an orbit can spend consecutively on a hypersurface before escaping. For dimension-preserving polynomial maps Novikov and Yakovenko give a bound depending only on dimension and the degrees. This controls consecutive incidence and leaves other formulations, including counts of isolated periodic orbits across all periods, distinct.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Novikov and S. Yakovenko, Trajectories of polynomial vector fields and ascending chains of polynomial ideals, Annales de l’Institut Fourier 49 (1999)",
+        "url": "https://doi.org/10.5802/aif.1683",
+        "locator": "§1.3, Theorem 3 and (1.6), p. 568"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The residence-time formulation isolates a quantitative problem that survives the elementary fixed-period Bézout estimate."
 }

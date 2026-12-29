@@ -10,18 +10,24 @@
     "page": 48,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry identifies the 1982 formal analysis as the starting point and asks for two stronger equivalences."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for smooth and analytic normal forms of collisionless potential flows and caustic perestroikas found Basto-Gonçalves’s one-parameter normal forms for implicit Hamilton equations with one degree of freedom. The equivalence there concerns phase portraits and does not verify either extension of Arnold’s three-dimensional classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Basto-Gonçalves, Implicit Hamilton Equations, Matemática Contemporânea 12",
+        "url": "https://mat.unb.br/matcont/12_1.pdf",
+        "locator": "Abstract and Theorem 4, one-parameter families."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Formal coordinate changes may fail to converge, and smooth classification must also control flat perturbations."
 }

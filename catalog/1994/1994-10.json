@@ -27,14 +27,25 @@
     "note": "Duzhin describes finite enumerations and Lando gives an exponential upper bound, leaving precise asymptotics and index statistics unsettled."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Chapman establishes existence of the exponential growth constant for rooted one-component shadows, a spherical curve model with a distinguished root. Schaeffer and Zinn-Justin’s finer power-law exponent is conjectural. I did not verify precise asymptotics for the unrooted isotopy conventions or a Gaussian limit for the index.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Chapman, Asymptotic laws for random knot diagrams, arXiv version (2016)",
+        "url": "https://arxiv.org/abs/1608.02638",
+        "locator": "§4.2, Theorem 9, nth-root limit for rooted knot shadows."
+      },
+      {
+        "citation": "G. Schaeffer and P. Zinn-Justin, On the Asymptotic Number of Plane Curves and Alternating Knots, arXiv version (2003)",
+        "url": "https://arxiv.org/abs/math-ph/0304034",
+        "locator": "Abstract, conjectural power-law exponent and numerical tests."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Changing the root or the exterior face affects how a planar rotation index can be sampled."
 }

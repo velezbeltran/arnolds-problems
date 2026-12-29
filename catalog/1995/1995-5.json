@@ -10,18 +10,24 @@
     "page": 110,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The ellipsoid realizes three edges. The statement attributes necessity to Zakalyukin as a conjecture."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "open",
+    "as_of": "2026-12-29",
+    "finding": "Arnold explicitly identifies the necessity of three cuspidal edges as unknown in 1996. His four-cusp theorem in base dimension two and the signed umbilic count in dimension three measure other singularities. Searches under Zakalyukin and Lagrangian collapse yielded no later resolution of the edge bound.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Mathematical Surveys 51 (1996), 1–47",
+        "url": "https://www.mathnet.ru/eng/rm919",
+        "locator": "§7, Remark 2, pp. 27–28, ellipsoid and the three-edge question"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "A signed count of D₄ points gives limited information about how the cusp branches connect."
 }

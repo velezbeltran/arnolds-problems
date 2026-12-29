@@ -18,6 +18,17 @@ Show that an immersed area-bisecting loop on the sphere deformable to an equator
 
 The statement credits Givental with the equator-intersection result in a more general Lagrangian setting.
 
+**Literature · solved · indirect · 2026-12-29**
+
+Arnold’s 1995 account attributes at least two intersections with every great circle to Givental’s 1990 work. The precise pseudofunction definition requires the whole loop to bisect area modulo the sphere’s area throughout the deformation and excludes half-area subloops throughout. This is the area-preserving reading of the book. A deformation that preserves only the subloop condition is outside that statement. The date is an indirect upper bound.
+
+- [V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Math. Surveys 50:1 (1995), 1–68](<https://webhomes.maths.ed.ac.uk/~v1ranick/papers/arnold5.pdf>) — p. 63, definition and Givental’s theorem, and bibliography [14].
+- [A. B. Givental, Nonlinear generalization of the Maslov index, Adv. Soviet Math. 1 (1990), 71–103](<https://doi.org/10.1090/advso/001/04>) — Original work cited in Arnold’s [14]. The sphere specialization was checked through Arnold.
+
+**Research priority · medium**
+
+Legendrian lifting explains why the restriction on proper subloops matters even when the total area is fixed.
+
 symplectic geometry · spherical curves
 
 [Back to 1994](#top)
@@ -34,6 +45,16 @@ Prove that every spherical pseudofunction in the sense of 1994-1 has at least fo
 
 Tabachnikov cites the four-inflection theorem for embedded spherical curves that bisect area, leaving the extra freedom of immersions to consider.
 
+**Literature · partial · 2026-12-29**
+
+Ghomi bounds the number of inflections plus twice the number of double-point pairs for regular spherical curves whose convex hull contains the center. This yields four inflections in the embedded case. The pseudofunction definition permits self-intersections while restricting the homotopy and the areas of proper subloops. I found no deduction of four inflections under those restrictions alone.
+
+- [M. Ghomi, Tangent lines, inflections, and vertices of closed curves, preprint (2012)](<https://arxiv.org/pdf/1201.1515>) — Theorem 1.2, inequality (4) and its specialization to simple regular curves.
+
+**Research priority · medium**
+
+A useful test is whether the area restriction rules out examples in which double points replace inflections in Ghomi’s bound.
+
 differential geometry · spherical curves
 
 [Back to 1994](#top)
@@ -42,11 +63,23 @@ differential geometry · spherical curves
 
 **Half-area loops on a cylinder**
 
-For half-area immersions deformable to a disk boundary without proper half-area subloops, prove equator intersection and test four-inflection bounds under two spherical projections.
+On S¹ × I consider half-area immersed loops deformable to a disk boundary through half-area immersions without proper half-area subloops. Prove they meet the equator and investigate four inflections for the central and Archimedean projections.
 
 [Statement p. 98](../../book/arnolds-problems.pdf#page=113) · [JSON](1994-3.json)
 
-No separate comment heading found.
+**Book · partial**
+
+The statement records four inflections in both senses for zero-area perturbations of the equator. It asks separately about equator intersection and the full class of 0-pseudofunctions.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold’s survey distinguishes Chekanov’s quasifunctions on the cylinder, homotopic to its equator, and Givental’s pseudofunctions on the sphere. It treats a four-zero condition for a single-valued graph. Searches for 0-pseudofunctions and cylindrical inflections did not establish either equator intersection for the disk-boundary homotopy class or four inflections under the two projections.
+
+- [V. I. Arnold, Topological problems of the theory of wave propagation, Russian Mathematical Surveys 51 (1996), 1–47](<https://www.mathnet.ru/eng/rm919>) — §6, pp. 25–26, Chekanov and Givental theorems and cylinder graph discussion
+
+**Research priority · medium**
+
+The winding class must be tracked when applying zero-section intersection results to immersed loops.
 
 symplectic geometry · differential geometry
 
@@ -56,11 +89,23 @@ symplectic geometry · differential geometry
 
 **Inflection bounds for Chebyshev systems**
 
-Use symplectic or contact geometry to extend the relation between great-circle crossings and inflections of an embedded spherical curve to arbitrary Chebyshev systems.
+For an embedded curve on S² meeting a great circle 2k times, put the stated lower bound of 2k inflections in a symplectic or contact framework and extend it to general Chebyshev systems.
 
 [Statement p. 98](../../book/arnolds-problems.pdf#page=113) · [JSON](1994-4.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement supplies the spherical 2k bound as a starting point without a symplectic or contact extension.
+
+**Literature · unclear · 2026-12-29**
+
+Searches on spherical inflections, great-circle crossings and Chebyshev systems found Tabachnikov’s sign-change and orthogonality results. These use a scalar function on the circle and permit a reparametrization. I found no identification of the 2k crossings with hypotheses forcing 2k inflections by this method, nor the requested general contact formulation.
+
+- [S. Tabachnikov, Converse Sturm-Hurwitz-Kellogg theorem and related results, arXiv preprint (2007)](<https://arxiv.org/abs/0710.5902>) — Abstract, orthogonality to an n-dimensional Chebyshev system and n+1 sign changes.
+
+**Research priority · medium**
+
+An extension needs a geometric interpretation of both intersections and inflections in a Chebyshev system.
 
 Related questions · [1981-9](../1981/README.md#problem-1981-9)
 
@@ -80,6 +125,17 @@ Does every convex curve in ℝ²ⁿ admit a convex projection two dimensions low
 
 Sedykh reports that Anisov gave affirmative answers to the projection and lifting questions.
 
+**Literature · solved · indirect · 2026-12-29**
+
+Sedykh explicitly credits Anisov with affirmative answers to this entry, covering projection and lifting under the convexity condition counting multiplicities. I verified the publication but could not check its theorem text separately for the odd-dimensional projective case. The full scope and the 1998 upper date bound rest on Sedykh’s retrospective attribution.
+
+- [S. S. Anisov, Convex curves in RPⁿ, Proc. Steklov Inst. Math. 221 (1998), 3–39](<https://www.mathnet.ru/eng/tm632>) — Publication identified in Sedykh’s comment, Russian original pp. 9–47.
+- [V. D. Sedykh, comment on 1994-5, Arnold’s Problems (2005)](<https://doi.org/10.1007/b138219>) — Page 553, affirmative answers attributed to Anisov [1].
+
+**Research priority · medium**
+
+Checking the projective parity conditions directly would clarify how the lift is constructed outside an affine chart.
+
 convex geometry · projective geometry
 
 [Back to 1994](#top)
@@ -95,6 +151,16 @@ How far can a convex plane curve deform in space while retaining four flattening
 **Book · partial**
 
 Sedykh cites Arnold’s admissible homotopies and invariants, while Uribe-Vargas proposes preserving the knot of Frenet frames as a more general sufficient condition.
+
+**Literature · partial · 2026-12-29**
+
+Sedykh recalls the four-flattening theorem for smooth embedded curves without inflections on the boundary of their convex hull. His admissibility conditions also exclude particular tangencies and repeated osculating planes. The source does not establish that unknottedness and embeddedness of the curve and its dual suffice, or settle the Frenet-frame conjecture in the second comment.
+
+- [V. D. Sedykh, Some invariants of admissible homotopies of space curves, Funct. Anal. Appl. 35 (2001), 284–293](<https://api.newton.ac.uk/website/v0/events/preprints/NI00020>) — Preprint p. 1, abstract and introduction, convex-hull theorem and admissibility conditions.
+
+**Research priority · medium**
+
+A deformation preserving the two knot types might still cross an osculation stratum that changes the flattening count.
 
 Related questions · [1988-11](../1988/README.md#problem-1988-11) · [1998-6](../1998/README.md#problem-1998-6)
 
@@ -114,6 +180,17 @@ Do contactomorphisms of the unit cotangent bundle of the plane preserving circle
 
 The statement credits Giroux with invariance and distinguishes the separate question of connectedness of the contactomorphism group.
 
+**Literature · partial · 2026-12-29**
+
+Giroux’s Theorem 1 includes the interior of the disk and would supply the connectedness argument suggested in the book. Giroux and Massot later invalidate that proof, including Lemma 19 used for the interior. They retain the disk result relative to the boundary, sufficient for contactomorphisms supported away from infinity. I could not confirm the book’s independent attribution for unrestricted maps or a corrected argument at infinity.
+
+- [E. Giroux, Sur les transformations de contact au-dessus des surfaces, arXiv version (2001)](<https://arxiv.org/pdf/math/0102009>) — Theorem 1, disk case pp. 10–12 and interior argument on p. 14.
+- [E. Giroux and P. Massot, On the contact mapping class group of Legendrian circle bundles, arXiv version (2015)](<https://arxiv.org/pdf/1506.01162>) — §2, disk base case on p. 9, and §3.1 erratum on Proposition 10, Lemma 19 and Theorem 1.
+
+**Research priority · medium**
+
+The issue at infinity is absent for maps supported in a compact solid torus.
+
 contact geometry · knot theory
 
 [Back to 1994](#top)
@@ -129,6 +206,17 @@ Find a Bennequin-type inequality for Legendrian curves in the unit cotangent bun
 **Book · partial**
 
 Tabachnikov reports upper bounds in terms of HOMFLY and Kauffman polynomials for links in the plane’s contact-element space.
+
+**Literature · partial · 2026-12-29**
+
+For the plane’s contact-element space, identified with the contact solid torus J¹(S¹), the Kauffman bound is tb(L) ≤ −degₐ F_L in Lavrov and Rutherford’s conventions. Chmutov, Goryunov and Murakami also bound the minimum Bennequin–Tabachnikov number for regular representatives via HOMFLY. These results do not supply a formula for every base surface.
+
+- [M. Lavrov and D. Rutherford, Generalized normal rulings and invariants of Legendrian solid torus links, Pacific J. Math. 258 (2012)](<https://msp.org/pjm/2012/258-2/pjm-v258-n2-p08-s.pdf>) — §2, equation (2.4), attribution and degree convention for the solid torus.
+- [S. Chmutov, V. Goryunov and H. Murakami, Regular Legendrian knots and the HOMFLY polynomial of immersed plane curves, Math. Ann. 317 (2000), 389–413](<https://doi.org/10.1007/s002080000057>) — Theorem 5.4, regular representatives in ST*ℝ².
+
+**Research priority · medium**
+
+A general surface formulation has to accommodate nontrivial knot homology and the framing convention.
 
 contact geometry · knot theory
 
@@ -172,6 +260,17 @@ Determine the growth in isotopy classes of immersed plane or spherical circles w
 
 Duzhin describes finite enumerations and Lando gives an exponential upper bound, leaving precise asymptotics and index statistics unsettled.
 
+**Literature · partial · 2026-12-29**
+
+Chapman establishes existence of the exponential growth constant for rooted one-component shadows, a spherical curve model with a distinguished root. Schaeffer and Zinn-Justin’s finer power-law exponent is conjectural. I did not verify precise asymptotics for the unrooted isotopy conventions or a Gaussian limit for the index.
+
+- [H. Chapman, Asymptotic laws for random knot diagrams, arXiv version (2016)](<https://arxiv.org/abs/1608.02638>) — §4.2, Theorem 9, nth-root limit for rooted knot shadows.
+- [G. Schaeffer and P. Zinn-Justin, On the Asymptotic Number of Plane Curves and Alternating Knots, arXiv version (2003)](<https://arxiv.org/abs/math-ph/0304034>) — Abstract, conjectural power-law exponent and numerical tests.
+
+**Research priority · medium**
+
+Changing the root or the exterior face affects how a planar rotation index can be sampled.
+
 plane curves · enumerative combinatorics
 
 [Back to 1994](#top)
@@ -188,6 +287,16 @@ Describe how the curvature of the adiabatic connection for Hermitian matrices be
 
 Arnold describes Newton-type singularities at pairwise eigenvalue collisions and the corresponding structure near a triple collision.
 
+**Literature · partial · 2026-12-29**
+
+Ercolessi and coauthors analyze the three-level curvature in eight real parameters, locate the two double-degeneracy strata meeting at the triple collision and recover the inverse-square monopole singularity as a pair coalesces. This does not classify the germs at arbitrary multiplicity patterns.
+
+- [E. Ercolessi, G. Marmo, G. Morandi and N. Mukunda, Geometry of mixed states and degeneracy structure of geometric phases for multi-level quantum systems. A unitary group approach, arXiv version, 2001](<https://arxiv.org/pdf/quant-ph/0105007>) — §7, singular terms of the curvature near double degeneracy, with the three-level formula (77).
+
+**Research priority · unranked**
+
+A triple crossing tests how two singular sets of pairwise degeneracies interact in a transverse slice.
+
 differential geometry · spectral theory
 
 [Back to 1994](#top)
@@ -200,7 +309,19 @@ Which long immersions arise from versal deformations of parametrized plane germs
 
 [Statement p. 100](../../book/arnolds-problems.pdf#page=115) · [JSON](1994-12.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Arnold asks about realization, stabilized diagrams, chambers, local-algebra formulas and complexification without giving a classification.
+
+**Literature · unclear · 2026-12-29**
+
+I searched for bifurcation chambers of parametrized plane germs, Arnold invariants of long curves and real morsifications. Chmutov discusses the Arf congruence for J⁻/2 and an integral extension for divides. That concerns real morsifications of plane equations. I could not verify the corresponding local-algebra formulas, chamber classification or complexification for versal deformations of parametrizations.
+
+- [S. Chmutov, An integral generalization of the Gusein-Zade–Natanzon theorem, preprint (2002)](<https://arxiv.org/pdf/math/0207238>) — p. 1, distinction between the immersed divide, its knot and the singularity of the defining function.
+
+**Research priority · medium**
+
+A first comparison would distinguish chambers of real parametrizations with identical double-point counts.
 
 singularity theory · plane curves
 
@@ -264,13 +385,24 @@ Hamiltonian dynamics · differential geometry
 
 **Convexity and osculating hyperplanes**
 
-Does avoiding any further intersections with each osculating hyperplane imply convexity, and what are the components and boundary strata of the space of convex projective curves?
+Does a projective curve meeting each osculating hyperplane only at the contact point meet every hyperplane at most n times with multiplicity in ℝPⁿ? Determine the components, boundary strata, bifurcation diagrams and stabilization of the convex-curve space.
 
 [Statement p. 100](../../book/arnolds-problems.pdf#page=115) · [JSON](1994-15.json) · [p. 559 · V.D. Sedykh](../../book/arnolds-problems.pdf#page=573) · [p. 559 · B.Z. Shapiro](../../book/arnolds-problems.pdf#page=573) · [p. 559 · R. Uribe-Vargas](../../book/arnolds-problems.pdf#page=573)
 
 **Book · partial**
 
 Anisov and Uribe-Vargas disprove the proposed convexity criterion above dimension two, and Shapiro reports homotopy and component results for the space of convex curves.
+
+**Literature · partial · 2026-12-29**
+
+Uribe-Vargas gives counterexamples in every dimension above two. Shapiro’s account reports contractibility after fixing a Frenet frame at the marked point, and the statement credits Anisov with connectedness when orientation is disregarded. I did not verify a full boundary stratification, bifurcation diagrams or stabilization.
+
+- [R. Uribe-Vargas, Weak convexity does not imply convexity for curves in RPⁿ, n &gt; 2, C. R. Acad. Sci. Paris I 335 (2002), 47–52](<https://doi.org/10.1016/S1631-073X(02)02435-4>) — Theorems 1 and 2, examples in even and odd dimensions.
+- [V. I. Arnold (ed.), Arnold’s Problems, English second edition, 2004](<https://doi.org/10.1007/b138219>) — p. 101, continuation of 1994-15, and B. Z. Shapiro’s comment on p. 559, component and framed homotopy statements.
+
+**Research priority · medium**
+
+Testing a curve only against its own osculating hyperplanes misses other high-multiplicity intersections.
 
 Related questions · [1984-1](../1984/README.md#problem-1984-1)
 
@@ -289,6 +421,17 @@ Show that the curve of osculating hyperplanes of a convex projective curve is it
 **Book · solved**
 
 The statement credits Khesin and Ovsienko with the proof and Kazarian with a simplification.
+
+**Literature · solved · indirect · 2026-12-29**
+
+Arnold explicitly reports that projective duality preserves convexity. Khesin cites the earlier paper with Ovsienko, which identifies the dual with the adjoint equation and treats closed nonoscillatory curves. I located the explicit convexity conclusion in Arnold’s 1995 paper and use that date conservatively, since the earlier statements I checked formulate the ingredients separately.
+
+- [V. Yu. Ovsienko and B. A. Khesin, Symplectic leaves of the Gel’fand–Dikii brackets and homotopy classes of nondegenerate curves, Functional Analysis and Its Applications 24 (1990)](<https://www.math.toronto.edu/khesin/papers/Gelf.pdf>) — §3, pp. 35–36 on duality and Statement 1 on closed nonoscillatory curves.
+- [V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Mathematical Surveys 50 (1995)](<https://www.mathnet.ru/eng/rm1040>) — Page 67, consequence of the Chebyshev-system theorems.
+
+**Research priority · medium**
+
+The adjoint differential equation translates convexity into a zero-counting condition.
 
 projective geometry
 
@@ -329,7 +472,20 @@ Describe the boundary of the component of curves in ℝP² with at least three i
 
 [Statement p. 101](../../book/arnolds-problems.pdf#page=116) · [JSON](1994-18.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement specifies the component by proximity to a projective line but does not describe its boundary.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for Möbius curves, dangerous self-tangencies and projective inflection bounds located Arnold’s path to a one-inflection immersion crossing such a tangency. Chekanov and Pushkar give a three-cusp result for the affine contact-element space. Neither identifies the boundary of the component selected by the three-inflection inequality in the projective curve space.
+
+- [V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Math. Surveys 50 (1995), 1–68](<https://www.mathnet.ru/eng/rm1040>) — Page 68, conjecture on dangerous self-tangencies and Figure 27.
+- [Yu. V. Chekanov and P. E. Pushkar’, Combinatorics of fronts of Legendrian links and the Arnol’d 4-conjectures, Russian Math. Surveys 60 (2005), 95–149](<https://doi.org/10.1070/RM2005v060n01ABEH000808>) — Theorem 0.3, §§9.8–9.9 and Theorem 9.6, distinguishing the projective conjecture from the affine theorem.
+
+**Research priority · medium**
+
+A change of Legendrian knot type and a loss of inflections are different events whose order matters along a deformation.
 
 projective geometry · differential topology
 
@@ -343,7 +499,19 @@ Describe the boundary of the component of area-bisecting spherical immersions wi
 
 [Statement p. 101](../../book/arnolds-problems.pdf#page=116) · [JSON](1994-19.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Arnold defines the component by the area and inflection requirements and gives no description of its boundary.
+
+**Literature · partial · 2026-12-29**
+
+Arnold describes an area-halving regular homotopy from the equator to an immersion with only two inflections. Thus the four-inflection restriction can fail along the deformation, even with area fixed. The example does not characterize the boundary of the component or its possible degenerations.
+
+- [V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Mathematical Surveys 50 (1995), 1–68](<https://doi.org/10.1070/RM1995v050n01ABEH001662>) — Page 64, tennis-ball theorem and the following immersed example using Fig. 24.
+
+**Research priority · medium**
+
+Studying a single loss of two inflections would help identify which local degeneracies lie on the boundary of the specified component.
 
 spherical curves · differential topology
 
@@ -361,6 +529,17 @@ Determine the caustic singularities of ellipsoids in dimension four and higher a
 
 Aicardi cites Joets and Ribotta’s analysis in dimension four and higher-dimensional observations, leaving the proposed universal minimality unconfirmed.
 
+**Literature · partial · 2026-12-29**
+
+Joets and Ribotta study the caustic for a three-dimensional ellipsoidal hypersurface in ℝ⁴. Lopes, Sotomayor and Garcia describe the umbilic and partially umbilic loci and curvature foliations of ellipsoids in that ambient dimension. These related data do not give a full higher-dimensional list or prove Zakalyukin’s proposed lower bounds for other hypersurfaces and Lagrangian collapses.
+
+- [A. Joets and R. Ribotta, Caustique de la surface ellipsoïdale à trois dimensions, Experimental Math. 8 (1999), 49–55](<https://projecteuclid.org/euclid.em/1047477111>) — Pp. 49–55, the four-dimensional ambient case, as summarized by Aicardi on p. 561 of Arnold’s Problems.
+- [D. Lopes, J. Sotomayor and R. Garcia, Umbilic Singularities and Lines of Curvature on Ellipsoids of ℝ⁴, preprint (2014)](<https://arxiv.org/abs/1405.2537>) — Abstract, principal curvature configurations for all three-dimensional ellipsoids.
+
+**Research priority · medium**
+
+Repeated principal curvatures locate possible coincidences of focal sheets. Universal lower bounds require an additional topological argument.
+
 singularity theory · differential geometry
 
 [Back to 1994](#top)
@@ -375,7 +554,17 @@ Can every knot type in the unit cotangent bundle of the plane be obtained as the
 
 **Book · solved**
 
-Chmutov and Ferrand credit Shumakovich and independently Goryunov with the plane case and report an extension to arbitrary surfaces.
+The statement credits Shumakovich. Chmutov and Ferrand date his solution to 1995, credit Goryunov independently and report an extension to arbitrary surfaces.
+
+**Literature · solved · published · 2026-12-29**
+
+Chmutov, Goryunov and Murakami realize every unframed oriented knot type in ST*ℝ² by lifting a regular plane curve. They modify a tangle diagram with small curls to obtain the prescribed crossings without cusps. Remark 1.5 confirms Shumakovich’s independent unpublished proof. The book dates that proof to 1995 (p. 561), so the result was known by then. The first public proof date is uncertain.
+
+- [S. Chmutov, V. Goryunov and H. Murakami, Regular Legendrian knots and the HOMFLY polynomial of immersed plane curves, Math. Ann. 317 (2000), 389–413](<https://pcwww.liv.ac.uk/~goryunov/cgm-springer.pdf#page=4>) — §1.3, Theorem 1.2 and Fig. 4 give the solid-torus construction. Remarks 1.5–1.6 credit the independent proof and point to Ferrand’s extension.
+
+**Research priority · unranked**
+
+The immersion condition rules out cusps in the projected curve. Realizing a prescribed framing would impose an additional constraint.
 
 contact geometry · knot theory
 
@@ -393,6 +582,18 @@ Show that every convex curve in even-dimensional real projective space avoids so
 
 Sedykh points to Anisov’s 1997 proof that every such curve lies in an affine chart.
 
+**Literature · solved · indirect · 2026-12-29**
+
+Arnold’s 1996 survey explicitly attributes hyperplane avoidance in RP²ⁿ to Anisov and Shapiro. Sedykh identifies the proof in Anisov’s chapter, published in 1997 although Arnold’s bibliography lists 1995. The cited 1991 Shapiro paper concerns nondegenerate curves and I could not locate this precise theorem there, so the date records the confirmed survey statement.
+
+- [V. I. Arnold, Topological problems of the theory of wave propagation, Russian Math. Surveys 51:1 (1996), 1–47](<https://www.mathnet.ru/eng/rm919>) — §9, theorem on p. 31 and references [49]–[50].
+- [S. Anisov, Projective convex curves, The Arnold-Gelfand Mathematical Seminars (1997), 93–99](<https://doi.org/10.1007/978-1-4612-4122-5_3>) — Chapter abstract on affinity, identified as a proof in Sedykh’s comment on p. 561.
+- [B. Z. Shapiro and M. Z. Shapiro, On the number of connected components in the space of closed nondegenerate curves on Sⁿ, Bull. Amer. Math. Soc. 25 (1991), 75–80](<https://staff.math.su.se/shapiro/Articles/CurvRn.pdf>) — pp. 75–80, component classification cited as [49] in Arnold’s survey.
+
+**Research priority · medium**
+
+The affine chart permits Euclidean convexity methods in even projective dimension.
+
 projective geometry
 
 [Back to 1994](#top)
@@ -409,6 +610,17 @@ Determine the topology and complementary regions of the family of tangent hyperp
 
 Although the statement calls it open, Shapiro’s later comment reports homeomorphism of all such fronts and an unpublished diffeomorphism proof by Zakalyukin.
 
+**Literature · solved · indirect · 2026-12-29**
+
+Via projective duality Shapiro’s discriminant theorem gives homeomorphism of ambient pairs and ⌊n/2⌋ + 1 complementary components. The preprint’s main statement appears to reverse parity relative to its proof. The proof gives circle homotopy type for components with n − 2i &gt; 0 and a contractible elliptic region when n is even. Diffeomorphism is Conjecture 2 there. Shapiro later reports an unpublished proof by Zakalyukin. The complete verdict and its upper date rely on that indirect report, unlike the published topological result.
+
+- [B. Shapiro, Discriminants of convex curves are homeomorphic, preprint (1996), Proc. Amer. Math. Soc. 126 (1998), 1923–1930](<https://arxiv.org/pdf/dg-ga/9608007>) — Preprint p. 2, Main proposition and Conjecture 2, compared with the proof of (b) on p. 7.
+- [B. Z. Shapiro, comment on 1994-23, Arnold’s Problems (2004)](<https://doi.org/10.1007/b138219>) — Page 562, attribution of the smooth statement to Zakalyukin.
+
+**Research priority · low**
+
+The actual configuration-space fibration resolves the parity ambiguity in the preprint’s description of the regions.
+
 projective geometry · topology
 
 [Back to 1994](#top)
@@ -420,6 +632,10 @@ projective geometry · topology
 Are generating functions counting jet moduli generically rational for local metrics, vector fields, maps, differential equations and hyper-Kähler structures?
 
 [Statement p. 102](../../book/arnolds-problems.pdf#page=117) · [JSON](1994-24.json) · [p. 562 · Unsigned](../../book/arnolds-problems.pdf#page=576)
+
+**Book · unclear**
+
+The comment refers to §1.1 of Arnold’s 1994 paper and its Russian translation. It gives no rationality result for the six classes or for the infinite-codimension exception criterion.
 
 **Literature · partial · 2026-12-29**
 
@@ -443,6 +659,21 @@ Develop criteria for finite truncations to determine the equivalence class of ex
 
 [Statement p. 102](../../book/arnolds-problems.pdf#page=117) · [JSON](1994-25.json) · [p. 562 · Unsigned](../../book/arnolds-problems.pdf#page=576)
 
+**Book · unclear**
+
+The note identifies §1.2 of Arnold’s 1994 paper. It does not specify a jet criterion or an equivalence group.
+
+**Literature · partial · 2026-12-29**
+
+Mardešić and coauthors give finite formal normal forms for two classes of one-variable power-log transseries. Peran explains why, for more general parabolic logarithmic series, finite normal forms cannot always be expected when the first correction has power exponent one. The choice of normalizing transformations matters. A finite normal form alone does not show that an ordinary finite input jet determines it.
+
+- [P. Mardešić, M. Resman, J.-P. Rolin and V. Županović, Normal forms and embeddings for power-log transseries, Advances in Mathematics 303 (2016), 888–953](<https://www.sciencedirect.com/science/article/pii/S0001870816302638>) — §4.3, Theorem A on formal normal forms.
+- [D. Peran, Normal forms of parabolic logarithmic transseries, Topological Methods in Nonlinear Analysis 63 (2024), 349–412](<https://arxiv.org/abs/2112.12187>) — Introduction pp. 3–4 and Main Theorem p. 7 of the preprint, scope of the finiteness assertion.
+
+**Research priority · medium**
+
+An order cutoff in the power of the variable can leave infinitely many logarithmic terms.
+
 singularity theory · asymptotic analysis
 
 [Back to 1994](#top)
@@ -454,6 +685,21 @@ singularity theory · asymptotic analysis
 Can the dimension of a family of minimal Navier–Stokes attractors tend to infinity as viscosity tends to zero?
 
 [Statement p. 102](../../book/arnolds-problems.pdf#page=117) · [JSON](1994-26.json) · [p. 563 · Unsigned](../../book/arnolds-problems.pdf#page=577)
+
+**Book · unclear**
+
+Lukatskii’s linked comment on 1971-11 (p. 254) states the weak and strong conjectures for minimal attractors. His estimates are upper bounds for maximal attractors and give no example of the requested growth.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold and Khesin explicitly call the weak conjecture open with forcing proportional to viscosity. Drivas also distinguishes this version from estimates using unstable manifolds of steady flows. The printed 1994 question omits the forcing normalization, so the cited open statement need not cover its full scope. I found no example establishing the required growth for minimal attractors.
+
+- [V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)](<https://www.math.toronto.edu/khesin/papers/1gro.pdf>) — Chapter I, §12, discussion of Kolmogorov’s weak and strong conjectures following (12.2).
+- [T. D. Drivas, Winter school lecture 3 (2025)](<https://www.math.stonybrook.edu/~tdrivas/Courses/winterschool25/DrivasLecture3.pdf>) — Slide reproducing 1992-11 and discussion of the Babin–Vishik bound, pp. 16 ff.
+
+**Research priority · medium**
+
+Lower bounds on a global attractor can arise from unstable directions that disappear on every minimal attracting subset.
 
 Related questions · [1971-11](../1971/README.md#problem-1971-11)
 
@@ -469,6 +715,21 @@ Must the minimum dimension over all attractors of a Navier–Stokes system diver
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-27.json) · [p. 563 · Unsigned](../../book/arnolds-problems.pdf#page=577)
 
+**Book · unclear**
+
+Lukatskii at 1971-11, p. 254, identifies this as the strong Kolmogorov conjecture. The upper bounds concern maximal attractors and give no divergence of the minimum.
+
+**Literature · disproved · published · 2026-12-29**
+
+For an unrestricted Navier–Stokes system the minimum need not grow. Marchioro gives forced periodic two-dimensional flows with an attracting stationary state at every Reynolds number. Foias and coauthors detail the singleton global attractor with fixed nonzero first-mode forcing for all positive viscosities, so even the minimum stays zero. This does not decide existence of systems with divergent minimum, or a generic-forcing conjecture. Earlier priority is uncertain.
+
+- [C. Marchioro, An example of absence of turbulence for any Reynolds number, Commun. Math. Phys. 105 (1986), 99–106](<https://doi.org/10.1007/BF01212343>) — Abstract, attracting stationary state on a flat two-torus for a class of forces.
+- [C. Foias, O. Manley, R. Rosa and R. Temam, Navier–Stokes Equations and Turbulence, Cambridge University Press (2001)](<https://www.cambridge.org/core/books/abs/navierstokes-equations-and-turbulence/finite-dimensionality-of-flows/829410E8E7BFB8A983F51AF67D354F11>) — Chapter III, pp. 146–147, (3.31)–(3.35), and Appendix A.4, singleton attractor.
+
+**Research priority · medium**
+
+Any positive result needs hypotheses on the forcing that exclude globally attracting laminar flows.
+
 Related questions · [1971-11](../1971/README.md#problem-1971-11)
 
 fluid dynamics · dynamical systems
@@ -482,6 +743,10 @@ fluid dynamics · dynamical systems
 Can a steady incompressible flow on the flat three-torus drive exponential magnetic growth with diffusion, and can it be a fast dynamo?
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-28.json) · [p. 563 · Unsigned](../../book/arnolds-problems.pdf#page=577)
+
+**Book · unclear**
+
+Ya. B. Zeldovich asks about diffusion and fast growth on the three-torus. The pointer on p. 563 leads to Khesin’s report on pp. 404–405 of growth with diffusion in a ball. That report gives neither the specified torus construction nor a growth bound uniform as diffusivity vanishes.
 
 **Literature · solved · preprint · 2026-12-29**
 
@@ -504,9 +769,23 @@ fluid dynamics · magnetohydrodynamics · dynamical systems · partial different
 
 **Energy growth under a ball diffeomorphism**
 
-Can repeated pushforward by a volume-preserving diffeomorphism of the three-ball amplify the energy of a divergence-free field exponentially?
+Ya. B. Zeldovich and A. D. Sakharov ask whether a volume-preserving diffeomorphism of the three-ball can amplify the energy of some divergence-free field exponentially under repeated pushforward.
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-29.json) · [p. 564 · Unsigned](../../book/arnolds-problems.pdf#page=578)
+
+**Book · solved**
+
+Khesin’s comment on 1981-18 (p. 404) states that an ideal L² dynamo exists on any manifold. The time-one map of such an incompressible flow gives the requested iterates.
+
+**Literature · solved · published · 2026-12-29**
+
+Arnold and Khesin give a local sufficient condition for nondissipative exponential energy growth on any manifold, a divergence-free flow with a stagnation point having one positive eigenvalue. This applies inside a ball, and the time-one volume-preserving map gives the integer iterates. The authors describe the result as folklore, so 1998 is only a publication bound.
+
+- [V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)](<https://www.math.utoronto.ca/khesin/papers/5dyn.pdf>) — Chapter V, Theorem 1.7 and Fig. 59, local estimate for magnetic energy under pushforward.
+
+**Research priority · medium**
+
+The magnetic energy can grow through stretching near a single saddle even if the volume of particles remaining nearby decreases.
 
 Related questions · [1981-18](../1981/README.md#problem-1981-18)
 
@@ -522,6 +801,20 @@ Find the infimum of the Dirichlet energy of a given smooth disk function under s
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-30.json) · [p. 564 · Unsigned](../../book/arnolds-problems.pdf#page=578)
 
+**Book · unclear**
+
+The note refers to 1986-12, where Khesin lists numerical studies and restrictions on stationary flows without a formula for the infimum.
+
+**Literature · partial · 2026-12-29**
+
+For zero boundary values and a single critical point, Arnold and Khesin give the radial equimeasurable minimizer. They also give a necessary condition on smooth minimizers in general. This leaves arbitrary boundary values and multiple critical points without a general infimum formula. Their energy includes a factor of one half.
+
+- [V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)](<https://doi.org/10.1007/b97593>) — Chapter II, §2, Problem 2.1′, Proposition 2.7 and Theorem 2.8, pp. 78–79
+
+**Research priority · high**
+
+Multiple critical points constrain the topology of level sets under diffeomorphisms even when the distribution of values stays fixed.
+
 Related questions · [1986-12](../1986/README.md#problem-1986-12)
 
 calculus of variations · symplectic geometry
@@ -536,6 +829,20 @@ Do caustic topology and density blow-up orders in three-dimensional Vlasov–Poi
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-31.json) · [p. 564 · Unsigned](../../book/arnolds-problems.pdf#page=578)
 
+**Book · partial**
+
+Bogaevsky’s comment on 1981-14, pp. 402–403, reports the first caustic bifurcation for one-dimensional analytic data. It highlights loss of smoothness of the self-consistent force and gives no general three-dimensional result.
+
+**Literature · partial · 2026-12-29**
+
+Roytvarf analyzes generic velocity and density singularities for a self-gravitating medium in one spatial dimension. This lower-dimensional model addresses the onset of caustics. Searches for post-crossing Vlasov–Poisson caustics did not verify either matching topology or matching density exponents in Euclidean three-space for generic initial Lagrangian sections.
+
+- [A. Roytvarf, On the dynamics of a one-dimensional self-gravitating medium, Physica D 73 (1994), 189–204](<https://doi.org/10.1016/0167-2789(94)90156-2>) — Abstract, one-dimensional velocity and density singularities in general position.
+
+**Research priority · medium**
+
+Self-gravity changes the regularity of the force precisely where the usual smooth classification is needed.
+
 Related questions · [1981-14](../1981/README.md#problem-1981-14)
 
 partial differential equations · singularity theory
@@ -549,6 +856,20 @@ partial differential equations · singularity theory
 Determine how the maximal oscillation indices of generic families of oscillatory integrals grow with the number of parameters.
 
 [Statement p. 103](../../book/arnolds-problems.pdf#page=118) · [JSON](1994-32.json) · [p. 565 · Unsigned](../../book/arnolds-problems.pdf#page=579)
+
+**Book · unclear**
+
+The unsigned comment traces the question to §1.7 of Arnold’s article without giving an asymptotic estimate.
+
+**Literature · unclear · 2026-12-29**
+
+A search for maximal oscillation indices, degrees of singularity and generic parameter families located Arnold’s discussion of Varchenko’s Newton-boundary formula and uniform estimates for small parameter counts. Neither a fixed-phase exponent nor a uniform estimate in low dimension gives the growth in p of β(p) and βₙ(p).
+
+- [V. I. Arnold, Singularities of Ray Systems, ICM Warsaw (1983)](<https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1983.1/ICM1983.1.ocr.pdf>) — Page 38, Newton boundary and parameter-uniform estimates for oscillatory integrals.
+
+**Research priority · medium**
+
+The distinction between fixed and varying phase dimension matters when maximizing over allowable singularities.
 
 asymptotic analysis · singularity theory
 
@@ -586,6 +907,22 @@ Hamiltonian dynamics
 Is a generic analytic Hamiltonian equilibrium Lyapunov unstable whenever its quadratic part is neither positive nor negative definite?
 
 [Statement p. 104](../../book/arnolds-problems.pdf#page=119) · [JSON](1994-34.json) · [p. 565 · Unsigned](../../book/arnolds-problems.pdf#page=579)
+
+**Book · unclear**
+
+The unsigned comment gives the 1994 source, §1.8, without a verdict. Unlike the preceding problem, this printed statement has no explicit lower bound on degrees of freedom.
+
+**Literature · partial · 2026-12-29**
+
+The printed entry omits a dimension caveat. Fayad and Krikorian explicitly except generic stability in two degrees of freedom and formulate the instability conjecture for elliptic equilibria in at least three. Fayad gives analytic unstable examples. A 2026 preprint proves perturbability to instability near locally integrable nondegenerate indefinite elliptic equilibria in at least five degrees of freedom while preserving an arbitrary finite normal-form jet. This does not prove generic instability across the intended class.
+
+- [B. Fayad and R. Krikorian, Some questions around quasi-periodic dynamics, Proc. ICM (2018)](<https://www.imj-prg.fr/wp-content/uploads/2020/prix/fayad2018.pdf#page=8>) — §4.1, Conjecture 4.1, preceding exceptions and Question 21.
+- [B. Fayad, Lyapunov unstable elliptic equilibria, arXiv preprint (2018)](<https://arxiv.org/pdf/1809.09059>) — pp. 2–3, discussion of Arnold’s §1.8 and Theorem A.
+- [B. Fayad, J. Paradela, M. Saprykina and T. M. Seara, On the density of Lyapunov unstable elliptic equilibria, preprint (2026)](<https://arxiv.org/abs/2609.03722>) — Abstract and introduction, density result near integrable equilibria.
+
+**Research priority · high**
+
+The gap between finite normal-form perturbations and generic instability in the analytic topology is a precise target.
 
 Hamiltonian dynamics · stability theory
 
@@ -629,6 +966,20 @@ For a quasiperiodic sum of equal waves directed to regular polygon vertices, are
 
 [Statement p. 104](../../book/arnolds-problems.pdf#page=119) · [JSON](1994-36.json) · [p. 566 · Unsigned](../../book/arnolds-problems.pdf#page=580)
 
+**Book · unclear**
+
+The five-wave example illustrates the Hamiltonian. The comment cites an earlier formulation without answering either question.
+
+**Literature · unclear · 2026-12-29**
+
+Maltsev’s dihedral symmetry result allows open level lines at at most one energy. Away from it the size bound depends on energy. At the exceptional energy his alternative allows arbitrarily large closed components, with no prescribed interior point. I did not verify his hypotheses on the full phase family for each polygon, or find a uniform bound about the origin or an unbounded orbit for the specified phase.
+
+- [A. Ya. Maltsev, On the Novikov problem for dihedral symmetry potentials, arXiv preprint (2025)](<https://arxiv.org/pdf/2505.07657>) — §II, p. 3, irrationality and singularity assumptions, and p. 6 before §III, energy-dependent diameter bound and alternative.
+
+**Research priority · medium**
+
+Large loops elsewhere in the plane need not surround the symmetry center.
+
 Hamiltonian dynamics · quasiperiodic functions
 
 [Back to 1994](#top)
@@ -641,6 +992,21 @@ Can an algorithm decide stability of an equilibrium of a vector field given by p
 
 [Statement p. 104](../../book/arnolds-problems.pdf#page=119) · [JSON](1994-37.json) · [p. 566 · Unsigned](../../book/arnolds-problems.pdf#page=580)
 
+**Book · unclear**
+
+Page 566 refers to 1973-4. The references on p. 295 include algebraic unsolvability, which does not by itself rule out algorithms for integer input.
+
+**Literature · solved · preprint · 2026-12-29**
+
+Korda’s September 2026 preprint gives a provisional negative answer. The Main Theorem asserts undecidability of Lyapunov stability of the origin for rational homogeneous polynomial fields in some fixed dimension and fixed odd degree. Multiplying the field by a common positive denominator gives integer coefficients and merely rescales time by a positive constant, preserving stability. The proof has not been independently checked here.
+
+- [M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv:2609.22058v2 (2026), preprint](<https://arxiv.org/pdf/2609.22058v2>) — p. 2, Main Theorem and §6, rational input and the fixed-dimension, fixed-degree construction.
+- [M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv submission history (2026)](<https://arxiv.org/abs/2609.22058>) — Abstract and version history, claiming Arnold’s conjecture, submitted September 18 and revised September 25.
+
+**Research priority · low**
+
+The decision problem for integer input tests a stronger obstruction than the earlier result about algebraic criteria.
+
 Related questions · [1973-4](../1973/README.md#problem-1973-4)
 
 dynamical systems · computability
@@ -651,9 +1017,23 @@ dynamical systems · computability
 
 **Analytic solvability of equilibrium stability**
 
-For sufficiently large dimension or degree, can stability at the origin of a polynomial field be decided using rational maps, set operations, differentiation and integration?
+Is stability at the origin of a polynomial vector field analytically unsolvable using the listed rational, set, composition, differentiation and integration operations when (a) dimension n and degree d are both large, (b) d &gt; 1 and n &gt; N(d), or (c) n &gt; 2 and d &gt; D(n)? The text says “n-th degree” before distinguishing n and d.
 
 [Statement p. 105](../../book/arnolds-problems.pdf#page=120) · [JSON](1994-38.json) · [p. 566 · Unsigned](../../book/arnolds-problems.pdf#page=580)
+
+**Book · unclear**
+
+The comment gives two sources for analytical solvability. The conjecture uses d as degree in (a)–(c) despite the earlier printed “n-th degree”.
+
+**Literature · unclear · 2026-12-29**
+
+A search for Arnold’s analytic solvability and polynomial stability found Korda’s 2026 preprint claiming algorithmic undecidability for rational homogeneous fields in a fixed dimension and odd degree. The theorem concerns algorithms on coefficients. I found no deduction excluding Arnold’s feasible maps with images, complements and primitives, or establishing the three threshold regimes.
+
+- [M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv preprint (2026)](<https://arxiv.org/abs/2609.22058>) — Main Theorem and remarks, p. 2, scope of algorithmic undecidability.
+
+**Research priority · medium**
+
+The relation between a formula using unrestricted projections and an effective decision procedure needs separate justification.
 
 Related questions · [1994-41](../1994/README.md#problem-1994-41) · [1994-42](../1994/README.md#problem-1994-42)
 
@@ -669,6 +1049,20 @@ Is integrability of nonlinear polynomial vector fields in dimension above one un
 
 [Statement p. 105](../../book/arnolds-problems.pdf#page=120) · [JSON](1994-39.json) · [p. 567 · Unsigned](../../book/arnolds-problems.pdf#page=581)
 
+**Book · unclear**
+
+The note traces the conjecture to §3 of Arnold’s 1994 article. It gives no decision procedure or impossibility result.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for Arnold’s analytic solvability conjecture and algorithms for polynomial vector fields found algorithms for planar rational first integrals with a supplied degree bound. This restricts the integral as well as the field. It neither decides unrestricted integrability nor proves impossibility under the operations of 1994-38.
+
+- [A. Bostan, G. Chèze, T. Cluzeau and J.-A. Weil, Efficient Algorithms for Computing Rational First Integrals and Darboux Polynomials of Planar Polynomial Vector Fields, arXiv version, 2013](<https://arxiv.org/abs/1310.2778>) — Abstract, distinction between field degree d and integral degree bound N.
+
+**Research priority · unranked**
+
+The distinction between the degree of a vector field and a bound on its integrals is essential for interpreting algorithmic results.
+
 Related questions · [1994-41](../1994/README.md#problem-1994-41) · [1994-42](../1994/README.md#problem-1994-42)
 
 dynamical systems · real analysis
@@ -682,6 +1076,20 @@ dynamical systems · real analysis
 Can the analytic operations of 1994-38 decide complete integrability for polynomial Hamiltonians of degree above two with at least two degrees of freedom?
 
 [Statement p. 105](../../book/arnolds-problems.pdf#page=120) · [JSON](1994-40.json) · [p. 567 · Unsigned](../../book/arnolds-problems.pdf#page=581)
+
+**Book · unclear**
+
+The unsigned comment identifies §3 of Arnold’s 1994 essay as the source of the conjecture, without a proof.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for analytic unsolvability and complete integrability of polynomial Hamiltonians located the higher variational equation obstruction of Morales-Ruiz, Ramis and Simó. Their necessary condition for meromorphic integrability along individual solutions does not decide whether the integrable coefficient locus is feasible under the operations of 1994-38 for every d &gt; 2 and n &gt; 1.
+
+- [J. J. Morales-Ruiz, J.-P. Ramis and C. Simó, Integrability of Hamiltonian Systems and Differential Galois Groups of Higher Variational Equations, manuscript (2005)](<https://www.maia.ub.edu/dsg/2005/0506simo.pdf>) — Abstract, p. 1, commutativity condition at all variational orders.
+
+**Research priority · medium**
+
+An exclusion test for specific Hamiltonians leaves the complexity of the entire decision set undetermined.
 
 Related questions · [1994-41](../1994/README.md#problem-1994-41) · [1994-42](../1994/README.md#problem-1994-42)
 
@@ -697,6 +1105,20 @@ Do the stability and integrability problems of 1994-38 through 1994-40 remain an
 
 [Statement p. 106](../../book/arnolds-problems.pdf#page=121) · [JSON](1994-41.json) · [p. 567 · Unsigned](../../book/arnolds-problems.pdf#page=581)
 
+**Book · unclear**
+
+The comment identifies two formulations of the stability question and the source of the wider conjecture, without reporting a proof.
+
+**Literature · unclear · 2026-12-29**
+
+Searching geometric unsolvability and polynomial stability led to Korda’s 2026 preprint claiming algorithmic undecidability for rational homogeneous vector fields at fixed dimension and degree. This does not establish failure of Arnold’s feasible operations after every diffeomorphic parameter change. I found no such invariant obstruction for either integrability question.
+
+- [M. Korda, Lyapunov stability of polynomial vector fields is undecidable, preprint, 2026](<https://arxiv.org/abs/2609.22058>) — Abstract, rational-input algorithmic decision problem for Lyapunov stability.
+
+**Research priority · medium**
+
+An arbitrary smooth reparametrization can change which operations on the original coefficients are available.
+
 Related questions · [1994-38](../1994/README.md#problem-1994-38) · [1994-39](../1994/README.md#problem-1994-39) · [1994-40](../1994/README.md#problem-1994-40)
 
 dynamical systems · differential topology
@@ -711,6 +1133,20 @@ Can any of 1994-38 through 1994-40 be solved outside each member of a nested seq
 
 [Statement p. 106](../../book/arnolds-problems.pdf#page=121) · [JSON](1994-42.json) · [p. 568 · Unsigned](../../book/arnolds-problems.pdf#page=582)
 
+**Book · unclear**
+
+The statement conjectures failure of almost solvability in all three cases. The comment cites §3 of the original essay without a verdict.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for Arnold’s almost solvability and analytic unsolvability of polynomial stability and Hamiltonian integrability found no test covering each of the required nested exceptional submanifolds. Ahmadi and Parrilo prove strong NP-hardness for stability decisions, a different computational condition. I could not verify the conjecture for stability, ordinary integrability or complete Hamiltonian integrability.
+
+- [A. A. Ahmadi and P. A. Parrilo, Stability of Polynomial Differential Equations: Complexity and Converse Lyapunov Questions, preprint (2013)](<https://arxiv.org/abs/1308.6833>) — Abstract, part (i), complexity of stability for cubic vector fields.
+
+**Research priority · medium**
+
+Clarify how the allowed parameter space varies with polynomial degree before interpreting the increasing codimensions.
+
 Related questions · [1994-38](../1994/README.md#problem-1994-38) · [1994-39](../1994/README.md#problem-1994-39) · [1994-40](../1994/README.md#problem-1994-40)
 
 dynamical systems · real analysis
@@ -724,6 +1160,20 @@ dynamical systems · real analysis
 Can a polynomial, trigonometric, analytic or elementary field on ℝ⁵ yield an exotic ℝ⁴ as its orbit manifold, and can one write such a field explicitly?
 
 [Statement p. 106](../../book/arnolds-problems.pdf#page=121) · [JSON](1994-43.json) · [p. 568 · Unsigned](../../book/arnolds-problems.pdf#page=582)
+
+**Book · unclear**
+
+The statement gives smooth realizability as background. Page 568 points to Arnold’s 1994 article without answering any of the more restrictive cases.
+
+**Literature · unclear · 2026-12-29**
+
+Calcut and Gompf discuss Arnold’s question and the smooth realization of each exotic ℝ⁴. Their quadratic polynomial example on ℝ⁵ has orbit space ℂP². Searches for real-analytic actions and explicit polynomial or trigonometric orbit spaces did not verify an exotic quotient under the stated restrictions or an elementary formula.
+
+- [J. S. Calcut and R. E. Gompf, Orbit spaces of gradient vector fields, arXiv preprint (2011)](<https://arxiv.org/pdf/1105.5286>) — §1, p. 1, opening paragraphs on exotic ℝ⁴ and the polynomial Hopf example.
+
+**Research priority · medium**
+
+An analytic existence argument would still leave the stronger demand for an explicit vector field with a verifiable exotic quotient.
 
 differential topology · dynamical systems
 
@@ -741,6 +1191,17 @@ Must a nonperiodic curve in ℝⁿ defined as a fiber of a rank-(n−1) linear m
 
 The printed entry attributes a counterexample to uniqueness of the noncompact component to Panov.
 
+**Literature · disproved · published · 2026-12-29**
+
+Panov constructs a stable pseudoperiodic map ℝ³ → ℝ² for which every regular level has multiple unbounded components. Arnold explicitly identifies Panov’s example as a negative answer to the maximal-rank nonperiodic question. The publication gives an upper date for the counterexample.
+
+- [D. A. Panov, Multicomponent pseudoperiodic mappings, Functional Analysis and Its Applications 30 (1996)](<https://doi.org/10.1007/BF02509553>) — Abstract, stable three-dimensional counterexample for all regular levels.
+- [V. I. Arnold, problem 1994-44, Arnold’s Problems, English edition (2004)](<https://doi.org/10.1007/b138219>) — Page 106 gives the rank and periodicity assumptions and credits Panov.
+
+**Research priority · low**
+
+Stability of the counterexample shifts the question to geometric conditions on the map that can guarantee uniqueness.
+
 topology · dynamical systems
 
 [Back to 1994](#top)
@@ -752,6 +1213,22 @@ topology · dynamical systems
 For an analytic diffeomorphism of a compact analytic manifold with only nondegenerate periodic points, is their number bounded exponentially in the period?
 
 [Statement p. 106](../../book/arnolds-problems.pdf#page=121) · [JSON](1994-45.json) · [p. 569 · Unsigned](../../book/arnolds-problems.pdf#page=583)
+
+**Book · open**
+
+The note points to 1988-6. Kozlovskii explicitly says on p. 468 that an analogous rapid-growth example for periodic points of an analytic diffeomorphism is unknown. Sevryuk distinguishes the smooth examples on p. 470.
+
+**Literature · disproved · published · 2026-12-29**
+
+Asaoka’s real analytic Hamiltonian diffeomorphisms on the compact two-torus have only nondegenerate periodic points. For a prescribed sequence such as 2^(n²), even the least-period counts exceed it along a subsequence. The original 2016 generic-family formulation was revised because the analytic topology need not be Baire. The 2017 density result suffices.
+
+- [M. Asaoka, Fast growth of the number of periodic points in generic families of two-dimensional real-analytic area-preserving diffeomorphisms, preprint (2016)](<https://arxiv.org/abs/1603.08639v1>) — Original abstract, superseded generic-family statement.
+- [M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, Comm. Math. Phys. 356 (2017), 1–17](<https://doi.org/10.1007/s00220-017-2972-0>) — Theorem 1.1, definitions of least period and nondegeneracy, example and Baire warning immediately following.
+- [M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, revised manuscript (2017)](<https://arxiv.org/pdf/1603.08639>) — Theorem 1.1 and subsequent remarks, revised formulation and explanation of the change from the first preprint.
+
+**Research priority · low**
+
+The torus examples directly test the nondegeneracy assumption that rules out trivial continua of periodic points.
 
 Related questions · [1971-9](../1971/README.md#problem-1971-9) · [1988-6](../1988/README.md#problem-1988-6)
 
@@ -766,6 +1243,22 @@ dynamical systems
 Is the number of periodic orbits of period at most T for a polynomial vector field on a compact ball bounded exponentially in T?
 
 [Statement p. 107](../../book/arnolds-problems.pdf#page=122) · [JSON](1994-46.json) · [p. 569 · Unsigned](../../book/arnolds-problems.pdf#page=583)
+
+**Book · unclear**
+
+Sevryuk’s comment on 1988-6 reports rapid growth for smooth fields with nondegenerate closed trajectories. It does not supply an example for polynomial fields.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold explicitly assumes nondegenerate periodic points for the preceding discrete problem in §3, but does not repeat that condition for polynomial flows. Counting all orbits would include an isochronous linear center with infinitely many orbits of the same period. Kaloshin’s superexponential result for differentiable maps does not settle the plausible intended question about isolated periodic orbits of polynomial flows.
+
+- [V. I. Arnold, Sur quelques problèmes de la théorie des systèmes dynamiques, Journées mathématiques X-UPS (1994), 1–20](<https://doi.org/10.5802/xups.1994-01>) — §3, pp. 4–5, nondegeneracy assumption for maps and question about flows after Remark 2.
+- [M. Robnik and V. G. Romanovski, On Urabe’s criteria of isochronicity, preprint (1998), posted 2000](<https://arxiv.org/abs/nlin/0003065>) — Introduction, linear restoring force and the common period of oscillation.
+- [V. Kaloshin, Generic diffeomorphisms with superexponential growth of number of periodic orbits, preprint (1999)](<https://arxiv.org/abs/math/9902159>) — Abstract and §3.1, differentiable dynamics and approximation by polynomial maps.
+
+**Research priority · medium**
+
+A precise isolation condition would distinguish families at a center from growth of discrete closed orbits.
 
 Related questions · [1971-9](../1971/README.md#problem-1971-9) · [1988-6](../1988/README.md#problem-1988-6)
 
@@ -811,6 +1304,10 @@ How quickly do invariants of Aⁿ(X) ∩ Y grow for compact submanifolds and smo
 
 [Statement p. 107](../../book/arnolds-problems.pdf#page=122) · [JSON](1994-48.json) · [p. 570 · Unsigned](../../book/arnolds-problems.pdf#page=584)
 
+**Book · partial**
+
+Sevryuk’s comment on 1988-6, pp. 469–470, reports exponential bounds on Betti and Morse numbers for diffeomorphisms and almost every member of sufficiently large typical families of test manifolds Y. Fixed examples can grow arbitrarily fast. This leaves general smooth self-maps and other complexity measures.
+
 **Literature · partial · 2026-12-29**
 
 The preprint gives exponential lower bounds on transverse point counts in a family of Lagrangian sphere examples via Floer ranks. A general almost-everywhere upper bound is a different assertion. The analytic local counterexample in 1994-49 concerns a different measure of intersection complexity.
@@ -834,6 +1331,10 @@ dynamical systems · algebraic topology · symplectic topology
 Is local intersection multiplicity with a fixed plane curve germ at most exponential under iteration of a finite holomorphic germ when the two curves never coincide?
 
 [Statement p. 107](../../book/arnolds-problems.pdf#page=122) · [JSON](1994-49.json) · [p. 570 · Unsigned](../../book/arnolds-problems.pdf#page=584)
+
+**Book · unclear**
+
+Sevryuk on 1988-6, p. 470, groups this with local intersection-growth problems and cites Arnold’s work. The discussion gives no exponential bound or counterexample for general finite holomorphic plane germs.
 
 **Literature · disproved · published · 2026-12-29**
 
@@ -861,6 +1362,10 @@ For algebraic filtrations of pairs of jets, are finite generalized Milnor number
 
 [Statement p. 108](../../book/arnolds-problems.pdf#page=123) · [JSON](1994-50.json) · [p. 570 · Unsigned](../../book/arnolds-problems.pdf#page=584)
 
+**Book · unclear**
+
+The pointer to Sevryuk on 1988-6 leads to pp. 470–471, where he groups this question with local intersection problems and cites Arnold [3]. He states no bound for arbitrary algebraic filtrations and finite holomorphic germs.
+
 **Literature · partial · 2026-12-29**
 
 For local biholomorphisms, Seigal and Yakovenko bound finite intersection multiplicities uniformly. Their Lemma 3 gives the algebraic jet conditions for the corresponding filtration by colength of the ideal generated by f(u) − g(v). Gignac cites both problems but states his counterexample for intersections of image curves, as in 1994-49. A proposed deduction for 1994-50 still needs independent checking. Parametrize his graphs by y and take Vᵢ to require that f₁(t) − g₁(f₂(t)) vanish to order at least i. Since the map sends y to y⁴, this should give 4ⁿ times the image intersection multiplicity after n iterations. Gignac does not state this filtration argument.
@@ -883,6 +1388,10 @@ complex dynamics · singularity theory
 Does the perturbation degree bound the zeros of the first-order Poincaré integral on a period annulus of an integrable polynomial plane field?
 
 [Statement p. 108](../../book/arnolds-problems.pdf#page=123) · [JSON](1994-51.json) · [p. 570 · Unsigned](../../book/arnolds-problems.pdf#page=584)
+
+**Book · partial**
+
+Yakovenko’s comment on 1978-6, pp. 353–354, reports uniform finiteness of isolated zeros of Abelian integrals with both degrees bounded. It distinguishes the general non-Hamiltonian Poincaré integral and gives no bound depending solely on perturbation degree for all integrable fields.
 
 **Literature · partial · 2026-12-29**
 
@@ -909,6 +1418,10 @@ Bound the real zeros of integrals of polynomial one-forms of fixed degree over o
 
 [Statement p. 108](../../book/arnolds-problems.pdf#page=123) · [JSON](1994-52.json) · [p. 571 · Unsigned](../../book/arnolds-problems.pdf#page=585)
 
+**Book · partial**
+
+Yakovenko’s comment on 1978-6 (pp. 353–355) credits Khovanskii and Varchenko with uniform finiteness for isolated zeros at fixed degrees. It distinguishes this from finding an effective general upper bound.
+
 **Literature · solved · published · 2026-12-29**
 
 Finiteness was known in 1984. The constructive question was answered by Binyamini, Novikov and Yakovenko, first posted in 2008. For deg H ≤ n+1 and form degree ≤ n, their bound is doubly exponential in n, counting multiplicities and summing over regular ovals. A 2026 preprint claims a polynomial improvement. The original explicit bound suffices for this assessment.
@@ -932,9 +1445,24 @@ dynamical systems · algebraic geometry · real algebraic geometry
 
 **Periodic orbits near a rotation domain**
 
-Does every boundary point of a maximal holomorphic annulus of irrational rotation admit arbitrarily close periodic points whose whole orbits stay near the boundary, at least generically?
+For a holomorphic map near the circle analytically conjugate there to an irrational rotation, suppose the maximal rotation annulus and its boundary lie in the domain. Must every boundary point be approached by periodic points with their full orbits arbitrarily near the boundary, at least generically?
 
 [Statement p. 109](../../book/arnolds-problems.pdf#page=124) · [JSON](1994-53.json) · [p. 571 · Unsigned](../../book/arnolds-problems.pdf#page=585)
+
+**Book · unclear**
+
+The comment refers to 1972-20, which discusses counterexamples for nonlinearizable circle maps and for disks. It gives no explicit resolution for a maximal annulus with closure inside the domain.
+
+**Literature · unclear · 2026-12-29**
+
+Searches for materialization of resonances, maximal rotation annuli and nearby periodic orbits found Pérez-Marco’s example without nearby periodic orbits for a nonlinearizable analytic circle map. It lacks the starting analytic annulus. The Siegel disk example cited by Glutsyuk and Sevryuk concerns a different domain. Neither establishes the boundary statement or its generic variant with the entire periodic orbit confined near the boundary.
+
+- [R. Pérez-Marco, Sur les dynamiques holomorphes non linéarisables et une conjecture de V. I. Arnold, Annales scientifiques de l’École Normale Supérieure 26 (1993)](<https://doi.org/10.24033/asens.1681>) — Abstract, analytic circle example without local analytic conjugacy.
+- [A. A. Glutsyuk and M. B. Sevryuk, comment on 1972-20, Arnold’s Problems (2004)](<https://doi.org/10.1007/b138219>) — Pages 269–270, distinct obstructions for linearization, annulus extension and Siegel disks.
+
+**Research priority · medium**
+
+Density of periodic points near a boundary would still leave the confinement of their complete orbits to control.
 
 Related questions · [1972-20](../1972/README.md#problem-1972-20)
 

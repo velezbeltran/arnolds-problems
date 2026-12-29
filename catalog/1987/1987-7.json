@@ -24,14 +24,30 @@
     "note": "Shapiro reports 2, 6, 20 and 52 components for dimensions two through five, then 3·2^(n−1) for n ≥ 6."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "The opposite Schubert cell model gives 2, 6, 20 and 52 components in dimensions 2 through 5 and 3·2^(n−1) thereafter. The 1997 preprint reduces counting to an orbit problem and states the stable formula as a conjecture. The 1998 paper proves it using vanishing lattices.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "B. Shapiro, M. Shapiro and A. Vainshtein, Connected components in the intersection of two open opposite Schubert cells in real complete flag manifold, preprint (1997)",
+        "url": "https://arxiv.org/pdf/alg-geom/9704013",
+        "locator": "§1, flag problem, Main Theorem and Main Conjecture"
+      },
+      {
+        "citation": "B. Shapiro, M. Shapiro and A. Vainshtein, Skew-symmetric Vanishing Lattices and Intersections of Schubert Cells, IMRN 1998, 563–588",
+        "url": "https://doi.org/10.1155/S1073792898000361",
+        "locator": "§1, Main Theorem and low-dimensional exceptions"
+      },
+      {
+        "citation": "B. Shapiro, M. Shapiro and A. Vainshtein, Skew-symmetric Vanishing Lattices and Intersections of Schubert Cells, preprint (1998)",
+        "url": "https://arxiv.org/pdf/math/9802093",
+        "locator": "pp. 1–2, determinant complement and Main Theorem, posted 19 February 1998"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The exceptional small dimensions show exactly where the stable orbit count starts."
 }

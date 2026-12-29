@@ -21,14 +21,20 @@
     "note": "Chmutov reports that two critical values force simplicity and discusses a separate polynomial version solved in two variables."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Looijenga credits A’Campo with two-value morsifications for the plane germs underlying the simple singularities, including D₄. This gives fewer than the conjectured three values already in corank two. It does not supply the requested minimum for general germs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, The discriminant of a real simple singularity, Compositio Math. 37 (1978), 51–62",
+        "url": "https://www.numdam.org/item/CM_1978__37_1_51_0.pdf",
+        "locator": "§1.5, pp. 54–55, two-value morsification after dropping the suspension variable."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The two-value cases suggest sorting collisions by singularity type before seeking a bound by corank."
 }

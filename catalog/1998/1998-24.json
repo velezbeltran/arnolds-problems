@@ -1,7 +1,7 @@
 {
   "id": "1998-24",
   "title": "Equations invariant under function composition",
-  "statement": "Find differential equations whose solutions u remain solutions after composition with arbitrary functions and exploit this property in hydrodynamics, topology and variational principles.",
+  "statement": "A. N. Varchenko asks for other equations like uₓₓuₜ² + uₜₜuₓ² − 2uₓuₜuₓₜ = 0 whose solutions remain solutions after arbitrary smooth postcomposition, and for applications in hydrodynamics, topology and variational principles.",
   "topics": [
     "partial differential equations",
     "topology"
@@ -27,14 +27,20 @@
     "note": "Duzhin gives a symmetry-based classification for a class of second-order equations solved for the mixed derivative."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Fairlie, Govaerts and Morozov study the stated Bateman equation and higher-dimensional field equations covariant under functional redefinitions. They obtain variational hierarchies from degree-one homogeneous first-derivative Lagrangians. This gives further examples and a variational construction, without a classification of arbitrary operators or the full topological program.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D.B. Fairlie, J. Govaerts and A. Morozov, Universal Field Equations with Covariant Solutions, arXiv version (1991)",
+        "url": "https://arxiv.org/abs/hep-th/9110022",
+        "locator": "§2 on Bateman’s hydrodynamical equation and §§3–5 on higher-dimensional generalizations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Distinguishing invariance under invertible changes from closure under singular postcomposition matters for equations defined only at regular levels."
 }

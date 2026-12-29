@@ -10,18 +10,24 @@
     "page": 49,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies failure of structure preservation as the notion of singularity but gives no normal forms or verdict."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for symplectic defects, pairs of symplectic forms and symplectic classification of map germs found Ishikawa’s survey of classifications allowing arbitrary source diffeomorphisms. With that freedom the source form is not fixed. I could not verify a classification of failures to preserve the two prescribed structures, including the contact case.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Ishikawa, Local classification of varieties in the symplectic space, RIMS Kôkyûroku 1610 (2008), 38–50",
+        "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1610-06.pdf",
+        "locator": "§2, p. 40, equivalence of map germs into a fixed symplectic target."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Even for local diffeomorphisms the source form and the pulled-back target form must be compared simultaneously."
 }

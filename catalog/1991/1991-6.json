@@ -10,18 +10,24 @@
     "page": 79,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 79 asks for equality of the total Betti numbers of the complements and gives no comparison."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for the Petrovskiĭ M-property, complement homology and open Whitney umbrellas found work on local polynomial convexity in ℂ² and on stable corank-one integral maps. Neither result supplied paired calculations of the real and complex complements. Polynomial convexity of a real surface in complex coordinates alone does not establish the proposed equality.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Mitrea and R. Shafikov, Open Whitney umbrellas are locally polynomially convex, preprint (2016)",
+        "url": "https://arxiv.org/abs/1602.05948",
+        "locator": "Abstract, local polynomial convexity near a singularity of a real surface in ℂ²."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first comparison should distinguish the complexification of an umbrella from its realization as a real Lagrangian in complex coordinates."
 }

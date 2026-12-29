@@ -1,7 +1,7 @@
 {
   "id": "1994-3",
   "title": "Half-area loops on a cylinder",
-  "statement": "For half-area immersions deformable to a disk boundary without proper half-area subloops, prove equator intersection and test four-inflection bounds under two spherical projections.",
+  "statement": "On S¹ × I consider half-area immersed loops deformable to a disk boundary through half-area immersions without proper half-area subloops. Prove they meet the equator and investigate four inflections for the central and Archimedean projections.",
   "topics": [
     "symplectic geometry",
     "differential geometry"
@@ -10,18 +10,24 @@
     "page": 98,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement records four inflections in both senses for zero-area perturbations of the equator. It asks separately about equator intersection and the full class of 0-pseudofunctions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s survey distinguishes Chekanov’s quasifunctions on the cylinder, homotopic to its equator, and Givental’s pseudofunctions on the sphere. It treats a four-zero condition for a single-valued graph. Searches for 0-pseudofunctions and cylindrical inflections did not establish either equator intersection for the disk-boundary homotopy class or four inflections under the two projections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Mathematical Surveys 51 (1996), 1–47",
+        "url": "https://www.mathnet.ru/eng/rm919",
+        "locator": "§6, pp. 25–26, Chekanov and Givental theorems and cylinder graph discussion"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The winding class must be tracked when applying zero-section intersection results to immersed loops."
 }

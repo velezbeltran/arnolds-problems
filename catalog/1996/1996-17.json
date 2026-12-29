@@ -22,8 +22,8 @@
       "1994-35",
       "1996-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement describes Larmor drift away from the zeros. The cross-reference on p. 587 leads to Ginzburg’s §2 on p. 396, which assumes a nowhere-vanishing field. Neither gives crossing asymptotics or a four-orbit conclusion for sign changes."
   },
   "review": {
     "status": "partial",

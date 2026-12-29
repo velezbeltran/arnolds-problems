@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment gives §1 of Arnold’s 1977 problem collection as the source and names no physical example."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Tucker verifies a robust strange attractor for the Lorenz equations, a reduced convection model. Luzzatto, Melbourne and Paccaut record a positive Lyapunov exponent for its physical measure. This establishes internal exponential instability in the model. I did not verify the correspondence for a specific physical experiment.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Tucker, The Lorenz attractor exists, C. R. Acad. Sci. Paris I 328 (1999), 1197–1202",
+        "url": "https://doi.org/10.1016/S0764-4442(99)80439-X",
+        "locator": "Abstract, existence and persistence under coefficient perturbations."
+      },
+      {
+        "citation": "S. Luzzatto, I. Melbourne and F. Paccaut, The Lorenz attractor is mixing, arXiv manuscript, 2004",
+        "url": "https://arxiv.org/abs/math/0410231",
+        "locator": "Introduction, p. 1, physical measure and positive Lyapunov exponent preceding Theorem 1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between a reduced model and the physical system matters when testing robustness."
 }

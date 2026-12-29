@@ -17,18 +17,34 @@
       "1971-9",
       "1988-6"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Sevryuk’s comment on 1988-6 reports rapid growth for smooth fields with nondegenerate closed trajectories. It does not supply an example for polynomial fields."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold explicitly assumes nondegenerate periodic points for the preceding discrete problem in §3, but does not repeat that condition for polynomial flows. Counting all orbits would include an isochronous linear center with infinitely many orbits of the same period. Kaloshin’s superexponential result for differentiable maps does not settle the plausible intended question about isolated periodic orbits of polynomial flows.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Sur quelques problèmes de la théorie des systèmes dynamiques, Journées mathématiques X-UPS (1994), 1–20",
+        "url": "https://doi.org/10.5802/xups.1994-01",
+        "locator": "§3, pp. 4–5, nondegeneracy assumption for maps and question about flows after Remark 2."
+      },
+      {
+        "citation": "M. Robnik and V. G. Romanovski, On Urabe’s criteria of isochronicity, preprint (1998), posted 2000",
+        "url": "https://arxiv.org/abs/nlin/0003065",
+        "locator": "Introduction, linear restoring force and the common period of oscillation."
+      },
+      {
+        "citation": "V. Kaloshin, Generic diffeomorphisms with superexponential growth of number of periodic orbits, preprint (1999)",
+        "url": "https://arxiv.org/abs/math/9902159",
+        "locator": "Abstract and §3.1, differentiable dynamics and approximation by polynomial maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A precise isolation condition would distinguish families at a center from growth of discrete closed orbits."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1994-4",
   "title": "Inflection bounds for Chebyshev systems",
-  "statement": "Use symplectic or contact geometry to extend the relation between great-circle crossings and inflections of an embedded spherical curve to arbitrary Chebyshev systems.",
+  "statement": "For an embedded curve on S² meeting a great circle 2k times, put the stated lower bound of 2k inflections in a symplectic or contact framework and extend it to general Chebyshev systems.",
   "topics": [
     "differential geometry",
     "contact geometry"
@@ -12,18 +12,24 @@
     "related": [
       "1981-9"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement supplies the spherical 2k bound as a starting point without a symplectic or contact extension."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on spherical inflections, great-circle crossings and Chebyshev systems found Tabachnikov’s sign-change and orthogonality results. These use a scalar function on the circle and permit a reparametrization. I found no identification of the 2k crossings with hypotheses forcing 2k inflections by this method, nor the requested general contact formulation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Tabachnikov, Converse Sturm-Hurwitz-Kellogg theorem and related results, arXiv preprint (2007)",
+        "url": "https://arxiv.org/abs/0710.5902",
+        "locator": "Abstract, orthogonality to an n-dimensional Chebyshev system and n+1 sign changes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An extension needs a geometric interpretation of both intersections and inflections in a Chebyshev system."
 }

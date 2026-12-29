@@ -1,8 +1,8 @@
 # Project handoff · Arnold’s Problems
 
-**Start with the [catalog](catalog/README.md), [review guide](CONTRIBUTING.md) and [source edition](book/README.md).** The next milestone is to check the remaining literature leads against the printed questions. Save proof attempts for a later phase after choosing a verified target.
+**29 December 2026.** All 772 entries have literature reviews. The [manuscript index](README.md#research-manuscripts) covers six candidate answers and four partial results. Review the [evidence and limitations](work/RESEARCH.md) alongside the [catalog](catalog/README.md) and [source edition](book/README.md). The project’s drafts do not change the assessments of the literature.
 
-## What is on GitHub
+## Earlier catalog checkpoint
 
 The [catalog checkpoint](https://github.com/velezbeltran/arnolds-problems/commit/15ca317103eea2dd5e6ea2402d7a0e8da8b94e42) passed [GitHub Actions](https://github.com/velezbeltran/arnolds-problems/actions/runs/52431760114). These numbers describe that checkpoint. Use the current JSON records to plan new assignments.
 
@@ -16,9 +16,9 @@ The [catalog checkpoint](https://github.com/velezbeltran/arnolds-problems/commit
 
 **Coverage is complete at the level of numbered entries.** The summaries were prepared with OCR assistance. Check the scan before relying on a formula, a quantifier, a diagram or a claim of resolution. The literature review is selective, and the project has not independently certified the proofs. An unchecked entry gives no evidence about whether a problem is open.
 
-## Next assignments
+## Assignments at that checkpoint
 
-The [leads table](catalog/LEADS.md) maps 33 IDs to candidate references. Fourteen still need a review at the checkpoint. Research in progress at the session boundary produced no merged review for the IDs below. A fresh clone contains the inputs needed to resume.
+The [leads table](catalog/LEADS.md) maps 33 IDs to candidate references. At the earlier checkpoint, fourteen still needed a review. The batches below have since been reviewed.
 
 | Suggested batch | IDs | What to check |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ The [leads table](catalog/LEADS.md) maps 33 IDs to candidate references. Fourtee
 | D · Asymptotics | 1990-9 | Match Berry’s error-function transition to a precise theorem and hypotheses. |
 | E · Mathematical analogies | 1997-9, 1998-15 | Compare the proposed triples and competing quaternionic determinants with the scope of each question. |
 
-These are proposed assignments. Before starting, check the current records and open branches or pull requests for overlapping work. Skip any ID already being handled. After A–E, prioritize questions explicitly open in the book with no separate review, then check the provisional resolution claims and their dates. [1983-4](catalog/1983/README.md#problem-1983-4) and [2001-1](catalog/2001/README.md#problem-2001-1) are candidates for a later proof project, subject to a fresh search.
+Before starting a new assignment, check the current records and open branches or pull requests for overlapping work. Skip any ID already being handled.
 
 ## How local and cloud agents work together
 

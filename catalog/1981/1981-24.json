@@ -23,14 +23,25 @@
     "note": "Chmutov reports that Varchenko used mixed Hodge structures and spectra to improve the asymptotic upper bound and lists some exact low-degree counts."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Varchenko answered the methodological question. Semicontinuity bounds the node count by a count of spectral numbers of the degree-d Fermat singularity in a unit interval. Van Straten illustrates this with upper bounds 4, 16 and 31 for cubic, quartic and quintic surfaces. The date concerns this spectral bound. Determining the exact maximum in every degree and dimension would be a stronger problem.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1983,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. N. Varchenko, Semicontinuity of the spectrum and an upper bound for the number of singular points of the projective hypersurface, Dokl. Akad. Nauk SSSR 270 (1983), 1294–1297",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=dan&option_lang=eng&paperid=10042&wshow=paper",
+        "locator": "pp. 1294–1297, projective hypersurface estimate."
+      },
+      {
+        "citation": "D. van Straten, The Spectrum of Hypersurface Singularities, lecture notes, arXiv (2020)",
+        "url": "https://arxiv.org/pdf/2003.00519",
+        "locator": "Lecture 1, surface examples on p. 8, and corollary on pp. 39–40 deriving the spectral bound."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Sharp low-degree examples allow a direct test of how much information is lost in the spectral estimate."
 }

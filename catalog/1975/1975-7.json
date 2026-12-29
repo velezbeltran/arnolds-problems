@@ -21,14 +21,25 @@
     "note": "Vassiliev describes two distinct strata of complex three-variable germs interchanged by conjugation, giving topologically equivalent examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes. Vassiliev attributes to the 1991 matroid construction a pair of distinct constant-μ components exchanged by complex conjugation, giving topologically equivalent germs in three variables. Theorem 2 explicitly asserts absence of real representatives. The stronger statement about distinct conjugate components comes from the author’s retrospective account.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1991,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev and V. V. Serganova, On the number of real and complex moduli of singularities of smooth functions and matroid realizations, Mathematical Notes 49 (1991), 15–20",
+        "url": "https://doi.org/10.1007/BF01137056",
+        "locator": "§1, Theorem 2 and the ensuing matroid construction."
+      },
+      {
+        "citation": "V. A. Vassiliev, comment on 1975-7, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 310 explicitly identifies the two strata and the homeomorphism."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The example separates topological equivalence from deformability at fixed Milnor number. The real structure of the matroid realization space is central to that distinction."
 }

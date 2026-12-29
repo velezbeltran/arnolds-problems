@@ -10,18 +10,24 @@
     "page": 12,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question gives neither a convexity criterion nor a specified class of families."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For two-parameter affine polynomial families Henrion and Šebek give a sufficient test for a whole stable region bounded by the candidate curves to be convex. Positivity of both matrix tests at an interior point yields a linear matrix inequality description. This covers local convexity there but gives no general classification of boundary germs in matrix or polynomial families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Henrion and M. Šebek, Plane geometry and convexity of polynomial stability regions, arXiv preprint (2008)",
+        "url": "https://arxiv.org/abs/0801.2499",
+        "locator": "Lemmas 4–5 and Corollary 1, p. 7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A local curvature test could apply even when distant parts of the same stability component destroy convexity."
 }

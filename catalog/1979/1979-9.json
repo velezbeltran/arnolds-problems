@@ -10,18 +10,24 @@
     "page": 38,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "open",
+    "note": "The statement explicitly reports that a topological classification was lacking even for germs with a smooth classification involving moduli."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for nonquasihomogeneous Legendrian discriminants, Zakalyukin’s wavefront equivalence and moduli located criteria for equivalence of stable Legendrian unfoldings of Clairaut type using generating families. I could not verify a classification up to homeomorphism of the discriminants as smooth moduli vary for the nonquasihomogeneous germs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Davydov, G. Ishikawa, S. Izumiya and W.-Z. Sun, Generic singularities of implicit systems of first order differential equations on the plane, arXiv preprint (2003)",
+        "url": "https://arxiv.org/pdf/math/0302134",
+        "locator": "Theorems 5.2–5.3, equivalence and stability for unfoldings of Clairaut type."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An explicit family with one smooth modulus would test whether links of the discriminants change topology as that parameter varies."
 }

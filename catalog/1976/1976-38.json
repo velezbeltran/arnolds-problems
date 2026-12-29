@@ -14,18 +14,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The reference to Browder’s problem collection traces the question to XVI(D) without giving a result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Procacci and Yuhjtman derive a lower bound for the radius of convergence of the pressure expansion in activity from a stable tempered pair potential. This gives a region of analyticity for a continuum gas. It neither locates the first singularity nor specifies its type for general interactions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Procacci and S.A. Yuhjtman, Convergence of Mayer and Virial expansions and the Penrose tree-graph identity, arXiv version (2015, revised 2016)",
+        "url": "https://arxiv.org/abs/1508.07379",
+        "locator": "Theorem 1, Mayer coefficient and convergence bounds."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "For a concrete potential, comparing a guaranteed disk of analyticity with the nearest actual singularity would measure the loss in the coefficient estimates."
 }

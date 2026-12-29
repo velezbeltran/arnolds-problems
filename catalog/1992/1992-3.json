@@ -1,7 +1,7 @@
 {
   "id": "1992-3",
   "title": "Continuation of elliptic curves in orbit spaces",
-  "statement": "How far can one analytically continue an elliptic curve in the orbit space of a holomorphic self-map of a curve, and how does continuation break down?",
+  "statement": "For an elliptic curve in a holomorphic self-map’s orbit space, describe the singularities and size of the continuation boundary and the resulting Riemann surface. Test the two-parameter cylinder maps z ↦ z + ω + ε sin z and z ↦ z + ω + ε exp(iz), starting at ε = 0 with nonreal ω.",
   "topics": [
     "complex dynamics",
     "complex geometry"
@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned note identifies an earlier statement on p. 252 without reporting a continuation theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For translates of a real analytic orientation-preserving circle diffeomorphism, Buff and Goncharuk obtain continuous boundary values of the quotient torus modulus, with analytic continuation through hyperbolic real parameters. This treats one parameter of the sine family for appropriate fixed amplitude. It does not describe the maximal continuation surface, its size or all boundary singularities for either two-parameter example.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "X. Buff and N. Goncharuk, Complex rotation numbers, arXiv version, 2013",
+        "url": "https://arxiv.org/pdf/1308.3510",
+        "locator": "Main Theorem and Theorem 8, boundary extension and hyperbolic parameters."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The real hyperbolic intervals of the sine family give explicit places to compare boundary values with actual continuation."
 }

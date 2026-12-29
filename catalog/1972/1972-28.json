@@ -10,18 +10,24 @@
     "page": 15,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement introduces the class studied further in 1972-29 through 1972-31 but gives no formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for the Godbillon–Vey and Bott classes of projective polynomial foliations located the local closed 3-form η∧dη and its Baum–Bott periods around isolated singularities. The local formula alone does not identify a global class on the punctured projective plane for either family.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. O. S. Maia, Holomorphic foliations of degree four on the complex projective space, doctoral thesis, UFMG, 2022",
+        "url": "https://repositorio.ufmg.br/bitstreams/11c4caf7-e004-4b55-826e-283a4f25587e/download",
+        "locator": "Chapter 2, pp. 27–28, local class and definition of the Baum–Bott index."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A global calculation must account for changes of defining form between affine charts."
 }

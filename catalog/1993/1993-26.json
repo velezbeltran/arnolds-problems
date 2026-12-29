@@ -10,18 +10,24 @@
     "page": 91,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement juxtaposes the normal-matrix locus with the boundary of the univalent coefficient space. No results or separate comments are given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Prokhorov and Vasil’ev describe the finite coefficient bodies for normalized univalent maps. The boundary has an open analytic hypersurface part and boundary functions are described by slit trees. I found no classification of low-codimension singularities in the full series space. Searches for singularities of the normal-matrix variety and commuting Hermitian pairs mostly returned normal matrix ensembles, without verifying a classification of the matrix locus itself.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Prokhorov and A. Vasil’ev, Univalent functions and integrable systems, Communications in Mathematical Physics 262 (2006), 393–410",
+        "url": "https://arxiv.org/abs/nlin/0412016",
+        "locator": "§4, properties (i)–(iv) of Vₙ and the subsequent description of boundary functions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Finite truncations carry slit-tree data. Their behavior under projection is relevant to a stratification in the space of series."
 }

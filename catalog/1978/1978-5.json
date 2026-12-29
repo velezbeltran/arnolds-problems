@@ -20,14 +20,20 @@
     "note": "Gusein-Zade illustrates the principle by a deformation region with vanishing relative volume near the origin."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching Arnold’s maxim and the real-rooted polynomial example led to Kostov’s stratification by relative root positions. Smoothness and contractibility of strata do not quantify the local volume ratio in Gusein-Zade’s example. I found no general definition of desirability paired with a measure of fragility.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. P. Kostov, On arrangements of the roots of a hyperbolic polynomial and of one of its derivatives, arXiv preprint, 2002",
+        "url": "https://arxiv.org/abs/math/0211132",
+        "locator": "Abstract, geometry of strata in the hyperbolicity domain."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The density of the all-real chamber near a multiple critical point gives a measurable version of the proposed principle."
 }

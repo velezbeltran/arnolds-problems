@@ -21,14 +21,20 @@
     "note": "Arnold explains how a contact potential could imply periodic orbits via Hofer’s theorem but gives no criterion for magnetic flows."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nowhere-zero magnetic forms on S², Benedetti gives sufficient inequalities for contact type at all energies and obtains it at sufficiently small and large energies, including for round metrics. McDuff’s criterion tests a given exact Hamiltonian structure by the signs of invariant-measure actions. Failure for the particular restricted magnetic form in an example with a different metric does not rule out another two-form defining the same kernel. I did not verify a full classification for the stated line-field condition.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Benedetti, The contact property for nowhere vanishing magnetic fields on the two-sphere, arXiv preprint (2013)",
+        "url": "https://arxiv.org/pdf/1308.2128",
+        "locator": "Propositions 1.3, 2.4, 3.3 and 4.9, covering low energies, the action criterion, sufficient energy bounds and failure of contact type."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The direction field alone permits more choices of two-form than a prescribed magnetic Hamiltonian structure."
 }

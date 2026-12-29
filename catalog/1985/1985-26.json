@@ -1,7 +1,7 @@
 {
   "id": "1985-26",
   "title": "Ball’s conjecture on paths inside a swallowtail",
-  "statement": "Bound intrinsic distance by a constant times Euclidean distance for centered monic real-rooted polynomials with coefficients of magnitude at most one and characterize semialgebraic sets with this property.",
+  "statement": "J. M. Ball’s conjecture asks for a uniform bound of intrinsic distance by a constant times Euclidean distance for centered monic real-rooted polynomials of degree n+1 with |a₁| ≤ 1 on the coefficient of xⁿ⁻¹. Characterize semialgebraic sets with this property.",
   "topics": [
     "real algebraic geometry",
     "metric geometry"
@@ -21,14 +21,25 @@
     "note": "Kostov’s comment on 1985-19 confirms Ball’s path bound for the hyperbolicity domain without classifying all semialgebraic sets with this property."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kostov proves Ball’s assertion for the exact centered real-rooted domain with the first free coefficient at least −1. Birbrair and Mendes give a local semialgebraic criterion via equality of inner and outer contact orders of arcs. That pointwise criterion alone does not address the global uniform constant on arbitrary noncompact sets.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. P. Kostov, On the geometric properties of Vandermonde’s mapping and on the problem of moments, Proc. Roy. Soc. Edinburgh A 112 (1989), 203–211",
+        "url": "https://doi.org/10.1017/S0308210500018679",
+        "locator": "Abstract, truncated hyperbolicity domain and piecewise smooth paths."
+      },
+      {
+        "citation": "L. Birbrair and R. Mendes, Arc criterion of normal embedding, arXiv preprint (2017)",
+        "url": "https://arxiv.org/pdf/1710.01811",
+        "locator": "Theorem 2.2, local criterion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Control at infinity is needed to pass from local tests on arcs to a global path bound."
 }

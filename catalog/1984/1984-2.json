@@ -10,18 +10,24 @@
     "page": 52,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 52 requests a construction including higher derivatives and records no result. No separate comment was found."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Giambò and coauthors prove a Morse index theorem and, under completeness hypotheses, Morse relations for normal geodesics constrained to a cooriented hyperplane distribution. Their paths start on a transverse submanifold and end at a fixed point. This is a velocity constraint and does not treat general higher-derivative constraints.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Giambò, F. Giannoni, P. Piccione and D. V. Tausk, Morse theory for normal geodesics in sub-Riemannian manifolds with codimension one distributions, Topol. Methods Nonlinear Anal. 21 (2003), 273–291",
+        "url": "https://www.tmna.ncu.pl/static/files/v21n2-05.pdf",
+        "locator": "Abstract and §1, path space, transversality and Morse conclusions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The transverse endpoint condition indicates where singularities of the constrained path space enter."
 }

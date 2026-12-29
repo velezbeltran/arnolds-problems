@@ -21,14 +21,30 @@
     "note": "Entov’s embedding result for 1993-41 also provides the requested immersion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Entov explicitly applies his affirmative embedding result to the immersion problem with fixed collars. In Example 1.12 he also credits S. Ivankov with an earlier unpublished immersed deformation. The preprint series began in 1997. The verified 1999 version treats the collapse model, and the author’s comment identifies the application to the printed cylinder. Priority is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1999,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Entov, Surgery on Lagrangian and Legendrian Singularities, preprint first posted 1997, revised 1999",
+        "url": "https://arxiv.org/pdf/dg-ga/9706005",
+        "locator": "Version 5, Example 1.12 and Corollary 1.15, pp. 11–12, including the Ivankov attribution."
+      },
+      {
+        "citation": "M. Entov, Surgery on Lagrangian and Legendrian Singularities, Geom. Funct. Anal. 9 (1999), 298–352",
+        "url": "https://sites.google.com/site/michaelentov/Home/papers",
+        "locator": "Author publication list, 1999 GAFA entry, for publication of the cited preprint."
+      },
+      {
+        "citation": "M. R. Entov, comment on 1993-41, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 550 explicitly includes 1993-42 and identifies the publication."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between an unrestricted Lagrangian replacement and one constrained to unit momenta is central to the next problem."
 }

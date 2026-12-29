@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement acknowledges connections among some of the eight classifications. The comment points to earlier formulations and an addendum without presenting a common theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The McKay correspondence connects finite group representations and Kleinian surface singularities. Becerra, Katzarkov and Lupercio relate vanishing cycles to perfect complexes on a quotient orbifold by a derived equivalence and discuss the ADE quivers. I found no single theorem deriving all eight classifications, particularly the ones for wave fronts and caustics.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Becerra, L. Katzarkov and E. Lupercio, Revisiting the classical McKay correspondence, derived equivalences and the spectrum of Kleinian surface singularities: a look through the mirror, Serdica Math. J. 50 (2024), 285–304",
+        "url": "https://serdica.math.bas.bg/index.php/serdica/article/download/160/137/546",
+        "locator": "Abstract and §4.1 on Gabriel’s theorem and vanishing cycles."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Vanishing cycles give a concrete way to compare the diagrams of quivers and hypersurface singularities."
 }

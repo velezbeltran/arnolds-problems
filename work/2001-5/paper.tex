@@ -1,0 +1,1009 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\simp}[1]{\mathring{\Delta}^{#1}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\relint}{\operatorname{relint}}
+\newcommand{\cl}{\overline}
+\title{Real critical points of trigonometric polynomials\\
+\large Chambers, singularities and an affine mirror model for Arnold's problem 2001-5}
+\author{Research note for \texttt{catalog/2001/2001-5.json}}
+\date{29 December 2026 \quad Candidate proof}
+\begin{document}
+\maketitle
+\begin{abstract}
+With the highest harmonic fixed, each nonmaximal Morse domain is
+diffeomorphic to a circle times Euclidean space. The maximal domain
+has Arnold's cyclic serpent model. We give a single polyhedral model
+including all the interfaces. It uses a balanced section of an affine
+type $A$ alcove, with extra coordinates over walls where two real
+roots can leave the circle. The main step converts relative excursions
+between critical points into angular gaps, continuously through the
+appearance of real double roots. We also describe local analytic
+singularities, closure incidences and the subdivision by equal critical
+values.
+\end{abstract}
+
+\section{The question and the answer}
+Put $N=n+1\ge2$, $\T=\R/(2\pi\Z)$ and consider
+\begin{equation}\label{family}
+ f(x)=\cos Nx+\sum_{j=1}^{N-1}(A_j\cos jx+B_j\sin jx),\qquad x\in\T .
+\end{equation}
+Arnold asks for the topology and singularity combinatorics of the
+domains $G_{2m}$, $1\le m\le N$, in the complement of the non-Morse
+discriminant \cite[problem 2001-5, pp.~140--141]{Book}.
+We count real critical points on the circle. Thus $\Sigma$ is the
+set where $f'=f''=0$ somewhere and $G_{2m}$ has $2m$ simple real
+critical points and no others on the circle. Equal critical values
+are allowed. This is the convention consistent with the count of
+domains in the question. We also treat the finer convention.
+
+\begin{theorem}\label{main}
+For the actual coefficients in \eqref{family}, with no quotient
+by shifts of the argument, the domains are connected and
+\[
+ G_{2N}\simeq_{\rm diff}\simp{N-1}\times\simp{N-1},
+ \qquad
+ G_{2m}\simeq_{\rm diff} S^1\times\R^{2N-3}\quad(1\le m<N).
+\]
+Here $\simp j$ is the interior of a $j$-simplex.
+The closure of $G_{2N}$ corresponds to the closed product.
+More generally the whole coefficient space, with all real
+multiplicities and all comparisons of critical values, has the
+polyhedral model of Section~\ref{model}. Its cells and their face
+relations are given there by a finite rule for each $N$.
+\end{theorem}
+
+The first statement for the maximal domain and its closed model are
+known \cite[Theorems 1--3, pp.~102--104]{Serpent}. Our description
+keeps track of what happens when roots leave or return to the circle.
+Sections~\ref{local} and~\ref{examples} give the local analytic models,
+which are not encoded by the topological shapes of the cells alone.
+Throughout, a polyhedral model means a homeomorphism of the specified
+sets with their indicated pieces. Our use of affine mirrors is made
+explicit in Section~\ref{model}.
+
+\section{Roots and a weighted simplex}
+
+Write $D=f'$. This is an affine isomorphism of the parameters with
+real trigonometric polynomials having zero constant coefficient and
+highest term $-N\sin Nx$. Temporarily allow an arbitrary constant
+coefficient of $D$. On writing $z=e^{ix}$ the polynomial
+$z^N D(x)$ has degree $2N$, leading coefficient $iN/2$ and constant
+coefficient $-iN/2$. Its root multiset is invariant under
+$z\mapsto1/\bar z$ and has product $-1$. Conversely these conditions
+give just such a $D$ by multiplying out: the reversed conjugate
+polynomial has the same roots and the same leading coefficient.
+The correspondence is a homeomorphism by continuity of unordered
+polynomial roots, including collisions. Use angles on the complex
+cylinder $\C/(2\pi\Z)$, so the real roots have angles $x_j\in\T$ and
+each remaining pair has angles $u_l\pm i h_l$, $h_l>0$. If there
+are $2m$ real roots counted with multiplicity, put $d=N-m$. The
+product condition is
+\begin{equation}\label{phase}
+ \sum_{j=1}^{2m}x_j+2\sum_{l=1}^d u_l=\pi\pmod{2\pi}.
+\end{equation}
+The zero mean requires a change of sign and hence $m\ge1$.
+For calculations with $m\ge1$ and real lifts we have
+\begin{equation}\label{factor}
+ D(x)=\pm\frac N2 P(x)W(x),\qquad
+ P(x)=\prod_{j=1}^{2m}2\sin\frac{x-x_j}{2},\qquad
+ W(x)=\prod_{l=1}^d(2\cosh h_l-2\cos(x-u_l)).
+\end{equation}
+The sign is fixed by the leading coefficient. We will also allow
+$h_l=0$ when working across a boundary. The corresponding factor
+equals the product of two coincident half-sine factors.
+
+\subsection{The gap map}
+Choose $x_1\le\cdots\le x_{2m}\le x_1+2\pi$ and extend by
+$x_{j+2m}=x_j+2\pi$. At fixed \emph{real} sum of the $x_j$, the gaps
+$x_{j+1}-x_j$ are coordinates on a closed simplex of total $2\pi$.
+For a fixed nonnegative real analytic periodic weight $W\not\equiv0$
+define
+\begin{equation}\label{gaps}
+ y_j=2\pi\frac{\displaystyle\int_{x_j}^{x_{j+1}} |P(x)| W(x)\,\dd x}
+                    {\displaystyle\int_0^{2\pi}|P(x)| W(x)\,\dd x}.
+\end{equation}
+These are again gaps of total $2\pi$.
+\begin{lemma}\label{simplex}
+The gap map is a homeomorphism of the closed simplex and an analytic
+diffeomorphism on the relative interior of each face onto itself.
+It commutes with cyclic changes of the starting index with the
+corresponding change of lifted sum. The inverse is continuous also
+as the sum and weight vary continuously, using uniform convergence
+for the weights.
+\end{lemma}
+\begin{proof}
+Each gap vanishes exactly when its image does. On each open face
+the sign of $P$ on a nonempty gap is fixed by its index, so the
+integrals there are analytic. Suppose a variation tangent to the
+face fixes all normalized integrals to first order. Then
+$H=\dot P-cP$ for a real $c$ has zero integral against $W$ on
+each nonempty gap. Indeed $c$ is the logarithmic derivative of the
+denominator and the moving endpoint terms vanish.
+
+If $H$ is nonzero, each nonempty gap contains a zero in its interior.
+At a node of multiplicity $b$ there are also at least $b-1$ zeros
+counted with multiplicity. Thus $H$ has at least $2m$ zeros and,
+being of degree at most $m$, has exactly those forced zeros and
+degree $m$. Its top coefficient is a nonzero real multiple of that
+of $P$, since the lifted sum was fixed. For a real trigonometric
+polynomial of degree $m$ the product of the $2m$ Laurent roots equals
+the conjugate of its top coefficient divided by that coefficient.
+Consequently the two sums of root angles agree modulo $2\pi$.
+But to obtain the roots of $H$ from those of $P$ we retain $b-1$
+copies of each node and move one copy strictly into the next gap.
+The sum increases strictly between $0$ and $2\pi$, a contradiction.
+
+Thus $H=0$. The top coefficient gives $c=0$. At each node the
+coefficient of order $b-1$ in $\dot P$ is a nonzero multiple of the
+common velocity, so all velocities vanish. This works also for a
+cluster spanning the end of the lifted list. The differential on
+each open face is invertible. Its map is proper because the closed
+simplex is compact and the pattern of vanishing gaps is preserved.
+A proper local diffeomorphism here is onto by openness and closedness
+and is a covering. The open face is connected and simply connected,
+so this is a diffeomorphism. The closed assertion now follows by
+compactness. Cyclic compatibility is immediate from \eqref{gaps}.
+For varying data, every subsequential limit of inverse gaps solves
+the limiting problem by continuity, and uniqueness gives convergence.
+\end{proof}
+
+In \eqref{factor} the sign is determined by slot parity, counting empty
+gaps for the parity. Therefore the mean of $D$ vanishes exactly when
+\begin{equation}\label{balance}
+ \sum_{j\ {\rm odd}}y_j=\sum_{j\ {\rm even}}y_j=\pi.
+\end{equation}
+Moreover the signed successive differences of the primitive at its
+critical points are the $y_j$ with alternating signs and one common
+positive factor, with the initial sign prescribed by the leading term.
+
+
+\section{Chambers and multiplicity strata}\label{strata}
+We first keep $2m$ real roots counting multiplicity and no marked
+off-circle roots. Repeated nonreal roots are allowed and require
+no extra coordinates. If $d>0$, normalize the positive factor $W$
+in \eqref{factor} to have top coefficient of modulus one, as already
+holds there. The possibilities are precisely the positive real
+trigonometric polynomials of degree $d$ with this normalization.
+Indeed every such polynomial has just the indicated reciprocal pairs,
+which determine it up to a positive constant. Its top coefficient is
+$(-1)^d e^{-iU}$ where $U=\sum_l u_l$ modulo $2\pi$.
+
+For each phase its remaining coefficients form a convex open set
+diffeomorphic to $\R^{2d-1}$, trivially in the phase. To see this,
+write $W=b+V$ with $V$ of zero mean. Use the $2d-2$ lower nonconstant
+coefficients of $V$ and the coordinate
+\[
+ \log\int_0^{2\pi}\frac{\dd x}{b+V(x)} .
+\]
+At fixed $V$ the last coordinate has strictly negative derivative in
+$b$ and runs from $+\infty$ to $-\infty$ on $b>-\min V$. Divergence
+at the finite endpoint follows from a quadratic upper bound for
+$V-\min V$ at a minimum. The inverse is analytic by the implicit
+function theorem. This argument avoids labelling nonreal roots
+near their collisions.
+
+Choose a lift of $U$, or set $U=0$ for $d=0$. Fix the ordered real
+lifts by
+\begin{equation}\label{sheet}
+ \sum x_j=\pi-2U .
+\end{equation}
+There is a unique such ordered list. Starting at the next index in
+the periodic extension increases the sum by $2\pi$, including at
+a repeated root. In this convention
+$D=(-1)^{N+1}(N/2)PW$, as follows from the top coefficient.
+On a positive-length gap after slot $j$ its sign is
+$(-1)^{N+1+j}$. Empty gaps still count for the parity.
+
+Lemma~\ref{simplex} at fixed $W$ identifies the mean-zero fiber
+with the closed product
+\[
+ \mathcal P_m=\{y\ge0:\ \text{\eqref{balance} holds}\}
+       \cong\Delta^{m-1}\times\Delta^{m-1}.
+\]
+These are genuine coordinates. Given $D$, its real roots determine
+$P$ by \eqref{sheet}, and division gives $W$. This inverse varies
+continuously on the fixed-count set: nearby each polynomial its
+real roots stay in disjoint small neighborhoods of the old real
+clusters, as the old nonreal roots remain separated from the circle
+and the count is unchanged. In each fixed multiplicity pattern the
+coordinates are analytic locally. A cluster center can be read
+analytically from the local polynomial factor, for instance by the
+sum of its roots divided by its degree and a local argument. The
+factor varies analytically by contour integration of the logarithmic
+derivative. Division then gives the remaining coefficients analytically.
+Conversely use the gap lemma with these parameters and multiply.
+This proves the assertions about regularity without choosing
+individual roots through a nonreal collision.
+
+\begin{proof}[Proof of the domain assertions in Theorem~\ref{main}]
+For $m=N$ there is no $W$ parameter and the model is $\mathcal P_N$.
+All-real roots persist in the limit of all-real polynomials, and
+the open product is dense. For $d>0$ the only identification after
+lifting $U$ is
+\[
+ (U,(y_j),v)\ \sim\ (U+2\pi,(y_{j-2}),v),
+ \qquad v\in\R^{2d-1}.
+\]
+In fact the lifted sum decreases by $4\pi$ in \eqref{sheet}.
+On the open product take logarithms of the positive coordinates and
+subtract the mean separately in each parity class. This identifies
+it equivariantly with a real vector space of dimension $2m-2$,
+the inverse being normalized exponentiation. The monodromy is
+a cyclic permutation on each of two equal summands. Its determinant
+is $+1$, so the resulting real vector bundle over the circle is
+trivial. Explicitly, a path of rotations from the identity to the
+monodromy, constant near its ends, gives a smooth trivialization.
+Adding $2d-1$ free coordinates proves the formula.
+\end{proof}
+
+\paragraph{Connected pieces of the multiple-root locus.}
+Specify the nonzero gap positions $I\subset\Z/(2m)$, meeting both
+parities. Consecutive positive gaps, at cyclic index distance $b$,
+enclose a cluster of multiplicity $b$. At $m=N$ the relative open
+faces are the pieces with these data. At $m<N$ quotient the supports
+by the two-step shift. Each orbit gives one connected piece, a
+vector bundle over a circle of rank $|I|+2d-3$. If the orbit has
+size $a$ and $b=m/a$, the orientation sign is
+\begin{equation}\label{orient}
+ (-1)^{(b-1)|I|/b}.
+\end{equation}
+Indeed the first return permutes $I$ in cycles of length $b$, and
+the two removed mean directions are fixed. The free coefficients
+contribute no twist. These data distinguish, for instance, the
+nonorientable piece with $m=4$, $d>0$, $I=\{1,2,3,5,6,7\}$.
+In all cases codimension in the coefficient space is $2m-|I|$.
+
+\paragraph{If equal critical values are excluded.}
+From $y$ form a cyclic list of values by taking increments
+$(-1)^{N+1+j} y_j/\pi$, up to a common additive constant.
+On the open product each compatible strict order gives an open
+simplex: in the increasing list the successive differences are
+positive, and the total positive excursion is one. This normalization
+is a positive linear combination of the differences, since every
+nontrivial cut of a cyclic list is crossed in both directions.
+There are $mT_m$ orders, where $T_m$ is the number of alternating
+permutations of $2m-1$ symbols. Choose the minimum at one of $m$
+locations, then read the remaining alternating list beginning at
+the next location \cite[Theorem 2]{Serpent}. At $m=N$ this gives
+$NT_N$ contractible chambers. At $m<N$ the two-step cyclic action
+on orders is free because it moves the designated minimum. There
+are $T_m$ components, each diffeomorphic to
+$S^1\times\R^{2N-3}$ by taking the first return after $m$ turns.
+For ties use weak orders and retain the equality faces. A repeated
+root contributes just one value, repeated in its consecutive slots.
+
+\section{One change of coordinates across all collisions}\label{glue}
+
+Separate models for fixed $m$ do not yet determine which points
+on different boundary pieces coincide. In particular, as a nonreal
+pair reaches the circle the arc into which it enters must be split
+at the new critical value. We now construct a global homeomorphism
+on the root space satisfying \eqref{phase}, with at least two real
+roots counted with multiplicity. We do this before imposing the
+zero mean. In the new configuration use the ordinary angular gaps
+between real roots. These gaps will be exactly \eqref{gaps} for
+the old configuration. All real coincidences and cyclic orders
+are respected, and off-circle pairs retain their heights $h_l$.
+Their angles generally change.
+
+\subsection{A preliminary map with selected real labels}
+Label $2m\ge2$ real roots and $d=N-m$ conjugate pairs, now allowing
+$h_l\ge0$. The $2m$ labels are called selected. A pair of height
+zero contributes its square factor to $W$ and does not yet count
+as selected. For this chart, keep all pair parameters fixed and
+replace the selected gaps by \eqref{gaps}, preserving the sum
+of their lifts. Denote this homeomorphism by $A_d$. In particular
+it carries each labelled angle to its corresponding new angle.
+Here and below the target of a chart transformation uses the
+same angle and height variables as the source.
+
+For completeness the prescription does not require a choice of
+first label or of lifts. Use the increasing lift
+\[
+ L(v)=2\pi\frac{\int_0^v |D(x)|\,\dd x}
+                     {\int_0^{2\pi}|D(x)|\,\dd x},
+ \qquad L(v+2\pi)=L(v)+2\pi .
+\]
+Each selected $x_i$ goes to
+\[
+ L(x_i)+\frac1{2m}\sum_{j=1}^{2m}\big(x_j-L(x_j)\big)
+                   \pmod{2\pi}.
+\]
+This formula proves continuity and equivariance, including ties,
+and shows directly that the product phase is preserved. For inversion
+choose lifted ordered output angles and apply Lemma~\ref{simplex}
+at their sum. Any other cyclic choice changes both lists by the
+same change of starting index, so the inverse is well defined.
+Equivalently compactness at bounded heights gives continuity of
+the inverse. On corresponding nonempty gaps the signs of the
+associated derivatives agree, since the leading phase, the lifted
+sum and the parity of each gap are unchanged. A height-zero pair
+may introduce an additional zero inside a gap but does not change
+its sign.
+
+\begin{theorem}\label{global}
+There are homeomorphisms $H_d$ on the labelled charts, equivariant
+for permuting real labels and for permuting pairs, with these properties.
+\begin{enumerate}
+\item All heights are preserved. Coincidence of nonreal roots is
+preserved in both directions.
+\item Selected labels preserve their cyclic order, ties and gap
+signs. Each new selected gap equals the old normalized integral
+\eqref{gaps}.
+\item On $h_l=0$ the map agrees with treating pair $l$ as two
+selected real labels and using $H_{d-1}$.
+\end{enumerate}
+Consequently they give one homeomorphism on unordered configurations.
+It takes the zero-mean locus onto ordinary angular balance
+\eqref{balance} between the real roots. The signed angular
+increments in the model recover all differences of actual critical
+values up to a common positive factor.
+\end{theorem}
+\begin{proof}
+Start with $H_0=A_0$. On the boundary $B_d=\{\min_l h_l=0\}$ for
+$d>0$, select both labels of any pair of height zero, apply
+$H_{d-1}$, and return the two coincident images to the pair list.
+This gives a homeomorphism on that face: coincidence and its converse
+hold for selected labels, so the inverse is given by the same
+operation with the inverse map. Where several heights vanish, the
+induction hypothesis allows selecting all of them in any order.
+The maps agree, as do their inverses, giving a homeomorphism $J_d$
+of $B_d$. The gap rule for the original selected labels follows
+by addition of the intervening integrals and of the intervening
+angular gaps. Inserting two identical labels leaves the polynomial
+unchanged and preserves signs across the inserted pair. This argument
+also covers labels already coincident with some selected roots.
+
+Translate all heights together. The chart is a product of $B_d$
+and $[0,\infty)$ by sending the heights to $h_l-t$ and remembering
+$t=\min_l h_l$, retaining the angles. Call this product map $R_d$.
+For the \emph{source} product decomposition, first apply $A_d$,
+then $R_d$, then undo $A_d$ on the boundary. Thus
+\[
+ S_d=(A_d^{-1}|_{B_d}\times\id)\, R_d A_d
+\]
+is a homeomorphism to $B_d\times[0,\infty)$ that keeps pair angles
+and normalized selected integrals fixed. It also keeps the selected
+gap signs by the preceding sign rule. Define
+\[
+ H_d=R_d^{-1}(J_d\times\id) S_d.
+\]
+On $B_d$ this is $J_d$. In the interior it has the desired gap
+rule because the last translation preserves ordinary selected
+angles. All operations commute with the indicated permutations.
+Two pairs at distinct heights stay distinct. At equal positive
+heights, after translation they either both reach zero, where
+coincidence is preserved by the selected-label rule, or both remain
+positive, where induction applies. This proves all three properties.
+
+To pass to the quotient one may label the $2N$ roots individually.
+There are finitely many choices of pairing, upper member of each
+pair, and selected labels. Each choice gives a closed chart in the
+labelled configuration space. On overlaps, select all height-zero
+pairs. Remaining ambiguities only permute coincident labels or their
+partners, and are immaterial by equivariance and coincidence
+preservation. The same holds for the inverses. Finite closed gluing
+and then forgetting the labels prove the homeomorphism claim.
+Now count all roots on the circle as selected and apply the gap
+and sign rules.
+\end{proof}
+
+
+\section{The affine mirror model}\label{model}
+Here is a finite construction for drawing the whole arrangement or
+computing its incidences. It needs just one set of $2N$ angular slots,
+even when there are fewer than $2N$ critical points.
+
+\subsection{Angular and height data}
+In the new coordinates of Theorem~\ref{global}, project the angles
+of \emph{all} roots to their real parts. A nonreal pair contributes
+two identical angles. Sort and lift this multiset uniquely to
+\begin{equation}\label{alcove}
+ v_1\le v_2\le\cdots\le v_{2N}\le v_1+2\pi,\qquad
+ \sum v_i=\pi .
+\end{equation}
+This is a closed affine $A_{2N-1}$ alcove. The mirrors are
+$v_i-v_j\in2\pi\Z$ on the fixed-sum space. The uniqueness follows
+as for \eqref{sheet}, and the identification with unordered angles
+of the prescribed product is a homeomorphism by compactness.
+Use slots cyclically, with $v_{2N+1}=v_1+2\pi$. Impose the balance
+\begin{equation}\label{balancedalcove}
+ y_j=v_{j+1}-v_j,\qquad \sum_{j\ {\rm odd}}y_j=\pi .
+\end{equation}
+This section is precisely $\mathcal P_N$. Equivalently the odd
+lifts sum to zero and the even lifts to $\pi$. Inserting a double
+angle splits one gap without changing its total contribution to
+balance, since the two resulting nonempty parts have the same
+parity. Changing the initial index only exchanges the parity
+conditions.
+
+A cluster is a set of consecutive slots at the same angle modulo
+$2\pi$. A cluster may run across the seam. At a cluster of size $b$
+choose a multiset of $p$ numbers in $(0,1)$, $2p\le b$. These are
+depths $t=1-e^{-h}$, one for each conjugate pair over that angle.
+The remaining
+\[
+ b-2p
+\]
+slots give exactly the multiplicity of the real critical point
+there, with zero meaning there is none. No assignment of the pairs
+to specific copies of a repeated angle is recorded.
+A depth tending to zero is deleted, leaving two more real slots.
+When angular clusters merge, take the multiset union of their
+depths. These are all identifications. In particular balance
+excludes the possibility that every slot is paired: there must be
+a change of parity between consecutive nonempty gaps.
+
+\begin{proposition}\label{cells}
+The angular and depth model with these rules is homeomorphic to
+$\R^{2N-2}$ in \eqref{family}. It describes $G_{2m}$ by requiring
+that the residual multiplicities be zero or one and sum to $2m$.
+A point is in $\Sigma$ exactly when some residual multiplicity is
+at least two. The following algorithm gives the cells and all their
+closure incidences.
+\begin{enumerate}
+\item Choose the support of $y$ meeting both parities and compute the
+clusters. Choose $l\ge0$ distinct depth levels
+$0<t_1<\cdots<t_l<1$.
+\item At each cluster give the multiplicity of each level, a
+nonnegative integer. Each level must occur and the total there must
+satisfy the capacity $2p\le b$. Take the product of the open angular
+face and the open depth simplex. Its dimension is the number of
+positive gaps minus two plus $l$.
+\item To pass to a face let any allowed gaps vanish, combine clusters,
+coalesce successive depth levels or send initial levels to zero.
+After the operations use the same data rules again. Depth one
+is excluded, or may first be adjoined to form a finite compact model
+and then removed.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+After Theorem~\ref{global} the only remaining constraint is angular
+balance for the real slots. Replacing the other pairs by double
+angles gives \eqref{balancedalcove}, and conversely deleting the
+indicated doubles recovers balance. Each datum therefore gives a
+unique unordered configuration. The descriptions of $G_{2m}$ and
+$\Sigma$ follow by preserving real multiplicities.
+
+For the topology, first allow depth one as a formal pair retaining
+its angle. Use the compact space of multisets of $2N$ points in
+$\T\times[-1,1]$, with the two entries of a pair at signed depths
+$\pm t$. Each closed cell product maps continuously into this
+Hausdorff space by inserting its pairs at the indicated clusters,
+even at the seam. It is injective on its closure. The ordered
+angular lift is recovered from the image, and for a fixed source
+cell the global sorted list of its pair depths is recovered too,
+padding at the start with zeros to its prescribed number of pairs.
+The known total repetitions of the levels then recover each $t_i$.
+The image of a face is the full cell closure for the combined data
+by the same insertion rule. The open cells are disjoint, and
+intersections of the closed images are unions of common faces.
+The finite union of these compact images consequently has exactly
+the face-gluing topology. Subdivision along face flags, for example,
+gives a polyhedral complex. Deleting the faces at depth one
+recovers the required finite-height configurations with their
+usual topology. In the original coefficients escape to depth one
+is escape to infinity: bounded coefficients bound all root moduli
+above and below by the fixed extreme coefficients, and bounded
+heights bound all coefficients by multiplication of factors.
+\end{proof}
+
+The construction is a section of an affine mirror alcove with extra
+simplices attached over its collision faces. The depth inequalities
+are themselves the ordered alcove inequalities with one coordinate
+set to zero and period one. Incidences can therefore be read without
+performing any polynomial root tests. If the geometric placement
+of a pair within a cluster is needed in a calculation, mark any
+two consecutive equal slots; only the multiset at the cluster
+survives in the answer.
+
+\subsection{Critical-value mirrors}
+One can refine the construction without changing the attachment
+rules. Determine numbers $c_j$ modulo a common constant by
+\[
+ c_{j+1}-c_j=(-1)^{N+1+j}y_j/\pi,\qquad \sum_j c_j=0.
+\]
+At each cluster with a real slot retain the corresponding value.
+These retained values give the critical values up to positive scaling
+and translation. Indeed the zero-depth replacement of any nonreal
+pair is a double half-sine factor in place of a positive factor.
+It does not change the sign on either side. The sum convention
+\eqref{alcove} gives exactly the signs calculated after \eqref{sheet}.
+Adding the intervening signed angular lengths now gives the assertion
+by Theorem~\ref{global}. In particular, it is unnecessary to
+identify which slot of an angular cluster is real.
+
+Refine the angular polytope by the mirrors $c_i=c_j$ for all slots,
+discarding comparisons at purely auxiliary slots when interpreting
+the answer. These cuts are linear in the gap variables and compatible
+on all faces. They are the principal mirrors in another copy of
+the type $A$ arrangement. One may use the whole affine arrangement
+$c_i-c_j\in\Z$: the absolute differences are at most one because
+the total upward and downward changes both have magnitude one.
+The extra equalities at $\pm1$ are supporting faces. Thus both
+degeneracies and critical-value comparisons admit a common explicit
+polyhedral description. It concerns the real discriminant. We make
+no identification of a complex critical-value covering with a
+Frobenius manifold or a specified action on its sheets.
+
+\subsection{A subdivision by whole alcoves}
+One can even use simplices in the standard ordered alcove coordinates.
+Replace the list $c$ by
+\[
+ w_j=\frac{c_j-\min c}{\max c-\min c}.
+\]
+There is a nonempty gap, so the denominator is positive. The
+inverse recovers
+\[
+ y_j=\frac{\pi|w_{j+1}-w_j|}
+              {\sum_{k:\,w_{k+1}>w_k}(w_{k+1}-w_k)} .
+\]
+Use cyclic indices and impose the indicated weak increase or
+decrease on each edge. Choose a joint weak order of the $w_j$
+and all depth levels between zero and one, requiring that both
+endpoints are attained by $w$. Impose the capacity rules on
+successive equal $w$'s. Each open cell now has precisely the
+coordinates
+\[
+ 0<z_1<\cdots<z_e<1
+\]
+of its distinct interior levels. This is the open affine type $A_e$
+alcove in difference coordinates relative to a distinguished
+coordinate, with the convention of a point for $e=0$. Coalescing
+levels is passage to a face. Identification of coincident angular
+slots, addition of pair multiplicities and deletion at zero use
+exactly the same face rules as before. These operations preserve
+all surviving levels. Thus this construction glues actual alcoves
+along faces. The extra order comparisons involving the depths serve
+only to subdivide. We use here the homeomorphic reparametrization
+by $w$, with its indicated linear simplices.
+
+\subsection{Semialgebraicity on the normalized slice}
+The resulting coefficient-to-model homeomorphism is semialgebraic
+in these charts, even though the auxiliary changes away from zero
+mean were defined by integrals. We detail the point since using
+a real argument of a complex number as a coordinate conversion
+without further explanation would not give a semialgebraic proof.
+
+On the source side represent angles by unit complex numbers,
+heights by the inside radii $r_l=e^{-h_l}$ and a chosen label order
+by discrete data. These are semialgebraic root charts. For a
+mean-zero derivative, each integral in the numerator of
+\eqref{gaps} equals $2/N$ times the absolute difference of the
+primitive at the endpoints, by \eqref{factor}. This holds
+also for a selected gap with unselected height-zero pairs inside.
+The denominator is the sum of the gap integrals, so the factor cancels. Primitive values
+are algebraic operations on the coefficients and the unit points,
+by division of the nonconstant Fourier coefficients by $ij$ at
+frequency $j$.
+
+The discrete choice of the lifted window in \eqref{sheet} is
+semialgebraic. Start with all arguments in $[0,2\pi)$, using both
+copies of each pair angle. Comparisons are made by half-circle
+membership and determinants. To compute the integer $k$ for which
+the total is $\pi+2\pi k$, multiply these unit numbers successively
+starting from one. Count strict decreases of the principal argument
+in $[0,2\pi)$ of the running product. These are exactly the wraps.
+Shift the sorted selected window backwards $k$ indices, using
+unchanged principal pair arguments. Tied labels may be listed in
+any compatible order.
+
+In $S_d$ replace $t=\min h_l$ by the radius $R=\max r_l$ and use
+new radii $r_l/R$. The required boundary input is characterized
+by the unchanged pair arguments, these radii, zero mean and the
+same selected gap integrals after normalization in the same lifted
+slots. Indeed both fixed sums then agree, so Lemma~\ref{simplex}
+gives uniqueness, with labels carried in their order. Zero mean
+is preserved by \eqref{balance}. These conditions on input and
+boundary input are all semialgebraic. After promotion and recursion
+the final all-real step $H_0$ produces \emph{real lifted angles}
+by linear equations from the normalized gaps and lifted sum $\pi$.
+On unwinding the recursion only labels are regrouped and radii
+multiplied by the stored $R$'s. The final projected angles retain
+the same sorted lift. This explains the choice $t_l=1-r_l$ for
+polyhedral depths. Eliminating the finitely many intermediate
+variables by the semialgebraic projection theorem proves the
+assertion, including the subdivision with normalized $w$.
+
+\section{Analytic singularities and adjacency}\label{local}
+
+A root of multiplicity $b$ of $f'$ has function type $A_b$.
+Here is a simultaneous local form, including coincidences of values.
+Write $p_i$ for the distinct real critical points, $b_i$ for their
+multiplicities, $c_i=f(p_i)$ and $\epsilon_i$ for the sign of the
+first nonconstant Taylor coefficient in a positive local coordinate.
+
+\begin{theorem}\label{versal}
+Near the given parameters, in separate local coordinates $u$ near
+each $p_i$, the varying function is analytically equivalent to
+\begin{equation}\label{normal}
+ c_i+\epsilon_i u^{b_i+1}+\sum_{j=0}^{b_i-1} a_{ij}u^j .
+\end{equation}
+At the base point all $a_{ij}$ vanish. The coefficients with $j>0$
+are independent local parameters, jointly with differences of the
+$a_{i0}$ within each class of equal $c_i$, taking one reference
+per class. All remaining directions are smooth factors for the
+local discriminant and the equality tests.
+\end{theorem}
+
+\begin{proof}
+At a single point first take a real analytic root of the positive
+unit multiplying the leading signed power, reducing the base function
+to $c+\epsilon u^{b+1}$. In the Banach algebra of functions continuous
+on a sufficiently small closed complex disk and holomorphic in
+its interior, solve for a new variable $\psi$ and coefficients $a_j$
+by inverting the map
+\[
+ (\psi,a)\longmapsto c+\epsilon\psi^{b+1}+\sum_{j=0}^{b-1}a_j\psi^j
+\]
+at $(u,0)$. Its derivative sends $(v,\lambda)$ to
+$\epsilon(b+1)u^bv+\sum_{j<b}\lambda_j u^j$. This is a bounded
+isomorphism by Taylor subtraction and division by $u^b$, with
+bounded inverse by Cauchy's estimates and the maximum principle.
+The analytic implicit function theorem applies to all sufficiently
+nearby parameters. Real symmetry follows by uniqueness. On a smaller
+disk $\psi$ is a local coordinate by continuity of its derivative.
+
+The differentials of the coefficients thus read the jets through
+order $b_i-1$ in the fixed base coordinates. In the full real
+trigonometric space of degree at most $N$ these jets can be assigned
+arbitrarily. After complexification and multiplication by $z^N$,
+ordinary polynomial interpolation with multiplicities applies
+because $\sum b_i\le2N$, and real data are recovered by conjugation
+symmetry. Changes to the local coordinates are invertible on jets.
+For the selected coefficients and differences the three directions
+$1,f,f'$ give zero: at each point $f$ is constant through the
+relevant order, and $f'$ vanishes through that order. These three
+directions span the missing constant and highest harmonics modulo
+the allowed variations of \eqref{family}. Surjectivity thus survives
+in the normalized slice. The finite-dimensional submersion theorem
+gives the asserted parameter coordinates. No other real critical
+points appear away from the chosen neighborhoods by compactness,
+and groups of different base values stay separated. Common additive
+offsets within groups do not affect equality comparisons.
+\end{proof}
+
+Without comparisons the local set is therefore a product arrangement.
+For each $b_i$ take the locus where a monic polynomial of degree
+$b_i$ with vanishing coefficient of $u^{b_i-1}$ has a multiple
+\emph{real} root, and pull it back to the full parameter product.
+Take the union of these pullbacks. This follows by differentiating
+\eqref{normal} and dividing by the leading coefficient. Nonreal
+multiple roots alone do not contribute. The codimension of the
+specified multiplicity stratum is $\sum_i(b_i-1)$, with one more
+condition per independent value equality if required. A double
+root gives a smooth wall, a triple root a semicubical cusp edge,
+and multiple events at different points occur independently.
+The type $A_b$ refers to function germs, not to the affine group
+used for the angular model.
+
+\begin{corollary}\label{incidence}
+Write $2s=\sum b_i$ and $2o=\#\{i:b_i\text{ odd}\}$. A point belongs
+to $\overline G_{2m}$ exactly for $o\le m\le s$.
+Locally the number of branches of $G_{2m}$ approaching it equals
+\[
+ [z^{2m}]\prod_i\big(z^{b_i}+z^{b_i-2}+\cdots+z^{b_i\bmod2}\big).
+\]
+More generally at each cluster of size $b$ one may replace it by
+any ordered list of positive multiplicities of sum $b-2j$,
+$0\le j\le\lfloor b/2\rfloor$, allowing the empty list for sum zero.
+These and only these local refinements occur.
+\end{corollary}
+\begin{proof}
+Roots of real polynomials occur in real points and conjugate pairs.
+Conversely take real positions in the specified order and any
+remaining conjugate pairs, subtract the mean of all roots to center,
+then scale arbitrarily small. For each prescribed count of simple
+real roots the ordered real configurations and the unordered
+upper-half-plane configurations are connected, since collisions
+among nonreal roots are allowed. Centering and scaling preserve
+these properties. More precisely one may use cofinal neighborhoods
+bounding each cluster's root radii. Intersecting the labelled
+root domain with this bound and the zero-sum condition gives a
+convex set for fixed real order and prescribed numbers of real
+and upper-half-plane roots. The unordered image is connected.
+Counts cannot change off the discriminant. Apply
+Theorem~\ref{versal} to the independent factors.
+\end{proof}
+
+
+\section{Closures and their topology}\label{topology}
+Put $C_m=\overline G_{2m}$ and $C_0=\varnothing$. We give two
+consequences of the simultaneous model. The first separates the
+parts with the least possible real-root count under perturbation.
+The second describes how the ends are attached in homotopy.
+
+\begin{proposition}\label{least}
+For $1\le m<N$ there is a homeomorphism of pairs
+\[
+ (C_m\setminus C_{m-1},G_{2m})
+ \cong
+ S^1\times\R^{2N-4}\times\big([0,\infty),(0,\infty)\big).
+\]
+In particular this is a description of the \emph{whole} closure
+of $G_2$ with its interior.
+\end{proposition}
+\begin{proof}
+By Corollary~\ref{incidence} the difference is precisely the locus
+with $2m$ odd real multiplicities. Select one root at each of those
+points and put all other factors into $W$. This gives
+\eqref{factor} with a nonnegative weight of degree $N-m$, still
+normalized at the top. Conversely every such weight is obtained
+by factoring its real zeros, all even, and the reciprocal pairs.
+The open product of selected gaps still applies. The splitting
+is continuous on this locus. In any convergent sequence there,
+extract a subsequence of selected roots and all remaining pairs.
+A merger of selected roots would strictly reduce the number of odd
+multiplicities, since the other pairs contribute even multiplicities
+on the circle. Thus the limit splitting is the unique one.
+Use the coordinates of Section~\ref{strata} with the final real
+coordinate replaced by $b+\min V\ge0$. Its strict positivity
+means exactly $G_{2m}$. The same orientation-preserving monodromy
+trivializes the open product. This proves the claim.
+\end{proof}
+
+\begin{theorem}\label{spheres}
+For $1\le m<N$, both $C_m$ and $\partial G_{2m}$ have the
+homotopy type of $S^{2m-1}$. The same holds for any intersection
+of two or more distinct chamber closures with least index $m$.
+The discriminant $\Sigma$ strongly deformation retracts onto
+$\partial C_N=\partial\mathcal P_N\cong S^{2N-3}$ in the model.
+\end{theorem}
+\begin{proof}
+Shrink all depths by a common factor from one to zero. This operation
+is continuous by the face rules. Until the last instant real
+multiplicities do not change. At zero the total real multiplicity
+becomes $2N$ and the odd count stays the same. Multiple real roots
+persist. Thus by Corollary~\ref{incidence} the indicated nonmaximal
+closures, their frontiers and the stated intersections all retract
+onto
+\[
+ K_m=\{y\in\mathcal P_N:
+   \text{the cyclic list of positive gap indices changes
+   parity at most }2m\text{ times}\}.
+\]
+Indeed parity changes are exactly odd cluster sizes. For $\Sigma$
+the same construction has image the whole boundary of $\mathcal P_N$,
+since an all-real list has a repeated root exactly when a gap
+vanishes. In particular $K_{N-1}=\partial\mathcal P_N$.
+
+To compute $K_m$, put $\theta_j=2\pi j/(2N)$ and consider the
+affine map on $\mathcal P_N$
+\[
+ L(y)=\left(\sum_{j=1}^{2N}(-1)^j y_j e^{ik\theta_j}\right)_{k=1}^m
+                \in\C^m,\qquad Z=\{y:L(y)=0\}.
+\]
+The constant gap point lies in $Z$ and is interior. The map has
+real rank $2m$ on the affine span, by orthogonality of the discrete
+Fourier modes. Indeed in the signed variables $(-1)^j y_j$ the
+fixed sums remove only the constant and alternating directions.
+
+We claim a face misses $Z$ exactly when it belongs to $K_m$, and
+every other face meets $Z$ in its relative interior. If its support
+has at most $2m$ changes, place one real zero strictly between the
+successive supported positions at each sign change. A signed product
+of the corresponding half-sines is a real trigonometric polynomial
+of degree at most $m$ with the required strict signs $(-1)^j$
+on the support. Pairing with $(-1)^j y_j$ gives a positive result,
+impossible on $Z$ since the constant signed sum is zero.
+
+Otherwise select $2m+2$ cyclically alternating positions, one from
+each of $2m+2$ consecutive runs. The evaluation matrix there of
+$1,\cos x,\sin x,\ldots,\cos mx,\sin mx$ has a dependence among
+its columns with strictly alternating coefficients. In fact every
+ordered maximal minor is nonzero by the $2m$-zero bound, and all
+have the same sign by connectedness of ordered node lists in one
+turn. Use the signed cofactors. The constant equation balances
+the positive and negative totals, so rescaling gives a point of $Z$
+supported on that selection. Any prescribed support position can
+be included. Averaging these points gives the relative interior
+assertion.
+
+Subdivide the polytope by flags of faces, using a relative interior
+point of $Z$ as center of every face that meets $Z$ and any relative
+interior point otherwise. This is a triangulation by successive
+coning. In each flag the faces avoiding $Z$ form an initial segment.
+A convex combination involving their centers with positive overall
+weight lies outside $Z$: their normalized combination lies in the
+largest avoiding face, while all other centers have zero image.
+Thus $\mathcal P_N\setminus Z$ retracts onto $K_m$ by discarding
+the meeting centers and renormalizing the remaining barycentric
+coordinates, with the straight homotopy inside each simplex.
+
+Finally $\mathcal P_N\setminus Z$ has the homotopy type of the unit
+sphere in $\C^m$. Normalize $L$ to unit length. A section is given
+by the constant gap point plus a sufficiently small fixed multiple
+of a linear right inverse in the tangent space applied to the unit
+vector. The straight homotopy from any point to the section of its
+direction avoids $Z$ since the images are on the same positive ray.
+\end{proof}
+
+\subsection{The compact model is a ball}
+For the compact model of Proposition~\ref{cells}, retain also the
+faces on which a final depth level equals one.
+\begin{proposition}\label{ball}
+The compact model together with its depth-one set is homeomorphic
+as a pair to $(B^{2N-2},S^{2N-3})$.
+\end{proposition}
+\begin{proof}
+Multiply all depths by $1-e^{-1}$. This identifies the pair with
+the sublevel $H\le1$ and level $H=1$ in coefficient space, where
+$H$ is the maximum imaginary part of any complex root angle of $D$.
+Indeed heights were preserved by Theorem~\ref{global}. The function
+$H$ is continuous, nonnegative and proper by the root bounds.
+
+Use the normalized backward heat flow on $D$, multiplying frequency
+$j$ by $e^{-(N^2-j^2)s}$. This preserves the family and gives
+$\partial_sD_s=-D_s''-N^2D_s$. There are only finitely many multiple
+root times, since the ordinary discriminant of $z^N D_s$ is polynomial
+in $e^{-s}$ and is nonzero at $e^{-s}=0$, the pure highest harmonic.
+On a simple-root interval, factor into half-sines of all complex
+root angles. Differentiating at a root $x$ gives
+\[
+ \dot x=\frac{D_s''(x)}{D_s'(x)}
+       =\sum_{y\ne x}\cot\frac{x-y}{2}.
+\]
+At a highest root with $H>0$ each term has nonpositive imaginary
+part, since $\operatorname{Im}\cot((a+ib)/2)
+=-\sinh b/(\cosh b-\cos a)$. The conjugate root contributes
+$-\coth H$. The finite maximum of smooth branch heights is locally
+Lipschitz on the interval, hence $H'\le-1$ almost everywhere where
+$H>0$ there. Integrating and passing through the finitely many
+exceptional times by continuity gives strict decrease on positive
+intervals. Once zero, $H$ cannot become positive with increasing $s$.
+
+For a unit vector $v$ of coefficient pairs use weighted rays
+$w_j=r^{N^2-j^2}v_j$ for $1\le j<N$. Each nonzero coefficient
+vector has unique such coordinates with $r>0$, continuously, by
+solving $\sum_j|w_j|^2r^{-2(N^2-j^2)}=1$. Along each ray
+$H$ starts at zero, tends to infinity, and is strictly increasing
+where positive by taking $s=-\log r$. Thus $H=1$ is crossed once,
+at a radius $R(v)$ continuous by strict crossing. The map with
+$r=t R(v)$ for $0\le t\le1$ gives a continuous bijection from
+the closed ball onto the sublevel, hence the required homeomorphism.
+\end{proof}
+The proof concerns a topological ball. It does not identify its
+added boundary data with ordinary radial coefficient directions.
+
+\section{Small degrees and counts}\label{examples}
+For $N=2$, solving $f'(x)=f''(x)=0$ gives
+\[
+ A_1=-4\cos^3 x,\qquad B_1=4\sin^3 x ,
+\]
+the astroid of \cite[\S9, Theorem 1, p.~1053]{Astroid}.
+The four vertices of the maximal square represent triple roots
+with a simple root. Its four edges represent one double and two
+simple roots. The exterior has the topology of an open cylinder.
+
+For $N=3$ the two- and four-point domains are both
+$S^1\times\R^3$. Their frontiers have homotopy types $S^1$ and
+$S^3$, respectively. The six-point closure is a product of two
+triangles. Here is the full multiplicity table before subdividing
+by value comparisons. Digits are cyclic words of real multiplicities,
+with reversal not identified unless it is a cyclic shift. The counts
+include all choices of the phase marking that survive in the slice.
+\[
+\begin{array}{c|l|l}
+ 2m & \text{cyclic word} & \text{number of connected pieces,
+ in the same order}\\ \hline
+ 2&11&1\\
+ 4&1111,\ 211,\ 31&1,\ 2,\ 2\\
+ 6&111111,\ 21111&1,\ 6\\
+ 6&3111,\ 2211,\ 2121&6,\ 6,\ 3\\
+ 6&411,\ 321,\ 312&6,\ 6,\ 6\\
+ 6&51,\ 33&6,\ 3
+\end{array}
+\]
+For each word use the digits as successive distances between
+positive gap slots. Take all
+$2m$ cyclic shifts of the corresponding support, keeping distinct
+supports, then for $m<N$ quotient by shifts through two. This
+gives the table directly. In particular the four-point stratum
+comes from a square over a circle, with a half-turn on the square.
+Here we mean the locus with total real multiplicity four,
+including repeated roots. Its two edge orbits and two vertex orbits give the second row.
+At the six-real boundary a returning pair is identified with a
+double slot. In the four-real chart allowing the one pair to
+return, the distinct choices over a six-real point are exactly the
+distinct locations of multiplicity at least two. Removing two
+copies at such a location leaves balance and the uniquely marked
+remaining configuration. This describes, for example, two choices
+at $33$ and one at $51$. The angular and depth face rule also
+applies to simultaneous arrivals from the two-point chamber.
+
+For general $m$ one may count pieces by the number $q$ of distinct
+real nodes and the number $2a$ of odd ones. Put
+\[
+ B(m,q,a)=\frac{2m}{q}\binom q{2a}\binom{m+a-1}{q-1},
+ \qquad 2\le 2a\le q\le m+a.
+\]
+This is the number of supports at fixed sheet. Mark a positive
+gap, choose the odd distances among the $q$ distances, start the
+odd ones at one and the even ones at two, and distribute the
+remaining $m+a-q$ pairs of slots arbitrarily among them.
+Unmarking divides by $q$. For $m=N$ this gives the number of
+pieces. For $m<N$ it is instead
+\[
+ \frac1m\sum_{b\mid\gcd(m,q,a)}
+       \varphi(b)\,B(m/b,q/b,a/b),
+\]
+where $\varphi$ is Euler's totient function. A two-step shift of
+order $b$ fixes precisely $b$ repetitions of a support of period
+dividing $2m/b$. Parity is preserved in each repeat, so the odd
+count in each repeat must be even. Orbit counting gives the formula.
+
+\section*{Scope and source comparison}
+The question continues on p.~141 with the known maximal model and
+a proposed description by affine Coxeter mirrors. Arnold's 1997
+paper \cite[pp.~101--106]{Serpent} distinguishes maximality,
+simplicity and genericity of values. It uses a covering construction
+over the value plane. Shapiro \cite[Russian pp.~635--636]{Shapiro}
+treats distinct maximal critical values with rotations factored out.
+The normalized slice here retains rotations by multiples of $2\pi/N$
+as actual transformations of coefficients. Dividing by these would
+lose information even at maximal count.
+
+The affine type $A$ interpretation is suggested explicitly in
+Arnold's discussion of the Kazarian cylinder \cite[p.~14]{Trinity}.
+Our model uses the root collision mirrors, an affine balance slice,
+and depth coordinates over their faces. It also supplies an
+alcove subdivision for critical-value comparisons. A single convex
+polytope interior would be impossible for every nonmaximal chamber
+by Theorem~\ref{main}. Any stronger interpretation concerning
+Dubrovin's construction or compatibility with complex monodromy
+is outside the claim. We do not claim priority for the interpolation
+arguments. The proofs concern real critical points and their
+values, not comparisons among nonreal critical values.
+
+\paragraph{Checks.}
+The statement and continuation were checked against the English
+scan and the page index. Independent arguments and adversarial
+checks are recorded in \texttt{work/2001-5/attempts/} and
+\texttt{work/2001-5/proofs/}. For a finite check of
+the support counts see \path{work/2001-5/experiments/15-faces.py}.
+No numerical experiment is needed for the proof.
+
+\begin{thebibliography}{9}
+\bibitem{Book}
+V.~I. Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS,
+English edition, problem 2001-5, pp.~140--141,
+\href{../../book/arnolds-problems.pdf\#page=155}{scan pages 155--156}.
+\bibitem{Serpent}
+V.~I. Arnold,
+\href{https://doi.org/10.1007/978-1-4612-4122-5_4}{Topological
+classification of real trigonometric polynomials and cyclic serpents
+polyhedron}, in \emph{The Arnold--Gelfand Mathematical Seminars:
+Geometry and Singularity Theory}, Birkh\"auser, 1997, pp.~101--106.
+\bibitem{Shapiro}
+B.~Z. Shapiro,
+\href{https://www.mathnet.ru/eng/mzm1649}{On the number of connected
+components of the space of trigonometric polynomials of degree $n$
+with $2n$ different critical values}, \emph{Math. Notes} \textbf{62}
+(1997), 529--534, Russian original 635--640.
+\bibitem{Astroid}
+V.~I. Arnold,
+\href{https://doi.org/10.1070/RM2001v056n06ABEH000452}{Astroidal
+geometry of hypocycloids and the Hessian topology of hyperbolic
+polynomials}, \emph{Russian Math. Surveys} \textbf{56} (2001), 1019--1083.
+\bibitem{Trinity}
+V.~I. Arnold,
+\href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/arnold4.pdf}{Symplectization,
+complexification and mathematical trinities}, lecture text, p.~14,
+discussion of the Kazarian cylinder.
+\end{thebibliography}
+\end{document}

@@ -21,14 +21,20 @@
     "note": "Khesin’s comment on 1986-12 cites numerical studies without classifying singularities of energy minimizers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Khesin describe the concentric minimizer on the disk for one interior maximum with no other critical point and constant boundary value. For two maxima and a saddle they report numerical evidence for singular lines. This does not classify the limiting singularities or establish attainment by a smooth area-preserving diffeomorphism.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)",
+        "url": "https://doi.org/10.1007/b97593",
+        "locator": "Chapter II, §2, p. 79, Figures 12–13 and discussion of the saddle case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The class of admissible limits matters because smooth diffeomorphisms preserve the critical level topology."
 }

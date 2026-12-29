@@ -14,14 +14,25 @@
     "note": "The printed statement credits Khanin and Sinai with proving the asserted mixing result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Sinai and Khanin prove mixing for the special flow representing the ergodic component, with asymmetric logarithmic roof singularities and an arithmetic condition on the rotation. Kochergin weakens the condition. The book’s phrase “involves mixing” fits this component result. Cells filled by periodic orbits prevent a whole-torus mixing claim.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1992,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "Ya. G. Sinai and K. M. Khanin, Mixing for some classes of special flows over rotations of the circle, Funct. Anal. Appl. 26 (1992), 155–169",
+        "url": "https://doi.org/10.1007/BF01075628",
+        "locator": "Mixing theorem for circle rotations with asymmetric logarithmic roof, as described in Kochergin §1."
+      },
+      {
+        "citation": "A. V. Kochergin, Non-degenerate fixed points and mixing in flows on a 2-torus, Sb. Math. 194 (2003), 1195–1224",
+        "url": "https://doi.org/10.1070/SM2003v194n08ABEH000762",
+        "locator": "pp. 1195–1197, Arnold’s ergodic component and comparison of arithmetic hypotheses."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The imbalance in time spent on either side of a saddle can create mixing on one component while periodic cells persist."
 }

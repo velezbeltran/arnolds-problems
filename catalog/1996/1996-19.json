@@ -10,18 +10,24 @@
     "page": 117,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement notes the 27 complex lines as asymptotic curves and suggests local normal forms near them. It gives no return map."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes the lifted flow on asymptotic directions and poses the integrability, chaos and parabolic return questions again. A search on asymptotic lines of real cubic surfaces, parabolic points and Poincaré maps did not verify a return law or a dynamical classification beyond the straight-line examples.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, The principle of topological economy in algebraic geometry, Surveys in Modern Mathematics (2005), 13–23",
+        "url": "https://doi.org/10.1017/CBO9780511614156.003",
+        "locator": "p. 20, induced flow, 27 complex periodic solutions and questions about return to the parabolic curve"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Local behavior near real lines would help distinguish periodic dynamics from trajectories returning to the parabolic set."
 }

@@ -14,18 +14,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned entry refers to §1 of Arnold’s Ten problems without giving a realization criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a diffeomorphic Gauss map, the smooth Minkowski problem treats the strictly convex case. The positive area density in normal coordinates must have zero first moment, and smooth data give a smooth convex realization. This leaves arbitrary maps with critical points and their prescribed volume forms untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S.-Y. Cheng and S.-T. Yau, On the regularity of the solution of the n-dimensional Minkowski problem, Comm. Pure Appl. Math. 29 (1976)",
+        "url": "https://math.jhu.edu/~js/Math646/cheng-yau.minkowski.pdf",
+        "locator": "pp. 495–496, Gauss coordinates, integral constraints and regularity of the convex solution."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "At a critical value of the Gauss map, the area measure alone can lose the distinction between different sheets."
 }

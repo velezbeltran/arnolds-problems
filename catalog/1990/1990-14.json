@@ -20,14 +20,20 @@
     "note": "Khesin suggests interpreting symplectic field theory as a contact Floer complex without specifying a full construction from the proposed Hopf invariant."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pardon constructs contact homology in the Eliashberg–Givental–Hofer sense for closed cooriented contact manifolds, with no simple-connectivity restriction. The construction uses counts of pseudoholomorphic curves in symplectizations. This achieves the invariant contemplated by Khesin, but does not realize the proposed Hopf integral as a Morse–Floer functional.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Pardon, Contact homology and virtual fundamental cycles, manuscript (2015, revised 2019)",
+        "url": "https://johnpardon.com/manuscripts/11_contact.pdf",
+        "locator": "Introduction, Theorem 1.1 and §1.7 on the contact homology functor."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Identifying the role of the integral ∫α ∧ (dα)ⁿ would clarify the connection with the proposed variational approach."
 }

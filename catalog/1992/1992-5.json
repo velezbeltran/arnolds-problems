@@ -12,8 +12,8 @@
     "page": 82,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Arnold contrasts arbitrarily fast subsequential growth with linear or exponential bounds and asks separately about iterated brackets. The statement relates these questions to limit cycles without reporting a bound."
   },
   "review": {
     "status": "unclear",

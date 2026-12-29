@@ -19,18 +19,34 @@
       "1985-7",
       "1985-22"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Napolitano’s comment on 1985-22 reports stabilization for complex A-series bifurcation complements and bipolynomials. Vassiliev’s discussion concerns Maxwell complements. Neither supplies the requested general calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Looijenga proves asphericity for simple singularities. Hertling and Roucairol also record the covering over distinct critical values for the algebraic simple elliptic family. Napolitano attributes A-series stabilization to Nekrasov. These results do not compute the general stable Betti numbers or ring, or imply asphericity for arbitrary holomorphic germs. Removing only the Maxwell stratum is a different problem.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Looijenga, The complement of the bifurcation variety of a simple singularity, Invent. Math. 23 (1974), 105–116",
+        "url": "https://doi.org/10.1007/BF01405164",
+        "locator": "p. 105, definition via distinct critical values and K(π,1) statement for simple singularities."
+      },
+      {
+        "citation": "C. Hertling and C. Roucairol, Distinguished bases and Stokes regions for the simple and the simple elliptic singularities, preprint (2018)",
+        "url": "https://arxiv.org/abs/1806.00996",
+        "locator": "§6, Theorems 6.1 and 6.2 on the covering over distinct critical values."
+      },
+      {
+        "citation": "N. A. Nekrasov, On the cohomology of the complement of the bifurcation diagram of the singularity Aμ, Funct. Anal. Appl. 27 (1993), 245–250",
+        "url": "https://doi.org/10.1007/BF01078841",
+        "locator": "pp. 245–250, A-series result, stabilization attribution in Napolitano’s comment on 1985-22, p. 443."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "One needs to distinguish the local versal base from a global algebraic family before transferring results about configuration-space coverings."
 }

@@ -17,18 +17,29 @@
     "related": [
       "1973-4"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 566 refers to 1973-4. The references on p. 295 include algebraic unsolvability, which does not by itself rule out algorithms for integer input."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
-    "first_resolution_year": null,
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Korda’s September 2026 preprint gives a provisional negative answer. The Main Theorem asserts undecidability of Lyapunov stability of the origin for rational homogeneous polynomial fields in some fixed dimension and fixed odd degree. Multiplying the field by a common positive denominator gives integer coefficients and merely rescales time by a positive constant, preserving stability. The proof has not been independently checked here.",
+    "first_resolution_year": 2026,
     "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv:2609.22058v2 (2026), preprint",
+        "url": "https://arxiv.org/pdf/2609.22058v2",
+        "locator": "p. 2, Main Theorem and §6, rational input and the fixed-dimension, fixed-degree construction."
+      },
+      {
+        "citation": "M. Korda, Lyapunov stability of polynomial vector fields is undecidable, arXiv submission history (2026)",
+        "url": "https://arxiv.org/abs/2609.22058",
+        "locator": "Abstract and version history, claiming Arnold’s conjecture, submitted September 18 and revised September 25."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The decision problem for integer input tests a stronger obstruction than the earlier result about algebraic criteria."
 }

@@ -23,14 +23,30 @@
     "note": "Yakovenko credits Żołądek with a two-zero bound for quadratic perturbations, while Arnold’s postscript to 1979-26 calls this infinitesimal case open."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Li and Llibre bound cyclicity by two for a particular quadratic reversible Lotka–Volterra period annulus. Meng and Zhao’s 2026 preprint describes the generalized Lotka–Volterra class as only partly covered. This does not verify the broad attribution to Żołądek on p. 384. Zeros of a first variation and cycles for the full family with higher terms also require separate bounds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Li and J. Llibre, The cyclicity of period annulus of a quadratic reversible Lotka–Volterra system, Nonlinearity 22 (2009), 2971 ff.",
+        "url": "https://doi.org/10.1088/0951-7715/22/12/009",
+        "locator": "Abstract, two-cycle upper bound for the specified annulus."
+      },
+      {
+        "citation": "Q. Meng and Y. Zhao, Cyclicity of period annuli of quadratic codimension four centers, preprint, 2026",
+        "url": "https://arxiv.org/abs/2611.33230",
+        "locator": "Abstract, distinction between special cases in Q₃ᴸⱽ and the Q₄ result."
+      },
+      {
+        "citation": "S. Yakovenko, Commentaries to Arnol’d Problems, author’s manuscript for Arnold’s Problems (2004)",
+        "url": "https://www.researchgate.net/publication/250872080_Selected_commentaries_to_Arnol%27d%27s_problems",
+        "locator": "Problem 1980-3, attribution to Żołądek of an upper bound for isolated zeros of the Poincaré integral."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The triangle integral and the displacement map of the full family have different degeneracy issues."
 }

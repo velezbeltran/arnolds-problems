@@ -22,14 +22,35 @@
     "note": "Yakovenko credits independent proofs by Il’yashenko and Écalle using nonaccumulation of limit cycles on polycycles."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Écalle’s monograph gives a constructive proof for each individual planar polynomial field. Yakovenko also credits Ilyashenko’s 1991 monograph. Yeung disputes the nonoscillation step of that second approach and supplies a counterexample to an intermediate assertion. His critique explicitly distinguishes Écalle’s independent proof. The finding follows the latter published claim, without independently certifying its details. No uniform bound in the degree follows.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1992,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J. Écalle, Introduction aux fonctions analysables et preuve constructive de la conjecture de Dulac, Hermann (1992)",
+        "url": "https://www.imo.universite-paris-saclay.fr/~jean.ecalle/ecadulac.html",
+        "locator": "Author’s introduction dated January 1991, opening paragraphs and discussion of composition of analysable functions."
+      },
+      {
+        "citation": "S. Yu. Yakovenko, comment on 1981-16, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 404, both monographs and the common nonaccumulation target."
+      },
+      {
+        "citation": "M. Yeung, On the monograph “Finiteness Theorems for limit cycles” and a special case of alternant cycles, preprint (2024)",
+        "url": "https://arxiv.org/pdf/2402.12506",
+        "locator": "Abstract and §1.2.2, scope of the objection and distinction from Écalle’s approach."
+      },
+      {
+        "citation": "M. Yeung, Dulac’s Theorem Revisited, Qualitative Theory of Dynamical Systems 24 (2025), article 57",
+        "url": "https://documentserver.uhasselt.be/handle/1942/45363",
+        "locator": "Abstract, published account of the objection to Ilyashenko’s argument."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "A useful review would trace the composition and quasianalyticity arguments separately for the two proofs."
 }

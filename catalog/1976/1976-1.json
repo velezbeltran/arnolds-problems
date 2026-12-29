@@ -9,18 +9,24 @@
     "page": 24,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks whether all roots can be real for arbitrary prescribed polyhedra. It gives no example or assessment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Sottile’s empty lattice tetrahedron with vertices 0, e₁, e₂ and (1,1,d) gives three identical Newton polytopes. A generic system has d complex roots, but the maximum real count is one for odd d and two for even d. Thus d ≥ 3 defeats the general existence claim. I verified the example in the 2002 revision of the 2001 survey preprint. Priority is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2002,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "F. Sottile, Enumerative Real Algebraic Geometry, preprint (2001, revised 2002), DIMACS Series 60 (2003), 139–180",
+        "url": "https://arxiv.org/pdf/math/0107179",
+        "locator": "Example 2.3, p. 4 of arXiv:math/0107179v2, compares P_d with Q_d and gives the real maximum for P_d."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Two tetrahedra with the same normalized volume can have very different attainable real counts."
 }

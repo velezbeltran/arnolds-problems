@@ -1,7 +1,7 @@
 {
   "id": "1997-7",
   "title": "Multiplicity of the projectivized Hessian",
-  "statement": "For a generic smooth function on a two-torus, does the map [Fₓₓ ∶ Fₓᵧ ∶ Fᵧᵧ] take each projective value at least four times?",
+  "statement": "D. A. Panov asks whether, for a generic smooth function F on the two-torus, the map [Fₓₓ ∶ Fₓᵧ ∶ Fᵧᵧ] takes each projective value at least four times.",
   "topics": [
     "differential geometry",
     "topology"
@@ -10,18 +10,24 @@
     "page": 119,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The paragraph following Panov’s question gives the four-preimage bound on the conic AC = B² via critical points of directional derivatives. Other projective values are not treated."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Albers and Tabachnikov identify Hamiltonian conformal points with scalar Hessians. Their torus Problem 2.6 asks even for existence, corresponding for nonzero Hessians to [1 ∶ 0 ∶ 1]. Searches for Panov’s projectivized Hessian and conformal points on flat tori found no four-preimage theorem or counterexample away from the conic.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Albers and S. Tabachnikov, On conformal points of area preserving maps and related topics, arXiv version (2022)",
+        "url": "https://arxiv.org/abs/2205.02611",
+        "locator": "Equation (1) and Problem 2.6, scalar-Hessian condition and the flat torus."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The scalar Hessian value offers a precise test case beyond the parabolic conic."
 }

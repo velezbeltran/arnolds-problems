@@ -28,14 +28,25 @@
     "note": "Sedykh explains Kneser’s stereographic argument giving four flattenings on every smooth simple closed spherical curve."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For simple smooth closed spherical curves, Ghomi explicitly identifies the four critical points of geodesic curvature with flattenings via stereographic projection. Kneser’s 1912 argument already uses the osculating-circle correspondence and four-point contact, as Sedykh notes on p. 474. This supports an upper date without establishing priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1912,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. Kneser, Bemerkungen über die Anzahl der Extreme der Krümmung auf geschlossenen Kurven und über verwandte Fragen in einer nicht-euklidischen Geometrie, Festschrift Heinrich Weber (1912)",
+        "url": "https://www.math.colostate.edu/~clayton/translations/kneser.pdf",
+        "locator": "§1, English rendition by C. Shonkwiler, pp. 2–3 on stereographic projection and osculating planes."
+      },
+      {
+        "citation": "M. Ghomi, Torsion of locally convex curves, author manuscript (2017)",
+        "url": "https://ghomi.math.gatech.edu/Papers/torsionTU.pdf",
+        "locator": "Note 1.2, p. 3, explicit spherical four-vertex statement and relation to torsion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The contact-order formulation survives stereographic projection, even though numerical curvature changes."
 }

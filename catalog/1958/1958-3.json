@@ -1,7 +1,7 @@
 {
   "id": "1958-3",
   "title": "Hilbert’s limit cycle problem in higher dimensions",
-  "statement": "Formulate a higher-dimensional version of Hilbert’s counting problem, possibly by counting suitable trajectories between algebraic or invariant manifolds.",
+  "statement": "Formulate a higher-dimensional counterpart to Hilbert’s limit cycle count for polynomial vector fields, for instance by counting sufficiently monotone trajectories joining two algebraic or invariant manifolds.",
   "topics": [
     "dynamical systems"
   ],
@@ -22,14 +22,20 @@
     "note": "Yakovenko describes intersection bounds when the starting variety is a point. The formulation for more general varieties is wider."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Novikov and Yakovenko bound isolated intersections of one polynomial trajectory with an algebraic hypersurface polynomially in coefficient height and space-time size for fixed degrees and dimension. This handles the point-source version on p. 192. It gives no count for a family launched from a positive-dimensional variety or for arbitrary invariant targets.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Novikov and S. Yakovenko, Trajectories of polynomial vector fields and ascending chains of polynomial ideals, Annales de l’Institut Fourier 49 (1999), 563–609",
+        "url": "https://numdam.org/item/AIF_1999__49_2_563_0/",
+        "locator": "Abstract, isolated intersections and dependence of the bound."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Moving the starting point introduces a family of trajectories whose combined intersections may behave differently from those of each member."
 }

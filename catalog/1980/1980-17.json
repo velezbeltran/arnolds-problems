@@ -21,14 +21,20 @@
     "note": "Sedykh’s comment on 1972-3 reports a generic smoothing theorem for extrema without explicitly asserting the Morse property here."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Matov proves that for a generic smooth family on a locally trivial bundle with compact fibre, every germ of the fibrewise maximum is topologically regular or Morse. The definition is local. I did not verify a single global homeomorphism taking the entire maximum to a smooth Morse function.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Matov, The topological classification of germs of the maximum and minimax functions of a family of functions in general position, Russian Mathematical Surveys 37:4 (1982), 127–128",
+        "url": "https://doi.org/10.1070/RM1982v037n04ABEH003952",
+        "locator": "p. 127, §§0–2, definition of C-Morse and Theorem 1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Passing from local topological Morse coordinates to one global smoothing is the crucial distinction."
 }

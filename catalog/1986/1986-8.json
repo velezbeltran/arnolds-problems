@@ -22,14 +22,25 @@
     "note": "Bogaevsky and Sedykh give sharp regularity estimates for apparent contours and normal forms for certain boundary projections."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh constructs a smooth compact convex hypersurface whose shadow boundary fails to be twice differentiable. The dimension distinction in the authors’ account is important. For smooth closed convex surfaces in three-space one retains twice differentiability but may lose continuity of the second derivative. This does not classify all contour germs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, An infinitely smooth compact convex hypersurface with a shadow whose boundary is not twice-differentiable, Funktsional. Anal. i Prilozhen. 23:3 (1989), 86–87",
+        "url": "https://geodesic.mathdoc.fr/item/FAA_1989_23_3_a20/",
+        "locator": "pp. 86–87, counterexample to twice differentiability."
+      },
+      {
+        "citation": "I. A. Bogaevsky and V. D. Sedykh, comment on 1986-8 in Arnold’s Problems, 2004",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 454, theorems [3] and [4] contrasting dimensions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Flat points permit loss of regularity even when the projecting hypersurface is smooth."
 }

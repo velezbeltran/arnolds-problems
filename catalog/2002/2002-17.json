@@ -1,7 +1,7 @@
 {
   "id": "2002-17",
   "title": "Class counts of indefinite binary forms",
-  "statement": "How does the number of modular equivalence classes of integral binary quadratic forms with fixed negative determinant behave as the determinant tends to minus infinity?",
+  "statement": "Study the number h(D) of SL₂(ℤ)-orbits of all integral forms mx² + kxy + ny² with D = 4mn − k² < 0, including its asymptotics as D tends to −∞.",
   "topics": [
     "number theory",
     "quadratic forms"
@@ -10,18 +10,24 @@
     "page": 148,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement cites Arnold’s Theorem 13 for finiteness at each negative determinant and asks for asymptotics separately."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "With positive discriminant Δ = −D, Diao’s 2026 preprint bounds the sum over nonsquare Δ < X of primitive SL₂(ℤ) class numbers by O(X^(3/2) √(log log X)/(log X)^(3/2)). This concerns averages, whereas the problem asks for individual determinants and allows imprimitive forms and square Δ. The class number formula for primitive nonsquare discriminants involves a varying regulator.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Diao, On the average of class numbers of indefinite binary quadratic forms, preprint (2026)",
+        "url": "https://arxiv.org/abs/2610.28001v1",
+        "locator": "§1.1, definition of h⁺, formula (1.3) and Theorem 1.1, pp. 1–3."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The square-discriminant cases and variation of the regulator should be separated before comparing conjectural growth rates."
 }

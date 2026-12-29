@@ -21,14 +21,25 @@
     "note": "Khesin reports Kharlamov’s low-degree classification, including eight cubic classes, while higher degrees remain unsettled."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Khesin attributes component counts 2, 2 and 8 for degrees 1, 2 and 3 in dimension three to Kharlamov. The Degtyarev–Kharlamov survey mentions the classification as an application of related rigid-isotopy methods without giving those counts. Searches for homogeneous polynomial maps and maximal local degree did not confirm the exact cubic maximum or a general component formula.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. A. Khesin, comment on 1985-20 in Arnold’s Problems, Springer–PHASIS (2005 printing)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Printed pp. 442–443, low-degree counts and reference [1] to Kharlamov (1983), indirect evidence."
+      },
+      {
+        "citation": "A. Degtyarev and V. Kharlamov, Topological properties of real algebraic varieties: du côté de chez Rokhlin, arXiv version (2000)",
+        "url": "https://arxiv.org/pdf/math/0004134",
+        "locator": "Discussion preceding the classification of bidegree (m,1) curves on a hyperboloid, mentioning the vector-field application."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Whether a fixed index determines a component is a separate issue from the range of possible indices."
 }

@@ -23,14 +23,20 @@
     "note": "Arnold identifies smooth degeneracies even of small codimension and their versal deformations as unexplored."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The earlier Pfaffian case illustrates the distinction Arnold seeks. For one smooth Pfaffian equation in general position in even dimension greater than four, Zhitomirskii isolates the first singular set in codimension three and studies its normal forms. This does not give codimensions, versal families or finite determinacy for general exterior differential systems.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Ya. Zhitomirskii, Singularities and normal forms of even-dimensional Pfaffian equations, Russian Math. Surveys 43:5 (1988)",
+        "url": "https://doi.org/10.1070/RM1988v043n05ABEH001948",
+        "locator": "p. 266, definition of S and the Darboux model outside S."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The codimension-three locus offers a test of which local normal forms persist in parameter families."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1982-19",
   "title": "Germs of symplectic correspondences",
-  "statement": "Classify germs of multivalued symplectic transformations viewed as correspondences in product spaces.",
+  "statement": "Classify germs of 2n-dimensional correspondences in A²ⁿ × B²ⁿ on which the sum of the two pulled-back symplectic forms is symplectic.",
   "topics": [
     "symplectic geometry",
     "singularity theory"
@@ -10,18 +10,24 @@
     "page": 49,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 49 specifies a symplectic restriction of the sum of the pulled-back forms and asks for a hierarchy. No separate answer is supplied."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Janeczko stratifies Lagrangian tangent planes and derives local forms for generic canonical relations. The printed condition instead requires a nondegenerate restriction of the sum form. In searches on symplectic correspondences and multivalued symplectomorphisms, I could not verify a classification of germs with that condition.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Janeczko, Invariant properties of the generalized canonical mappings, Banach Center Publ. 50 (1999)",
+        "url": "https://pages.mini.pw.edu.pl/~janeczkos/bcp_10.pdf",
+        "locator": "§§3–4, Lagrangian Grassmannian and generic relations under product symplectomorphisms."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The ranks and mutual position of the two projections are natural first invariants."
 }

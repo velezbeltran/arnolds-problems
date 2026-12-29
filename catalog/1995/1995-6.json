@@ -10,18 +10,24 @@
     "page": 110,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Pages 110–111 propose the bundle obstruction problem and its Lagrangian generalization without a stated answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For oriented circle bundles over closed oriented surfaces Kazarian expresses the Euler number by signed counts of singular configurations of fibrewise extrema of a generic function. In particular, a nonzero Euler number forces special fibres. The formulas do not cover arbitrary bundles or the requested multivalued and Lagrangian extension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. E. Kazarian, The Chern-Euler number of circle bundle via singularity theory, Mathematica Scandinavica 82 (1998), 207–236",
+        "url": "https://www.mscand.dk/article/download/13834/11834/33248",
+        "locator": "Definitions 1.1–1.3 and Theorem 1.4, especially formula (2) for alternating pairs of equal extrema."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Signed counts can detect forced critical configurations invisible to Morse inequalities on a single fibre."
 }

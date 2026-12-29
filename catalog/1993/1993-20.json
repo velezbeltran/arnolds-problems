@@ -21,14 +21,25 @@
     "note": "Arnold tabulates Fintushel–Stern examples and describes the obstacle to extracting analogous numbers from Lescop’s formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Matveev and Polyak state Lescop’s formula in Seifert data for rational homology spheres. Némethi and Nicolaescu compute Casson–Walker and torsion data for rational homology sphere links of suspensions of irreducible plane curves, including Brieskorn examples with coprime plane exponents. The canonical modified Seiberg–Witten invariant, incorporating torsion, gives −σ/8. This does not extract the signature from the Lescop number alone or cover all links with positive first Betti number.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Matveev and M. Polyak, A simple formula for the Casson-Walker invariant, MPIM preprint 2008-81 (2008)",
+        "url": "https://archive.mpim-bonn.mpg.de/id/eprint/1866/1/preprint_2008_81.pdf",
+        "locator": "Page 11, Lescop normalization and Seifert formula using Dedekind sums."
+      },
+      {
+        "citation": "A. Némethi and L. I. Nicolaescu, Seiberg-Witten invariants and surface singularities III. Splicings and cyclic covers, arXiv preprint (2002)",
+        "url": "https://arxiv.org/pdf/math/0207018",
+        "locator": "Abstract, introduction pp. 2–3 and §2.7, torsion correction to Casson–Walker and the signature relation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Brieskorn links with finite nontrivial first homology isolate the torsion correction that disappears for integral homology spheres."
 }

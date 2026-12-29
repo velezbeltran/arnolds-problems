@@ -28,14 +28,25 @@
     "note": "Arnold and Goryunov report classifications for curves and maps from higher to lower dimension, with only selected cases covered in the opposite direction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Goryunov classifies simple projecting germs onto spaces of the same or smaller dimension. Stevens classifies complex curve parametrisations in all embedding dimensions and obtains ADE for plane curves when neighbours are taken in the versal deformation. The paper distinguishes this from simplicity in a fixed multigerm space. The remaining gap in these sources is the general case of a higher-dimensional target with source dimension greater than one.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. V. Goryunov, Simple projecting maps, Siberian Math. J. (1984)",
+        "url": "https://doi.org/10.1007/BF00969508",
+        "locator": "Abstract, classification for target dimension at most the source dimension."
+      },
+      {
+        "citation": "J. Stevens, Simple curve singularities, J. Singularities 12 (2015), 191–206, preprint (2013)",
+        "url": "https://arxiv.org/pdf/1306.4612",
+        "locator": "Linked preprint, abstract, Theorem 3.1 and §4, lists of parametrisations."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The change from fixed multigerms to neighbours in a versal deformation can alter which curves qualify as simple."
 }

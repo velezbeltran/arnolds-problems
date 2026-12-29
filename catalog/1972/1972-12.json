@@ -25,14 +25,20 @@
     "note": "Sedykh gives the three-dimensional classification and describes persistent functional moduli obstructing analogous finite lists in higher dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevsky’s preprint treats generic compact smooth hypersurfaces in affine four-space up to ambient diffeomorphism. Two additional persistent singularities arise at isolated points, one with at least nine numerical moduli. This extends the three-dimensional picture without classifying all dimensions and codimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Bogaevsky, Singularities of convex hulls of smooth hypersurfaces, preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0302173",
+        "locator": "Abstract and introduction, discussion of 4A₁ and A₁A₃ supporting hyperplanes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The four-dimensional hypersurface case tests which support configurations introduce numerical or functional moduli."
 }

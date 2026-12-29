@@ -20,14 +20,20 @@
     "note": "Yakovenko’s comment on 1979-27 gives finite cyclicity bounds for generic polycycles with elementary singularities and explains the difficulty of removing that hypothesis."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ilyashenko and Yakovenko bound cyclicity in generic finite-parameter families for polycycles with elementary vertices. The bound depends on parameter dimension. The elementary hypothesis excludes degenerate singularities with two zero eigenvalues and does not establish that only integrable systems or an exceptional set of infinite codimension must be excluded.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Ilyashenko and S. Yakovenko, Finite cyclicity of elementary polycycles, C. R. Acad. Sci. Paris 316 (1993), 1081–1086",
+        "url": "https://weizmann.elsevierpure.com/en/publications/finite-cyclicity-of-elementary-polycycles/",
+        "locator": "Abstract, primitive recursive bound for generic families with elementary singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Desingularization can produce non-elementary vertices, where the elementary cyclicity theorem no longer applies."
 }

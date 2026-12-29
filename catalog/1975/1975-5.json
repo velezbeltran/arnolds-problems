@@ -10,18 +10,24 @@
     "page": 21,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The proposed correspondence allows a nonmonotone change of the excess weight. Neither this extension nor transport of upper bases is established there."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for affine equivalence of quasihomogeneous patterns and upper bases led to Hertling and Kurbel’s combinatorial criteria for a prescribed support to admit an isolated singularity. These do not compare positive exponent sets of weight 1 + β across a reindexing or identify the two upper bases.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Hertling and R. Kurbel, On the classification of quasihomogeneous singularities, preprint version 2 (2016)",
+        "url": "https://arxiv.org/pdf/1009.0763v2",
+        "locator": "Theorem 2.2, support and weight conditions for isolated singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separate the lattice-point correspondence from compatibility with the Jacobian ideals."
 }

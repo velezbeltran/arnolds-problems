@@ -18,18 +18,29 @@
       "1970-15",
       "1991-2"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The pointer leads to Lando and Zvonkine on 1970-15 (pp. 242–243, 247). They distinguish transversal multiplicities from degrees on strata and report counts with arbitrary poles and simple finite branch values. Lando flags a gap in one geometric proof."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lando gives explicit degrees for the normalized two- and three-pole spaces and corresponding counts for distinct branch points. Zvonkine computes local transverse multiplicities for rational functions. These local numbers and the generic degree do not by themselves evaluate the restriction to every discriminant stratum with multiple branch values. I did not rely on the Goryunov–Lando argument flagged on p. 242.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. K. Lando, Ramified coverings of the two-dimensional sphere and the intersection theory in spaces of meromorphic functions on algebraic curves, Russian Mathematical Surveys 57 (2002), 463–533",
+        "url": "https://doi.org/10.1070/RM2002v057n03ABEH000511",
+        "locator": "§§4.1.1–4.1.2, Theorems 4.1 and 4.5 for the maps, Corollaries 4.2 and 4.6 for isomorphism classes."
+      },
+      {
+        "citation": "D. Zvonkine, Transversal multiplicities of the Lyashko–Looijenga map, Comptes Rendus de l’Académie des Sciences, Série I 324 (1997)",
+        "url": "https://doi.org/10.1016/S0764-4442(97)84766-0",
+        "locator": "Abstract, nearby preimages on specified strata and extension to rational functions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Coalescing critical values changes both the local branching and the number of distinct functions over a given point."
 }

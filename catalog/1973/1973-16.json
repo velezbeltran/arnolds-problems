@@ -16,18 +16,24 @@
     "related": [
       "1975-20"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The comment points to 1975-20, where Arnold and Goryunov describe classifications of simple map singularities in selected dimension ranges."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Rimanyi’s 2026 preprint claims a map analogue of the Milnor–Tjurina inequality for finitely A-determined corank-one germs ℂ³ → ℂ⁴, with equality for quasihomogeneous germs. This addresses one numerical invariant in one pair of dimensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Rimanyi, Mond’s conjecture for corank-one maps from ℂ³ to ℂ⁴, preprint, 2026",
+        "url": "https://arxiv.org/abs/2610.03331",
+        "locator": "Abstract, bound on Aₑ-codimension by the image Milnor number."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Image topology gives a way to compare deformation parameters with vanishing cycles when the target dimension increases."
 }

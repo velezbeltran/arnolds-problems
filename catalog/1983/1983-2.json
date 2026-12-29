@@ -10,18 +10,24 @@
     "page": 50,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text recalls the scalar nodal bound and asks for a systems version without proposing which invariant replaces the component count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Buhovsky and coauthors give a coarse Courant theorem for eigensections of nonnegative self-adjoint elliptic operators on vector bundles, including even-order differential operators with Dirichlet conditions. At fixed persistence threshold the bounds for normalized sections grow on the Weyl counting scale. This controls topology that persists across a change in level, without an exact index bound for ordinary higher-codimension zero sets.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Buhovsky, J. Payette, I. Polterovich, L. Polterovich, E. Shelukhin and V. Stojisavljević, Coarse nodal count and topological persistence, arXiv preprint (2022)",
+        "url": "https://arxiv.org/pdf/2206.06347",
+        "locator": "Theorem 1.2 and hypotheses on pp. 4–5, with the limitations discussed before the theorem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Persistent homology separates the topology of robust common zeros from features lost under a small change of threshold."
 }

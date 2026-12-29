@@ -9,18 +9,24 @@
     "page": 44,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question on p. 44 gives no test for standardness after complexification. No separate comment was found."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for complexifications of exotic contact structures on ℝ³ led to Forstnerič’s construction of globally nonstandard holomorphic structures on ℂ³ using the absence of nonconstant entire Legendrian curves. It does not identify these structures with extensions of prescribed real forms or decide whether an arbitrary such extension can be standard.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Forstnerič, Hyperbolic complex contact structures on ℂ²ⁿ⁺¹, preprint (2016)",
+        "url": "https://arxiv.org/abs/1607.05010",
+        "locator": "Abstract, obstruction to global standardness for the constructed complex examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison must specify the real slice and the domain of a global contactomorphism."
 }

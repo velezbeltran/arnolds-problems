@@ -21,14 +21,20 @@
     "note": "Bogaevsky’s comment on 1981-14 establishes the same caustic birth with gravity for generic analytic data in one spatial dimension."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Roytvarf analyzes singularities of one-dimensional self-gravitating matter. For generic analytic initial data the first caustic is a semicubical cusp, as in the gravity-free case, according to Bogaevsky’s detailed account. This covers a birth, leaving later interactions and higher-dimensional potential flows unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Roytvarf, On the dynamics of a one-dimensional self-gravitating medium, Physica D 73 (1994), 189–204",
+        "url": "https://doi.org/10.1016/0167-2789(94)90156-2",
+        "locator": "Abstract on generic one-dimensional singularities, with the precise first-caustic comparison in Arnold’s Problems, p. 403."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The gravitational field can lose smoothness at a caustic, limiting the use of smooth Lagrangian normal forms."
 }

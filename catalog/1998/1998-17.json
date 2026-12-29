@@ -29,14 +29,35 @@
     "note": "Khesin suggests Yudovich’s cosymmetries and Frobenius integrability as a route to a contact version of Liouville’s theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Khesin and Tabachnikov give contact integrability by a measured flag of foliations and prove solvability by quadratures. Jovanović supplies the torus and action–angle conclusion. In the commutative case, n independent Jacobi-commuting Reeb-invariant integrals in dimension 2n+1 give quasi-periodic dynamics on compact connected regular level components for the specified contact flows. The preprints appeared in 2009 and 2011, followed by publication in 2010 and 2012. Earlier toric work by Banyaga and Molino complicates priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2011,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "B. Khesin and S. Tabachnikov, Contact complete integrability, preprint (2009)",
+        "url": "https://arxiv.org/pdf/0910.0375",
+        "locator": "Theorem 3.8, contact quadratures"
+      },
+      {
+        "citation": "B. Khesin and S. Tabachnikov, Contact complete integrability, Regular and Chaotic Dynamics 15 (2010), 504–520",
+        "url": "https://doi.org/10.1134/S1560354710040076",
+        "locator": "Abstract and §3, foliations, commuting fields and quadratures"
+      },
+      {
+        "citation": "B. Jovanović, Noncommutative integrability and action-angle variables in contact geometry, preprint (2011)",
+        "url": "https://arxiv.org/pdf/1103.3611",
+        "locator": "Theorem 5, p. 10, compact regular levels"
+      },
+      {
+        "citation": "B. Jovanović, Noncommutative integrability and action–angle variables in contact geometry, Journal of Symplectic Geometry 10 (2012), 535–561",
+        "url": "https://intlpress.com/site/pub/files/_fulltext/journals/jsg/2012/0010/0004/JSG-2012-0010-0004-a003.pdf",
+        "locator": "Theorems 5.1–5.2, take r = n and Hamiltonian f₁ or 1. See also reference [2]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The foliation and integral formulations give complementary ways to check the assumptions in examples."
 }

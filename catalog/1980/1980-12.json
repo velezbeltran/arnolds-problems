@@ -20,14 +20,30 @@
     "note": "Khesin’s comment on 1979-4 presents his and Rosly’s polar homology as a holomorphic analogue built from meromorphic forms and residues."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Khesin and Rosly’s 2000 preprint gives a holomorphic homology theory on complex projective manifolds. Chains carry meromorphic forms and the boundary takes residues on the polar divisor. They describe it in print in 2001. Khesin, Rosly and Thomas subsequently identify degree q polar homology with Dolbeault cohomology of type (n,n−q) for smooth projective n-folds. The date bounds this construction, without claiming priority among possible complexifications.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2000,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "B. Khesin and A. Rosly, Polar Homology, preprint (2000)",
+        "url": "https://arxiv.org/abs/math/0009015",
+        "locator": "Abstract on chains and the residue boundary."
+      },
+      {
+        "citation": "B. Khesin and A. Rosly, Polar Homology and Holomorphic Bundles, Philosophical Transactions of the Royal Society A 359 (2001), 1413–1427",
+        "url": "https://www.jstor.org/stable/3066343",
+        "locator": "Abstract and discussion of the holomorphic counterpart of singular chains."
+      },
+      {
+        "citation": "B. Khesin, A. Rosly and R. Thomas, A Polar de Rham Theorem, preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0305081",
+        "locator": "Theorem 3.1, comparison for smooth projective varieties."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Residues provide a geometric boundary operator and a comparison with Dolbeault theory."
 }

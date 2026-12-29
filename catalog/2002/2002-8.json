@@ -11,6 +11,10 @@
     "comments": [
       {
         "page": 626,
+        "authors": []
+      },
+      {
+        "page": 626,
         "authors": [
           "V.I. Arnold"
         ]
@@ -20,17 +24,28 @@
       "1958-1"
     ],
     "status": "partial",
-    "note": "Arnold gives finite counts and examples that fail rotation equivalence. The asymptotic frequencies are the target."
+    "note": "The unsigned note gives two earlier sources. Arnold gives finite counts and examples that fail rotation equivalence. The asymptotic frequencies are the target."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Pak and Redlich prove that at fixed total size n with uniform positive block lengths, the proportion of three-block reversals forming a single cycle tends to 6/π². Zorich reports more general limiting statistics for bands of cycles under lattice sampling in dilated regions. Those counts use a different sampling scheme and coarser data. I did not verify the fixed-n proportion conjugate to arbitrary rotations or the full law of the Young diagrams in the question.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. Pak and A. Redlich, Long cycles in abc-permutations, Functional Analysis and Other Mathematics 2 (2008)",
+        "url": "https://www.math.ucla.edu/~pak/papers/abc4.pdf",
+        "locator": "Page 1, Main Theorem, and §4, transitive probability for fixed n."
+      },
+      {
+        "citation": "A. Zorich, Arnold’s Problem on interval exchange permutations, Lecture 11 (7 April 2026)",
+        "url": "https://webusers.imj-prg.fr/~anton.zorich/Lectures2026/2026_M2_11.pdf",
+        "locator": "PDF pages 28 and 34–35, size cutoff, cycle versus band counts, and limit theorem attributed to Delecroix, Goujard, Zograf and Zorich."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A single long cycle, several cycles of equal length and a collection of bands retain different information about an interval exchange."
 }

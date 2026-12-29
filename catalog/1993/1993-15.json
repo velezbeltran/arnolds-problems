@@ -1,7 +1,7 @@
 {
   "id": "1993-15",
   "title": "Limit cycles in Mourtada’s four-parameter family",
-  "statement": "Count limit cycles and describe their bifurcations in Mourtada’s unfolding of quadratic planar fields with vanishing linear part.",
+  "statement": "Count limit cycles and describe their bifurcations in F.-Z. Mourtada’s generic four-parameter families of quadratic planar fields unfolding a singularity with zero linear part.",
   "topics": [
     "dynamical systems",
     "bifurcation theory"
@@ -10,18 +10,24 @@
     "page": 88,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement flags the mismatch between the 1993 abstract and the explicit exclusion of limit cycles in the text."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Khechichine-Mourtada’s fuller treatment describes the equilibrium bifurcation diagram and, for one of the two main cases, the Hopf and nilpotent loci. Searching the French title and zero-linear-part quadratic unfoldings did not verify a count of limit cycles in every region or their global bifurcations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F.-Z. Khechichine-Mourtada, Familles génériques de champs de vecteurs quadratiques dans le plan. Singularité à partie linéaire nulle, Nonlinearity 9 (1996), 237 ff.",
+        "url": "https://doi.org/10.1088/0951-7715/9/1/009",
+        "locator": "Abstract, scope of the four-parameter unfolding and Hopf loci."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Local Hopf loci alone do not say where the resulting cycles end or collide."
 }

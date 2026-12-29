@@ -63,6 +63,10 @@ Classify components of smooth D-hyperbolic angular functions and decide whether 
 
 [Statement p. 142](../../book/arnolds-problems.pdf#page=157) · [JSON](2002-3.json) · [p. 624 · Unsigned](../../book/arnolds-problems.pdf#page=638)
 
+**Book · unclear**
+
+The statement reports infinitely many index values, bounded above and unbounded below. The cross-reference to 2002-1 points to Arnold’s work on Hessian topology without saying whether the index separates components.
+
 **Literature · unclear · 2026-12-29**
 
 The pinned AI-assisted manuscript reports a positive answer for D &gt; 1. The printed question does not explicitly impose this restriction. Compare 2001-3(a) for other degrees. For 2m angular zeros it gives index 1−m/2, and interpolates inverse phase and log amplitude at fixed m. The associated Lean declaration states an equivalence between component membership and a common Cartesian index. This is a candidate resolution. The formal definitions have not been independently matched to the printed question, and the Lean checks have not been rerun locally. Historical priority is unverified.
@@ -115,13 +119,23 @@ Hessian topology · real algebraic geometry
 
 **Singularities of time-average optimization**
 
-Classify generic singularities in the best control and optimal time average as external parameters vary, starting in low dimensions.
+For a controlled flow on a compact manifold with compact control space, maximize the infinite-time average of a smooth state function, possibly choosing the initial state. Classify generic singularities of the strategy and value as external parameters vary, starting in low dimensions.
 
 [Statement p. 142](../../book/arnolds-problems.pdf#page=157) · [JSON](2002-5.json) · [p. 624 · Unsigned](../../book/arnolds-problems.pdf#page=638)
 
 **Book · open**
 
 The statement calls the classification open even when all three manifolds have dimension one and notes individual stable singularities.
+
+**Literature · partial · 2026-12-29**
+
+Davydov and Mena Matos classify generic optimal average singularities for smooth one-parameter families on a circle, including a compact one-dimensional control manifold. They select an optimum among stationary motions and level cycles. Transitions between these strategies give either a corner at an interior stop or a one-sided logarithmic term of order p/&#124;log p&#124; at a boundary stop. They allow convexified velocities, which coincide with attainable scalar velocities for connected controls. This covers the highlighted circle case with free initial state. It does not classify all optimizing controls, fixed-start reachability effects or general higher-dimensional state and parameter spaces.
+
+- [A. A. Davydov and H. Mena Matos, Generic phase transitions and profit singularities in Arnol’d’s model, Sbornik: Mathematics 198 (2007), 17–37](<https://doi.org/10.1070/SM2007v198n01ABEH003827>) — §1, admissible motions. §2, Theorem 2.1 and Tables 1 and 3 on cycles and stationary strategies. Theorem 2.6, Table 4 and Remark 3, pp. 23–24, for transitions.
+
+**Research priority · medium**
+
+The logarithmic singularity comes from a switching point meeting the boundary where stopping becomes possible. With more parameters it can interact with competing stationary optima.
 
 Related questions · [2000-10](../2000/README.md#problem-2000-10)
 
@@ -137,6 +151,20 @@ Classify generic changes in the optimum of a spatial average on a compact Rieman
 
 [Statement p. 143](../../book/arnolds-problems.pdf#page=158) · [JSON](2002-6.json) · [p. 624 · Unsigned](../../book/arnolds-problems.pdf#page=638)
 
+**Book · partial**
+
+The statement gives a threshold rule for the optimal density, choosing the upper bound above the threshold and the lower bound below. It singles out even-dimensional logarithmic terms as an obstacle to describing transitions.
+
+**Literature · partial · 2026-12-29**
+
+Arnold’s variational paper treats the spatial mean under pointwise density bounds. It reports topological causes of nonsmooth transitions and logarithmic singularities in even dimension. I did not verify a classification of the generic changes when the objective and both bounds vary together, including regularization of those logarithmic terms.
+
+- [V. I. Arnold, On a Variational Problem Connected with Phase Transitions of Means in Controllable Dynamical Systems, Nonlinear Problems in Mathematical Physics and Related Topics I (2002), 23–34](<https://doi.org/10.1007/978-1-4615-0777-2_2>) — Abstract and pp. 23–34, density bounds and logarithmic singularities in the parameter dependence.
+
+**Research priority · medium**
+
+A critical value crossing the optimal threshold changes the geometry of the region carrying the upper density.
+
 Related questions · [2000-11](../2000/README.md#problem-2000-11)
 
 optimization · singularity theory
@@ -147,13 +175,24 @@ optimization · singularity theory
 
 **Dirichlet minimizers under incompressible rearrangement**
 
-Describe singularities of minimizers of Dirichlet energy among area-preserving rearrangements of a generic initial function, even on a disk.
+For a generic smooth function on a Riemannian surface, study minimization of Dirichlet energy under area-preserving diffeomorphisms. On the disk, describe the singularities at the ends of the proposed crease when a saddle separates two maxima.
 
 [Statement p. 143](../../book/arnolds-problems.pdf#page=158) · [JSON](2002-7.json) · [p. 625 · Unsigned](../../book/arnolds-problems.pdf#page=639) · [p. 625 · V.I. Arnold](../../book/arnolds-problems.pdf#page=639)
 
 **Book · unclear**
 
 Arnold identifies the same Euler equations in a hydrodynamic variational problem, without classifying the generic endpoint singularities.
+
+**Literature · unclear · 2026-12-29**
+
+Moffatt and Dormy describe Y-shaped current-sheet ends in two-dimensional magnetic relaxation. Chen, Yeates and Russell numerically observe a saddle collapsing to a line in Dirichlet seminorm minimization and report the general collapse assertion as a conjecture. Neither establishes a generic endpoint classification for minimizing limits of area-preserving rearrangements. Smooth diffeomorphic images themselves remain smooth.
+
+- [K. Moffatt and E. Dormy, Self-Exciting Fluid Dynamos, Cambridge University Press (2019)](<https://doi.org/10.1017/9781107588691.020>) — Chapter 16, pp. 441–462, summary on saddle points and Y-type ends of current sheets.
+- [L. Chen, A. R. Yeates and A. J. B. Russell, Optimal unstirred state of a passive scalar, J. Fluid Mech. 911 (2021), A30](<https://doi.org/10.1017/jfm.2020.1154>) — §1 on Linardatos and the collapse conjecture, numerical T = 3 example of saddle collapse.
+
+**Research priority · medium**
+
+The two-peak disk example tests which relaxation of the smooth orbit permits an extremal with a gradient jump.
 
 calculus of variations · fluid dynamics
 
@@ -165,11 +204,22 @@ calculus of variations · fluid dynamics
 
 Find limiting proportions of cyclic and transitive cyclic permutations from three reversed blocks, and study cycle-length statistics for general permutations of random blocks.
 
-[Statement p. 144](../../book/arnolds-problems.pdf#page=159) · [JSON](2002-8.json) · [p. 626 · V.I. Arnold](../../book/arnolds-problems.pdf#page=640)
+[Statement p. 144](../../book/arnolds-problems.pdf#page=159) · [JSON](2002-8.json) · [p. 626 · Unsigned](../../book/arnolds-problems.pdf#page=640) · [p. 626 · V.I. Arnold](../../book/arnolds-problems.pdf#page=640)
 
 **Book · partial**
 
-Arnold gives finite counts and examples that fail rotation equivalence. The asymptotic frequencies are the target.
+The unsigned note gives two earlier sources. Arnold gives finite counts and examples that fail rotation equivalence. The asymptotic frequencies are the target.
+
+**Literature · partial · 2026-12-29**
+
+Pak and Redlich prove that at fixed total size n with uniform positive block lengths, the proportion of three-block reversals forming a single cycle tends to 6/π². Zorich reports more general limiting statistics for bands of cycles under lattice sampling in dilated regions. Those counts use a different sampling scheme and coarser data. I did not verify the fixed-n proportion conjugate to arbitrary rotations or the full law of the Young diagrams in the question.
+
+- [I. Pak and A. Redlich, Long cycles in abc-permutations, Functional Analysis and Other Mathematics 2 (2008)](<https://www.math.ucla.edu/~pak/papers/abc4.pdf>) — Page 1, Main Theorem, and §4, transitive probability for fixed n.
+- [A. Zorich, Arnold’s Problem on interval exchange permutations, Lecture 11 (7 April 2026)](<https://webusers.imj-prg.fr/~anton.zorich/Lectures2026/2026_M2_11.pdf>) — PDF pages 28 and 34–35, size cutoff, cycle versus band counts, and limit theorem attributed to Delecroix, Goujard, Zograf and Zorich.
+
+**Research priority · medium**
+
+A single long cycle, several cycles of equal length and a collection of bands retain different information about an interval exchange.
 
 Related questions · [1958-1](../1958/README.md#problem-1958-1)
 
@@ -189,6 +239,17 @@ Which homeomorphisms or bijections preserve complex subspaces in the vector, aff
 
 Arnold singles out real smooth cases. The question extends to homeomorphisms and arbitrary bijections.
 
+**Literature · partial · 2026-12-29**
+
+Gorinov and coauthors classify affine and projective subspace-preserving bijections in complex dimension at least two by semiaffine and projectively semilinear maps. For homeomorphisms the field automorphism reduces to identity or conjugation, whereas arbitrary bijections allow discontinuous field automorphisms. These theorems test affine or projective flats. They do not settle the literal vector-only version testing just subspaces through zero, where the induced map on lines leaves freedom within each line.
+
+- [A. G. Gorinov, Pseudocomplex and pseudo(bi)quaternion mappings, Functional Analysis and Its Applications 38 (2004), 149–150](<https://www.mathnet.ru/eng/faa110>) — Opening definition and discussion of the affine and projective versions.
+- [A. Gorinov, R. Howard, V. Johnson and G. F. McNulty, Maps That Must Be Affine or Conjugate Affine: A Problem of Vladimir Arnold, Arnold Mathematical Journal 6 (2020), 213–229](<https://doi.org/10.1007/s40598-020-00147-7>) — Introduction p. 214 explicitly identifies 2002-9. Theorems 7 and 11 give the injective affine and projective classifications.
+
+**Research priority · medium**
+
+The distinction between linear and translated subspaces is essential when interpreting the stated smooth rigidity.
+
 Related questions · [2000-8](../2000/README.md#problem-2000-8) · [2002-10](../2002/README.md#problem-2002-10)
 
 projective geometry · affine geometry
@@ -202,6 +263,10 @@ projective geometry · affine geometry
 Extend the subspace-preserving questions of 2002-9 to quaternionic spaces, allowing maps to exchange left and right subspaces.
 
 [Statement p. 145](../../book/arnolds-problems.pdf#page=160) · [JSON](2002-10.json) · [p. 627 · Unsigned](../../book/arnolds-problems.pdf#page=641)
+
+**Book · unclear**
+
+The unsigned entry cites the seminar list and refers to 2002-9, where Arnold lists papers on smooth versions. Neither note states a classification for the quaternionic maps allowing left and right subspaces to be exchanged.
 
 **Literature · partial · 2026-12-29**
 
@@ -224,9 +289,24 @@ affine geometry · quaternions
 
 **A quaternionic analogue of the tetrahedron**
 
-Define quaternionization of symmetry groups in a way that explains the proposed transition from tetrahedral to icosahedral symmetry and its planar analogue.
+Define quaternionization taking tetrahedral A₃ to icosahedral H₃ and complexification taking octahedral B₃ to H₃. Seek analogous operations on triangle, square and pentagon symmetries A₂, B₂, H₂.
 
 [Statement p. 145](../../book/arnolds-problems.pdf#page=160) · [JSON](2002-11.json) · [p. 627 · Unsigned](../../book/arnolds-problems.pdf#page=641)
+
+**Book · unclear**
+
+The statement credits the complex tetrahedron–octahedron construction and explicitly asks for a definition of quaternionization. The comment supplies provenance only.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold’s projective construction gives A₃ → B₃. Searching for the A₃, B₃, H₃ trinity and quaternionic reflection groups led to Dechant’s spinor construction, which takes the three root systems separately into four dimensions. I could not verify an operation producing H₃ from A₃ and H₂ from A₂ together with the proposed complexifications.
+
+- [V. I. Arnold, Complexification of tetrahedron and pseudo-projective transformations, Functional Analysis and Its Applications 35 (2001), 241–246](<https://doi.org/10.1023/A:1013188721655>) — Abstract, extension from real to complex projective transformations preserving a quadruple.
+- [P.-P. Dechant, From the Trinity (A₃, B₃, H₃) to an ADE correspondence, Proceedings of the Royal Society A, accepted manuscript (2018)](<https://eprints.whiterose.ac.uk/id/eprint/137902/1/PPD_Trinity.pdf>) — §2, Theorem 2.3, spinor induction from three to four dimensions.
+
+**Research priority · medium**
+
+A natural operation would need to account for both ranks while retaining the geometry behind the known complex case.
 
 reflection groups · quaternions
 
@@ -244,6 +324,16 @@ Extend cusp bounds and Sturm–Hurwitz zero estimates for periodic functions to 
 
 Arnold discusses the Chekanov–Pushkar wave front result and leaves its applicability to these Lagrangian caustics undecided.
 
+**Literature · partial · 2026-12-29**
+
+Chekanov and Pushkar prove Hurwitz bounds for Legendrian knots in the component of the zero section. Under orthogonality of a selected front function to harmonics 1 through k, Theorem 7.4 gives at least 2k+2 Arnold λ-points, improved to 2k+4 at λ = (k+1)². Theorem 7.5 bounds critical points. I could not verify that these counts give the full caustic statement for arbitrary exact Lagrangians with multivalued potential.
+
+- [Yu. V. Chekanov and P. E. Pushkar, Combinatorics of fronts of Legendrian links and the Arnol’d 4-conjectures, Russian Math. Surveys 60 (2005), 95–149](<https://doi.org/10.1070/RM2005v060n01ABEH000808>) — §§7.1–7.5, definitions and Theorems 7.3–7.5, pp. 124–126.
+
+**Research priority · medium**
+
+The central comparison is between critical points of the generalized curvature map and actual cusps of the parameter caustic.
+
 Related questions · [1965-1](../1965/README.md#problem-1965-1) · [1965-2](../1965/README.md#problem-1965-2) · [1965-3](../1965/README.md#problem-1965-3) · [1966-4](../1966/README.md#problem-1966-4) · [1966-5](../1966/README.md#problem-1966-5) · [1972-17](../1972/README.md#problem-1972-17) · [1972-33](../1972/README.md#problem-1972-33) · [1976-39](../1976/README.md#problem-1976-39) · [2001-4](../2001/README.md#problem-2001-4) · [2002-13](../2002/README.md#problem-2002-13)
 
 symplectic geometry · singularity theory
@@ -254,13 +344,23 @@ symplectic geometry · singularity theory
 
 **Caustics over general algebraic curves**
 
-Which properties of caustics for periodic functions persist if the base circle is replaced by a general plane curve and the function by a restricted polynomial?
+For a plane curve C and polynomial P, study the parameter locus where P + Ax + By restricted to C fails to be Morse. Extend the Sturm–Hurwitz and caustic properties from 2002-12 to these curves.
 
 [Statement p. 146](../../book/arnolds-problems.pdf#page=161) · [JSON](2002-13.json) · [p. 628 · Unsigned](../../book/arnolds-problems.pdf#page=642) · [p. 628 · V.I. Arnold](../../book/arnolds-problems.pdf#page=642)
 
 **Book · partial**
 
 Arnold discusses algebraicity and genus and explains the difficulty of deriving higher-genus caustic information from known oscillation theorems.
+
+**Literature · partial · 2026-12-29**
+
+Arnold relates singularities of the caustic for the family P + Ax + By on a plane curve to flattenings of the graph of the restricted polynomial. A convex base gives at least four flattenings. The discussion of nonconvex algebraic curves suggests a program. I did not verify higher-genus bounds or analogues of the alternating length and cusp barycenter identities in general.
+
+- [V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Math. Surveys 56 (2001), 1019–1083](<https://doi.org/10.1070/RM2001v056n06ABEH000452>) — p. 1070, discussion following formula (5) on planar points of the lifted curve and the convex case.
+
+**Research priority · medium**
+
+The determinant for flattenings may help distinguish cusp bounds that use convexity from those that depend on the genus of the base.
 
 Related questions · [2000-9](../2000/README.md#problem-2000-9) · [2001-4](../2001/README.md#problem-2001-4) · [2002-12](../2002/README.md#problem-2002-12)
 
@@ -280,6 +380,17 @@ Characterize torus cell decompositions and distinguished lattice points realized
 
 Arnold illustrates the decomposition for the cubic golden ratio and discusses statistics, leaving the general realization question.
 
+**Literature · partial · 2026-12-29**
+
+Karpenkov exhibits marked torus decompositions in infinite families, including two triangles sharing a diagonal with variable lattice marks. His 2017 problem list asks for all realizable periodic decompositions in a formulation recording lattice congruence types and face distances. This richer inverse problem does not on its own settle the precise marked version here.
+
+- [O. N. Karpenkov, On tori triangulations associated with two-dimensional continued fractions of cubic irrationalities, arXiv:0911.3025 (2009 posting)](<https://arxiv.org/pdf/0911.3025>) — Proposition 3.1 and accompanying diagram, marked diagonal and fundamental domain
+- [O. Karpenkov, Open problems in geometry of continued fractions, preprint (2017)](<https://arxiv.org/pdf/1712.01450>) — Problems 9 and 11 and definition before Conjecture 10, periodic realizability and extra integer data
+
+**Research priority · high**
+
+The two-triangle families allow one to vary the marks while holding the underlying cell structure fixed.
+
 Related questions · [2000-12](../2000/README.md#problem-2000-12) · [2002-15](../2002/README.md#problem-2002-15) · [2003-9](../2003/README.md#problem-2003-9)
 
 continued fractions · geometry of numbers
@@ -290,13 +401,25 @@ continued fractions · geometry of numbers
 
 **Comparing periodic continued-fraction digits**
 
-Compare limiting digit frequencies in periods of random quadratic irrationalities and real eigenvalues of random integral unimodular two-by-two matrices under the stated size cutoffs.
+Compare limiting digit frequencies pooled over continued fraction periods of real irrational roots of x² + px + q = 0 with integer p,q and p² + q² ≤ N, and of real irrational eigenvalues of SL(2,Z) matrices whose squared entries sum to at most N.
 
 [Statement p. 147](../../book/arnolds-problems.pdf#page=162) · [JSON](2002-15.json) · [p. 631 · Unsigned](../../book/arnolds-problems.pdf#page=645) · [p. 631 · V.I. Arnold](../../book/arnolds-problems.pdf#page=645)
 
 **Book · unclear**
 
 Arnold conjectures agreement of the two statistics and proposes numerical comparisons.
+
+**Literature · partial · 2026-12-29**
+
+Arnold later reports that in the matrix ball the mean eigenvalue period tends to two and digit 1 has frequency 1/2, contradicting the proposed common Gauss law. He credits Bykovsky’s school with Gauss statistics on the quadratic side, but Lerner reports the pooled-period proof unpublished. Lerner obtains Gauss with geometric position weights for the larger root, taking the disk limit first. I did not verify the exact pooled quadratic law or a full comparison for all digits. Eigenvector slopes would give a different problem.
+
+- [V. Arnold, Problems for the seminar, ICTP, 2007–2008, IC/2008/004 (2008)](<https://www.osti.gov/etdeweb/servlets/purl/21078118>) — Problem 4, pp. 5–6, unimodular eigenvalue periods in the Euclidean matrix ball and the comparison with Gauss at digit 1.
+- [V. I. Arnold, Continued fractions of square roots of rational numbers and their statistics, Russian Mathematical Surveys 62 (2007), 843–855](<https://doi.org/10.1070/RM2007v062n05ABEH004453>) — Abstract and discussion of the 1993 conjecture and its attribution to Bykovsky’s school.
+- [E. Yu. Lerner, About statistics of periods of continued fractions of quadratic irrationalities, arXiv preprint (2009)](<https://arxiv.org/pdf/0904.0616>) — §1, pp. 1–2, Conjecture 1, remark on nonpublication and Theorem 1 with geometric weighting.
+
+**Research priority · medium**
+
+Sampling all digits of pooled periods assigns more weight to longer periods. The determinant restriction also changes which quadratics occur.
 
 Related questions · [1993-11](../1993/README.md#problem-1993-11) · [2002-14](../2002/README.md#problem-2002-14)
 
@@ -338,11 +461,23 @@ ergodic theory · homogeneous dynamics
 
 **Class counts of indefinite binary forms**
 
-How does the number of modular equivalence classes of integral binary quadratic forms with fixed negative determinant behave as the determinant tends to minus infinity?
+Study the number h(D) of SL₂(ℤ)-orbits of all integral forms mx² + kxy + ny² with D = 4mn − k² &lt; 0, including its asymptotics as D tends to −∞.
 
 [Statement p. 148](../../book/arnolds-problems.pdf#page=163) · [JSON](2002-17.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement cites Arnold’s Theorem 13 for finiteness at each negative determinant and asks for asymptotics separately.
+
+**Literature · partial · 2026-12-29**
+
+With positive discriminant Δ = −D, Diao’s 2026 preprint bounds the sum over nonsquare Δ &lt; X of primitive SL₂(ℤ) class numbers by O(X^(3/2) √(log log X)/(log X)^(3/2)). This concerns averages, whereas the problem asks for individual determinants and allows imprimitive forms and square Δ. The class number formula for primitive nonsquare discriminants involves a varying regulator.
+
+- [Y. Diao, On the average of class numbers of indefinite binary quadratic forms, preprint (2026)](<https://arxiv.org/abs/2610.28001v1>) — §1.1, definition of h⁺, formula (1.3) and Theorem 1.1, pp. 1–3.
+
+**Research priority · medium**
+
+The square-discriminant cases and variation of the regulator should be separated before comparing conjectural growth rates.
 
 number theory · quadratic forms
 
@@ -360,6 +495,17 @@ Estimate the frequency of integral binary quadratic forms whose represented valu
 
 Arnold records closure for products of three represented values. The frequency question concerns closure for pairs.
 
+**Literature · partial · 2026-12-29**
+
+Aicardi counts perfect forms in small coefficient cubes and gives a growth lower bound from a sufficient parametrization. Aicardi and Timorin classify integral bilinear composition laws that realize multiplication of values. Their Conjecture 0.1 is the converse from value-set closure to existence of such a law. These results do not give a limiting probability or describe every resulting semigroup.
+
+- [F. Aicardi, On the number of perfect binary quadratic forms, Experimental Mathematics 13:4 (2004)](<https://doi.org/10.1080/10586458.2004.10504554>) — Abstract, coefficient cubes and lower bound from the image of Q.
+- [F. Aicardi and V. Timorin, On binary quadratic forms with semigroup property, preprint (2004), published in Proc. Steklov Inst. Math. 258 (2007)](<https://arxiv.org/pdf/math/0412145>) — Conjecture 0.1, p. 2, and Theorem 1.1 on integral normed pairings.
+
+**Research priority · medium**
+
+The counting problem requires a sampling convention and a distinction between closure of values and bilinear composition of representations.
+
 number theory · quadratic forms
 
 [Back to 2002](#top)
@@ -368,11 +514,23 @@ number theory · quadratic forms
 
 **Divisibility in Euler’s congruence**
 
-This entry concerns possible exponents in variants of Euler’s congruence for coprime integers.
+For coprime positive integers a and n with n &gt; 1, classify divisors N of φ(n) for which a raised to φ(n)/N is congruent to +1 or −1 modulo n. Pay particular attention to a = 2 and odd n.
 
 [Statement p. 149](../../book/arnolds-problems.pdf#page=164) · [JSON](2002-19.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement recalls Euler’s theorem and singles out base two for odd moduli. It does not classify either sign.
+
+**Literature · partial · 2026-12-29**
+
+Elsawy’s preprint reports results for both sign classes with base two and power-of-two divisors. Its abstract identifies earlier cases studied by Arnold. This covers a restricted family and does not give a general classification for arbitrary coprime bases and divisors.
+
+- [A. N. Elsawy, Generalization of Some Arithmetical Properties of Fermat-Euler Dynamical Systems, arXiv preprint (2009)](<https://arxiv.org/abs/0910.5704>) — Abstract, scope of the two families and comparison with Arnold’s original cases.
+
+**Research priority · medium**
+
+The two signs and the separate base-two example need to be tracked independently.
 
 number theory
 
@@ -382,11 +540,23 @@ number theory
 
 **Statistics of geometric progressions modulo an integer**
 
-The question concerns randomness in the residue sequence of powers of a fixed integer.
+For coprime positive integers a and n, in what respects does the sequence aᵗ mod n, t = 1, 2, …, behave randomly?
 
 [Statement p. 149](../../book/arnolds-problems.pdf#page=164) · [JSON](2002-20.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+Page 149 gives no criterion or conclusion. Nearby 2002-22 proposes a period comparison for base two.
+
+**Literature · unclear · 2026-12-29**
+
+Arnold compares orbit spacings with random points on a circle. Aicardi’s computations often give a normalized sum of squared spacings near 1.5, below the large-sample random benchmark of 2. Arnold explicitly describes this as experimental. Searches for the stochasticity parameter and residue spacings did not establish a general law for all coprime pairs or for temporal correlations.
+
+- [V. I. Arnold, Topology and statistics of formulae of arithmetics, Russian Math. Surveys 58 (2003), 637–664](<https://doi.org/10.1070/RM2003v058n04ABEH000641>) — §2, pp. 641–644, definition of the normalized spacing statistic and report of experiments.
+
+**Research priority · medium**
+
+Gap statistics of an unordered orbit and correlations of successive terms measure different kinds of randomness.
 
 number theory · dynamical systems
 
@@ -396,11 +566,25 @@ number theory · dynamical systems
 
 **Average and fluctuations of the totient ratio**
 
-Make the weak limit 6/π² for φ(n)/n precise and describe fluctuations, variance and other distributional properties.
+Give a precise averaging interpretation of the value 6/π² for φ(n)/n and describe oscillations, variance and other distributional properties.
 
 [Statement p. 149](../../book/arnolds-problems.pdf#page=164) · [JSON](2002-21.json)
 
-No separate comment heading found.
+**Book · unclear**
+
+The statement motivates the constant by coprimality and numerical observations but asks for the precise limiting assertion and its proof.
+
+**Literature · solved · indirect · 2026-12-29**
+
+With n uniform up to N, the limiting mean is 6/π². The full limiting law is the product of independent factors 1−Bₚ/p with P(Bₚ=1)=1/p over primes. The second moment from this law gives variance ∏ₚ(1−2/p²+1/p³)−(6/π²)². The distribution function is continuous and strictly increasing on [0,1], so fluctuations persist across the interval. This treats oscillation as empirical spread, distinct from errors in short-interval sums. The law is attributed to Schoenberg in 1928, with strict increase documented by 1936.
+
+- [E. Kowalski, Arithmetic Randonnée: An introduction to probabilistic number theory, author’s text (2021)](<https://people.math.ethz.ch/~kowalski/probabilistic-number-theory.pdf>) — §1.4, Proposition 1.4.1, Remark 1.4.2 and Exercise 1.4.3, product law and mean. The variance is the second moment of that product less the squared mean.
+- [G. Tenenbaum and V. Toulmonde, Sur le comportement local de la répartition de l’indicatrice d’Euler, Functiones et Approximatio 35 (2006), 321–338](<https://doi.org/10.7169/facm/1229442631>) — §1.1, formula (1.1) and historical attribution to Schoenberg’s 1928 and 1936 papers [6–7].
+- [I.J. Schoenberg, Über die asymptotische Verteilung reeller Zahlen mod 1, Mathematische Zeitschrift 28 (1928), 171–199](<https://doi.org/10.1007/BF01181156>) — Original result cited indirectly via §1.4 and reference [108] in Kowalski.
+
+**Research priority · medium**
+
+The singular continuous law explains why a stable empirical mean coexists with large fluctuations of individual values.
 
 number theory · probability
 
@@ -410,13 +594,23 @@ number theory · probability
 
 **The Fermat–Euler dynamical system**
 
-This entry concerns the statistical behavior of doubling orbits among the invertible residues for large odd moduli.
+For large odd n, do the units in a single orbit of doubling modulo n behave like a random set? Compare its length and the number of available residues using the probability of a repeated sample.
 
 [Statement p. 149](../../book/arnolds-problems.pdf#page=164) · [JSON](2002-22.json) · [p. 633 · Unsigned](../../book/arnolds-problems.pdf#page=647)
 
 **Book · unclear**
 
 The unsigned comment gives numerical tables and distinguishes empirical trends from established asymptotic results.
+
+**Literature · unclear · 2026-12-29**
+
+A search for statistical tests of randomness in the Fermat–Euler system found Arnold’s comparison of neighboring spacings with those of randomly chosen residues. The reported computations suggest repulsion. They do not establish a limiting spacing law or an asymptotic random model for an individual orbit across large odd moduli.
+
+- [V. I. Arnold, Ergodic and arithmetical properties of geometrical progression’s dynamics and of its orbits, Moscow Math. J. 5 (2005), 5–22](<https://www.mathjournals.org/mmj/vol5-1-2005/abst5-1-2005.html>) — First abstract, randomness parameter based on neighbor distances and numerical observations.
+
+**Research priority · unranked**
+
+Spacing statistics and collision probabilities probe different meanings of randomness for an orbit sampled without repetition.
 
 number theory · dynamical systems
 

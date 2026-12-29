@@ -10,18 +10,24 @@
     "page": 62,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 62 asks for a stratification and local diagrams without giving examples or a separate answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Perutz gives an explicit four-dimensional local family of closed forms from the Luttinger–Simpson model. The form is symplectic for negative parameter, has one zero at the transition and has a circle of zeros for positive parameter. This gives one bifurcation at the boundary. It does not enumerate finite-codimension strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Perutz, Zero-sets of near-symplectic forms, J. Symplectic Geom. 4 (2006)",
+        "url": "https://arxiv.org/abs/math/0601320",
+        "locator": "§2.1, birth model on a ball in ℝ⁴, compared with surgery in §2.2."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Tracking the first degeneracy in a family is different from classifying the singularities of a single form."
 }

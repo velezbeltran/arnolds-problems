@@ -1,7 +1,7 @@
 {
   "id": "2000-7",
   "title": "Scaling of island species and cell diversity",
-  "statement": "Explain observed power laws relating island area to species counts and gene counts to cell types, and compare them with Kolmogorov’s scaling for computing networks.",
+  "statement": "Explain the reported scaling of island species counts as area to the ¼ power and of cell-type counts as the square root of gene number. Compare Kolmogorov’s square-root law for the radius of a typical minimal computing network.",
   "topics": [
     "mathematical biology",
     "scaling laws"
@@ -21,14 +21,25 @@
     "note": "Arnold gives references for the species–area relation. The short comment supplies no common derivation of the exponents."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sólymos and Lele discuss the lognormal abundance model behind the quarter-power prediction and estimate a global island slope of 0.228 with substantial local variation. For the cell-type analogy, Samuelsson and Troein prove that the mean number of attractors in the Kauffman network model grows faster than any power. That model result does not measure actual cell types or derive the proposed common scaling with computer radius.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Sólymos and S. R. Lele, Global pattern and local variation in species–area relationships, Global Ecol. Biogeogr. 21 (2012), 109–120",
+        "url": "https://ftp-public.abmi.ca/home/publications/documents/356_Solymos_etal_2012-01-01_SpeciesAreaRelationships.pdf",
+        "locator": "p. 109, abstract and introduction, island data and lognormal prediction."
+      },
+      {
+        "citation": "B. Samuelsson and C. Troein, Superpolynomial growth in the number of attractors in Kauffman networks, Phys. Rev. Lett. 90 (2003), 098701",
+        "url": "https://doi.org/10.1103/PhysRevLett.90.098701",
+        "locator": "Abstract, growth of the ensemble mean. Earlier version at arXiv:cond-mat/0211020."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The model predictions depend on whether one averages over networks, organisms or islands."
 }

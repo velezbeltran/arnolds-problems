@@ -10,18 +10,24 @@
     "page": 38,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies a stable ring as the proposed input but gives neither a construction nor a separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazaryan constructs a characteristic homomorphism and relates it to the spectral sequence of singularity strata. This supplies characteristic classes, but I did not verify an identification of the source with the stable cohomology ring of caustic complements required here.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. E. Kazaryan, Characteristic classes of Lagrangian and Legendre singularities, Russian Math. Surveys 50 (1995), 701–726",
+        "url": "https://www.mathnet.ru/eng/rm1091",
+        "locator": "Theorems 3.11 and 5.3, characteristic map and induced spectral sequence map."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Comparing the universal characteristic map with classes defined on the complement would clarify what is lost on removing the caustic."
 }

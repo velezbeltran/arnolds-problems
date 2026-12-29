@@ -10,18 +10,24 @@
     "page": 75,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question separates two ambient spaces and gives no classification for either."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Jakubczyk and Zhitomirskii reduce local equivalence of certain singular contact structures in dimension three to data on a structurally smooth Martinet surface. Such a transverse degeneracy need not describe a boundary point in the space of structures. I found no corresponding classification of the two boundaries, including the cone of forms for a fixed structure.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Jakubczyk and M. Zhitomirskii, Local reduction theorems and invariants for singular contact structures, Annales de l’Institut Fourier 51 (2001), 237–295",
+        "url": "https://doi.org/10.5802/aif.1823",
+        "locator": "Theorem 2.2, three-dimensional local reduction with a structurally smooth Martinet surface."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A boundary classification must distinguish a limiting loss of contact from a sign change across a regular degeneracy surface."
 }

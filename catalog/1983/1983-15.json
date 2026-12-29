@@ -20,14 +20,20 @@
     "note": "Shapiro’s comment on 1982-7 describes stabilization and simple singularities of the boundaries without establishing equivalence to all generic maximum graphs."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vainshtein and Shapiro establish stabilization for hyperbolicity boundary singularities with a fixed parameter count and relate them to elliptic singularities. I could not verify that these lists agree with the maximum graphs in either the smooth or the topological category.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. D. Vainshtein and B. Z. Shapiro, Singularities of the boundary of a domain of hyperbolicity, J. Soviet Math. 52 (1990), 3326–3337",
+        "url": "https://www.mathnet.ru/eng/intd110",
+        "locator": "Abstract, stabilization and relationship with elliptic singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "For a fixed small parameter count the stabilized boundary types give a concrete list to compare with maxima."
 }

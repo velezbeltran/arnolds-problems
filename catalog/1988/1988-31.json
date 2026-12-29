@@ -1,7 +1,7 @@
 {
   "id": "1988-31",
   "title": "Closed orbits on circle bundles",
-  "statement": "On a nontrivial circle bundle over a closed oriented surface, must a divergence-free field transverse to a connection have at least the minimum critical point count of the base?",
+  "statement": "On a nontrivial circle bundle over a closed oriented surface, must a volume-preserving vector field transverse to the connection planes have at least as many closed orbits as the minimum number of critical points of a smooth function on the base?",
   "topics": [
     "dynamical systems",
     "differential geometry"
@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note cites Arnold’s 1988 paper, §3° II.B. The strong-field result for 1988-30 does not decide the general bundle question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "The classical horocycle flow on the unit tangent circle bundle of a closed hyperbolic surface of genus at least two has no closed orbits. The bundle has nonzero Euler number. In Paternain’s preprint the unit magnetic generator X₀ + V preserves Liouville volume and the connection form evaluates to 1 on it, giving the required transversality. This identifies the known example with the printed hypotheses. Ginzburg traces minimality to Hedlund in 1936. The 2004 preprint provides an upper bound for the explicit bundle description, without dating the first recognition of this counterexample.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. L. Ginzburg, The Hamiltonian Seifert Conjecture: Examples and Open Problems, preprint (2000)",
+        "url": "https://www.math.uni-bielefeld.de/~rehmann/ECM/cdrom/3ecm/pdfs/pant3/ginzburg.pdf",
+        "locator": "§4, Example 4.1, horocycle flow with no periodic orbits and reference [11] to Hedlund."
+      },
+      {
+        "citation": "G. P. Paternain, Magnetic Rigidity of Horocycle flows, preprint (2004)",
+        "url": "https://arxiv.org/abs/math/0409528",
+        "locator": "Introduction and pp. 6–8, connection ψ, equation (2), generator X₀ + fV and invariant volume."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Transversality by itself allows the critical magnetic energy where all the horocycle trajectories are aperiodic."
 }

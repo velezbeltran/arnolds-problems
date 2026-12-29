@@ -1,7 +1,7 @@
 {
   "id": "1970-2",
   "title": "Algebraic tests for centers and foci",
-  "statement": "Can algebraic tests distinguish a center from a focus and classify equilibria of more general differential systems?",
+  "statement": "In Arnold’s finite-jet sense of algebraic triviality, can one distinguish a center from a focus and classify the local topological types of equilibria in arbitrary dimension?",
   "topics": [
     "dynamical systems",
     "differential equations"
@@ -19,14 +19,25 @@
     "note": "The unsigned note reports a positive result on the center–focus test and on classification in dimension two. The general question includes higher dimensions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold reports algebraic triviality for center versus focus and for planar topological classification. His definition permits an exceptional set of infinite codimension and does not require one uniform jet order. The general answer is negative. In the same year he exhibits a nonsemialgebraic stability boundary in three-dimensional jet space, explicitly ruling out such a classification in higher dimension. The publication year bounds the combined answer without settling priority.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1970,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Local problems of analysis, Moscow University Mathematics Bulletin 25 (1970), 77–80",
+        "url": "https://link.springer.com/book/10.1007/978-3-642-31031-7?page=2",
+        "locator": "p. 78, paragraph before Problem 1 and discussion of Problem 3, reprinted in Collected Works II, p. 194."
+      },
+      {
+        "citation": "V. I. Arnold, Algebraic unsolvability of the problem of Lyapunov stability and the problem of topological classification of singular points of an analytic system of differential equations, Functional Analysis and Its Applications 4 (1970), 173–180",
+        "url": "https://www.mathnet.ru/eng/faa2661",
+        "locator": "Introduction and Theorems 1–2, Russian original pp. 1–9, stability boundary for jets of order at least five in dimension three."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The obstruction is already visible on a finite-dimensional family of jets even after allowing exceptional cases of infinite codimension."
 }

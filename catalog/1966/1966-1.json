@@ -18,18 +18,24 @@
       "1972-9",
       "1972-10"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The unsigned note leads to Neishtadt on 1972-9 and 1972-10. He gives estimates outside exceptional sets under frequency hypotheses and describes resonance effects (pp. 260–262)."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Under frequency nondegeneracy the mean averaging error on the slow time scale is O(√ε). Outside an exceptional set of measure κ the error is O(√ε/κ). This leaves individual resonant initial conditions and degenerate frequency maps outside the guarantee.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Neishtadt and A. Okunev, Averaging and passage through resonances in two-frequency systems near separatrices, CERN seminar (2022)",
+        "url": "https://indico.cern.ch/event/1117554/attachments/2380210/4066752/talk_averaging.pdf",
+        "locator": "Slide 14, Systems with many frequencies, gives both estimates and credits Kasuga and Neishtadt."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Resonance capture makes the distinction between errors in measure and individual errors essential."
 }

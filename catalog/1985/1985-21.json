@@ -10,18 +10,24 @@
     "page": 57,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement identifies failure of separation as the obstacle and gives no replacement for the nodal count."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For complex flat two-torus eigenfunctions, Dalmao and coauthors give a local bound on nondegenerate common zeros of the two real components in a wavelength-sized disk, depending on the number of spectral lattice points. Their global count concerns random eigenfunctions. Neither result is a universal deterministic bound by eigenfunction index.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Dalmao, I. Nourdin, G. Peccati and M. Rossi, Phase singularities in complex arithmetic random waves, Electron. J. Probab. 24 (2019), no. 71",
+        "url": "https://doi.org/10.1214/19-EJP321",
+        "locator": "Lemma 8.5, local trigonometric zero bound, and abstract, random count."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Transverse zeros can be counted even when the complement is connected."
 }

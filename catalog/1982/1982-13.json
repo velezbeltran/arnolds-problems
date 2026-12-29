@@ -10,18 +10,24 @@
     "page": 48,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement requests both a generic model and a hierarchy of rank degeneracies without giving a normal form."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold records Landis’s formal normal form for a generic contact structure near the product of the swallowtail with Euclidean space, under changes preserving the swallowtail. He explicitly distinguishes smooth equivalence. This does not give the requested hierarchy under rank constraints.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Contact geometry and wave propagation, L’Enseignement Mathématique 36 (1990)",
+        "url": "https://doi.org/10.5169/seals-57908",
+        "locator": "p. 245, Example 1, formal Landis normal form and smooth caveat"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The formal model gives a concrete starting point for detecting invariants at the first rank drop."
 }

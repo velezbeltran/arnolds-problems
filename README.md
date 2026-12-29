@@ -1,6 +1,46 @@
 # Arnold’s Problems
 
-**[Project handoff](HANDOFF.md) · [Browse all 772 problems](catalog/README.md) · [Search offline](catalog/catalog.html) · [CSV](catalog/catalog.csv) · [Book and page guide](book/README.md)**
+## Research manuscripts
+
+**10 manuscripts · [6 candidate answers](#candidate-answers) · [4 partial results](#partial-results) · 29 December 2026**
+
+These AI-generated research drafts have undergone internal checks and await independent human review. The [research report](work/RESEARCH.md) records which arguments were checked, which failed, and what remains uncertain.
+
+Select a **title** to read the PDF or a **problem number** to compare the claim with the book and the literature.
+
+### Candidate answers
+
+Each draft proposes an answer under the assumptions stated in the paper. At least two AI reviewers from other teams and the coordinator checked the main argument. Originality remains to be established.
+
+| Problem | Manuscript (PDF) | Proposed answer | Files |
+| --- | --- | --- | --- |
+| [1997-3](catalog/1997/README.md#problem-1997-3) | **[A polynomial counterexample on the disk](work/1997-3/paper.pdf)** | The boundary conditions allow $d\beta$ to be nonzero everywhere. The example uses one interior zero of $\alpha$. | [TeX](work/1997-3/paper.tex) · [Review](work/1997-3/proofs/00-verdict.md) |
+| [1988-24](catalog/1988/README.md#problem-1988-24) | **[Matrix discriminants as sums of squares](work/1988-24/paper.pdf)** | In size three the minimum numbers of squares are 5, 7 and 13 for real symmetric, complex Hermitian and quaternionic Hermitian matrices. In real size four the minimum is 5. | [TeX](work/1988-24/paper.tex) · [Review](work/1988-24/proofs/00-verdict.md) |
+| [1997-6](catalog/1997/README.md#problem-1997-6) | **[A single elliptic point on a parabolic oval](work/1997-6/paper.pdf)** | A smooth graph can have just one parabolic oval with one special point. The construction also realizes prescribed cyclic lists of saddles, nodes and foci. | [TeX](work/1997-6/paper.tex) · [Review](work/1997-6/proofs/00-verdict.md) |
+| [1999-9](catalog/1999/README.md#problem-1999-9) | **[Representable integers below the conductor](work/1999-9/paper.pdf)** | For primitive triples sampled uniformly in expanding regions, the limiting distribution of the represented fraction has support $[4/9,1/2]$. This rules out concentration at $1/3$ in that model. | [TeX](work/1999-9/paper.tex) · [Review](work/1999-9/proofs/00-verdict.md) |
+| [2001-5](catalog/2001/README.md#problem-2001-5) | **[Critical points of trigonometric polynomials](work/2001-5/paper.pdf)** | With the leading harmonic fixed, each region below the maximum critical-point count has the topology of a circle times Euclidean space. A polyhedral model describes how the regions meet. | [TeX](work/2001-5/paper.tex) · [Review](work/2001-5/proofs/00-verdict.md) |
+| [2002-8](catalog/2002/README.md#problem-2002-8) | **[Cycles of block permutations](work/2002-8/paper.pdf)** | For three reversed blocks with positive lengths chosen uniformly at fixed total, the probability of equal cycle lengths tends to $6/\pi^2$ along prime totals and to 1 along factorials. | [TeX](work/2002-8/paper.tex) · [Review](work/2002-8/proofs/00-verdict.md) |
+
+### Partial results
+
+| Problem | Manuscript (PDF) | Progress and remaining question | Files |
+| --- | --- | --- | --- |
+| [2001-1](catalog/2001/README.md#problem-2001-1) | **[Ten Hessian ovals for a quintic](work/2001-1/paper.pdf)** | An explicit quintic has ten smooth, unnested Hessian ovals. Can a quintic attain eleven? | [TeX](work/2001-1/paper.tex) · [Checks](work/2001-1/proofs/00-ten.md) |
+| [1983-5](catalog/1983/README.md#problem-1983-5) | **[Local maxima of real polynomials](work/1983-5/paper.pdf)** | The draft proposes sharp counts in the plane and 14 maxima for quartics in three variables. In four variables the quartic maximum lies between 38 and 41. | [TeX](work/1983-5/paper.tex) · [Checks](work/1983-5/proofs/00-fourteen.md) |
+| [1983-4](catalog/1983/README.md#problem-1983-4) | **[Checkerboard imbalance for straight lines](work/1983-4/paper.pdf)** | The draft reports exact values through 35 lines. A [32-line arrangement](work/1983-4/arrangement.pdf) gives 346 regions of one color and 174 of the other. At 36 lines the largest difference lies between 216 and 218. | [TeX](work/1983-4/paper.tex) · [Checks](work/1983-4/proofs/00-cells.md) |
+| [1970-6](catalog/1970/README.md#problem-1970-6) | **[Conjugate times for Euler flows on surfaces](work/1970-6/paper.pdf)** | The draft gives a counting law for smooth steady flows on closed oriented surfaces. The case of three equal-amplitude waves on the triangular torus remains unresolved. | [TeX](work/1970-6/paper.tex) · [Checks](work/1970-6/proofs/07-smoothbook.md) |
+
+## Catalog status
+
+**[Browse all 772 problems](catalog/README.md) · [Search offline](catalog/catalog.html) · [CSV](catalog/catalog.csv) · [Book and page guide](book/README.md)**
+
+All 772 entries have a literature review. The counts below reflect the cited sources, independently of the project manuscripts.
+
+| Solved | Disproved | Partial | Explicitly open | Unclear |
+| ---: | ---: | ---: | ---: | ---: |
+| 120 | 30 | 472 | 3 | 147 |
+
+“Open” requires a dated source that explicitly says the problem remains open. “Unclear” means the evidence does not support a verdict. See the [status definitions](CONTRIBUTING.md#evidence-and-status).
 
 The supplied English edition of *Arnold’s Problems* has **772 numbered entries in 42 year groups**, from the [rumpled dollar](catalog/1956/README.md#problem-1956-1) to [finite projective lines](catalog/2003/README.md#problem-2003-12). Each record gives a title, an original synopsis, topic tags and the printed page. The count keeps lettered parts together and retains separate IDs for repeated questions. It replaces the earlier secondary estimate of 861.
 
@@ -12,7 +52,7 @@ The supplied English edition of *Arnold’s Problems* has **772 numbered entries
 
 ## What the book reports
 
-The scan contains **636 comment headings under 526 IDs**. Of these, 316 IDs have signed comments, with 59 contributors in the printed index. Many other notes point to a paper or to a related entry. The absence of a comment gives no information about whether the problem is open.
+The scan contains **637 comment headings under 526 IDs**. Of these, 316 IDs have signed comments, with 59 contributors in the printed index. Many other notes point to a paper or to a related entry. The absence of a comment gives no information about whether the problem is open.
 
 Each **Book** status records the assessment in the volume, including results mentioned in the statement. The **Literature** column reports a separate check of selected sources. An old open question can have a later solution. A partial result may have been superseded. Read the scope and dates before choosing a problem.
 
@@ -23,23 +63,19 @@ The [chronological table](catalog/README.md#resolutions-dated-after-2004) separa
 | First public argument located | Problem | Result with a journal publication |
 | --- | --- | --- |
 | 2008 | [1980-1](catalog/1980/README.md#problem-1980-1) and [1994-52](catalog/1994/README.md#problem-1994-52) | [Binyamini, Novikov and Yakovenko](https://doi.org/10.1007/s00222-010-0244-0) gave an explicit uniform bound for isolated zeros of Abelian integrals. Uniform finiteness was already known. |
-| 2012 | [1994-49](catalog/1994/README.md#problem-1994-49) | [Gignac](https://doi.org/10.4310/MRL.2014.v21.n4.a7) constructed iterated local intersection multiplicities that exceed an exponential bound. |
+| 2012 | [1990-1](catalog/1990/README.md#problem-1990-1) and [1994-49](catalog/1994/README.md#problem-1994-49) | [Gignac](https://doi.org/10.4310/MRL.2014.v21.n4.a7) constructed iterated local intersection multiplicities that exceed an exponential bound. |
 | 2014 | [1988-13](catalog/1988/README.md#problem-1988-13) | [Vassiliev](https://doi.org/10.1112/blms/bdv002) excluded algebraic cut volumes in even dimensions for bounded domains with smooth boundary, including nonconvex ones. |
 | 2020 | [1970-14](catalog/1970/README.md#problem-1970-14) | [Havens and Koytcheff](https://doi.org/10.1007/s10711-021-00633-y) described the topology of knot spaces in a solid torus, including the fundamental groups. |
 
-Six IDs have dated 2026 preprint claims in the table. The same instability result covers [1971-4](catalog/1971/README.md#problem-1971-4) and [1976-29](catalog/1976/README.md#problem-1976-29). The other four concern [stable Newton nondegeneracy](catalog/1976/README.md#problem-1976-8), [space-filling surfaces](catalog/1988/README.md#problem-1988-5), [convex cut volumes](catalog/1990/README.md#problem-1990-27) and [fast dynamos](catalog/1994/README.md#problem-1994-28). A result with only a “known by” date stays outside that table. For example, the [diffusion reviews](catalog/1994/README.md#problem-1994-33) distinguish connected and disconnected level sets and discuss a provisional 2026 manuscript.
+Eight IDs have dated 2026 preprint claims in the table. One claim about deciding stability covers [1976-31](catalog/1976/README.md#problem-1976-31) and [1994-37](catalog/1994/README.md#problem-1994-37). A separate instability result covers [1971-4](catalog/1971/README.md#problem-1971-4) and [1976-29](catalog/1976/README.md#problem-1976-29). The other four concern [stable Newton nondegeneracy](catalog/1976/README.md#problem-1976-8), [space-filling surfaces](catalog/1988/README.md#problem-1988-5), [convex cut volumes](catalog/1990/README.md#problem-1990-27) and [fast dynamos](catalog/1994/README.md#problem-1994-28).
 
-## Where to start
+A result with only a “known by” date stays outside that table. For example, the [diffusion reviews](catalog/1994/README.md#problem-1994-33) distinguish connected and disconnected level sets and discuss a provisional 2026 manuscript.
 
-I would start with **[1983-4, checkerboard imbalance](catalog/1983/README.md#problem-1983-4)**. For a fixed even number of lines, an arrangement with rational coordinates gives a checkable lower bound. A matching upper bound is a separate goal. Keep straight lines, pseudolines and multiple intersections distinct.
+## Reviewing the work
 
-| Direction | Candidate | First check |
-| --- | --- | --- |
-| A concrete construction | [2001-1, Hessian curves](catalog/2001/README.md#problem-2001-1) | The cited bounds leave 9 to 11 compact ovals for smooth Hessian curves of quintic polynomials. Verify the nine-oval construction and check for more recent improvements before searching for ten. |
-| An asymptotic question | [1986-7, meanders](catalog/1986/README.md#problem-1986-7) | Reconcile the bridge-count conventions and compare small exact counts with the published asymptotic conjecture. |
-| An independent proof check | [1996-21, flow reversibility](catalog/1996/README.md#problem-1996-21) | Compare the proposed example and Lean statement with both parts of the printed question. The formal proof has yet to be replayed here. |
+For a short argument, start with the [two-page disk counterexample](work/1997-3/paper.pdf) and [check the boundary condition](work/1997-3/proofs/00-verdict.md). For a computational example, compare the [quintic construction](work/2001-1/proofs/00-ten.md) with the independent [projection](work/2001-1/experiments/06-ten.py) and [subdivision](work/2001-1/experiments/09-ten.py) checks.
 
-These are research priorities. The catalog summarizes reported results without independently certifying proofs. Each proposed project needs an updated search before proof work. See the [literature leads](catalog/LEADS.md), [review guide](CONTRIBUTING.md) and [research notes guide](work/README.md).
+Other questions worth checking include the [counting conventions for meanders](catalog/1986/README.md#problem-1986-7) and the [formal statement about flow reversibility](catalog/1996/README.md#problem-1996-21). See the [literature leads](catalog/LEADS.md), [review guide](CONTRIBUTING.md), [research notes guide](work/README.md) and [project handoff](HANDOFF.md).
 
 ## Local checks
 
@@ -51,4 +87,4 @@ python3 tools/catalog.py check
 python3 -m unittest discover -s tests
 ```
 
-Edit the JSON records, then regenerate the index, year guides, HTML and CSV together. The supplied PDF belongs to this private repository. Keep other papers and OCR working files under the ignored `private/` directory.
+Edit the JSON records, then regenerate the index, year guides, HTML and CSV together. See [rebuilding the manuscripts](work/RESEARCH.md#reproducing-the-work) for the LaTeX workflow. Keep the supplied book scan in this private repository and downloaded papers and OCR working files under the ignored `private/` directory.

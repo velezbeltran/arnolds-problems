@@ -17,18 +17,29 @@
     "related": [
       "1971-11"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Lukatskii’s linked comment on 1971-11 (p. 254) states the weak and strong conjectures for minimal attractors. His estimates are upper bounds for maximal attractors and give no example of the requested growth."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Khesin explicitly call the weak conjecture open with forcing proportional to viscosity. Drivas also distinguishes this version from estimates using unstable manifolds of steady flows. The printed 1994 question omits the forcing normalization, so the cited open statement need not cover its full scope. I found no example establishing the required growth for minimal attractors.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)",
+        "url": "https://www.math.toronto.edu/khesin/papers/1gro.pdf",
+        "locator": "Chapter I, §12, discussion of Kolmogorov’s weak and strong conjectures following (12.2)."
+      },
+      {
+        "citation": "T. D. Drivas, Winter school lecture 3 (2025)",
+        "url": "https://www.math.stonybrook.edu/~tdrivas/Courses/winterschool25/DrivasLecture3.pdf",
+        "locator": "Slide reproducing 1992-11 and discussion of the Babin–Vishik bound, pp. 16 ff."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Lower bounds on a global attractor can arise from unstable directions that disappear on every minimal attracting subset."
 }

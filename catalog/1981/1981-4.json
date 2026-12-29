@@ -22,14 +22,20 @@
     "note": "Ferrand credits Gromov with excluding embedded exact Lagrangian tori in standard symplectic four-space."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Gromov excludes all closed exact Lagrangian submanifolds in standard complex Euclidean space. In complex dimension two this rules out the requested embedded torus. The obstruction concerns closed embeddings and does not exclude immersions.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1985,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Gromov, Pseudo holomorphic curves in symplectic manifolds, Inventiones Mathematicae 82 (1985), 307–347",
+        "url": "https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/945.pdf#page=24",
+        "locator": "Theorem 2.3.B₁ and Corollary 2.3.B₂, nonvanishing of the relative symplectic class."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The holomorphic disk detects the failure of exactness without assumptions on the torus parametrization."
 }

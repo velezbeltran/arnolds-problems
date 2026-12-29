@@ -18,18 +18,24 @@
       "1972-26",
       "1979-19"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned pointer to 1979-19 concerns Ragsdale’s conjecture. Its counterexamples do not decide what intrinsic bounds are possible for local morsifications."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Ragsdale and Petrovskii inequalities for local morsifications led to Leviant and Shustin’s existence results for real plane curves. Their conditions on real branches and conjugate pairs address which morsifications exist. I could not verify the requested bounds on signed topology in terms of intrinsic invariants for general deformations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Leviant and E. Shustin, Morsifications of real plane curve singularities, J. Singularities 18 (2018), 307–328",
+        "url": "https://journalofsingularities.com/volume18/article15.html",
+        "locator": "Abstract, definition with saddles on one level and existence results for specified branch types."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Even for xⁿ + yⁿ, upper deformations make a degree bound hard to translate into local invariants."
 }

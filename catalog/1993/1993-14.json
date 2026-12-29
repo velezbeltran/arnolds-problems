@@ -10,18 +10,24 @@
     "page": 87,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Pages 87–88 point to Cohen and Wolfart for the triangle groups. They leave their proposed connection to strange duality as a question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches combining Cohen–Wolfart, triangle groups, dessins, and Gabrielov–Dolgachev strange duality led to results on fields of definition of uniform dessins. I found no criterion there singling out the fourteen triples together, or a negative result excluding such a distinction.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Girondo, D. Torres-Teigell and J. Wolfart, Fields of definition of uniform dessins on quasiplatonic surfaces, Contemp. Math. (2014)",
+        "url": "https://www.math.uni-frankfurt.de/~wolfart/Artikel/ToGiWoExt.pdf",
+        "locator": "Theorem 1 and §3, arithmetic criteria and triangle-group constructions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful comparison needs a Galois property more specific than the ramification indices themselves."
 }

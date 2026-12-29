@@ -17,18 +17,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment identifies Problem 5 in Arnold and Oleinik’s 1979 paper but gives no extremal value. Kharlamov on 1972-26 gives general Betti number bounds, illustrated in affine space, without optimizing a single projective component."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nonsingular sextics Renaudineau reports a component of genus 42 in Bihan’s construction and an upper bound of 94 for the entire first Betti number, hence at most 47 handles on one component. The 45 handles in the preprint title are distributed as 41, 2 and 2. This gives bounds rather than the maximum for general degree.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Renaudineau, A real sextic surface with 45 handles, arXiv preprint (2014)",
+        "url": "https://arxiv.org/pdf/1412.4212",
+        "locator": "p. 3, discussion immediately before Theorem 1 and the component decomposition in that theorem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Maximizing total first Betti number may distribute handles among several components."
 }

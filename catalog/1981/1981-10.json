@@ -23,14 +23,20 @@
     "note": "Tabachnikov points to Chekanov’s paper on optical caustics without stating which bifurcations it covers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold credits Nye with excluding the flying saucer and reports Chekanov’s obstruction via characteristic directions. The account excludes lip births in any dimension and describes realizability of three-dimensional transitions. A complete classification in arbitrary dimensions is not provided.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, First steps in symplectic topology, Russian Math. Surveys 41:6 (1986), 1–21",
+        "url": "https://www.mathnet.ru/eng/rm2268",
+        "locator": "pp. 17–18, Fig. 4, Chekanov’s theorem and its optical consequences, references [38]–[39]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The optical convexity condition constrains how locally realizable singularities can occur together."
 }

@@ -21,14 +21,25 @@
     "note": "Popov explains failure of the proposed uniform bound near a caustic using the Pearcey integral and describes estimates away from it."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "The claim of a simple-singularity estimate on p. 44 conflicts with Popov’s Pearcey example on pp. 392–393. Chahkiev explicitly confirms failure of (1.5) with bounded constant and also refutes Popov’s later conjecture of an exponentially thin exceptional region. The date uses the English edition (2004, printing dated 2005) as an upper bound. The earlier observation attributed to Palamodov and Ikromov is undated.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "D. A. Popov, comment on 1981-3, Arnold’s Problems, English edition (2004, printing dated 2005)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "pp. 392–393, quartic phase on the one-real-critical-point side."
+      },
+      {
+        "citation": "M. A. Chahkiev, Estimates for oscillatory integrals with convex phase, Izv. Math. 70 (2006), 171–209",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=754&wshow=paper",
+        "locator": "§1, discussion of (1.4)–(1.6), and §2.3(2), exceptional region."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The width of the transition near a caustic controls where ordinary stationary phase can be used uniformly."
 }

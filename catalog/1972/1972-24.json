@@ -10,18 +10,24 @@
     "page": 14,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for connections without specifying which invariants or reporting an answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Campillo, Delgado and Gusein-Zade express the multivariable Alexander polynomial of the local link via the branch filtration of the curve ring. This relates a complement invariant from the abelian cover, with variables indexed by meridians, to analytic data. It leaves the broader question of what the abstract local group alone recovers.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Campillo, F. Delgado and S.M. Gusein-Zade, The Alexander polynomial of a plane curve singularity via the ring of functions on it, arXiv version (2002)",
+        "url": "https://arxiv.org/abs/math/0205111",
+        "locator": "Abstract, the filtration and Euler characteristic formulas."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separating the role of the marked meridians from that of the group itself sharpens the reconstruction question."
 }

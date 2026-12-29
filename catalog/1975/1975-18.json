@@ -20,14 +20,25 @@
     "note": "Vassiliev credits Lyashko’s 1976 classification of decompositions of simple function singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Chislenko explicitly credits Lyashko with the complex classification via Dynkin diagrams and supplies a real analogue using R-diagrams, with tables for small multiplicities. The 1976 bound refers to the complex function-germ question identified by Vassiliev. The attribution was checked through Chislenko and the original publication record.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1976,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "O. V. Lyashko, Decomposition of simple singularities of functions, Functional Analysis and Its Applications 10 (1976), 122–128",
+        "url": "https://www.mathnet.ru/eng/faa2149",
+        "locator": "Original article, Russian pp. 49–56, classified result identified in Chislenko’s opening paragraph."
+      },
+      {
+        "citation": "Yu. S. Chislenko, Распадения простых особенностей вещественных функций, Funktsional. Anal. i Prilozhen. 22:4 (1988), 52–67",
+        "url": "https://www.mathnet.ru/eng/faa1151",
+        "locator": "p. 52, attribution to [12] and description of Theorem 1 for real functions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Diagram criteria separate the complex classification from additional real constraints."
 }

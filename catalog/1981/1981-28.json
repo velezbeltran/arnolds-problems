@@ -25,14 +25,20 @@
     "note": "Bogaevsky lists the generic singularities in four dimensions but leaves the exact number of numerical moduli for one type undetermined."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevsky enumerates the generic germs for closed smooth hypersurfaces in affine four-space up to diffeomorphism. The type R₃ has no functional modulus and at least nine numerical ones. The paper gives no exact count for it.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I. A. Bogaevsky, Singularities of convex hulls of smooth hypersurfaces, arXiv version, 2003",
+        "url": "https://arxiv.org/abs/math/0302173",
+        "locator": "Abstract and introduction, list of generic germs and bounds on moduli."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Determining the remaining numerical moduli would complete a particularly small list of generic convex hull germs."
 }

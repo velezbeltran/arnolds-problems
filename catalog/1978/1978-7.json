@@ -21,14 +21,20 @@
     "note": "Neishtadt and Sevryuk interpret strong resonances through minimal orders changing the bifurcation type and identify the three-frequency case as open."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Neishtadt and Sevryuk propose comparing reduced phase portraits as detuning and two conserved actions vary, recording the least order of a primitive relation producing each topological diagram type. Searches for strong resonances, three-frequency normal forms and detuned Hamiltonian bifurcation diagrams found a detailed 1:1:−2 analysis. That ratio gives two independent relations, and the authors impose axial symmetry to obtain integrability. Their discussion of single relations through degree four gives no minimal-order classification across the various truncations in the comment.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Efstathiou, H. Hanßmann and A. Marchesiello, Bifurcations and monodromy of the axially symmetric 1:1:−2 resonance, Journal of Geometry and Physics 146 (2019), 103493",
+        "url": "https://arxiv.org/pdf/1807.09453",
+        "locator": "§1, equations (2)–(5) and intervening discussion distinguish single and double resonances and introduce the symmetry."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first resonant monomial determines where angle dependence enters. The harder comparison concerns which reduced phase portraits change topology as the resonance order increases."
 }

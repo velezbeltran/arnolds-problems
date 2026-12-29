@@ -10,18 +10,24 @@
     "page": 65,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement identifies folds and cusps for circle fibres and asks for bounds from bundle topology. It supplies no bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian expresses the Euler number of an oriented circle bundle over a closed oriented surface as a weighted count involving cusp points and intersections of caustic branches. The coefficients depend on other critical points of each fibre function. This gives a topological obstruction involving several strata, without isolating a sharp minimum number of cusps or treating general bundles.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. E. Kazarian, The Chern-Euler number of circle bundle via singularity theory, Mathematica Scandinavica 82 (1998), 207–236",
+        "url": "https://www.mscand.dk/article/download/13834/11834/33248",
+        "locator": "Theorem 1.4, formula (4), pp. 209–210, and discussion of weights."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Bounding cusps alone requires separating their contribution from that of caustic crossings."
 }

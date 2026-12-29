@@ -10,18 +10,24 @@
     "page": 51,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "No bound or counterexample is given. The statement omits the nondegeneracy qualification used in 1983-7."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for algebraic correspondences, bidegree and periodic orbits of circle diffeomorphisms led to Kozlovski’s cyclicity results for small perturbations of rotations. They concern a different family and do not supply the proposed invariant bound. The treatment of finite-order maps and nonisolated orbits also needs clarification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory and Dynamical Systems 33 (2013)",
+        "url": "https://wrap.warwick.ac.uk/id/eprint/56897/1/WRAP_Kozlovski_-ETS-ETS33_05-S0143385713000242a.pdf",
+        "locator": "Abstract and introduction, additive perturbations and small-parameter cyclicity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A bound uniform in the rotation denominator would have to improve on counting fixed points of a given iterate."
 }

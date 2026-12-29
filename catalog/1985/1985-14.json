@@ -21,14 +21,25 @@
     "note": "Karpushkin gives uniform estimates for exponential integrals in dimensions one and two and explains a higher-dimensional counterexample to semicontinuity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Greenblatt establishes stability of decay for smooth two-variable phases in one-parameter perturbations outside finitely many parameters and uniform estimates for a restricted perturbation class. Karpushkin treats perturbations of the Varchenko phase. These results do not give a joint theory of oscillatory and Laplace estimates for generic families in arbitrary dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Greenblatt, Stability of oscillatory integral asymptotics in two dimensions, preprint (2011)",
+        "url": "https://arxiv.org/abs/1112.4206",
+        "locator": "Abstract, generic parameter result and uniformity under good perturbations."
+      },
+      {
+        "citation": "V. N. Karpushkin, Uniform Estimates for Oscillatory Integrals and Volumes with the Varchenko Phase, Math. Notes 72 (2002), 636–640",
+        "url": "https://www.mathnet.ru/eng/mzm457",
+        "locator": "Abstract, uniformity for a perturbed Varchenko phase."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Exceptional parameter values are precisely where decay for a single phase may fail to predict uniform decay."
 }

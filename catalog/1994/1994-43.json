@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement gives smooth realizability as background. Page 568 points to Arnold’s 1994 article without answering any of the more restrictive cases."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Calcut and Gompf discuss Arnold’s question and the smooth realization of each exotic ℝ⁴. Their quadratic polynomial example on ℝ⁵ has orbit space ℂP². Searches for real-analytic actions and explicit polynomial or trigonometric orbit spaces did not verify an exotic quotient under the stated restrictions or an elementary formula.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. S. Calcut and R. E. Gompf, Orbit spaces of gradient vector fields, arXiv preprint (2011)",
+        "url": "https://arxiv.org/pdf/1105.5286",
+        "locator": "§1, p. 1, opening paragraphs on exotic ℝ⁴ and the polynomial Hopf example."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An analytic existence argument would still leave the stronger demand for an explicit vector field with a verifiable exotic quotient."
 }

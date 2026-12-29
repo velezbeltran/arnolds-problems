@@ -21,14 +21,20 @@
     "note": "Neishtadt reports numerical evidence for 48 parameter regions and analytic results for many boundaries, with behavior near A = i unresolved."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Krauskopf studies the normalized nonzero ε family by varying its argument. He reports at least 48 regions of distinct bifurcation sequences in the A-plane. This inventory does not by itself prove exhaustiveness, especially near A = i, or topological versality under arbitrary equivariant perturbations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Krauskopf, Bifurcation sequences at 1:4 resonance: an inventory, Nonlinearity 7 (1994), 1073 ff.",
+        "url": "https://doi.org/10.1088/0951-7715/7/3/017",
+        "locator": "Abstract, normalized Z₄-equivariant equation and lower count of regions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A local analysis near the intersection at A = i would test the completeness of the numerical inventory."
 }

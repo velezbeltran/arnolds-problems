@@ -28,14 +28,20 @@
     "note": "Vassiliev reports stabilization of cohomology for discriminant and caustic complements, among other cases."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For holomorphic function singularities Vassiliev obtains stable discriminant-complement groups in finite degree ranges, compares them across dimensions and computes the fully stable groups using symmetric groups. Stable irreducibility is a distinct result. These do not give a simultaneous stabilization of real diagrams, adjacency multiplicities, growth, hyperbolicity boundaries and the complex of strata.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V.A. Vassiliev, Stable cohomologies of complements to discriminant manifolds of singularities of holomorphic functions, Russian Mathematical Surveys 42:2 (1987), 307–308",
+        "url": "https://www.mathnet.ru/eng/rm2458",
+        "locator": "Theorems 2, 3 and 6, stable groups, comparison range and irreducibility."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "For real diagrams even the number of chambers can grow, so a stable range needs restrictions on the forbidden strata."
 }

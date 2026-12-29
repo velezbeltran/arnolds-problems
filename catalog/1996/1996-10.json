@@ -14,14 +14,20 @@
     "note": "The printed entry reports an affirmative solution by Anisov and Gusein-Zade without listing the topological invariants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold reports independent proofs of existence by Anisov and Gusein-Zade and gives the linking coefficient n for an interior plane. The linking coefficient describes an individual plane relative to the curve. I found no determination of the topology of the parameter space in general dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Math. Surveys 51:1 (1996), 1–47",
+        "url": "https://www.mathnet.ru/eng/rm919",
+        "locator": "p. 34, definition of interior planes, linking coefficient and attribution of existence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The planar case gives a contractible domain. The topology of the corresponding open subset of the Grassmannian in dimension four is a concrete next case."
 }

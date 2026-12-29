@@ -26,17 +26,33 @@
       "2000-12"
     ],
     "status": "partial",
-    "note": "Sevryuk credits Kontsevich and Sukhov with work on Klein polyhedra and higher-dimensional continued fractions relevant to the proposed statistics."
+    "note": "Arnold proposes forming cones by replacing one coordinate ray by a random integer vector X of bounded norm, possibly primitive, and counting lattice points, vertices or lattice areas on sail faces. Sevryuk cites Kontsevich and Sukhov on multidimensional statistics."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Horesh and Karasik give joint equidistribution of rational subspaces and lattice shapes for primitive lattices ordered by covolume. Illarionov obtains asymptotics for mean facet, edge and vertex counts for three-dimensional integer lattices ordered by determinant. Neither result supplies a Gauss law for face statistics of the specific cones obtained by varying X on p. 548. Kontsevich and Suhov use a random lattice in a fixed cone. The plane sampling and observable in the short statement are unspecified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Horesh and Y. Karasik, Equidistribution of primitive lattices in Rⁿ, arXiv:2012.04508v2 (2021)",
+        "url": "https://arxiv.org/pdf/2012.04508",
+        "locator": "Theorem 1.1, p. 4, subspace and shape counts including the orthogonal lattice, with boundary conditions on test sets."
+      },
+      {
+        "citation": "A. A. Illarionov, The statistical properties of 3D Klein polyhedra, Sbornik Mathematics 211 (2020), 689–708",
+        "url": "https://doi.org/10.1070/SM9263",
+        "locator": "p. 689, abstract, mean f-vector over integer lattices with determinant at most R."
+      },
+      {
+        "citation": "M. L. Kontsevich and Yu. M. Suhov, Statistics of Klein polyhedra and multidimensional continued fractions, Pseudoperiodic Topology, AMS Translations 197 (1999), 9–27",
+        "url": "https://www.ihes.fr/~maxim/TEXTS/Klein%20polyhedra.pdf",
+        "locator": "§3, Theorems 2–3, equations (3.6)–(3.7), on lattice points per cell and the number of vertices of a face."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A limiting law for the directions of planes alone does not control lattice points on the faces of their associated hulls."
 }

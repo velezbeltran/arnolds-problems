@@ -1,7 +1,7 @@
 {
   "id": "2003-3",
   "title": "Squaring graphs and Kepler cubes",
-  "statement": "Describe the graph of squaring on finite two-dimensional special linear groups and seek analogues of the Kepler cube construction for other primes and complex residues.",
+  "statement": "Determine the squaring graph of SL₂(𝔽ₚ) for every prime p. Extend the Kepler cube construction from p = 5, interpret the associated surface’s complex structure in group terms and study the analogous graphs and surfaces over Gaussian integers modulo p.",
   "topics": [
     "finite groups",
     "combinatorics"
@@ -10,18 +10,29 @@
     "page": 154,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 154–156 describe the squaring graphs for p = 3 and 5, relate quaternion subgroups to the five cubes, give a chain-length criterion and point to the p = 7 construction. The general and complex-residue extensions remain questions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes the dodecahedral model at p = 5 and finds fourteen quaternion subgroups in two conjugacy classes at p = 7. Qureshi and Reis study functional graphs for several classes including PGL₂ over finite fields. Their stated projective-group case does not give the requested SL₂ classification. I did not verify general cube or complex-residue surface constructions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topology and statistics of formulae of arithmetics, Russian Math. Surveys 58 (2003), 637–664",
+        "url": "https://doi.org/10.1070/RM2003v058n04ABEH000641",
+        "locator": "§§7–9, especially Theorem 7 for the two classes of seven subgroups."
+      },
+      {
+        "citation": "C. Qureshi and L. Reis, On the functional graph of the power map over finite groups, arXiv manuscript, 2021",
+        "url": "https://arxiv.org/abs/2107.00584",
+        "locator": "Abstract, scope of the flower-group formulas and projective general linear examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The squaring graph records the trees, while the incidence structure also requires the conjugation action."
 }

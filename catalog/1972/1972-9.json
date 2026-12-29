@@ -24,14 +24,25 @@
     "note": "Neishtadt reports sharp two-frequency averaging estimates outside small exceptional sets and describes order-one errors due to resonance capture."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Neishtadt reports sharp estimates over times up to 1/ε. With his condition B the error is O(√ε |log κ|) off a set of measure at most κ for small κ > c√ε. Capture can cause order-one errors on sets of order √ε. Without extra nondegeneracy he reports O(√(ε/κ)) for κ > cε. Pronchatov gives analytic estimates under the averaged drift hypothesis. The different regimes and earlier scalar results make a single first year uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. E. Pronchatov, On an error estimate for the averaging method in a two-frequency problem, Math. USSR-Sb. 62 (1989), 29–40, Russian original 1987",
+        "url": "https://www.mathnet.ru/eng/sm2643",
+        "locator": "§§1–2, condition Ā and Theorem 2.1 for analytic systems with multiple slow variables."
+      },
+      {
+        "citation": "A. I. Neishtadt, comments on 1972-9 and 1972-10, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 260–261, sharpness, exceptional sets and finite smoothness, with references [3]–[9]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Capture into resonance explains why a bound for most initial conditions can coexist with order-one errors on a small set."
 }

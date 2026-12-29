@@ -21,14 +21,20 @@
     "note": "Khesin reports seven types for three parameters and says finiteness with four parameters is unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vegter treats a planar cubic potential (x³+y³)/3 with a metric whose inverse has zero off-diagonal entry at the origin. He studies a codimension-four unfolding with three potential parameters and one metric parameter under almost topological equivalence. This covers one local model. Searches for four-parameter gradient bifurcations and umbilic unfoldings did not establish finiteness or infinitude for all generic phase portraits.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Vegter, Bifurcations of gradient vectorfields, Astérisque 98–99 (1983), 39–73",
+        "url": "https://www.numdam.org/article/AST_1983__98-99__39_0.pdf",
+        "locator": "Theorem II.1(b), remark and quadratic families, pp. 53–55."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Saddle connections can change the portrait away from the locus where a critical point degenerates. Counting potential singularities alone misses this distinction."
 }

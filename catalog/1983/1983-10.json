@@ -10,18 +10,24 @@
     "page": 51,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The case of equal dimensions is identified with counting lattice points, with no asymptotic estimate given."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "In the planar lattice-counting case, Müller and Nowak describe oscillatory terms determined by the orders of vanishing of curvature at rational tangencies. They bound the contribution at irrational slopes under approximation hypotheses. This assumes an analytic Jordan boundary and leaves the general linking problem for projected manifolds untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "W. Müller and W. G. Nowak, On lattice points in planar domains, Math. J. Okayama Univ. 27 (1985), 173–184",
+        "url": "https://www.math.okayama-u.ac.jp/mjou/mjou1-46/mjou_pdf/mjou_27/mjou_27_173.pdf",
+        "locator": "pp. 173–174, equation (2) and §2, rational and irrational flat directions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The arithmetic of tangent directions determines whether a flat point contributes a visible oscillation."
 }

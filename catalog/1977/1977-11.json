@@ -10,18 +10,24 @@
     "page": 34,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement lists two variants of the covering and their invariants without reporting a calculation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the Brieskorn–Pham curve singularities x³ + y^(ℓ+1), Lönne describes the image in the braid group of the critical values and presents the discriminant complement group. This covers part of the unordered theory. I did not verify the corresponding ordered critical-point covers, their permutations around caustics or a general result for all versal deformations.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Lönne, Braid monodromy of some Brieskorn-Pham singularities, International Journal of Mathematics 21 (2010), 1047–1070",
+        "url": "https://doi.org/10.1142/S0129167X10006379",
+        "locator": "Abstract, image of LL* and discriminant knot group for x³ + y^(ℓ+1)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Tracking critical points through a braid of values requires more data than the unordered image alone."
 }

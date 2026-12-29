@@ -1,7 +1,7 @@
 {
   "id": "1995-3",
   "title": "Cuspidal edges dual to a perturbed plane",
-  "statement": "Must the dual of every small perturbation of a projective plane in ℝP³ have at least four connected cuspidal edges, even infinitesimally?",
+  "statement": "Aicardi conjectured that the dual of a small perturbation of ℝP² in ℝP³ has at least four connected cuspidal edges, even for infinitesimal perturbations.",
   "topics": [
     "projective geometry",
     "singularity theory"
@@ -25,14 +25,25 @@
     "note": "Aicardi explains Panov’s smooth construction yielding just one parabolic component, refuting the proposed lower bound for the dual."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Panov constructs arbitrarily small perturbations of ℝP² in ℝP³ with connected parabolic locus, contradicting the four-component claim for the dual cuspidal locus. His example has twelve special points and does not disprove the separate six-point bound. The book dates the construction to 1997. The public theorem verified here is from January 1998, and I did not verify a separate infinitesimal classification.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "D. A. Panov, Parabolic curves and gradient maps, Joint Sessions of the Petrovskii Seminar and the Moscow Mathematical Society, Russian Math. Surveys 53:4 (1998)",
+        "url": "https://www.mathnet.ru/eng/rm59",
+        "locator": "p. 787, talk 8, Theorem 1 and following comment on Aicardi’s conjecture."
+      },
+      {
+        "citation": "D. A. Panov, Parabolic Curves and Gradient Mappings, Proc. Steklov Inst. Math. 221 (1998), 261–278",
+        "url": "https://www.mathnet.ru/eng/tm647",
+        "locator": "Full publication identified by the book on pp. 110 and 573. The theorem was checked in the seminar account."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Counting connected edges and counting special points measure different aspects of the dual singular locus."
 }

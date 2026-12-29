@@ -29,14 +29,20 @@
     "note": "Popov and Sevryuk describe lattice discrepancy estimates for domains depending on curvature and arithmetic, with the submanifold and approximation questions less understood."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Brandolini and coauthors estimate translation-averaged Lᵖ discrepancy for dilates of convex bodies with isolated flat points. A single rational normal gives asymptotics for some p, while opposite normals can interact. This treats a domain case and leaves the broader submanifold and Diophantine approximation questions unaccounted for.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Brandolini, L. Colzani, B. Gariboldi, G. Gigante and G. Travaglini, Discrepancy for convex bodies with isolated flat points, Rev. Mat. Iberoam. 36 (2020), 1597–1626",
+        "url": "https://ems.press/journals/rmi/articles/16742",
+        "locator": "Abstract, averaging over translations, rational normals and the two-point anomaly."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The direction of a flat normal relative to the lattice can affect the error even at a fixed order of contact."
 }

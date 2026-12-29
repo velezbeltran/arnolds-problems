@@ -22,14 +22,20 @@
     "note": "Vassiliev credits Kulikov with a solution and notes that the answer had appeared in classical work."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For a generic complex projective surface Kulikov gives the degrees of the parabolic and flecnodal curves P₁ and H₂ and counts the three finite loci P₂, H₃ and H₄. This is the generic enumerative interpretation used by Vassiliev. Special surfaces need not have isolated loci of the same types. The comment attributes earlier formulas to Salmon, so 1983 is only an upper bound.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1983,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. S. Kulikov, Calculation of singularities of an imbedding of a generic algebraic surface in projective space P³, Funct. Anal. Appl. 17 (1983), 176–186",
+        "url": "https://webhomes.maths.ed.ac.uk/cheltsov/kulikov/pdf/1982.pdf",
+        "locator": "Opening five-class list and displayed degree and point-count formulas, with calculation in §5."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The split between curve degrees and counts of isolated points clarifies what an inflection count measures in dimension two."
 }

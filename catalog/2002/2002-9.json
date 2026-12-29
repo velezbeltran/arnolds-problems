@@ -28,14 +28,25 @@
     "note": "Arnold singles out real smooth cases. The question extends to homeomorphisms and arbitrary bijections."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gorinov and coauthors classify affine and projective subspace-preserving bijections in complex dimension at least two by semiaffine and projectively semilinear maps. For homeomorphisms the field automorphism reduces to identity or conjugation, whereas arbitrary bijections allow discontinuous field automorphisms. These theorems test affine or projective flats. They do not settle the literal vector-only version testing just subspaces through zero, where the induced map on lines leaves freedom within each line.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. G. Gorinov, Pseudocomplex and pseudo(bi)quaternion mappings, Functional Analysis and Its Applications 38 (2004), 149–150",
+        "url": "https://www.mathnet.ru/eng/faa110",
+        "locator": "Opening definition and discussion of the affine and projective versions."
+      },
+      {
+        "citation": "A. Gorinov, R. Howard, V. Johnson and G. F. McNulty, Maps That Must Be Affine or Conjugate Affine: A Problem of Vladimir Arnold, Arnold Mathematical Journal 6 (2020), 213–229",
+        "url": "https://doi.org/10.1007/s40598-020-00147-7",
+        "locator": "Introduction p. 214 explicitly identifies 2002-9. Theorems 7 and 11 give the injective affine and projective classifications."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between linear and translated subspaces is essential when interpreting the stated smooth rigidity."
 }

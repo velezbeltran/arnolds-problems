@@ -1,7 +1,7 @@
 {
   "id": "2003-12",
   "title": "Cyclic orders on finite projective lines",
-  "statement": "Seek a combinatorial characterization of projective permutations over a prime field and describe how the cyclic order on the remaining points changes with the distinguished pair.",
+  "statement": "Characterize the permutations induced by PSL₂ over a prime field combinatorially, generalize the polyhedral models, and describe how the cyclic order on the remaining points changes with the distinguished pair.",
   "topics": [
     "finite geometry",
     "group actions"
@@ -10,18 +10,29 @@
     "page": 176,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Arnold gives the affine stabilizer and describes geometry for p = 5 and 7, leaving the general characterization and change of cyclic order unresolved. The group order on p. 177 uses p²−1, while the ratio on p. 178 prints p²+1."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes the Kepler cube models for 5 and 7. For primes congruent to 1 modulo 4 the Paley two-graph gives a family of triples on the projective line preserved by PSL₂. The cited construction gives an invariant. It does not by itself establish that only the required permutations preserve it or give the change of cyclic order for arbitrary distinguished pairs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topology and statistics of formulae of arithmetics, Russian Mathematical Surveys 58 (2003), 637–664",
+        "url": "https://doi.org/10.1070/RM2003v058n04ABEH000641",
+        "locator": "§§7–9, Kepler cubes and the heptagon surface."
+      },
+      {
+        "citation": "F. C. Bussemaker, R. A. Mathon and J. J. Seidel, Tables of two-graphs, Eindhoven report 79-WSK-05 (1979)",
+        "url": "https://research.tue.nl/files/2498383/252951.pdf#page=23",
+        "locator": "P. 20, Paley two-graph on PG(1,q) and the two-transitive PSL(2,q) action."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The invariant must distinguish PSL₂ from larger permutation groups without singling out a point at infinity."
 }

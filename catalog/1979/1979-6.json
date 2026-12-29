@@ -25,14 +25,20 @@
     "note": "Vassiliev and Serganova’s codimension discrepancy implies a disjunction involving modality, the real Gabrielov theorem and the Zariski conjecture."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Vasil’ev and Serganova distinguish characteristic modality on the μ-constant stratum from modality in the local orbit space. Their Corollary 1 gives alternatives, a strict real–complex difference or a discrepancy between the two real notions. The later book comment adds a multiplicity caveat. I found no verification selecting the first alternative for ordinary modality.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vasil’ev and V. V. Serganova, On the number of real and complex moduli of singularities of smooth functions and realizations of matroids, Math. Notes 49 (1991)",
+        "url": "https://doi.org/10.1007/BF01137056",
+        "locator": "§1, Theorem 1 and Corollaries 1–2, pp. 15–16."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A comparison theorem for real characteristic modality and ordinary modality would clarify what the matroid example detects."
 }

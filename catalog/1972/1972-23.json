@@ -1,7 +1,7 @@
 {
   "id": "1972-23",
   "title": "Thom’s gradient trajectory question",
-  "statement": "Must a gradient field have a trajectory approaching its singular point with a limiting tangent line?",
+  "statement": "R. Thom asks whether a gradient field must have a trajectory approaching its singular point with a limiting tangent line.",
   "topics": [
     "dynamical systems",
     "singularity theory"
@@ -29,14 +29,30 @@
     "note": "Glutsyuk and Novikov cite Kurdyka, Mostowski and Parusiński for convergence of secant directions along analytic gradient trajectories approaching a critical point, distinguishing convergence of velocity directions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For a nonconstant real analytic germ, Moussu supplies an analytic trajectory reaching the critical point, allowing time reversal when needed. This gives the existential statement with limiting secants by 1997. Kurdyka, Mostowski and Parusiński prove convergence of secants for every accumulating trajectory in their 1999 preprint, published in 2000. Neither claim concerns arbitrary smooth gradients or convergence of all velocity directions.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1997,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "R. Moussu, Sur la dynamique des gradients. Existence de variétés invariantes, Math. Ann. 307 (1997), 445–460, as reported by Z. Szafraniec (2019)",
+        "url": "https://arxiv.org/pdf/1912.09149",
+        "locator": "p. 2 and [14], citing Moussu’s Theorem 3 on existence of analytic trajectories."
+      },
+      {
+        "citation": "K. Kurdyka, T. Mostowski and A. Parusiński, Proof of the gradient conjecture of R. Thom, preprint (1999)",
+        "url": "https://arxiv.org/abs/math/9906212",
+        "locator": "Submission history and abstract, convergence of secants."
+      },
+      {
+        "citation": "K. Kurdyka, T. Mostowski and A. Parusiński, Proof of the gradient conjecture of R. Thom, Ann. of Math. 152 (2000), 763–792",
+        "url": "https://annals.math.princeton.edu/articles/12355",
+        "locator": "Abstract, finite length of radial projection for real analytic gradients."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Convergence of secants separates asymptotic direction from finer oscillation questions."
 }

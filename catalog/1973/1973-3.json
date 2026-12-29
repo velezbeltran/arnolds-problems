@@ -1,7 +1,7 @@
 {
   "id": "1973-3",
   "title": "Singularity theory in economics",
-  "statement": "Use the methods of singularity theory to analyze economic models.",
+  "statement": "S. Smale and J. Debreux (as printed) ask for applications of singularity theory to economic models.",
   "topics": [
     "singularity theory",
     "mathematical economics"
@@ -21,14 +21,30 @@
     "note": "Zakalyukin reports an application of Lagrangian and Legendrian maps to Ekeland’s disaggregation problem in market models, with very degenerate cases excluded."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "A concrete application suffices for this program. Chiappori and Ekeland formulate consumer aggregation via local decompositions of a differential form with positive coefficients and concave potentials. Zakalyukin reports a Lagrangian and Legendrian treatment in the volume, pp. 294–295. Ekeland and Nirenberg give criteria for generic forms in the convex formulation. This does not assert that all degenerate forms are covered or date the first economic application.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "P.-A. Chiappori and I. Ekeland, A Convex Darboux Theorem, Annali della Scuola Normale Superiore di Pisa 25 (1997), 287–297",
+        "url": "https://www.numdam.org/item/ASNSP_1997_4_25_1-2_287_0.pdf",
+        "locator": "Opening discussion of the economic constraints on the decomposition."
+      },
+      {
+        "citation": "V. M. Zakalyukin, Concave Darboux theorem, C. R. Acad. Sci. Paris I 327 (1998), 633–638",
+        "url": "https://doi.org/10.1016/S0764-4442(99)80092-5",
+        "locator": "Application attributed by the author in the comment on 1973-3, pp. 294–295."
+      },
+      {
+        "citation": "I. Ekeland and L. Nirenberg, A Convex Darboux Theorem, Methods and Applications of Analysis 9 (2002), 329–344",
+        "url": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1806623584179167234-1806623584179167234-dc115fa251efca1c5e7270a50a3490c0.pdf",
+        "locator": "Abstract, §1 Problem 1 and examples, reference [5]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The economic model restricts the signs and curvature of the functions in the local normal form."
 }

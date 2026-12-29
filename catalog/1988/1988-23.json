@@ -21,14 +21,20 @@
     "note": "Akhmet’ev describes classifying spaces and cobordism constructions for immersions and maps with prescribed singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Katz gives a classifying-space construction with real monic polynomials avoiding prescribed real-root patterns. For fixed degree it identifies quasitopy classes of constrained embeddings in ℝ × Y with relative homotopy classes into polynomial spaces. The comparison for immersions is a surjection under the stated hypotheses. This is one bordism-like theory for constrained projections, short of a general calculus for real algebraic functions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Katz, Spaces of polynomials with constrained divisors as Grassmanians for immersions & embeddings, preprint (2022)",
+        "url": "https://arxiv.org/pdf/2201.02744",
+        "locator": "Theorem 3.2, maps (3.22)–(3.24), and Corollary 3.7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The difference between embeddings and immersions isolates what the polynomial data can classify."
 }

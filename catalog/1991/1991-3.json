@@ -31,14 +31,25 @@
     "note": "Duzhin credits Beukers with the order-three bound of six zeros, leaving the general order question unassessed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Schmidt gives an order-only bound even for degenerate complex recurrences. The zero set is a union of at most exp(exp(exp(20n))) singletons and arithmetic progressions. Finiteness excludes the progressions. His two-sided convention applies to the invertible recurrence on the tail, with at most n extra initial terms if the last coefficient vanishes. This answers boundedness without identifying an optimal bound. Duzhin’s report of six zeros for order three needs qualification. Beukers assumes a nondegenerate rational recurrence.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2000,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "W. M. Schmidt, Zeros of linear recurrence sequences, Publicationes Mathematicae Debrecen 56 (2000), 609–630",
+        "url": "https://publi.math.unideb.hu/paper/608/download/10_5486_PMD_2000_2336.pdf",
+        "locator": "§1, pp. 609–611, especially the theorem and (1.5). The preceding paragraph distinguishes the earlier nondegenerate bound."
+      },
+      {
+        "citation": "F. Beukers, The zero-multiplicity of ternary recurrences, Compositio Mathematica 77 (1991), 165–177",
+        "url": "https://www.numdam.org/item/CM_1991__77_2_165_0.pdf",
+        "locator": "P. 165, abstract and opening definitions for the rational nondegenerate case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "A finite zero set does not preclude roots of unity among ratios of characteristic roots."
 }

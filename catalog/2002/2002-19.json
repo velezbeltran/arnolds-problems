@@ -1,7 +1,7 @@
 {
   "id": "2002-19",
   "title": "Divisibility in Euler’s congruence",
-  "statement": "This entry concerns possible exponents in variants of Euler’s congruence for coprime integers.",
+  "statement": "For coprime positive integers a and n with n > 1, classify divisors N of φ(n) for which a raised to φ(n)/N is congruent to +1 or −1 modulo n. Pay particular attention to a = 2 and odd n.",
   "topics": [
     "number theory"
   ],
@@ -9,18 +9,24 @@
     "page": 149,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement recalls Euler’s theorem and singles out base two for odd moduli. It does not classify either sign."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Elsawy’s preprint reports results for both sign classes with base two and power-of-two divisors. Its abstract identifies earlier cases studied by Arnold. This covers a restricted family and does not give a general classification for arbitrary coprime bases and divisors.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. N. Elsawy, Generalization of Some Arithmetical Properties of Fermat-Euler Dynamical Systems, arXiv preprint (2009)",
+        "url": "https://arxiv.org/abs/0910.5704",
+        "locator": "Abstract, scope of the two families and comparison with Arnold’s original cases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The two signs and the separate base-two example need to be tracked independently."
 }

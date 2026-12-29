@@ -11,18 +11,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text compares a reported estimate with hyperplane counts and asks how the hidden constant depends on dimension. It supplies no reconciliation."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For fixed degree d and dimension n, Basu, Pollack and Roy obtain the sharp leading term (2d)ⁿsⁿ/n! for the maximum total number of connected components over all sign conditions, with remainder O(sⁿ⁻¹). This makes the factorial dependence explicit. The result alone does not resolve the original uniformity convention, the derivation from Petrovskii–Oleinik theory or sharp separate estimates for the common zero set and strict signs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Basu, R. Pollack and M.-F. Roy, An asymptotically tight bound on the number of semi-algebraically connected components of realizable sign conditions, preprint (2006)",
+        "url": "https://www.math.purdue.edu/~sbasu/combinatorica_final.pdf",
+        "locator": "Theorem 5.1 and the ensuing fixed-degree and dimension expansion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Counting all sign conditions includes lower-dimensional faces that a complement-only count misses."
 }

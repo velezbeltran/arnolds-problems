@@ -21,14 +21,25 @@
     "note": "Although the statement calls it open, Shapiro’s later comment reports homeomorphism of all such fronts and an unpublished diffeomorphism proof by Zakalyukin."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Via projective duality Shapiro’s discriminant theorem gives homeomorphism of ambient pairs and ⌊n/2⌋ + 1 complementary components. The preprint’s main statement appears to reverse parity relative to its proof. The proof gives circle homotopy type for components with n − 2i > 0 and a contractible elliptic region when n is even. Diffeomorphism is Conjecture 2 there. Shapiro later reports an unpublished proof by Zakalyukin. The complete verdict and its upper date rely on that indirect report, unlike the published topological result.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "B. Shapiro, Discriminants of convex curves are homeomorphic, preprint (1996), Proc. Amer. Math. Soc. 126 (1998), 1923–1930",
+        "url": "https://arxiv.org/pdf/dg-ga/9608007",
+        "locator": "Preprint p. 2, Main proposition and Conjecture 2, compared with the proof of (b) on p. 7."
+      },
+      {
+        "citation": "B. Z. Shapiro, comment on 1994-23, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 562, attribution of the smooth statement to Zakalyukin."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The actual configuration-space fibration resolves the parity ambiguity in the preprint’s description of the regions."
 }

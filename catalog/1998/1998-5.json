@@ -23,14 +23,25 @@
     "note": "Arnold gives local existence for analytic and nonvanishing data, existence up to coordinate change at finite-multiplicity critical zeros and restrictions on flattening singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Khuri treats the graph equation in the prescribed coordinates when curvature and its gradient vanish and the Hessian has a negative eigenvalue. Theorem 1.1 gives C^{ℓ−98} regularity for C^ℓ data with ℓ ≥ 100. This finite-regularity theorem does not settle arbitrary smooth data, general Hessian prescription or the classification at a flattening. Arnold excludes a Morse minimum and the E₈ parabolic curve there.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. A. Khuri, Local solvability of degenerate Monge-Ampère equations and applications to geometry, Electron. J. Differential Equations 2007, no. 65, 1–37",
+        "url": "https://www.math.stonybrook.edu/~khuri/Khuri_EJDE.pdf",
+        "locator": "Theorem 1.1 and equation (1.1), p. 1, graph and regularity hypotheses."
+      },
+      {
+        "citation": "V. I. Arnold, comment on 1998-5, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 597, restrictions on Hessian and parabolic curve at a flattening."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Prescribing curvature in fixed graph coordinates is stronger than realization after a local change of the two variables."
 }

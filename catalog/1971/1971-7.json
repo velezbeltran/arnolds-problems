@@ -10,18 +10,24 @@
     "page": 11,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The three finite-jet questions are posed separately with no codimension estimate."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Dumortier and Roussarie treat finite determinacy in the plane and certain codimension-two germs in dimensions three and four. Their filtration for topological equivalence in arbitrary dimension reaches codimension two. This does not establish infinite codimension for any of the three exceptional sets in general.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Dumortier and R. Roussarie, Germes de difféomorphismes et de champs de vecteurs en classe de différentiabilité finie, Ann. Inst. Fourier 33 (1983), 195–267",
+        "url": "https://doi.org/10.5802/aif.910",
+        "locator": "Abstract, results for vector field germs and the codimension-two filtration."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Stability could be determined on a jet stratum where full topological type varies."
 }

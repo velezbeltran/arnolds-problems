@@ -21,14 +21,20 @@
     "note": "Kontsevich points to a Floer-type cohomology due to Eliashberg and Hofer for closed two-forms of maximal rank on odd-dimensional manifolds."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nondegenerate Reeb flows on closed oriented three-manifolds, Hutchings describes an integer index on relative surfaces between orbit sets and a differential counting index-one holomorphic curves. This gives relative grading data for a contact-type case. Orbit sets and the Reeb hypothesis do not establish the proposed flux complex for arbitrary divergence-free fields on S³ or the formula for fields tangent to contact planes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Hutchings, The embedded contact homology index revisited, arXiv preprint (2008)",
+        "url": "https://arxiv.org/abs/0805.1240",
+        "locator": "Abstract, relative surface index, nondegeneracy and differential."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A relative grading can remain finite even when the Hessian of the action has infinite positive and negative index."
 }

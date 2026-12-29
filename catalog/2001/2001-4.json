@@ -24,14 +24,20 @@
     "note": "Arnold identifies necessary conditions and relates the four-cusp constraint to wave front reversal. A sufficiency criterion is still sought."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold derives a signed curvature-radius formula, zero alternating length and at least four cusps for generic caustics. With exactly four cusps their positions form a parallelogram. These give necessary conditions. I did not verify a converse for unparametrized curves or the extensions to simultaneous vanishing through derivative 2n, polynomial restrictions on other curves and exact Lagrangian inputs.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Mathematical Surveys 56 (2001), 1019–1083",
+        "url": "https://www.mathnet.ru/eng/rm452",
+        "locator": "Opening section on caustics of periodic functions, Theorems 2–4 and 6."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The signed radius formula suggests isolating the reconstruction problem for curves with a prescribed tangent-angle parametrization."
 }

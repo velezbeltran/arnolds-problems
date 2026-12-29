@@ -20,14 +20,25 @@
     "note": "In the linked comment on 1973-11 Arnold reports Ivlev’s counterexample to a proposed criterion based on Poincaré coefficients."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For positive weights Aᵢ < N, the subset test (C2) is necessary and sufficient. For every nonempty index set J, at least |J| distinct indices k must have N − Aₖ representable by nonnegative combinations of the weights in J. Kouchnirenko gave a proof in 1977. Hertling and Kurbel also trace an earlier statement and a contemporary preprint by Orlik and Randell, leaving precedence uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1977,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. G. Kouchnirenko, Criterion for the existence of a nondegenerate quasihomogeneous function with given weights, Uspekhi Mat. Nauk 32:3 (1977), 169–170",
+        "url": "https://www.mathnet.ru/rus/rm3200",
+        "locator": "Theorem 1, refined criterion, as identified in Hertling and Kurbel, Remark 2.3(iii)."
+      },
+      {
+        "citation": "C. Hertling and R. Kurbel, On the classification of quasihomogeneous singularities, J. Singularities 4 (2012), 131–153",
+        "url": "https://www.journalofsing.org/volume4/hertling-kurbel.pdf",
+        "locator": "§2, condition (C2), Theorem 2.2(c) and Remarks 2.3(iii)–(v) on earlier proofs."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The subset test decides existence even when information from the Poincaré series is insufficient."
 }

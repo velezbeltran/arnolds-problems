@@ -10,18 +10,24 @@
     "page": 16,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement calls for both real and complex examples without giving a table of invariants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev lists the connected components of the discriminant complement for simple real function singularities. This supplies one invariant for a tabulated series of examples, leaving higher topology, other diagram types and the general complex case outside the result.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V.A. Vassiliev, Complements of discriminants of simple real function singularities, arXiv version (2021, revised 2022)",
+        "url": "https://arxiv.org/abs/2109.12287",
+        "locator": "Abstract and Theorem 5 for the D series."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Complement components can distinguish real deformations even when the complex singularity type is fixed."
 }

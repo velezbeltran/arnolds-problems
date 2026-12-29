@@ -17,18 +17,24 @@
     "related": [
       "1981-10"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The pointer to 1981-10 leads to Tabachnikov’s citation of Chekanov without a statement of the restrictions."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold reports Chekanov’s transversality theorem for a generic optical Lagrangian on a hypersurface with quadratically convex fibre sections. A smooth compact critical locus has Euler characteristic zero, ruling out a spherical flying-saucer birth. This concerns the critical locus upstairs and does not classify the topology of its possibly singular image.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V.I. Arnold, First steps in symplectic topology, Russian Mathematical Surveys 41:6 (1986)",
+        "url": "https://www.mathnet.ru/eng/rm2268",
+        "locator": "Figure 4 and the ensuing Chekanov theorem and Euler characteristic corollary."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The challenge is to translate restrictions on the smooth critical locus into restrictions on its image after different sheets meet."
 }

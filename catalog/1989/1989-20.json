@@ -21,14 +21,25 @@
     "note": "Kostov reports a description for generic polynomial families with one or two parameters."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kostov explicitly identifies his 1990 Stokes hypersurface paper as covering the equal-real-part condition for generic one- and two-parameter families. Sabbah also cites this work on Stokes singularities. This is indirect evidence for the low-dimensional case. I did not verify the original classification tables or find a result in arbitrary parameter dimension.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. P. Kostov, comment on 1989-20, Arnold’s Problems, English second edition (2004)",
+        "url": "https://openlibrary.org/books/OL3314443M",
+        "locator": "P. 502, report on his On the stratification and singularities of the Stokes hypersurface of one- and two-parameter families of polynomials, Adv. Soviet Math. 1 (1990), 251–271."
+      },
+      {
+        "citation": "C. Sabbah, Équations différentielles à points singuliers irréguliers en dimension 2, Ann. Inst. Fourier 43 (1993), 1619–1688",
+        "url": "https://www.numdam.org/item/10.5802/aif.1386.pdf",
+        "locator": "Introduction on singularities of the Stokes surface and reference [6], corroborating the scope of Kostov’s paper."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first additional parameters allow several independent coincidences of root projections to interact."
 }

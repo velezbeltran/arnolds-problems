@@ -31,14 +31,20 @@
     "note": "Vassiliev describes canonical isomorphisms in the stable range and the resulting stable ring, leaving the homomorphisms outside that range unsettled."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vasil’ev defines stable classes by compatibility under every adjacency map for discriminants of zeros. He states that the maps can depend on the chosen component and inducing map. The note provides a stable ring but I did not verify a specific counterexample to unrestricted canonicity or an extension to diagrams of coincident critical values.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vasil’ev, Stable cohomologies of complements to discriminant manifolds of singularities of holomorphic functions, Russian Math. Surveys 42(2) (1987), 307–308",
+        "url": "https://doi.org/10.1070/RM1987v042n02ABEH001330",
+        "locator": "§1, choices in the induced map and definition of stable classes, and §§2–3, stable rings."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing two embeddings of the same adjacent stratum could expose where the unstable maps begin to depend on choices."
 }

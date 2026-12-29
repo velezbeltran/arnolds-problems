@@ -10,18 +10,24 @@
     "page": 63,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies neither a dimension nor a notion of equivalence and gives no local models."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching the term contact–Poisson and normal forms for Jacobi structures found Schnitzer’s splitting theorems for Jacobi pairs. The precise correspondence with the book’s terminology is uncertain. Splitting off a regular part would still leave the transverse singular germ to classify.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Schnitzer, Normal Forms for Dirac-Jacobi bundles and Splitting Theorems for Jacobi Structures, arXiv manuscript, 2019",
+        "url": "https://arxiv.org/abs/1901.00207",
+        "locator": "Abstract, normal form and splitting statements for Jacobi pairs."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first step is to specify whether equivalence preserves a chosen bracket or its conformal class."
 }

@@ -20,14 +20,25 @@
     "note": "Gusein-Zade cites Arnold’s attribution of the definite-form characterization to Tyurina."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "For isolated complex hypersurface singularities the definite Milnor form characterizes ADE up to stabilization. Ebeling uses fibre dimension 2 modulo 4, with the negative sign. Suspending twice reverses the sign. The 1968 bound follows the book’s retrospective attribution to Tyurina, whose paper concerns surface singularities. I could not date the first full stabilized formulation.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1968,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "G. N. Tyurina, The topological properties of isolated singularities of complex spaces of codimension one, Math. USSR-Izv. 2 (1968), 557–571",
+        "url": "https://doi.org/10.1070/IM1968v002n03ABEH000644",
+        "locator": "Surface comparison and ordering of hypersurface singularities, credited by Gusein-Zade on p. 258 via Arnold (1973)."
+      },
+      {
+        "citation": "W. Ebeling, Distinguished bases and monodromy of complex hypersurface singularities, survey preprint (2019)",
+        "url": "https://arxiv.org/pdf/1905.12435",
+        "locator": "p. 25 and Table 1, definiteness criterion citing Durfee B5. See also p. 27 for the semidefinite case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The distinction between definite and semidefinite separates simple from simple elliptic types."
 }

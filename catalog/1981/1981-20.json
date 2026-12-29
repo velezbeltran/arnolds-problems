@@ -10,18 +10,24 @@
     "page": 45,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The parenthetical suggestion on p. 45 describes possible local models without supplying a classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold classifies decrement diagrams for generic two-parameter linear systems. For example the G₂ cases exhibit a minimum or a topologically regular point according to the sign of a derivative. This treats the spectral growth rate in low parameter dimension. I did not verify the proposed normal forms for arbitrary matrix and polynomial families.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnol’d, Lectures on bifurcations in versal families, Russian Math. Surveys 27(5) (1972), 54–123",
+        "url": "https://doi.org/10.1070/RM1972v027n05ABEH001385",
+        "locator": "§4, classification of decrement diagrams, especially cases G₂⁺ and G₂⁻ near Fig. 4.10."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Colliding dominant eigenvalues introduce square roots that smooth maximum-function models need to accommodate."
 }

@@ -29,14 +29,20 @@
     "note": "Kruglikov explains how prolongations and the Spencer complex handle some singularities and why a general classification encounters moduli."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lange-Hegermann and coauthors formulate singularities of algebraic systems at a fixed jet order, prove generic regularity and give a regularity decomposition algorithm using Vessiot spaces and Thomas decomposition. This covers algebraic ordinary and partial equations, without classifying arbitrary smooth systems across all orders. The transversality gap flagged by Kruglikov on p. 542 concerns a separate classification.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Lange-Hegermann, D. Robertz, W. M. Seiler and M. Seiß, Singularities of Algebraic Differential Equations, Adv. Appl. Math. 131 (2021), 102266",
+        "url": "https://www.mathematik.uni-kassel.de/~seiler/Papers/HTML/GSADE.html",
+        "locator": "Authors’ description of the three main results, especially the fixed-order singularity algorithm."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing decompositions after prolongation tests which singularities reflect the chosen order of presentation."
 }

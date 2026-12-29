@@ -18,18 +18,24 @@
       "1970-15",
       "1991-2"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The linked comments on 1970-15 describe the fixed-pole Hurwitz spaces and the generic count for arbitrary pole orders (pp. 241–247), without detailing all three-pole degenerations. Lando flags a gap in one proof on p. 242."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lando fixes the labeled poles at ∞, 0 and 1, models the parameter space with weighted coefficients and gives a polynomial quasihomogeneous extension of the critical-value map of finite multiplicity. Formula (4.5) computes its degree and (4.6) counts isomorphism classes with distinct branch values. The result describes the generic covering and leaves the full geometry over colliding values untreated.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. K. Lando, Ramified coverings of the two-dimensional sphere and the intersection theory in spaces of meromorphic functions on algebraic curves, Russian Mathematical Surveys 57 (2002), 463–533",
+        "url": "https://doi.org/10.1070/RM2002v057n03ABEH000511",
+        "locator": "§§4.1.1–4.1.2, Theorems 4.1 and 4.5 for the maps, Corollaries 4.2 and 4.6 for isomorphism classes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Normalizing three poles removes the freedom of changing the source coordinate. The coefficient cover still has a different degree from the count of unmarked functions."
 }

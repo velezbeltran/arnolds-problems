@@ -21,14 +21,30 @@
     "note": "Vassiliev attributes the type D computation to Goryunov and the remaining types including E to Salvetti."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Goryunov treated D and Salvetti tabulated integral cohomology for all exceptional types including E₆, E₇ and E₈. De Concini and colleagues flag misprints in the earlier table. Use their corrected table for the additive groups. This assessment concerns cohomology without an additional requirement of cup-product presentations.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1999,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. V. Goryunov, Cohomology of braid groups of series C and D, Tr. Mosk. Mat. Obs. 42 (1981), 234–242",
+        "url": "https://www.mathnet.ru/eng/mmo405",
+        "locator": "Theorem D, integral cohomology expressed via ordinary braid groups."
+      },
+      {
+        "citation": "M. Salvetti, The homotopy type of Artin groups, Math. Res. Lett. 1 (1994), 565–577",
+        "url": "https://www.intlpress.com/site/pub/files/_fulltext/journals/mrl/1994/0001/0005/MRL-1994-0001-0005-a005.pdf",
+        "locator": "Table 1, integer cohomology of exceptional Artin groups."
+      },
+      {
+        "citation": "C. De Concini, C. Procesi, M. Salvetti and F. Stumbo, Arithmetic properties of the cohomology of Artin groups, Ann. Scuola Norm. Sup. Pisa 28 (1999), 695–717",
+        "url": "https://numdam.org/item/ASNSP_1999_4_28_4_695_0.pdf",
+        "locator": "Introduction on Dₙ and §8 on corrections for the exceptional cases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The corrected exceptional tables distinguish torsion invisible to rational cohomology."
 }

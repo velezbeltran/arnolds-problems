@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "solved",
+    "note": "The entry presents algebraic unsolvability as a result with Arnold’s 1970 papers as references for both questions. The unsigned comment adds a retrospective reference."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold already established the obstruction in 1970. In phase dimension above two and jet order above four, the partition by stability, instability or dependence on higher terms is not semialgebraic. This rules out a general algebraic stability criterion and hence a topological classification by such criteria. This concerns algebraic tests, without a claim of general algorithmic undecidability.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1970,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Algebraic unsolvability of the problem of Lyapunov stability and the problem of topological classification of singular points of an analytic system of differential equations, Functional Analysis and Its Applications 4 (1970), 173–180",
+        "url": "https://doi.org/10.1007/978-3-642-31031-7_25",
+        "locator": "Reprinted article, opening discussion before §1, partition of jets into three cases and dimension and order thresholds."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The obstruction is visible in finite jets even though generic hyperbolic points admit simple tests."
 }

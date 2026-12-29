@@ -10,18 +10,29 @@
     "page": 101,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies the component by proximity to a projective line but does not describe its boundary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Möbius curves, dangerous self-tangencies and projective inflection bounds located Arnold’s path to a one-inflection immersion crossing such a tangency. Chekanov and Pushkar give a three-cusp result for the affine contact-element space. Neither identifies the boundary of the component selected by the three-inflection inequality in the projective curve space.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Math. Surveys 50 (1995), 1–68",
+        "url": "https://www.mathnet.ru/eng/rm1040",
+        "locator": "Page 68, conjecture on dangerous self-tangencies and Figure 27."
+      },
+      {
+        "citation": "Yu. V. Chekanov and P. E. Pushkar’, Combinatorics of fronts of Legendrian links and the Arnol’d 4-conjectures, Russian Math. Surveys 60 (2005), 95–149",
+        "url": "https://doi.org/10.1070/RM2005v060n01ABEH000808",
+        "locator": "Theorem 0.3, §§9.8–9.9 and Theorem 9.6, distinguishing the projective conjecture from the affine theorem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A change of Legendrian knot type and a loss of inflections are different events whose order matters along a deformation."
 }

@@ -10,18 +10,24 @@
     "page": 51,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The observation about oscillatory integrals suggests a tradeoff between strength and frequency of singularities. The statement gives no general projection inequality."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "De Gosson gives a polar inclusion between projections onto transverse Lagrangian planes for a centrally symmetric convex body containing a unit symplectic ball. This includes polytopes satisfying these hypotheses and supplies an uncertainty relation. The projecting body here has interior. The theorem does not treat singular Lagrangian images or the frequency of oscillatory singularities.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. A. de Gosson, Polar duality between pairs of transversal Lagrangian planes; applications to uncertainty principles, Bull. Sci. Math. 179 (2022), 103171",
+        "url": "https://doi.org/10.1016/j.bulsci.2022.103171",
+        "locator": "Abstract, first projection inclusion and application to indeterminacy."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Polar inclusion offers a precise comparison for the polytope part. Singular Lagrangians require a different way to quantify projection size."
 }

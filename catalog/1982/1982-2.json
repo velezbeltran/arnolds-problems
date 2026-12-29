@@ -21,14 +21,25 @@
     "note": "Khesin refers to Vaintrob’s Darboux theorem and equivariant Morse lemma. The short printed prompt leaves the intended scope ambiguous."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "On the interpretation indicated by Khesin, Vaintrob proves a common equivariant Morse lemma on the supermanifold whose functions are differential forms. The de Rham differential supplies the symmetry, and the ordinary Morse lemma and Darboux theorem both follow. The terse prompt does not specify any additional simultaneous normal-form requirement. I did not establish priority before publication.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. Yu. Vaintrob, Darboux theorem and equivariant Morse lemma, Journal of Geometry and Physics 18 (1996), 59–75",
+        "url": "https://doi.org/10.1016/0393-0440(95)00003-8",
+        "locator": "Abstract, equivariant lemma and the two classical consequences."
+      },
+      {
+        "citation": "B. A. Khesin, comment on 1982-2, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 415 identifies the intended reference."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The common symmetry explains why the two classical normal forms admit related proofs."
 }

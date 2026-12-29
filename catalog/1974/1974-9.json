@@ -10,18 +10,24 @@
     "page": 20,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "No classification or equivalence criterion accompanies the question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for topological equivalence of parabolic Legendrian germs and their wave fronts located Vassiliev’s lower bounds for component counts of real versal discriminant complements. These concern the topology of the front complement. They do not decide equivalence of the Legendrian maps, and I found no complete classification in this search.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V.A. Vassiliev, Complements of discriminants of real parabolic function singularities, arXiv version (2022, revised 2023)",
+        "url": "https://arxiv.org/abs/2208.10929",
+        "locator": "Theorem 1, lower bounds for the real parabolic classes."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An invariant of the front may distinguish maps without detecting all the information in the Legendrian lift."
 }

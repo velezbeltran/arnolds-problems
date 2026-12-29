@@ -10,18 +10,24 @@
     "page": 15,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question refers to the class for polynomial foliations on the punctured projective plane in 1972-28. It proposes no relation or example."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Bott and Godbillon–Vey classes of polynomial foliations and limit cycles led to Asuke’s treatment of secondary classes. He distinguishes the Bott class from Godbillon–Vey and explains the coefficient issue for nontrivial normal bundles. I could not verify which normalization 1972-28 requires or a relation to limit cycles or nonsimply connected fibers.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Asuke, On deformations and rigidity of the Godbillon–Vey class, manuscript (2014, revised 2015)",
+        "url": "https://www.ms.u-tokyo.ac.jp/~asuke/works/asuke_gdf_web.pdf",
+        "locator": "Page 5, Definition 1.14 and the discussion of coefficients when the complex normal bundle is nontrivial."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first issue is to identify the normalization of the class for polynomial first integrals and its behavior around a singular leaf."
 }

@@ -10,18 +10,34 @@
     "page": 59,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The problem requests contact or symplectic interpretations of both classical theorems without supplying them."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold gives both requested reformulations. Projective inflections correspond to cusps of the dual front in the space of contact elements. For a plane oval, vertices become cusps of the caustic of the Lagrangian cylinder of normals in the generic case. Chekanov and Pushkar prove a stronger four-vertex assertion for Legendrian knots. Their unrestricted projective deformation claim is stated as a conjecture and goes beyond reformulation.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Math. Surveys 51 (1996), 1–47",
+        "url": "https://www.mathnet.ru/eng/rm919",
+        "locator": "§2 Example 2, §7 on Lagrangian collapse and p. 32 on Möbius and the dual front."
+      },
+      {
+        "citation": "V. I. Arnold, The geometry of spherical curves and the algebra of quaternions, Russian Math. Surveys 50 (1995), 1–68",
+        "url": "https://www.mathnet.ru/eng/rm1040",
+        "locator": "Page 68, conjecture on dangerous self-tangencies and Figure 27."
+      },
+      {
+        "citation": "Yu. V. Chekanov and P. E. Pushkar’, Combinatorics of fronts of Legendrian links and the Arnol’d 4-conjectures, Russian Math. Surveys 60 (2005), 95–149",
+        "url": "https://doi.org/10.1070/RM2005v060n01ABEH000808",
+        "locator": "Theorem 0.3, §§9.8–9.9 and Theorem 9.6, distinguishing the projective conjecture from the affine theorem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The Legendrian lift makes it possible to specify which deformations preserve the hypotheses of a vertex bound."
 }

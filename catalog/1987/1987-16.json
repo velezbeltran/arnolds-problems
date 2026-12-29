@@ -10,18 +10,24 @@
     "page": 62,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text defines alternation between roots but gives no boundary criterion or separate commentary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Došlý and Kratz compare focal-point counts for conjoined bases and a principal solution of nonoscillatory linear Hamiltonian differential systems. This gives a form of Lagrangian separation, without describing the boundary of the equations satisfying Arnold’s alternation condition.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Došlý and W. Kratz, Singular Sturmian Theory for Linear Hamiltonian Differential Systems, Ulm preprint 2013-01",
+        "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/mawi2/dokumente/preprint-server/2013/1301_doslykratz.pdf",
+        "locator": "Abstract and §3, comparison for two bases of one system."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The permitted degeneracies of the leading coefficient matter when defining a boundary for Sturm separation."
 }

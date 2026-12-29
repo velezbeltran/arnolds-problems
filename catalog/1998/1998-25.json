@@ -1,7 +1,7 @@
 {
   "id": "1998-25",
   "title": "Affine representatives for conjugacy classes",
-  "statement": "Can one select exactly one matrix per complex similarity class of a fixed size so that the selected matrices form a collection of affine subspaces?",
+  "statement": "M. L. Kontsevich asks whether one can choose exactly one representative per similarity class of complex matrices of fixed size so the representatives form a union of affine subspaces.",
   "topics": [
     "linear algebra",
     "algebraic geometry"
@@ -31,14 +31,30 @@
     "note": "Arnold describes an affine choice in size two and reports low-dimensional progress, while Kontsevich explains the cyclic-matrix case."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Bongartz gives a finite disjoint union of affine subspaces over any field, one subspace per partition of the matrix size, meeting every similarity class once. His 2025 preprint, published in 2026, explicitly credits his 1989 paper for this construction. That retrospective attribution supplies an upper bound. The negative result for pairs addresses a separate question in Kontsevich’s comment.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1989,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "K. Bongartz, Schichten von Matrizen sind rationale Varietäten, Math. Ann. 283 (1989), 53–64",
+        "url": "https://geodesic.mathdoc.fr/item/MAN_1989__283_1_164493/",
+        "locator": "Original construction as identified in the introduction and reference [2] of the 2025 preprint."
+      },
+      {
+        "citation": "K. Bongartz, On normal forms for the similarity classes of matrices and pairs of matrices, arXiv preprint, 2025",
+        "url": "https://arxiv.org/pdf/2502.10926",
+        "locator": "p. 1, explicit attribution to 1989, and Theorem 2, p. 3, affine representatives for each partition."
+      },
+      {
+        "citation": "K. Bongartz, On normal forms for the similarity classes of matrices and pairs of matrices, Linear Algebra Appl. (2026)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S002437952600176X",
+        "locator": "Abstract, finite disjoint union over any field."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The partition construction shows how to remove duplicate representatives without ordering the eigenvalues."
 }

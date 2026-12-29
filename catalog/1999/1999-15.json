@@ -20,18 +20,24 @@
       "1998-15",
       "1998-16"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The pointer on p. 617 identifies other discussions of the real, complex and quaternionic analogy but gives no derivation of the seven-product formula."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lysikov identifies the split quaternion algebra with the two-by-two matrix algebra of bilinear rank seven. Over ℝ the division algebra ℍ instead has rank eight, while over ℂ the quaternion algebra splits. This gives an algebraic interpretation of the distinction, leaving the broader proposed analogy without a unique formulation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Lysikov, On bilinear algorithms for multiplication in quaternion algebras, preprint (2012)",
+        "url": "https://arxiv.org/pdf/1206.5501",
+        "locator": "Definition 2 and following discussion of the split case, then Theorem 1 for the nonsplit case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing split and division algebras isolates which multiplication counts can survive a change of scalar field."
 }

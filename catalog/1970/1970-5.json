@@ -22,14 +22,20 @@
     "note": "Sevryuk surveys metric approximation on generic submanifolds and distinguishes the additional question about bifurcations in families."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kleinbock and Margulis prove strong extremality for submanifolds nondegenerate almost everywhere. In particular the ordinary dual exponent is the ambient one almost everywhere. A search for Diophantine bifurcations in families of submanifolds did not identify a classification of changes at exceptional parameters.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Y. Kleinbock and G. A. Margulis, Flows on homogeneous spaces and Diophantine approximation on manifolds, Annals of Mathematics 148 (1998), 339–360",
+        "url": "https://arxiv.org/pdf/math/9810036",
+        "locator": "§1, Theorem A and the preceding definitions of nondegeneracy and strong extremality."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The obstruction in a family is loss of the spanning condition on derivatives as the parameters vary."
 }

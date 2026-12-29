@@ -12,18 +12,24 @@
     "related": [
       "1984-1"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for boundary singularities at general order and supplies no models."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on vanishing Wronskians, fundamental systems and nondegenerate curves found the Shapiros’ correspondence between linear equations and curves with independent osculating derivatives. The survey treats disconjugacy and transversality. I could not verify a classification on the boundary where independence fails.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Shapiro and M. Shapiro, Linear ordinary differential equations and Schubert calculus, Proceedings of the 17th Gökova Geometry-Topology Conference (2010), 79–87",
+        "url": "https://staff.math.su.se/shapiro/Articles/ggt10-shapshap.pdf",
+        "locator": "§2, linear equations and curves in vector spaces"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first loss of rank of the Wronskian gives a concrete model for a boundary point."
 }

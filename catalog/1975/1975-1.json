@@ -9,8 +9,8 @@
     "page": 21,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes dependence on the Newton polyhedron for generic singularities and lists invariants to compute. It supplies no recovery formulas."
   },
   "review": {
     "status": "partial",

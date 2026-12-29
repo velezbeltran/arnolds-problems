@@ -10,18 +10,24 @@
     "page": 48,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note connects the fractions to quasihomogeneous weights but gives no proof of monotonicity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for weight monotonicity via semicontinuity of the singularity spectrum led to Steenbrink’s deformation theorem. Its half-open unit intervals and actual deformations do not give the printed strict interval for arbitrary admissible triples. The polynomial condition alone supplies no deformation between the two choices.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. H. M. Steenbrink, Semicontinuity of the singularity spectrum, Invent. Math. 79 (1985), 557–565",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf",
+        "locator": "Theorem (2.4) and proof, semicontinuity domains (a,a+1] for hypersurface deformations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Weights with spectral values at the endpoints isolate the difference between the strict and half-open interval counts."
 }

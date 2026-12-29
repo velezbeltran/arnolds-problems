@@ -23,14 +23,25 @@
     "note": "Chmutov credits Varchenko with semicontinuity for the complex singularity index, distinguished from the real oscillatory setting of 1972-5."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Steenbrink proves lower semicontinuity of the complex index, the least spectral number plus one, for arbitrary deformations of isolated hypersurface singularities. The book credits Varchenko, whose 1983 note assumes a sufficiently degenerate critical point. Steenbrink distinguishes those earlier cases from the general theorem. Real oscillatory decay is a separate question.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1985,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. N. Varchenko, Semicontinuity of the complex singularity index, Funct. Anal. Appl. 17 (1983), 307–309",
+        "url": "https://www.mathnet.ru/eng/faa1581",
+        "locator": "Theorem 1 and its corollary, on sufficiently degenerate critical points and the low-dimensional cases."
+      },
+      {
+        "citation": "J. H. M. Steenbrink, Semicontinuity of the singularity spectrum, Invent. Math. 79 (1985), 557–565",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/steenbrink1.pdf",
+        "locator": "Theorem 2.11 and the immediately following comparison with Varchenko."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The complex invariant gives a deformation bound even where real oscillatory estimates require further hypotheses."
 }

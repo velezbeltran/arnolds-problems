@@ -9,18 +9,24 @@
     "page": 37,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement specifies diffeomorphism equivalence but gives no classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for D₅ bicaustics, Zakalyukin, singularities of swept caustics and the Russian term бикаустики found discussions of cusp ridges sweeping out bicaustics. No list of local diffeomorphism types or completeness theorem for D₅ was verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, A. A. Davydov, V. A. Vassiliev and V. M. Zakalyukin, Mathematical Models of Catastrophes. Control of Catastrophic Processes, IIASA reprint RP-06-07 (2006)",
+        "url": "https://pure.iiasa.ac.at/8095/1/RP-06-007.pdf",
+        "locator": "PDF p. 30, discussion of bicaustics following the metamorphoses of caustics."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "One must retain the swept set when passing from a classification of individual caustics to the bicaustic."
 }

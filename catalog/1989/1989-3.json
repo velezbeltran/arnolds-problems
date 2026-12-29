@@ -23,14 +23,20 @@
     "note": "Vassiliev reports Makhlin’s circle and wedge models in low dimensions and stabilization to π₂ = ℤ starting at degree nine."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Using the comment’s convention of excluding all real roots of multiplicity at least three, π₂ vanishes below degree six and is the direct sum of copies of ℤ indexed by ℤ in degrees six through eight, from the universal cover of S¹ ∨ S². From degree nine it is ℤ. Hirata and Yamaguchi attribute the wedge to Makhlin in 1990 via Vassiliev’s monograph. The date below bounds the published account checked directly.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2002,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "K. Hirata and K. Yamaguchi, Spaces of polynomials without 3-fold real roots, J. Math. Kyoto Univ. 42 (2002), 509–516",
+        "url": "https://doi.org/10.1215/kjm/1250283847",
+        "locator": "Theorems 1.1–1.2 and Lemma 2.4 (Makhlin, 1990), including reference [13] to Vassiliev’s monograph."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The fundamental group acts by shifting the lifted two-spheres, explaining the infinite rank before stabilization."
 }

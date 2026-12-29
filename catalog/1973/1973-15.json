@@ -17,18 +17,24 @@
     "related": [
       "1984-11"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned bibliography points to boundary critical points, Lagrange and Legendre cobordisms and the framed Morse complex without stating a cobordism classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Wrazidlo computes cusp cobordism of Morse functions on compact manifolds allowing boundary. In dimensions at least two the group is cyclic of order two in even dimensions and infinite cyclic in odd dimensions. This treats global functions with Morse critical points under a specific cobordism relation, leaving arbitrary singular germs outside the theorem.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. J. Wrazidlo, Cusp cobordism group of Morse functions, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1905.05712",
+        "locator": "Theorem 2.3 and Remark 2.4 on oriented and unoriented groups."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The choice of allowed singularities on the cobordism determines which critical-point counts survive."
 }

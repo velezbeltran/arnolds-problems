@@ -54,14 +54,20 @@
     "note": "Kharlamov describes strong Betti number bounds for real hypersurfaces and stresses that the full range of possible values is unknown."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bihan bounds the asymptotic maxima of Betti numbers for smooth real projective hypersurfaces. For instance, in projective three-space the limiting maximal component count divided by degree cubed lies between 35/96 and 5/12 in this work. These restrictions leave the finite-degree realization problem and the affine case beyond their scope.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Bihan, Asymptotiques de nombres de Betti d'hypersurfaces projectives réelles, preprint (2003)",
+        "url": "https://arxiv.org/pdf/math/0312259",
+        "locator": "Introduction pp. 3–4 and Théorème 3.1 for the surface bounds."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Separate bounds on components and handles give a sharper test of realizability than the total Betti number alone."
 }

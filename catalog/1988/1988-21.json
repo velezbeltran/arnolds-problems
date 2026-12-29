@@ -10,18 +10,24 @@
     "page": 66,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The differential-form condition describes the desired invariant distribution without establishing its existence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for invariant plane fields containing a flow, extensions of the Hopf foliation and elliptic orbits on S³ located the explicit irrational transverse rotations for ellipsoid Reeb flows. The paper computes the return maps without addressing Arnold’s existence question directly. Work on foliations transverse to the field addresses a different condition.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Bourgeois, K. Cieliebak and T. Ekholm, A note on Reeb dynamics on the tight 3-sphere, arXiv version (2007)",
+        "url": "https://arxiv.org/abs/0707.1068",
+        "locator": "p. 18, ellipsoid calculation of the two transverse Floquet multipliers."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The transverse return map along a closed orbit is a concrete place to test for an invariant real line."
 }

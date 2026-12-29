@@ -27,14 +27,20 @@
     "note": "Goryunov and Vassiliev cite Knörrer’s zero-dimensional complete intersection whose discriminant complement has nonzero second homotopy group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Knörrer gives a zero-dimensional complete intersection whose semiuniversal discriminant complement fails the K(π,1) condition. His equations x₁²+x₂² = x₁x₂ = 0 describe the same example as the two squares in the commentary after changing coordinates. This refutes the unrestricted question without deciding the case of a single function.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1982,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "H. Knörrer, Zum K(π,1)-Problem für isolierte Singularitäten von vollständigen Durchschnitten, Compositio Mathematica 45 (1982), 333–340",
+        "url": "https://www.numdam.org/item/CM_1982__45_3_333_0.pdf",
+        "locator": "§1, p. 333, negative result for the zero-dimensional singularity, contrasted with the curve case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The distinction between complete intersections and hypersurfaces governs which later questions the example addresses."
 }

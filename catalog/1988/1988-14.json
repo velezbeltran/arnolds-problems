@@ -10,18 +10,24 @@
     "page": 64,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement requires diffeomorphism invariance but offers no definition or genericity theorem."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogoyavlenskij integrability uses independent commuting vector fields and common first integrals. Its smooth formulation is invariant under diffeomorphisms. Motonaga and Yagasaki obtain nonintegrability near regular levels under resonance and nonconstancy hypotheses with analytic dependence on the perturbation parameter. This does not prove generic failure of smooth integrability near every generic integrable Hamiltonian.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Motonaga and K. Yagasaki, Obstructions to Integrability of Nearly Integrable Dynamical Systems near Regular Level Sets, preprint (2021)",
+        "url": "https://arxiv.org/pdf/2109.05727",
+        "locator": "Definition 1.2, Theorem 2.4 and Remark 2.5(ii) on the parameter dependence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The main gap is passing from obstructions for analytic families of integrals to obstructions for individual smooth perturbations."
 }

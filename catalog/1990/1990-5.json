@@ -1,7 +1,7 @@
 {
   "id": "1990-5",
   "title": "Topology controlled by total absolute curvature",
-  "statement": "Identify which invariants of Euclidean submanifolds total absolute curvature bounds and when bounded curvature allows infinitely many homotopy types.",
+  "statement": "Which invariants of a Euclidean submanifold are bounded by the volume of its tangent-plane graph in the Grassmann bundle? Investigate relation lengths and the dimensions and codimensions allowing infinitely many homotopy types.",
   "topics": [
     "differential geometry",
     "topology"
@@ -12,18 +12,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Arnold notes bounds on Betti sums and Morse numbers. He presents the behavior of relation lengths and the dimensions admitting infinitely many homotopy types as tentative."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Dranishnikov uses Arnold’s tangent-plane graph volume, distinguishes it from Chern–Lashof curvature and records the Morse bound. He constructs infinitely many pairwise nonhomeomorphic compact three-manifolds in ℝ⁴ with bounded graph volume and homology three-spheres in ℝ⁷. The stated conclusions concern homeomorphism. I did not verify a complete classification by homotopy type, dimensions or presentation lengths.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. N. Dranishnikov, An infinite family of manifolds with bounded total curvature, Proc. Amer. Math. Soc. 128 (2000), 255–260, online 1999",
+        "url": "https://doi.org/10.1090/S0002-9939-99-04958-8",
+        "locator": "§1, comparison with Morse number, Theorems 1–2 and §2, Seifert examples."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The precise curvature definition matters because the graph volume also detects the scale of the immersion."
 }

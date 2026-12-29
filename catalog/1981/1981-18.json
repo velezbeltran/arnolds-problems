@@ -24,14 +24,25 @@
     "note": "Khesin reports Kozlovskii’s construction of a steady Euler flow in a ball giving exponential magnetic energy growth even with diffusion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Khesin reports an affirmative answer for a ball, including a steady Euler flow with nonzero diffusion, but attributes the latter to a private communication in 2000. I found no public proof by Kozlovskiĭ and date the report by the 2004 English edition (2005 printing). A 2026 preprint independently treats smooth bounded domains including balls with time-dependent Sobolev velocities. That result does not verify the stronger steady Euler attribution.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "B. A. Khesin, comment on 1981-18 in V. I. Arnold (ed.), Arnold’s Problems, Springer–PHASIS, English edition (2005 printing)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Printed pp. 404–405, ideal case and dissipative example, reference [5] marked private communication."
+      },
+      {
+        "citation": "G. Del Nin, D. Faraco, S. Lindberg and F. Mengual, Turbulent Dynamos on Bounded Domains and Their Generalization to the Geometric Transport Equation, arXiv preprint (2026)",
+        "url": "https://arxiv.org/pdf/2605.20451",
+        "locator": "Abstract, bounded-domain result and regularity of velocity and magnetic field."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An independent check of the steady construction would clarify which boundary conditions and regularity yield exponential growth."
 }

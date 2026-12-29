@@ -1,7 +1,7 @@
 {
   "id": "1999-13",
   "title": "Coxeter numbers and oscillatory integrals",
-  "statement": "Construct oscillatory integral models for F₄, G₂, H₃, H₄ and dihedral groups extending the relation between the singularity index and Coxeter number.",
+  "statement": "Construct oscillatory integral theories for F₄, G₂, H₃, H₄ and I₂(p), seeking an analogue of β = 1/2 − 1/N for Coxeter number N and the singularity index defined by decay uniform under small deformations.",
   "topics": [
     "asymptotic analysis",
     "reflection groups"
@@ -10,18 +10,24 @@
     "page": 130,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The formula β = 1/2 − 1/N is stated for simple and boundary singularities. The five requested families are presented as extensions to be constructed."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s stationary-phase paper gives the Coxeter-number formula for ADE. Searches for deformation-uniform oscillatory estimates, folded diagrams and H₃, H₄ or dihedral singularities located reflection-group correspondences in contact geometry but no verified phase construction with the stated uniform bound for the requested list.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Remarks on the stationary phase method and Coxeter numbers, Russian Mathematical Surveys 28(5) (1973), 19–48",
+        "url": "https://www.mathnet.ru/eng/rm4950",
+        "locator": "Theorem 3.1.9, discussion of Coxeter numbers and calculation on pp. 43–44 for the known families."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Matching one numerical exponent does not identify a natural phase family or control its small deformations."
 }

@@ -20,14 +20,20 @@
     "note": "Arnold proves the congruence by inverting the factorial modulo the prime power but gives no earlier elementary reference for it."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "I checked Granville’s historical survey and algorithm for binomial coefficients modulo prime powers and searched for an elementary polynomial representation with invertible factorial. I could not locate the requested popular exposition of the degree-k statement for k < p modulo pᵖ. Arnold already supplies the congruence argument on p. 533.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Granville, Arithmetic Properties of Binomial Coefficients I: Binomial Coefficients modulo prime powers, Canadian Mathematical Society Conference Proceedings 20 (1997), 253–275, electronic edition",
+        "url": "https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/binomial.html",
+        "locator": "Introduction and section on binomial coefficients modulo prime powers, computational and historical context."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The remaining task is bibliographic. An elementary source must actually state the polynomial representation, beyond explaining modular division."
 }

@@ -21,14 +21,20 @@
     "note": "Davydov describes normal forms for generic first-order equations near folds and explains why pleated singularities require moduli."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Davydov and coauthors classify phase curves up to smooth orbital equivalence for generic first-order implicit systems in the plane. Their list includes a Whitney umbrella in the space of directions. This local classification leaves bifurcations of arbitrary families and higher-order equations outside its scope.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Davydov, G. Ishikawa, S. Izumiya and W.-Z. Sun, Generic singularities of implicit systems of first order differential equations on the plane, arXiv preprint (2003)",
+        "url": "https://arxiv.org/abs/math/0302134",
+        "locator": "Abstract, generic local classification and additional umbrella case."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The discriminant projection gives a way to track how branches of solutions join across a fold."
 }

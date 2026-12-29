@@ -9,18 +9,24 @@
     "page": 33,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks for axioms without defining the two convolutions or recording a result. There is no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold describes the full operation as the scalar product of gradients of lifted invariants on a Euclidean reflection representation. For the linearized operation he records an algebraic model using multiplication in the local algebra followed by the Euler derivation plus 2/h times the identity. This describes the operation in the singularity correspondence. I found no intrinsic axioms characterizing both operations in general.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Mathematical Methods of Classical Mechanics, 2nd ed., Springer (1989)",
+        "url": "https://www.ceremade.dauphine.fr/~fejoz/Enseignement/ds2021/Arnold_1989_MMCM.pdf",
+        "locator": "Appendix 16, paragraph defining convolution of invariants and the immediately following Theorem (1979)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The linearized product gives a concrete test for any proposed axioms for the full operation."
 }

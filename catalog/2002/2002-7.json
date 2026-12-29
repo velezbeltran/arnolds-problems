@@ -1,7 +1,7 @@
 {
   "id": "2002-7",
   "title": "Dirichlet minimizers under incompressible rearrangement",
-  "statement": "Describe singularities of minimizers of Dirichlet energy among area-preserving rearrangements of a generic initial function, even on a disk.",
+  "statement": "For a generic smooth function on a Riemannian surface, study minimization of Dirichlet energy under area-preserving diffeomorphisms. On the disk, describe the singularities at the ends of the proposed crease when a saddle separates two maxima.",
   "topics": [
     "calculus of variations",
     "fluid dynamics"
@@ -25,14 +25,25 @@
     "note": "Arnold identifies the same Euler equations in a hydrodynamic variational problem, without classifying the generic endpoint singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Moffatt and Dormy describe Y-shaped current-sheet ends in two-dimensional magnetic relaxation. Chen, Yeates and Russell numerically observe a saddle collapsing to a line in Dirichlet seminorm minimization and report the general collapse assertion as a conjecture. Neither establishes a generic endpoint classification for minimizing limits of area-preserving rearrangements. Smooth diffeomorphic images themselves remain smooth.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "K. Moffatt and E. Dormy, Self-Exciting Fluid Dynamos, Cambridge University Press (2019)",
+        "url": "https://doi.org/10.1017/9781107588691.020",
+        "locator": "Chapter 16, pp. 441–462, summary on saddle points and Y-type ends of current sheets."
+      },
+      {
+        "citation": "L. Chen, A. R. Yeates and A. J. B. Russell, Optimal unstirred state of a passive scalar, J. Fluid Mech. 911 (2021), A30",
+        "url": "https://doi.org/10.1017/jfm.2020.1154",
+        "locator": "§1 on Linardatos and the collapse conjecture, numerical T = 3 example of saddle collapse."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The two-peak disk example tests which relaxation of the smooth orbit permits an extremal with a gradient jump."
 }

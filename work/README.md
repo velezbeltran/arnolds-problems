@@ -1,9 +1,13 @@
 # Research notes and proof attempts
 
+**[Read the ten manuscripts](../README.md#research-manuscripts) · [Review findings and limitations](RESEARCH.md)**
+
 Use one directory per catalog ID when there is work to save. Create only the files you need.
 
 | Path under `work/ID/` | Purpose |
 | --- | --- |
+| `paper.pdf` | Readable draft linked from the repository README |
+| `paper.tex` | Standalone LaTeX source for the draft. [Build instructions](RESEARCH.md#reproducing-the-work) |
 | `literature.md` | Queries, dates, relevant passages, terminology and excluded near-matches |
 | `attempts/` | Dated arguments, counterexamples, failed approaches and remaining gaps |
 | `experiments/` | Reproducible code, dependencies, seeds, commands and small outputs |

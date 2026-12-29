@@ -21,14 +21,20 @@
     "note": "Sevryuk recounts the classification of hyperbolic simplex groups through dimension four without giving the requested singularity applications."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches combining Lannér diagrams, vanishing cycles and hyperbolic Coxeter groups located the geometric classification. I could not verify an application using these compact simplex diagrams specifically. The broader use of hyperbolic reflection groups in singularity theory does not identify these diagrams.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G. Heckman, Coxeter Groups, lecture notes (2018)",
+        "url": "https://www.math.ru.nl/~heckman/CoxeterGroups.pdf",
+        "locator": "§5.3, p. 108, distinction between Lannér and Koszul diagrams."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The compact simplex condition can help screen proposed analogies with Coxeter diagrams of vanishing cycles."
 }

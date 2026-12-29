@@ -1,0 +1,2430 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\tv}{d_{\rm TV}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\rank}{\operatorname{rank}}
+\DeclareMathOperator{\gcdop}{gcd}
+\newcommand{\z}{\zeta(2)}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\one}{\mathbf1}
+\newcommand{\ZZ}{\widehat{\Z}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\T}{^{\mathsf T}}
+\title{Cycles of block permutations at a fixed total size\\
+\large Arithmetic oscillation and the Young diagrams in Arnold's Problem 2002-8}
+\author{Research draft for the Arnold's Problems catalog}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Candidate proof and partial results.}
+\href{../../catalog/2002/2002-8.json}{\texttt{catalog/2002/2002-8.json}}.
+The question appears on p.~144 of \cite{Arnold}. The unsigned note and
+V.~I.~Arnold's comment are both on p.~626. No priority claim
+is intended.
+
+\section*{Answer and scope}
+Choose uniformly among ordered positive compositions of the integer
+$n$. Move the blocks to the prescribed order without changing their
+internal order. A permutation is \emph{cyclic} here if it is conjugate
+to a rotation of the $n$ positions, so all its cycles have the same
+length. It is \emph{transitive} if it has a single cycle. Write $C_n$
+and $T_n$ for the corresponding probabilities.
+
+\paragraph{Three reversed blocks.}
+The answer to the two numerical questions is
+\[
+ C_n=\frac1{\z}\sum_{d\mid n}\frac1{d^2}
+      +O\!\left(\frac{\log^2(2n)}n\right),\qquad
+ T_n=\frac1{\z}+O\!\left(\frac{\log(2n)}n\right).
+\]
+Thus the cyclic proportion has no limit. Along primes it tends to
+$6/\pi^2$, and along factorials to one. Corollary~\ref{cor:clusters}
+gives all intermediate accumulation intervals. The transitive limit
+is due to Pak and Redlich \cite{PR}. The moving divisor sum already
+follows, up to $o(1)$, from the fixed-height law \cite{Wolfe,Bay}.
+We give exact finite counts and uniform errors.
+
+\paragraph{Young diagrams.}
+Divide the sorted cycle lengths by $n$. For three reversed blocks the
+limit is a rectangle of $d$ equal rows with probability
+$1/(\z d^2)$. Exact equality of the rows still depends on $d\mid n$.
+Section 3 also gives a correction to a mean shape statistic. Section 5
+determines the limiting laws along subsequences for direct sums of
+patterns of inversion rank at most two.
+
+\paragraph{More blocks.}
+For each irreducible order of rank at least four, the probabilities
+and normalized row law admit pointwise asymptotics depending on
+residues of $n$. Theorem~\ref{thm:main} states the general result.
+The proof transfers counts on full-dimensional grids to a single
+total by Rauzy induction and an incidence estimate. For every full
+reversal with $k\ge4$ blocks, neither probability nor the normalized
+law converges along unrestricted totals. For example four reversed
+blocks give
+\[
+ T_n=\frac{40}{\pi^4}\left(1+\frac{(-1)^n}{5}\right)
+ \prod_{p>2\ {\rm prime}}
+ \frac{1-p^{-3}\ind_{p\mid n}}{1-p^{-4}}+o(1).
+\]
+Section~\ref{sec:applications} treats reversals and direct sums,
+and specifies the limits of the conclusions.
+
+\clearpage
+\section{Three reversed blocks}
+The input is a word of adjacent blocks with lengths $a,b,c>0$,
+$a+b+c=n$. The output lists the third, second and first blocks,
+each in its original internal order. We map an old position to its new
+one. The inverse convention has identical cycle lengths. In general we
+sample decompositions, so coincident permutations from distinct
+decompositions retain their multiplicities.
+
+We call a permutation \emph{cyclic} if it is conjugate to addition of
+some constant on $\Z/n\Z$. Equivalently all rows in its cycle-length
+partition have the same length. Indeed addition of $h$ for $h\mid n$
+gives $h$ cycles of length $n/h$, and equal cycle type characterizes
+conjugacy by matching and aligning cycles. \emph{Transitive} means one row.
+Literal translation in the prescribed labels would give a different test.
+For example the shifts on the first two blocks differ by $a+b$, strictly
+between $0$ and $n$, so no positive three-block reversal passes that test.
+The conjugacy convention agrees with the comparison to $(n-1)!$ transitive
+permutations in the comment.
+
+Put $B_n=\binom{n-1}{2}$. Write $H$ for the number of rows, $W$ for the
+longest, $T_n=\Prob(H=1)$ and $C_n=\Prob(HW=n)$. Let $\varphi$ be Euler's
+totient with $\varphi(1)=1$, and $\Phi(x)=\sum_{1\le j\le x}\varphi(j)$.
+Wolfe's 2010 abstract \cite[p.~4]{Wolfe} announces the residue-class
+description, a finite probability formula and the fixed-height limit.
+For proofs of the structure and limiting law see Baygoushev
+\cite[Theorems 1, 3 and 4 and Corollary 1]{Bay}.
+The transitive criterion appeared in
+\cite[Lemma 1]{PR}.
+
+\begin{lemma}\label{lem:return}
+Set $h=\gcd(a+b,b+c)$ and write $n=qh+r$ with $0\le r<h$.
+The cycles are the residue classes modulo $h$ in the position interval.
+There are $r$ rows of length $q+1$ and $h-r$ rows of length $q$.
+\end{lemma}
+\begin{proof}
+We specialize the induced-rotation construction in
+\cite[\S3, p.~5]{ABMP}. Use positions $[0,n)\cap\Z$. On the larger circle of $n+b$ positions
+rotate by $b+c$. Its first return to $[0,n)$ has shifts
+$b+c,c-a,-a-b$ on the respective blocks. Indeed the middle block first
+lands in $[n,n+b)$, then in $[c,c+b)$, while both outer blocks return
+in one step. These shifts give exactly the required permutation.
+The rotation cycles are residue classes modulo
+$\gcd(n+b,b+c)=h$. Each meets $[0,n)$ since $h<n$. First return
+deletes the outside points in each cycle without splitting it.
+Counting the retained positions gives the lengths.
+\end{proof}
+
+\begin{theorem}\label{thm:count}
+For $1\le h<n$ write $N_n(h)=B_n\Prob(H=h)$. Then
+\begin{align}
+ N_n(h)&=\Phi(n/h)-2\ind_{h\mid n}\varphi(n/h),\label{eq:exact}\\
+ B_n T_n&=\Phi(n)-2\varphi(n),\qquad
+ B_n C_n=\sum_{q\mid n}\Phi(q)-2n+1.\label{eq:totals}
+\end{align}
+Here and below terms multiplied by a false indicator are omitted.
+For $n\ge3$ the following estimates hold uniformly:
+\begin{align}
+ \Prob(H=h)&=\frac{1}{\z h^2}
+   +O\!\left(\frac{\log(2n/h)}{nh}\right) \qquad (1\le h<n),\label{eq:uniform}\\
+ T_n&=\frac1{\z}+O\!\left(\frac{\log n}{n}\right),\qquad
+ C_n=\frac{\sigma_{-2}(n)}{\z}
+ +O\!\left(\frac{\sigma_{-1}(n)\log n}{n}\right),\label{eq:asympt}
+\end{align}
+where $\sigma_s(n)=\sum_{j\mid n} j^s$.
+\end{theorem}
+\begin{proof}
+The bijection $(a,b,c)\mapsto(n-a,n-c)$ gives an ordered pair in
+$[1,n-1]^2$ with sum strictly greater than $n$. To count gcd $h$, divide
+both coordinates by $h$ and retain coprime pairs. In the square of side
+$m=\lfloor(n-1)/h\rfloor$ there are $2\Phi(m)-1$ such pairs, by counting
+along the two sides for each maximum, with $(1,1)$ counted once.
+Of these, $\Phi(m)-1$ have sum at most $m$ by counting along diagonals.
+If $h\nmid n$ this is the entire exclusion. Otherwise the diagonal of
+sum $m+1=n/h$ must also be deleted, at a cost of $\varphi(m+1)$.
+This gives \eqref{eq:exact}. By Lemma~\ref{lem:return} cyclicity means
+$h\mid n$. Summing over $q=n/h>1$ and using
+$\sum_{q\mid n}\varphi(q)=n$ proves \eqref{eq:totals}.
+The latter identity counts residues by their additive orders.
+
+For completeness, inclusion-exclusion with the M\"obius function $\mu$
+gives, for $x\ge1$,
+\[
+ 2\Phi(x)-1=\sum_{d\le x}\mu(d)\lfloor x/d\rfloor^2
+ =\frac{x^2}{\z}+O(x\log(2x)).
+\]
+Indeed the absolute floor error is at most $2x\sum_{d\le x}d^{-1}$
+and the tail of the absolutely converging inverse zeta series costs
+$O(x)$. Apply this estimate to \eqref{eq:exact}, using
+$\varphi(q)\le q$ and $B_n=n^2/2+O(n)$.
+The pointwise estimate at $h=1$ and the sum over $h\mid n$ give
+\eqref{eq:asympt}, since the missing term $h=n$ is $O(n^{-2})$.
+\end{proof}
+
+At $n=11$ the counts are $22$ and $22$ out of $45$, agreeing with
+\cite[p.~626]{Arnold}. At $n=12$ they are $38$ and $48$ out of $55$.
+The strict diagonal cut is significant at small sizes.
+
+\paragraph{Earlier results.}
+Pak and Redlich's Main Theorem \cite{PR} states the limit for $T_n$.
+Their erratum \cite{Err} proposes a M\"obius estimate. In its displayed
+floor case $n=5,k=3$ gives $2/30<1/9$, so a blanket positive sign for
+the error cannot be used. Also a truncated M\"obius sum needs a tail
+when compared to an infinite Euler product. Our count uses the strict
+triangle above and absolute errors.
+Baygoushev \cite[Corollary 1]{Bay} already gives the limit
+$1/(\z h^2)$ for each fixed $h$. These limits sum to one, so they imply
+total variation convergence by truncation to a fixed finite set.
+In particular the main term for $C_n$ with an $o(1)$ error already
+follows by testing this convergence on the moving set of divisors of $n$.
+
+\section{What converges at a fixed size?}
+Write $D$ for a random positive integer with
+$\Prob(D=h)=1/(\z h^2)$. Equation~\eqref{eq:uniform} and the tail at $n$
+give
+\begin{equation}\label{eq:tv}
+ \tv(H,D)=O(\log^2(2n)/n),\qquad
+ \Prob(H=h)\ll h^{-2}.
+\end{equation}
+For the second assertion use $N_n(h)\le(n/h)^2$.
+In particular an exact random partition can be approximated to this
+total variation accuracy by drawing $D$ and splitting $n$ into $D$
+parts as equally as possible, with any fallback partition for $D>n$.
+This follows by applying the same deterministic map to both laws.
+
+\begin{corollary}\label{cor:clusters}
+The set of subsequential limits of $C_n$ is
+\[
+ \frac{1}{\z}\left(
+ [1,\pi^2/9]\ \cup\ [10/9,\pi^2/8]\ \cup\ [5/4,\pi^2/6]
+ \right).
+\]
+The primes yield the minimum, and factorials yield the maximum.
+The limiting frequency of counterexamples to rotation equivalence
+thus depends on which totals are used.
+\end{corollary}
+\begin{proof}
+The endpoints follow directly from \eqref{eq:asympt} and convergence of
+$\sum d^{-2}$. For the full description use Sanna's result
+\cite[Theorem 1.1, example $r=2$]{Sanna} for the closure of the values
+of $\sigma_{-2}$. Every value at a fixed $m$ can be approached along
+$mp$ with primes $p\to\infty$ coprime to $m$. Thus the closure equals
+the accumulation set along unbounded indices.
+\end{proof}
+
+The arithmetic of the full partition is visible at unit scale.
+Let $R=n\bmod H$ be the number of rows strictly longer than
+$\lfloor n/H\rfloor$. A coherent system of residues is a choice
+$0\le r_h<h$ for each $h$, with $r_j\equiv r_h\pmod h$ whenever $h\mid j$.
+\begin{proposition}\label{prop:res}
+The subsequential laws of $(H,R)$ are exactly
+$(D,r_D)$ for coherent systems $(r_h)$. Along a sequence of totals
+tending to infinity, convergence in law of this pair is equivalent to
+eventual constancy modulo every fixed integer. Convergence then holds
+in total variation.
+\end{proposition}
+\begin{proof}
+Each $h$ has positive limiting mass. For each $s<h$, the probability
+of $(h,s)$ is either zero or $\Prob(H=h)$, forcing stabilization if it
+converges. Conversely truncate at a fixed height and use \eqref{eq:tv}.
+To realize a prescribed system, at stage $m$ choose a larger total in
+its class modulo $\operatorname{lcm}(1,\ldots,m)$.
+\end{proof}
+For normalized rows let $X_n$ be the nonincreasing list of cycle
+lengths divided by $n$, padded by zeros, and let $u_h$ consist of $h$
+copies of $1/h$ followed by zeros. Couple $H$ and $D$ by matching
+the common mass at every integer. Then
+\[
+ \E\|X_n-u_D\|_1\le 2\tv(H,D)+\E H/n
+ =O(\log^2(2n)/n).
+\]
+Indeed each matched row differs by at most $1/n$ and the unmatched
+distance is at most two. The normalized limit therefore lives on
+rectangles, even along primes for which all diagrams with more than
+one row fail to be exactly rectangular.
+
+\paragraph{Mixing totals.}
+Both $N^{-1}\sum_{3\le n\le N} C_n$ and
+$\sum_{3\le n\le N} B_n C_n/\sum_{3\le n\le N} B_n$ tend to
+$\zeta(3)/\z$. In each average the weight of multiples of any fixed
+$d$ tends to $1/d$, by summing a constant or a quadratic polynomial.
+Truncate the divisor series using its summable majorant $d^{-2}$.
+The ratio to the mixed transitive probability is thus $\zeta(3)$,
+as in Zorich's presentation of the grouped interval-exchange counts
+\cite{Z11,Z12}. A cumulative ratio does not imply a pointwise limit.
+
+\paragraph{The comparison in the comment.}
+For a uniformly random permutation of $n$ letters, the cyclic probability
+is $\sum_{h\mid n} ((n/h)^h h!)^{-1}$. Indeed a listing of letters split
+into equal cycles counts each permutation $(n/h)^h h!$ times. The term
+$h=1$ is $1/n$ and the others sum to at most
+$n^{-2}\sum_{h\ge2}h^2/h!$. This proves the comparison suggested
+in \cite[p.~626]{Arnold}.
+
+
+\section{The contribution of tall diagrams}
+The fixed-height probabilities do not suffice for unbounded observables.
+For example each integer $n/2<h<n$ occurs exactly once, since the only
+eligible primitive pair is $(1,1)$. The following calculation uses
+the definitions in \cite[p.~4]{Bay}. The comparison below refers
+specifically to the linked author's copy.
+
+\begin{theorem}\label{thm:ratio}
+The mean vertical asymmetry of the three-block diagram satisfies
+\[
+ \E\frac{H}{W}
+ = \sum_{m=1}^{\infty}\frac{\Phi(m)}{m+1}
+  \left(\frac1{m^2}-\frac1{(m+1)^2}\right)
+  + O\!\left(\frac{\log(2n)}{n}\right).
+\]
+The constant exceeds $0.614$ and so differs from the entry
+$1/\z$ in \cite[Theorem 5, Table 1, p.~8]{Bay}.
+\end{theorem}
+\begin{proof}
+Let $g(t)=t\Phi(m)/(m+1)$ on $1/(m+1)<t\le1/m$.
+Away from reciprocal integers, at $t=h/n$ this is exactly
+$N_n(h)h/(n\lceil n/h\rceil)$ by \eqref{eq:exact}.
+At $t=1/m$ with $m>1$ the actual expression is
+$(\Phi(m)-2\varphi(m))/m^2$, which differs by at most $3/m$.
+The same bound holds for $m=1$ with actual expression zero.
+All endpoint discrepancies therefore sum to $O(\log(2n))$.
+
+We have $0\le g\le1$. On each piece the variation is at most $1/m$,
+and across the adjacent break at $1/(m+1)$ the jump is at most $2/m$,
+by $\Phi(m)\le m^2$ and $\varphi(m+1)\le m+1$.
+Hence the variation on $[1/n,1]$ is $O(\log(2n))$. On each mesh
+interval the integral differs from its right endpoint approximation
+by at most the interval length times its variation. The first interval
+costs at most $1/n$. Thus the expectation is
+$2\int_0^1g(t)\dd t+O(\log(2n)/n)$, since $n^2/B_n=2+O(1/n)$.
+Integration gives the asserted sum. For a rational check the first
+twelve values of $\Phi(m)$ are
+\[
+ 1,2,4,6,10,12,18,22,28,32,42,46 .
+\]
+The corresponding terms multiplied by $10^4$ and rounded down are
+\[
+ 3750,925,486,270,203,126,107,80,65,50,46,36.
+\]
+Their sum is $6144$. Yet $\z>\sum_{j=1}^5j^{-2}+1/6>1.63$,
+so $1/\z<0.614$.
+\end{proof}
+
+\begin{proposition}\label{prop:mom}
+With Euler's constant $\gamma$, one has
+\begin{align*}
+ \E H&=\frac{\log n+2\gamma-1/2}{\z}
+          -\frac{\zeta'(2)}{\zeta(2)^2}+O(n^{-1/2}),\\
+ \lim_{n\to\infty}\frac{\E H^s}{n^{s-1}}
+       &=\frac{2\zeta(s)}{(s+1)\zeta(s+1)} \qquad(s>1).
+\end{align*}
+Also $\E W=n\zeta(3)/\z+O(\log(2n))$,
+$\E(W/H)=n\zeta(4)/\z+O(\log(2n))$ and
+$\E(n/(HW))=1+O(\log(2n)/n)$.
+\end{proposition}
+\begin{proof}
+Extend \eqref{eq:exact} to $h=n$ by adding $\ind_{h=n}$ on the right.
+For $s>1$ write $B_n\E H^s/n^{s+1}$ as
+$n^{-1}\sum_{h\le n}(h/n)^s N_n(h)$. The divisor and endpoint
+corrections here cost $O(n^{-1}(1+\sum_{j\le n}j^{1-s}))=o(1)$.
+Expanding $\Phi$ leaves
+\[
+ \sum_{m\le n}\varphi(m)\frac1n\sum_{h\le n/m}(h/n)^s
+   \ \longrightarrow\
+ \frac{1}{s+1}\sum_{m\ge1}\frac{\varphi(m)}{m^{s+1}} .
+\]
+The $m$th term is bounded by $m^{-s}$, and the limit uses ordinary
+Riemann sums. Multiplying the Dirichlet series by $\zeta(s+1)$
+and grouping divisors yields $\zeta(s)$.
+
+For the critical first moment put $\tau(m)=\sum_{d\mid m}1$.
+Counting pairs $ab\le x$ on either side of $\lfloor\sqrt x\rfloor$
+gives
+\[
+ \sum_{m\le x}\tau(m)
+ =2\sum_{a\le\sqrt x}\lfloor x/a\rfloor-\lfloor\sqrt x\rfloor^2
+ = x\log x+(2\gamma-1)x+O(\sqrt x),
+\]
+using $\sum_{j\le u}1/j=\log u+\gamma+O(1/u)$ by integral comparison.
+Partial summation gives
+$S(x)=\sum_{m\le x}m\tau(m)
+=x^2(\log x+2\gamma-1/2)/2+O(x^{3/2})$.
+Inserting $\varphi(k)=\sum_{ja=k}\mu(j)a$ shows
+\[
+ \sum_{h\le n}h\Phi(n/h)=\sum_{j\le n}\mu(j)S(n/j).
+\]
+The remainders sum to $O(n^{3/2})$ and extending the main series
+to infinity costs $O(n\log(2n))$. Absolute differentiation gives
+$\sum_j\mu(j)\log(j)/j^2=\zeta'(2)/\zeta(2)^2$.
+The divisor and endpoint corrections to the unnormalized sum cost
+$O(n\tau(n))=O(n^{3/2})$. Dividing by $B_n$ proves the expansion.
+Finally use $0\le W-n/H<1$ in \eqref{eq:uniform} to average
+$W$ and $W/H$. The density lies between $1-H/n$ and one.
+\end{proof}
+
+\section{Short cycles in any prescribed order}
+Let $\pi(i)$ be the output position of block $i$, for a fixed permutation
+of $k$ letters. Let $a=(a_i)_{i=1}^k$ be a uniform positive composition
+with sum $n\ge k$. We always let constants depend on the fixed pattern.
+Write
+\[
+ \Omega_{ij}=\ind_{\pi(j)<\pi(i)}-\ind_{j<i},\qquad
+ t_i(a)=(\Omega a)_i,\qquad r=\rank_{\R}\Omega.
+\]
+The skew matrix $\Omega$ records inversions. Its row $i$ gives the
+displacement of an old position in block $i$, by subtracting the two
+prefix lengths. The inversion graph joins $i$ to $j$ if
+$\Omega_{ij}\ne0$. A vertex in no inversion is called isolated.
+Every such block is fixed pointwise.
+
+\begin{theorem}\label{thm:short}
+Suppose $\pi$ is nonidentity. Let $M$ be the shortest cycle length on
+the union of the nonisolated blocks, and $K$ the number of cycles there.
+For $1\le L\le n$,
+\[
+ \Prob(M\le L)\ll_k
+ \begin{cases}
+ L^{r-1}/n,& r\ge4\text{ or }\mathbf1\notin\operatorname{im}\Omega,\\
+ L\tau(n)/n,& r=2,\ \mathbf1\in\operatorname{im}\Omega .
+ \end{cases}
+\]
+Here $\mathbf1$ is the all-ones vector. In particular
+$\E K\ll_k n^{1-1/(r-1)}$ for $r\ge4$, and
+$\E K\ll_k(1+\log n)\tau(n)$ for $r=2$, with the factor
+$\tau(n)$ dispensable when $\mathbf1\notin\operatorname{im}\Omega$.
+\end{theorem}
+\begin{proof}
+A cycle with visit counts $b_i$ satisfies $b^{\mathsf T}\Omega a=0$.
+We first check that $w=\Omega b$ cannot vanish for a cycle on nonisolated
+blocks. If it vanished, then
+\[
+ 0=\sum_i i b_i(\Omega b)_i
+   =\sum_{i<j,\ \pi(i)>\pi(j)}(i-j)b_i b_j ,
+\]
+so the support of $b$ would contain no inversion. At any vertex
+outside the support, inversions with the support can then occur on
+only one side. Indeed inversions with a smaller and a larger
+support vertex would make that pair an inversion too. Hence all
+nonzero contributions to $(\Omega b)_i$ there have the same sign.
+Vanishing therefore forces the whole support to be isolated.
+
+Divide $w$ by the gcd of its entries and keep the notation $w$ for the
+primitive vector. Its entries have both signs since $w\cdot a=0$,
+and $\|w\|_\infty\le L$ for a short cycle. Set
+$B=\max_i w_i-\min_i w_i$, $g=\gcd_{i,j}|w_i-w_j|$.
+All entries share a residue coprime to $g$, so $g\mid n$.
+If $\mathbf1\notin\operatorname{im}\Omega$, there exists an integer
+vector $v$ annihilating the image with $\sum v_i\ne0$, by rational
+row reduction. Hence $g\mid\sum v_i$, bounding $g$ independently of $n$.
+
+For fixed primitive $w$ the probability of $w\cdot a=0$ is
+$O_k(g/(nB))$. To see this eliminate a coordinate corresponding to the
+minimum entry with $\sum a_i=n$, leaving the coefficient $B$ at a
+maximum. The other $k-2$ entries must solve a linear congruence
+modulo $B/g$ after division by $g$. Their coefficients together with
+the modulus have gcd one. A complete box of residues thus has fraction
+$g/B$ of solutions. Covering $[1,n]^{k-2}$ by these boxes costs only a
+constant factor since $B/g\le2n$. For $k=2$ the modulus is one and
+the empty choice is counted once. The two missing coordinates are then
+determined uniquely. Divide by $\binom{n-1}{k-1}\gg_k n^{k-1}$.
+
+In a dyadic shell $U\le B<2U$, choose $r$ coordinates injective
+on the image subspace. Each coordinate has absolute value below $2U$.
+For given $g\le 2U$ there are $O_k(U^r/g^{r-1})$ choices as all
+selected coordinates agree modulo $g$. Summing the probability bound
+over this shell costs at most
+\[
+ O_k\!\left(\frac{U^{r-1}}{n}
+             \sum_{\substack{g\mid n\\g\le 2U}}g^{2-r}\right),
+\]
+where the sum can be restricted to bounded $g$ in the case above.
+Skew symmetry gives even rank, so for $r\ge4$ the sum is bounded
+absolutely. The shells through $B\le2L$ form a geometric sum.
+Finally $K\le n/M$. Sum the contribution of $2^j\le M<2^{j+1}$
+using the minimum of the displayed probability bound and one,
+splitting at $n^{1/(r-1)}$ for $r\ge4$. This yields the estimates.
+\end{proof}
+
+A pattern is reducible if a proper nonempty initial block segment is
+invariant as a set of blocks. Splitting at all such cuts gives a direct
+sum of irreducible patterns. These are the connected components of the
+inversion graph. Indeed if $i<j$ form an inversion, each intermediate
+vertex must be adjacent to at least one endpoint. Along paths this
+makes each component an interval, and the absence of cross inversions
+preserves their order.
+
+\begin{corollary}\label{cor:reducible}
+A reducible nonidentity pattern has zero transitive probability.
+Its cyclic probability vanishes identically if it has an isolated
+block. Otherwise, with $s\ge2$ components, this probability is
+\[
+ O_{k,\eps}\big(n^{-\eta+\eps}\big),\qquad
+ \eta=s-1,\qquad \eps>0.
+\]
+The identity has only rows of length one.
+\end{corollary}
+\begin{proof}
+An isolated block would force the common length to be one.
+Otherwise a common length $q$ divides each component total $m_j$ and
+$n$. There are at most $(n/q)^{s-1}$ choices of totals, and for a
+component with $k_j\ge2$ blocks Theorem~\ref{thm:short} at rank two and
+Theorem~\ref{thm:tight} below at higher rank bound the
+number of choices by
+\[
+ O_k\left(m_j^{k_j-1}\tau(m_j)\min(1,q/m_j)\right).
+\]
+Apart from $\tau$ this is increasing in $m_j$, so use $m_j\le n$.
+We have $\tau(n)\ll_\eps n^\eps$ since $a+1\le p^{a\eps}$ at every
+prime $p\ge 2^{1/\eps}$, with a bounded extra factor per remaining
+prime. Absorbing all divisor losses, including the sum over $q\mid n$,
+and dividing by $\binom{n-1}{k-1}$ gives the result since
+$q^{-1}\min(1,q/n)\le 1/n$ for each $j<s$.
+For $s$ rotations this exponent is sharp up to $n^\eps$ along $n=sp$
+with $p$ prime. Specifying all component totals to be $p$ costs
+probability $\asymp_k n^{1-s}$ and ensures $s$ cycles of length $p$.
+\end{proof}
+
+\section{Rank two and sums of rank-two patterns}
+In this section all input lengths remain positive and ordered.
+We use the same symbols for probabilities and heights for other
+patterns, identifying the pattern when needed.
+
+\begin{lemma}\label{lem:classes}
+Every nontrivial irreducible pattern of rank two is obtained by
+subdividing each of two or three reversed blocks into a run of blocks
+whose internal order is unchanged. Conversely each such pattern has
+rank two and is irreducible.
+\end{lemma}
+\begin{proof}
+This is the inversion-graph case of the skew-rank phenomenon in
+\cite[Theorem 3.3]{LY}. Here is an elementary argument including the
+small orders. Choose $i,j$ with $\Omega_{ij}=1$. Since the corresponding
+two rows span the row space, for $v_s=(\Omega_{is},\Omega_{js})$
+one has $\det(v_s,v_t)=\Omega_{st}$, by solving for row $s$ in those
+rows. Each $v_s$ is nonzero because the graph is connected.
+Its coordinates are $0,\pm1$. The only possible lines are the axes
+and the two diagonals, and the diagonals cannot both occur, as their
+determinant would have absolute value two.
+Parallel vectors give precisely the noninverted pairs. Thus the graph
+is complete bipartite or complete tripartite. Each part occupies
+consecutive input indices, since two vertices surrounding a vertex of
+another part would be inverted by transitivity of the output ordering.
+The parts are reversed as a whole. Conversely the inversion matrix
+of either basic reversal is of rank two and duplicating rows and
+corresponding columns preserves rank. Its graph is connected.
+\end{proof}
+
+\begin{theorem}\label{thm:weighted}
+In the irreducible, three-run case, let $a,b,c$ be the three run totals.
+The cycle description of Lemma~\ref{lem:return}, estimates
+\eqref{eq:uniform}--\eqref{eq:tv}, and all the subsequential and
+normalized limits of Section 2 continue to hold with constants depending
+only on $k$. In the two-run case the permutation is always cyclic,
+and, uniformly for $h\mid n$,
+\[
+ \Prob(H=h)=\frac{\varphi(n/h)}{n}
+       +O_k\!\left(\frac{\tau(n/h)}{n}\right).
+\]
+Other heights have zero probability. In particular the transitive
+probability in this case has lower limit zero and upper limit one.
+\end{theorem}
+\begin{proof}
+For fixed run sizes $s_1,\ldots,s_\ell$ summing to $k$, the probability
+of run totals $m_i\ge1$ with sum $n$ is
+\[
+ \frac{\prod_i\binom{m_i-1}{s_i-1}}{\binom{n-1}{k-1}}
+ = n^{1-\ell}\left(F(m/n)+O_k(1/n)\right),\qquad
+ F(x)=(k-1)!\prod_i\frac{x_i^{s_i-1}}{(s_i-1)!}.
+\]
+This follows by expanding fixed-degree polynomials, even when some
+totals are too small. The integral of $F$ in the first $\ell-1$
+coordinates of the simplex is one by summation and passage to the
+limit. Polynomial smoothness gives bounded first derivatives there.
+
+For three runs the variables $u=(n-a)/n$, $v=(n-c)/n$ give a triangle
+$0<u,v<1$, $u+v>1$, with Jacobian of absolute value one.
+The event $d\mid H$ restricts them to the grid of step $d/n$.
+The Riemann sum with cell weights $(d/n)^2$ has error $O_k(d/n)$,
+since boundary cells are contained in a strip of width $O(d/n)$ and on
+every other cell the oscillation is $O_k(d/n)$. Accounting also for
+the polynomial expansion gives
+$\Prob(d\mid H)=d^{-2}+O_k(1/(nd))$ for $d\le n$.
+Sum this equality with $d=hj$ and weights $\mu(j)$ up to $n/h$,
+using the absolute tail of $\sum\mu(j)/j^2$, to get
+\eqref{eq:uniform}. The grid count gives
+$\Prob(H=h)\ll_k h^{-2}$ as well. When mixing over totals with equal
+weight per composition, replace $B_n$ by $\binom{n-1}{k-1}$.
+Summing this polynomial over multiples of $d$ still gives limiting
+fraction $1/d$ for fixed $d$. The rest follows as before.
+
+For two runs the permutation rotates by a run total, and
+$H=\gcd(m_1,n)$. For $d\mid n$ the one-dimensional grid gives
+$\Prob(d\mid H)=1/d+O_k(1/n)$. Inverting over divisors of $n/h$
+gives the stated formula. Along primes the probability of one cycle is
+one. Along factorials the product
+$\varphi(n)/n=\prod_{p\mid n}(1-1/p)$ tends to zero because its reciprocal
+dominates the harmonic sum up to the largest initial segment of integers
+all of whose prime factors divide $n$. The error tends to zero as well.
+\end{proof}
+Thus the fixed-total transitivity conjecture of \cite[\S5.2]{PR},
+read literally for every fixed pattern, fails already for two exchanged
+blocks. Subdivision gives examples for every larger $k$ under
+composition sampling. Corollary~\ref{thm:parity} below gives
+counterexamples among irreducible full reversals as well.
+
+\paragraph{An irreducible two-run pattern.}
+Here it is useful to include a point $D=\infty$ for mass spreading into
+arbitrarily many short rows. We give $\N\cup\{\infty\}$ the topology
+in which finite integers are isolated and $h\to\infty$ has its usual
+meaning, and put $u_\infty=0$. Use coordinatewise convergence for
+normalized partitions, so the missing mass is allowed to escape to
+rows of vanishing relative size. Along any sequence one can pass to a
+subsequence along which divisibility by every fixed integer stabilizes
+and $\varphi(n)/n\to\rho$, by successive extractions and a diagonal
+choice. Write $e_p\in\{0,1,\ldots,\infty\}$ for the corresponding
+limiting prime exponents. For each $h$ with $\ord_p(h)\le e_p$ for
+all primes, the limiting mass at $h$ equals
+\[
+ \frac{\rho}{h}\prod_{\substack{p\mid h\\\ord_p(h)=e_p}}(1-1/p)^{-1}.
+\]
+Other finite masses vanish, and the remainder is assigned to infinity.
+Indeed this follows from Theorem~\ref{thm:weighted} by factoring
+$\varphi(n/h)/n$ relative to $\varphi(n)/n$. Convergence of the
+individual masses implies weak convergence on this compactification
+by truncating any continuous test function to its value at infinity
+outside a finite set. Since $u_h\to0$ coordinatewise, this also gives
+all subsequential laws of the normalized rows in the two-run case.
+For prescribed exponents the attainable $\rho$ fill
+$[0,\prod_{e_p>0}(1-1/p)]$. Necessity follows from finite partial
+products. At stage $j$, take primes $p\le j$ with exponents
+$\min(e_p,j)$, then multiply by distinct primes $>j$ until the
+ratio first lies at or below $\max(\rho,1/j)$. The divergent product
+argument ensures termination, with overshoot at most $1/j$. Include
+one extra fresh prime above $j$ to ensure growth. This changes the
+ratio by at most $1/j$ and leaves all limiting exponents as prescribed.
+
+\subsection{The joint law for several components}\label{sec:joint}
+Suppose there are at least two irreducible components, each either a
+singleton or of rank two. Write $J$ for the set of nonsingleton
+components. Let $s_j$ be the number of blocks in component $j$, including
+$s_j=1$ for singletons. The component proportions are the component
+totals divided by $n$. Define $D_j^{(n)}$ for $j\in J$ to be the number
+of cycles in that component and $R_j^{(n)}$ its total modulo $D_j^{(n)}$.
+For rotations this remainder is zero.
+
+\begin{theorem}\label{thm:sum}
+Pass to any sequence of totals whose residues stabilize modulo every
+fixed integer, denoting the resulting coherent system by $(r_h)$.
+The following sampling rule gives the limiting joint law of the
+component proportions and the pairs $(D_j^{(n)},R_j^{(n)})$.
+\begin{enumerate}
+\item Take $X$ uniform on the simplex $\{x_i\ge0,\ \sum x_i=1\}$
+in $k$ coordinates. Sum within each component to give proportions
+$P_j$.
+\item Independently take a coherent system of random residues $A_i$
+for the blocks. Modulo every $m$, the vector $A$ is uniform subject
+to $\sum A_i=r_m\bmod m$. Equivalently choose the first $k-1$ systems
+independently and uniformly, determining the last by subtraction.
+\item For two runs take the pair of run sums of $A$. For three runs
+take the pair of consecutive two-run sums. Set $D_j$ equal to the gcd
+of the pair in the sense that $h\mid D_j$ exactly when both entries
+vanish modulo $h$. The resulting integers are finite almost surely.
+Take $R_j$ to be the residue of the component total modulo $D_j$.
+\end{enumerate}
+The normalized partition converges coordinatewise in law to the sorted
+union of the rows $P_j u_{D_j}$ for $j\in J$. Missing mass equals the
+sum of singleton proportions. Without singletons the convergence
+also holds in law in $\ell^1$.
+
+The limiting counts are independent with the law of $D$ in
+\eqref{eq:tv} if there is any singleton or any three-run component.
+If all components have two runs, the dependence is specified by
+\begin{equation}\label{eq:depend}
+ \Prob(h_j\mid D_j\text{ for all }j)
+ =\frac{g\ind_{r_g=0}}{\prod_j h_j^2},
+ \qquad g=\gcd_j h_j .
+\end{equation}
+Consequently in this last case even the normalized partition has
+no full-sequence limiting law.
+\end{theorem}
+\begin{proof}
+For any fixed $m$ eliminate $a_k$ by the total and take a Riemann
+sum on the simplex of the other $k-1$ coordinates. Each prescribed
+residue vector for them gives a grid of spacing $m/n$ converging to the
+same normalized volume, with asymptotic probability $m^{1-k}$.
+This proves joint convergence of all fixed residue data and the
+proportions, with independence. The coherent residues can be built
+by uniform lifts from modulus $l!$ to $(l+1)!$, for $l=1,2,\ldots$.
+
+On a proper component all residues are independent uniform before
+taking sums. The two linear forms in each test have a minor of
+determinant $\pm1$ on two block variables. Their simultaneous
+vanishing modulo $h$ has probability $h^{-2}$. The probability that
+there is a simultaneous divisor greater than $B$ is at most
+$\sum_{h>B}h^{-2}$, so almost surely there is a largest one, divisible
+by all the others by closure under least common multiples.
+For the finite-$n$ law the analogous probability is $O_k(1/B)$
+uniformly. Indeed, use one external block to absorb the total,
+choose the other $k-3$ free entries in at most $n^{k-3}$ ways and
+the two pivot variables in at most $(2n/h)^2$ ways for $h\le n$.
+This proves tightness and justifies replacing all gcds and remainders
+by the tests up to $B$ and then letting $B\to\infty$.
+The gcd law follows by M\"obius inversion. Conditional on bounded
+counts the row errors after normalization are at most $1/n$ per
+nonsingleton row relative to equal subdivision of the actual component
+proportions. Sorting finitely many rows is continuous and inserting
+rows of length $1/n$ only changes coordinates below that threshold.
+This proves the partition assertions.
+
+A singleton can absorb the total constraint. So can a three-run
+component while preserving the joint uniformity of all tested pairs,
+because its two pair sums and its total are three integral coordinates
+with determinant $\pm1$ on the three run sums. For all two-run
+components take $m$ to be the least common multiple of the $h_j$.
+Before imposing the total, all run sums are independent uniform
+modulo $m$. Given the divisibility tests, each is uniform in its
+multiples of $h_j$. Their sum is uniform in the multiples of $g$,
+since a homomorphism of finite groups has equal-size nonempty fibers.
+Conditioning on the required total proves \eqref{eq:depend}.
+For at least two such components the relative lengths
+$P_j/D_j$ are almost surely pairwise distinct, by the continuous
+simplex law independent of the counts. Thus the probability that
+every positive row size has even multiplicity in the limiting diagram
+equals the right side of \eqref{eq:depend} for $h_j=2$.
+It is positive on an even subsequence and zero on an odd one.
+The two probability laws differ, without needing continuity of this
+multiplicity test.
+\end{proof}
+
+
+\section{Bands at a fixed total}
+We now give a second counting method. It bounds the \emph{whole}
+number of rows, even for orders where a formula for transitivity is
+unavailable. Write $H$ for this number, $M$ for the shortest length
+when there are no isolated blocks, and $r=\rank\Omega$ as before.
+All constants may depend on the pattern.
+
+\begin{theorem}\label{thm:tight}
+For every pattern without isolated blocks with $r\ge4$, and
+$1\le R,L\le n$,
+\[
+ \Prob(H\ge R)\ll_k \frac1R,\qquad
+ \Prob(M\le L)\ll_k \frac L n.
+\]
+In particular $\E H\ll_k 1+\log n$. The normalized diagram
+laws are tight in $\ell^1$, and every subsequential limit is supported
+on finite partitions of unit mass into real parts.
+\end{theorem}
+Here and below $\log$ denotes the natural logarithm. Rank two with
+three runs already has a $1/R$ tail by Theorem~\ref{thm:weighted}.
+Two runs can have escaping mass, as can isolated blocks.
+
+\subsection{A finite encoding}
+We give the details since recording the location of the first gap
+saves one power of $n$. We use the band terminology of
+\cite[PDF pp.~33--35]{Z11}. Index sites by $0,\ldots,n-1$ cyclically,
+and write $T$ for the permutation. Label a gap by the site immediately
+to its right. The partial gap map sends $x$ to $T(x)$ except at input
+block starts, where it stops. Its image omits exactly the output
+starts. It decomposes into cycles and $k$ chains, one from each
+output start to some input start. An isolated gap counts as a chain
+of one vertex. In particular the seam $0$ gives such a chain $e_0$.
+
+Cut at all chain gaps. The resulting strips are permuted by $T$,
+since the remaining gaps are exactly the cyclic gaps and their
+adjacent sites move together in order. Strips lie in individual
+blocks. Call each orbit of strips a band. If there are $h$ bands,
+write $q_i$ for the number of strips in band $i$ and $m_i$ for their
+common width. Each offset in these strips gives a cycle of length
+$q_i$, hence
+\[
+ H=\sum_i m_i,\qquad n=\sum_i m_iq_i .
+\]
+Each chain $e$ has one band to its left and one to its right throughout.
+Make it a directed edge from left to right in a graph $G$ on the
+bands, allowing loops. Horizontal traversal makes $G$ connected.
+With $\ell_e$ the number of gaps in the chain, the incoming and
+outgoing length sums at $i$ both equal $q_i$, counting the starts and
+ends of strips. Thus $\ell$ lies in the circulation space $V$, of
+dimension $k-h+1$, since the transpose of the incidence matrix has
+only constants in its kernel. Write $q_i(x)$ for the outgoing sum
+on $x\in V$.
+
+For fixed $k$ there are boundedly many choices of graph, labels of
+initial and terminal cuts, and cyclic orders of chains on the two
+sides of each band. Indeed the leftmost sites of its strips follow
+one circuit under $T$, and likewise the rightmost, moving down each
+chain until its end. Given these data, $\ell$ and $m$, at most
+$\prod_i q_i$ compositions are possible. Number the strips around each
+band by phases modulo $q_i$ increasing by one under $T$. Start phase
+zero at a specified chain start on the left boundary. Chain orders
+and lengths now determine the phases of all left endpoints. On the
+right boundary a single starting phase remains free. Once chosen,
+each chain gap connects specified right and left endpoints. Together
+with the successors inside strips, this recovers the entire horizontal
+successor. Unless it is one cycle, discard the data. Otherwise number
+the sites starting just after the seam. The labelled terminal gaps
+recover the original blocks. Ignoring additional consistency tests
+only increases the bound.
+
+\subsection{Visit vectors}
+Write $b_i\in\Z_{\ge0}^k$ for the numbers of visits by a single
+cycle in band $i$ to each input block. The offset does not matter.
+Restriction to any invariant subset followed by increasing relabelling
+gives the same block pattern with lengths equal to the retained counts
+and zero lengths omitted. In particular the permutation on the
+$q_i$ ranks for $b_i$ is transitive.
+
+\begin{lemma}\label{lem:isotropic}
+Distinct bands have distinct visit vectors. The vectors $b_i$ are
+linearly independent modulo every prime and satisfy
+$b_i^{\mathsf T}\Omega b_j=0$ for all $i,j$. Consequently
+$h\le k-r/2$.
+\end{lemma}
+\begin{proof}
+Two cycles of the same type visit the same blocks at corresponding
+ranks, and the induced permutation of ranks is identical. Starting
+at their smallest sites, every site between the two follows the same
+block itinerary by translation at every step. All intervening gaps
+therefore avoid input cuts forever, so are cyclic gaps. The sites
+are in the same strip.
+
+Choose a prime $p$ and coefficients $0\le c_i<p$, not all zero.
+Retain one cycle per selected band and replace each of its sites by
+$c_i$ consecutive copies, omitting zeros. The permutation preserving
+offsets on these copies is the given block pattern on
+$\sum_i c_i b_i$, since each block is transported in order.
+There are exactly $c_i$ cycles with visit vector $b_i$. If all block
+lengths were divisible by $p$, compression by $p$ would exhibit $p$
+identical copies on residue classes, making each such multiplicity
+divisible by $p$. This proves independence.
+Retaining one cycle from each of two bands gives block lengths
+$b_i+b_j$. The net displacement on the first cycle is
+$b_i^{\mathsf T}\Omega(b_i+b_j)=0$, proving the pairing assertion.
+The span is isotropic. On quotienting by the kernel of dimension
+$k-r$, its image is contained in its orthogonal complement for a
+nondegenerate alternating form, hence has dimension at most $r/2$.
+\end{proof}
+
+\subsection{Counting the widths}
+\begin{proof}[Proof of Theorem~\ref{thm:tight}]
+By Theorem~\ref{thm:short}, the presence of a fixed point costs
+$O_k(1/n)$, so assume all $q_i\ge2$. Decompose the positive integral
+circulation $\ell$ by repeatedly subtracting the minimum edge weight
+around a simple directed circuit of positive edges. Such a circuit
+always exists while a nonzero flow remains, by conservation. The
+successive circuit indicators are independent, since at each step
+an edge of the chosen circuit disappears permanently. Exactly one
+circuit uses the seam, with coefficient one. Thus
+\[
+ \ell=v_0+\sum_{j=1}^d x_jv_j,\qquad
+ 1\le d\le D:=k-h,\quad D\ge2,
+\]
+where $v_0$ uses the seam and the $x_j$ are positive integers.
+There are boundedly many circuit lists. Write $S_j$ for the vertices
+visited by $v_j$ and $W_j=\sum_{i\in S_j}m_i$. Then
+\[
+ q_i=\ind_{i\in S_0}+\sum_{j\ge1:\ i\in S_j}x_j,\qquad
+ W_0+\sum_{j=1}^d W_j x_j=n .
+\]
+Every band belongs to some $S_j$ with $j\ge1$ because $q_i\ge2$.
+
+Fix a band $i$ of \emph{minimal length} $t=q_i\le L$.
+Then $m_l\le n/t$ for every band $l$. First suppose every $S_j$
+with $j\ge1$ contains $i$. Then $\sum_{j=1}^d x_j\le t$ and
+$q_l\le1+t$ for each $l$. For $Z\le t<2Z$ dyadic there are
+$O_k((n/Z)^h)$ choices of widths, $O_k(Z^{d-1})$ choices of
+coefficients since area fixes the last, and $O_k(Z^h)$ twists.
+After normalization by $\binom{n-1}{k-1}$ this gives
+$O_k((Z/n)^{D-1})$, since $d\le D$. Summing through $L$ costs
+$O_k(L/n)$ because $D\ge2$.
+
+Otherwise let $A$ be the union of the $S_b$ with $b\ge1$ avoiding
+$i$. Choose one such circuit $j$ maximizing $S=W_j$, and a circuit
+$p\ge1$ through $i$. All $l\in A$ satisfy $m_l\le S$. Outside $A$,
+every contributing circuit except possibly the seam circuit also
+visits $i$, so $q_l\le1+t$. Fix $t$, the widths except for $m_i$,
+and the coefficients except for $x_p,x_j$. The equation $q_i=t$
+then determines $x_p$ since $j$ avoids $i$. The area equation becomes
+\[
+ t m_i + S x_j = N
+\]
+with known right side. There are at most
+$1+n\gcd(t,S)/(tS)\ll_k n\gcd(t,S)/(tS)$ positive solutions, since
+$m_i\le n/t$ is restricted to one residue modulo $S/\gcd(t,S)$ and
+$tS\le n$ for feasible data.
+Other coefficients cost at most $n^{d-2}$ choices. Twists cost
+\[
+ O_k\left(t^{h-|A|}\prod_{l\in A}\frac n{m_l}\right).
+\]
+Sum over widths outside $A$ other than $m_i$, at most
+$(n/t)^{h-|A|-1}$ choices. They do not enter $S$. Multiplication
+and division by the composition count leave at most
+\[
+ \frac{O_k(1)}n\sum_{(m_l)_{l\in A}}\!
+ \frac{1}{\prod_{l\in A}m_l}
+ \sum_{t\le L}\frac{\gcd(t,S)}{S}.
+\]
+Here $S$ is computed from the displayed widths alone. We enlarged
+the ranges after bounding feasible data. The inner sum is at most
+$L\tau(S)/S\le 2L/\sqrt S$ by summing over divisors.
+For $Z\le S<2Z$ the sum of reciprocal products is
+$O_k((1+\log Z)^h)$ since $m_l\le S$ on $A$. Dyadic summation
+converges with the factor $Z^{-1/2}$, proving the short-cycle bound.
+
+Now $H\le n/M$ implies the first tail, and summation gives the
+expectation estimate. The sets of
+sorted unit-mass partitions with at most $R$ rows are compact in
+$\ell^1$. Their probabilities tend to one uniformly, proving both
+final assertions by the closed-set inequality for weak limits.
+\end{proof}
+
+
+\section{Exceptional coincidences and cyclicity}
+Keep an arbitrary nonidentity order. Define
+$g(a)=\gcd_l|(\Omega a)_l|>0$, and use $B_k(n)=\binom{n-1}{k-1}$
+for the composition count, taken as zero for $n<k$.
+As in Section 1, $T_n$ and $C_n$ denote the transitive and cyclic
+probabilities for the chosen pattern.
+
+\begin{theorem}\label{thm:cyc}
+For every nonidentity order,
+\[
+ 0\le C_n-\Prob(H=g(a),\ H\mid n)\ll_k (1+\log n)/n .
+\]
+If $\ker\Omega\cap\mathbf1^\perp=0$, in particular for every full
+reversal, then
+\begin{equation}\label{eq:lift}
+ 0\le C_n-\sum_{\substack{b\mid n\\ n/b\ge k}}
+ \frac{B_k(n/b)}{B_k(n)} T_{n/b}
+ \ll_k (1+\log n)/n .
+\end{equation}
+The sum counts exactly the single-band event of Section 6.
+\end{theorem}
+
+\begin{proof}
+We first explain a linear restriction on coincidences, using the graph
+$G$ and the forms $q_i$ on $V$. Suppose $u\in\R^h$ and
+$\sum_i u_i q_i$ vanishes on $V_0=\{x\in V:x_{e_0}=0\}$.
+Then
+\begin{equation}\label{eq:potential}
+ \Omega\sum_i u_i b_i=0.
+\end{equation}
+Indeed, the edge vector assigning $u_{\rm tail}$ to each edge belongs
+to the row span of the incidence matrix and the seam coordinate.
+Thus there is a potential $P$ on vertices with
+$P_{\rm head}-P_{\rm tail}=u_{\rm tail}$ on every nonseam edge.
+Mark the first site of each strip of band $i$ by $u_i$, the others by
+zero. The sum of marks strictly before each strip is
+$P_i-P_{\rm start}$ by telescoping from the first strip without
+crossing the seam. At an input block start and at its image these
+prefix sums are equal, since both are strip starts in the same band.
+But the marks move with the sites under $T$, so the difference of
+the two sums is the corresponding entry of the left side of
+\eqref{eq:potential}.
+
+Suppose now that every $q_i=Q$ for some $Q\mid n$, $Q>1$.
+If $\Omega b_i$ are not all the same, the map $q$ on $V$ has rank
+$s\ge2$. Indeed rank one would force every image to be constant
+across the bands, contradicting \eqref{eq:potential} for a difference
+of two unit vectors. Prescribing $q$ leaves dimension $k-h+1-s$.
+Fixing the seam reduces this by one more. To see this, split each
+vertex into outgoing and incoming copies to make a bipartite graph.
+The constraints prescribe all incident sums to be $Q$. A bridge
+would have length a multiple of $Q$ by summing signed incident sums
+on one side of its deletion, so the seam is not a bridge. An even
+cycle through it allows an alternating signed perturbation preserving
+all these sums.
+
+Each length is at most $Q$. By projection onto free coordinates
+there are $O_k(Q^{k-h-s})$ permissible lists, with nonnegative
+exponent for feasible data. The widths sum to $n/Q$, and twists
+cost $Q^h$. Thus at each divisor there are at most
+$O_k(n^{h-1}Q^{k-h-s+1})$ compositions for these data. Summing costs
+$O_k(n^{k-s}(1+\log n))$, by substituting $Q=n/b$ and bounding by a
+harmonic sum. This handles the exceptional probability.
+
+For a single cycle of length $Q>1$, the vector $\Omega b_i$ is
+primitive. Otherwise its induced transitive permutation would preserve
+several residue classes of ranks. Thus if these vectors are all equal,
+$\Omega a=\sum_i m_i\Omega b_i$ gives $g(a)=H$. Conversely, if
+$g(a)=H\mid n$, the $H$ residue classes must each be one cycle of
+equal size. Under the additional kernel hypothesis all the $b_i$ of
+equal size with common translation are identical. By
+Lemma~\ref{lem:isotropic} there is just one band. For reversals the
+hypothesis holds because the successive differences of $\Omega x$
+are $x_l+x_{l+1}$ and the first entry equals $\sum x_l-x_1$.
+
+A single band of width $b$ has every input length divisible by $b$,
+and the strip permutation is transitive. Conversely multiplying a
+transitive composition by $b$ gives $b$ cycles of one visit type,
+one at each offset, hence a single band. This proves the sum formula.
+\end{proof}
+
+\subsection{Divisibility detected by the normalized diagram}
+For a partition $x$ into real parts let $L(x)$ be the additive
+subgroup generated over $\Z$ by its entries. Membership of a specified
+number is a Borel event, by a countable union over finite integer
+combinations. This test can detect arithmetic even after the lengths
+have been normalized.
+
+\begin{theorem}\label{thm:subgroup}
+Suppose there are no isolated blocks and $r\ge4$. Let $X$ be any
+subsequential limit in law of $X_n$ along totals for which every
+fixed divisibility test stabilizes. For every $d\ge1$,
+\[
+ \Prob(1/d\in L(X))=
+ \begin{cases}
+ d^{1-r}\lim\ind_{d\mid n},&\mathbf1\in\operatorname{im}_{\R}\Omega,\\
+ d^{-r},&\mathbf1\notin\operatorname{im}_{\R}\Omega.
+ \end{cases}
+\]
+In the first case convergence of the diagram laws requires that every
+fixed divisibility test stabilize. There are uncountably many
+subsequential laws in this case.
+\end{theorem}
+\begin{proof}
+Retain the discrete data of the band encoding, including $m$, and
+the numbers $q_i/n$, using a deterministic labelling. By
+Theorem~\ref{thm:tight} we may pass to a further subsequence with
+joint convergence, since bounding $H$ leaves finitely many discrete
+states and compact cubes of lengths. Write $y_i$ for the limiting
+lengths in this representation. Almost surely $m\cdot y=1$.
+Repeating each $y_i$ by its width and sorting recovers the law of
+$X$, whether or not some lengths coincide.
+
+Fix a discrete state of positive limiting probability, and define
+the forms $E(x)=x_{e_0}$, $A=m\cdot q$, $B=u\cdot q$ on $V$ for
+$u\in\Z^h$. Then almost surely on the state,
+\begin{equation}\label{eq:rel}
+ u\cdot y=0\quad\Longleftrightarrow\quad B|_{V_0}=0 .
+\end{equation}
+Indeed $E,A$ are independent since $E(\ell)=1$, $A(\ell)=n$ occur
+for unbounded $n$. If $B$ lies in their span, $B(\ell)/n$ tends to
+the coefficient of $A$, proving the assertion. Otherwise the number
+of choices with $|B(\ell)|<\eta n$ is at most
+$(1+2\eta n)n^{k-h-2}$ by specifying the integral value and free
+coordinates. Twists cost at most $n^h$. The open-set inequality for
+weak convergence now bounds the limiting probability of this state
+and $|u\cdot y|<\eta$ by $O_k(\eta)$. Let $\eta$ decrease to zero.
+The states and vectors are countable.
+
+Over the integers or modulo $d$, the potential equations in the
+proof of \eqref{eq:potential} are equivalent to
+$\Omega\sum_i u_i b_i=0$. For the reverse implication let $F(x)$
+be the sum of marks strictly before site $x$. The difference
+$F(Tx)-F(x)$ is constant on each input block by invariance of the
+marks. At the block start it is zero by the assumed vector equation.
+Thus $F$ is constant on all first sites of strips of band $i$, with
+some value $P_i$. Passing horizontally to the next strip except
+across the seam gives exactly the potential equation.
+For integral $u$, existence of real potentials is equivalent to
+$B|_{V_0}=0$ by the incidence row space argument. Integral potentials
+then suffice, by subtracting one base value per connected component
+after deleting the seam.
+
+A modular potential solution lifts to integral potentials with the
+same $u$ residues. Take representatives between zero and $d-1$ for
+all potentials. For any tail the nonseam heads have equal residues
+and therefore equal representatives. Their common difference from
+the tail gives an integral lift of that $u_i$. If there is no such
+head, any lift works. Thus $\Omega a=0\bmod d$ is a property of
+the discrete state alone, equivalent to $m\equiv u\bmod d$ for
+some integer $u$ with $B|_{V_0}=0$. By \eqref{eq:rel} and $m\cdot y=1$,
+in the limit this property is equivalent almost surely to
+$1/d\in L(X)$, using $(m-u)/d$ as the combining coefficients.
+Convergence on the countable discrete state space therefore suffices
+to pass to probabilities.
+
+It remains to count residues. Write $z_i=\sum_{j\le i}a_j$, $z_0=0$.
+Vanishing translations mean that each block has the same starting
+prefix in the two orders. Equivalently $z_{i-1}=z_j$ if $j$
+immediately precedes $i$ in the output, using $j=0$ at the beginning.
+This follows by induction in output order, since equal starts imply
+equal ends. These identifications leave $k-r$ free classes over
+the reals, and hence the same number modulo any $d$. The class of
+$z_k$ is fixed to zero precisely when the sum annihilates
+$\ker\Omega$, equivalently $\mathbf1\in\operatorname{im}_{\R}\Omega$.
+In that case the prescribed total gives $d^{k-r}$ solutions when
+$d\mid n$ and none otherwise. In the other case it leaves
+$d^{k-r-1}$ solutions. All $d^{k-1}$ lists with prescribed total
+modulo $d$ are asymptotically equiprobable, since subtracting
+representatives in $[1,d]$ and dividing by $d$ leaves a nonnegative
+composition of total $n/d+O_k(1)$. This proves the formula.
+
+If any test oscillates, extract two subsequences stabilizing all
+tests by diagonal selection, with opposite answers for that test.
+Tightness supplies limits, which differ by the formula. Arbitrary
+sets of prime divisors can be prescribed in this fashion, taking
+products of their primes through a growing cutoff and one additional
+prime above it. This gives the cardinality assertion.
+\end{proof}
+
+
+\section{What determines the general fixed-total law?}\label{sec:main}
+Assume until Section~\ref{sec:applications} that the order is
+irreducible and $r=\rank\Omega\ge4$. Write $|a|=\sum_i a_i$ for
+positive lengths, $X(a)$ for the sorted rows divided by $|a|$, and
+$Z(a)=(H(a),X(a))$. Use the discrete topology on the number of rows
+and the $\ell^1$ metric on the rows, padded with zeros. Tests can
+be taken bounded Lipschitz for the sum of these metrics.
+
+We first describe the constants using a different, full-dimensional
+sample. Fix $Q\ge1$ and $v\in(\Z/Q)^k$. Let $\nu_{Q,v}$ denote the
+limit law of $Z(a)$ on $a\in yU\cap\N^k$, $a\equiv v\bmod Q$, as
+$y\to\infty$, for any bounded Jordan measurable region $U$ of
+positive volume in the positive orthant. Section~\ref{sec:geometry}
+proves existence and independence of $U$ and gives a construction
+by counting cylinders. Set
+\[
+ K_{Q,n}=Q^{1-k}\!\sum_{\substack{v\bmod Q\\\one\T v=n\bmod Q}}\nu_{Q,v}.
+\]
+Here $n$ can be an integer or a coherent system of residues as in
+Proposition~\ref{prop:res}. The compact space of such systems with
+the product topology is the ring $\ZZ$ of profinite integers.
+Convergence to $\rho\in\ZZ$ means eventual agreement modulo each
+fixed positive integer.
+
+\begin{theorem}\label{thm:main}
+There is a weakly continuous family $K_\rho$ of probability laws on
+pairs of row counts and normalized partitions, $\rho\in\ZZ$. For
+each bounded Lipschitz $f$,
+\begin{align}
+ \int f\dd K_\rho&=\lim_{j\to\infty}\int f\dd K_{j!,\rho}
+       \quad\text{uniformly in }\rho,\label{eq:uniformpred}\\
+ \E_{|a|=n}f(Z(a))&=\int f\dd K_n+o(1)\qquad(n\to\infty).
+ \label{eq:actualpred}
+\end{align}
+In particular the full set of subsequential laws is
+$\{K_\rho:\rho\in\ZZ\}$. For $u_h$ the rectangle of height $h$,
+\begin{equation}\label{eq:cycpred}
+ C_n=\sum_{h\mid n}K_n\{(h,u_h)\}+o(1).
+\end{equation}
+The right hand main term extends continuously to $\ZZ$.
+\end{theorem}
+
+The transitive case admits the following simpler formula. Let
+$\alpha=\nu_{1,0}\{H=1\}$. Form the orbit $S$ of a coordinate unit
+vector over $\mathbb F_2$ under the group generated by
+$U_i=I+e_i e_i\T\Omega$. All the coordinate unit vectors give the same
+orbit. Define
+\[
+ A_2(n)=\frac{2\,\#\{v\in S:\one\T v=n\bmod 2\}}{|S|},
+ \qquad
+ P(n)=
+ \begin{cases}
+ \displaystyle\prod_{p>2\ {\rm prime}}
+ \frac{1-p^{1-r}\ind_{p\mid n}}{1-p^{-r}},
+       &\one\in\operatorname{im}_{\R}\Omega,\\[6pt]
+ 1,&\one\notin\operatorname{im}_{\R}\Omega.
+ \end{cases}
+\]
+\begin{theorem}\label{thm:transitive}
+In this notation $\alpha>0$ and $T_n=\alpha A_2(n)P(n)+o(1)$.
+\end{theorem}
+
+These assertions are for the original positive composition measure.
+No distribution on distinct unlabelled exchanges is imposed.
+
+The proof is in four steps. We first obtain the grid laws with
+residues. Next we use induction to partition almost all input
+directions into regions where the total becomes $c\T b=n$ for
+shorter input lengths $b$. A multiplicity bound on the vectors $c$
+allows us to compare this equation, in mean square over $b$, with
+a thin real slab and a fixed congruence. This yields the exact-total
+transfer. Finally we compute the residue factors. No error estimate
+for differences of neighboring cutoffs is assumed.
+
+\section{Full-dimensional grid laws with residues}\label{sec:geometry}
+The geometric argument follows the counting and equidistribution
+method of Delecroix, Goujard, Zograf and Zorich \cite{DGZZ}. Their
+Theorem 1.14 and Corollary 1.15 concern a full-dimensional mesh,
+in particular the number of bands. We need the joint list of
+normalized circumferences, integer transverse widths and a congruence
+condition on real periods. We give the additional arguments explicitly.
+
+\subsection{Suspension and occupation of the blocks}
+Take the input labels in numerical order. At a positive real length
+vector $\lambda$ draw top and bottom polygonal paths starting at zero
+with edges $\lambda_i+\mathrm i\tau_i$ in the two orders. First take
+$\tau_i=\pi(i)-i$. The common endpoint is real. Every proper nonempty
+top prefix has positive height, by irreducibility and the minimal sum
+of the first distinct positive integers. Bottom prefixes have
+negative height by the same argument. These strict inequalities
+relative to the chord persist in a product neighborhood of
+$(\lambda,\tau)$. Glue corresponding edges by translations, keeping
+every vertex class marked, including any regular points. These are
+the standard suspension coordinates \cite[\S2.4]{Viana},
+\cite[\S1.6]{DGZZ}. The edges form an integral basis of relative
+homology since there is one two-cell with zero cellular boundary
+and all vertices are relative. Thus the period coordinates are the
+edge vectors themselves.
+
+For clarity, the vertex classes are exactly the prefix identifications
+in the last paragraph of the proof of Theorem~\ref{thm:subgroup},
+including the zero class. Gluing equates the starts and ends of
+corresponding edges. The end of the final bottom edge is identified
+with the right endpoint too, since the total displacement is unchanged
+under reordering. There are $k-r+1$ classes. Euler's formula with $k$
+edges and one face gives genus $r/2\ge2$. The complex dimension of
+the marked stratum is $k$. The component and the labelling of the
+relative period basis can be followed continuously throughout the
+positive cone with the indicated choice of $\tau$.
+
+The first return of upward vertical flow to the chord has displacement
+$(\Omega\lambda)_i$ on block $i$, measured horizontally. The travel
+time is constant on the block and equals
+\[
+ h_i=-(\Omega\tau)_i+
+       \frac{\sum_l\tau_l}{|\lambda|}(\Omega\lambda)_i .
+\]
+Indeed subtracting the chord slope times horizontal position makes
+the chord horizontal without changing vertical distances along flow
+lines. A point rises to its top edge and returns from the matching
+bottom edge. On each sufficiently small product box these times are
+positive and bounded above and away from zero, by shrinking to a
+compact closure. The area is $\sum_i\lambda_i h_i$.
+
+If $\lambda=a/y$ for integral $a$, each cycle of the sites defines
+a tube of horizontal width $1/y$ in this flow. The vertical period is
+$b\T h$ for its visit vector $b$. No trajectory inside the tube meets
+a marked point, since all horizontal coordinates of vertices and all
+horizontal gluing displacements are multiples of $1/y$. The tubes
+cover the surface off a finite union of segments.
+
+Their boundaries explain precisely the gap encoding of Section 6.
+On the open chord a grid gap follows the partial gap map until the
+upward trajectory hits a top vertex. Backwards it stops at a bottom
+vertex. Thus every nonseam chain traces a vertical saddle connection,
+whereas a cyclic gap lies on a regular closed trajectory joining the
+interiors of the adjacent tubes into the same cylinder. The seam
+represents the two marked ends of the chord and contributes no
+additional saddle connection. Hence bands correspond to maximal
+vertical cylinders with all specified vertices marked, even when
+neighboring blocks have the same translation. In a maximal
+vertical cylinder every tube has the full primitive circumference:
+return to the starting point on the chord occurs after exactly one
+cycle of the visited site intervals. Consequently on multiplying the
+surface by $y$, a cylinder of width $m$ and circumference $p$ accounts
+for $m$ cycles, each assigned the normalized entry $p/\mathrm{Area}$
+on that rescaled surface. The sum of the entries is one. The
+unnormalized number of entries is exactly $H$.
+
+\begin{lemma}\label{lem:occupation}
+On any bounded positive-volume Jordan region of scaled lengths $a/y$
+the maximum over all cycles of
+$\|b/|b|-a/|a|\|_1$ tends to zero in probability as $y\to\infty$.
+This holds also in a fixed residue class.
+\end{lemma}
+\begin{proof}
+For almost every limiting length $\lambda$ the entries are rationally
+independent and the real interval exchange is uniquely ergodic by the
+Masur--Veech theorem \cite[p.~25 and Chapter 4]{Viana}.
+Take any sequence of grids tending to such a point and any choice
+of cycles. Record the doubly infinite sequence of site midpoints
+in scaled units and their block labels, starting uniformly around
+the cycle. The laws are stationary on a compact product space.
+Every subsequential limit follows the limiting translations with
+labels allowed at either closed endpoint of a block. No position
+can repeat, since a return would give
+$b\T\Omega\lambda=0$ for nonzero integral $b\ge0$. Rational
+independence would imply $b\T\Omega=0$, contradicting $b\T h>0$.
+Thus each given position has zero marginal mass, since its occurrences
+at different times are disjoint events of the same probability.
+In particular the endpoints carry no mass. The marginal is invariant
+for the interval exchange, hence uniform. The label frequencies
+therefore converge to $\lambda/|\lambda|$. This proves the assertion
+for every choice of cycles approaching this limiting point.
+Couple with Lebesgue points of the region by rounding on the grid
+(or the residue subgrid), discarding boundary cells of vanishing
+relative volume. The deterministic assertion gives the claim.
+\end{proof}
+
+In a compact suspension box the ratio of the mean travel time on any
+cycle to the mean on all sites therefore tends uniformly over cycles
+to one in probability. The normalized cylinder entry is the normalized
+cycle length multiplied by precisely this ratio. Summing the absolute
+errors and then sorting gives an $\ell^1$ discrepancy tending to zero.
+It remains to establish the grid law of the cylinder entries.
+
+\subsection{Marked period coordinates and the finite cover}
+Use the component with all vertex classes marked as above. We use
+the following facts on strata, with multiplicity one at regular
+marks in the angle convention of \cite[\S2.2.1]{AGY}. Period
+coordinates give an affine orbifold, and Lebesgue volume in integral
+period bases gives finite Masur--Veech measure on the unit-area
+hypersurface, with ergodic diagonal flow
+\cite[Theorem 2.8]{AGY}. The area-one sets where all saddle connections
+have length at least a fixed positive number are compact
+\cite[p.~7, before Corollary 2.13]{AGY}. Saddle connections here
+are straight segments with marked endpoints and no marked interior
+point. Cone measure and the unit-area measure are related by radial
+disintegration, with volume scaling by the $2k$-th power of length.
+
+Take the finite cover recording an ordered basis of relative homology
+modulo $Q$, using the component of the edge basis. For $Q=1$ take
+the original component. The cover is defined by the finite local
+system of bases. In a period chart bases are constant in this system.
+Integral surfaces are those with all periods in $\Z+\mathrm i\Z$,
+equivalently surfaces tiled by unit squares with marked points over
+the origin of the square torus. Indeed integration from a marked
+point gives the map to that torus. Real periods on an integral
+surface evaluate modulo $Q$ on the recorded basis. Throughout we use
+orbifold weights: in a chart with finite stabilizer count all local
+lifts and divide by the stabilizer order. The same rule applies to
+volume. The $\mathrm{SL}_2(\R)$ action transports the bases and
+preserves the connected cover component and its finite area-one
+measure.
+
+\begin{lemma}\label{lem:cover}
+The integer vertical shear acts ergodically on this unit-area cover.
+\end{lemma}
+\begin{proof}
+First we justify ergodicity of the diagonal flow on the connected
+cover, since ergodicity on the base alone does not automatically
+give it on a finite cover. Use the continuous norm of
+\cite[Propositions 2.10--2.11]{AGY} on tangent cohomology,
+\[
+ \|v\|_q=\sup_\gamma |v(\gamma)|/|\operatorname{hol}_q(\gamma)|
+\]
+over saddle connections. A real period variation has nonincreasing
+norm under $\operatorname{diag}(e^{-t},e^t)$ for $t\ge0$. The numerator
+is multiplied by $e^{-t}$ and the corresponding saddle lengths shrink
+by at most that factor. Imaginary variations obey the reverse-time
+bound.
+
+Extend a smooth compactly supported function on unit area by radial
+normalization. On each closed band of areas bounded away from zero
+and infinity its derivatives in this norm are bounded, by compactness
+of the support there. Forward time averages are consequently uniformly
+Lipschitz along real coordinate segments in any small product chart:
+integrate the derivative along the transported segment using the
+norm bound. Backward averages are uniformly Lipschitz along imaginary
+segments. By the pointwise ergodic theorem the two limits exist and
+agree almost everywhere, also in the cone by radial disintegration.
+They give a locally Lipschitz representative. Indeed for almost every
+pair in a box the intermediate point with real coordinates of the
+first and imaginary coordinates of the second is also a point of
+agreement, by Fubini. The resulting Lipschitz estimate for almost
+every pair extends to the Lebesgue points by approximation. The
+continuous representatives agree across charts and are flow invariant.
+
+The sorted finite list of values on each fiber is an invariant
+function on the base almost everywhere, hence constant almost
+everywhere by base ergodicity. The continuous representative takes
+only this finite set of values and is constant by connectedness
+(the cone and its unit-area section have the same components).
+Density of the test functions proves diagonal ergodicity.
+
+Conjugate the shear to an upper shear $u$ or its inverse. In the
+strongly continuous unitary action, a vector fixed by $u(1)$ is
+fixed by every positive diagonal element. Indeed for rational $a>0$
+and integers $m$ tending to infinity through multiples of its numerator,
+\[
+ u(m)\begin{pmatrix}1&0\\(a-1)/m&1\end{pmatrix}u(-m/a)
+   \longrightarrow\operatorname{diag}(a,1/a).
+\]
+The two outer factors fix the vector and the middle one tends to
+identity. Use continuity for arbitrary $a>0$. This proves the lemma.
+\end{proof}
+
+
+\subsection{Counting on the cover}
+The following establishes the geometric input for the transfer. We
+include bounds for both large widths and short saddle connections so
+that none of the limiting mass is inferred by interchanging an infinite
+sum and a limit without control.
+
+\begin{proposition}\label{prop:grid}
+The laws $\nu_{Q,v}$ exist and do not depend on the full-dimensional
+region $U$. They may be obtained on the above cover by sampling
+integral surfaces up to an area cutoff tending to infinity, conditional
+on the real periods having residue $v$ in the recorded basis. Use
+one row per unit transverse width of a vertical cylinder, assigning
+its circumference divided by total area to each such row.
+\end{proposition}
+\begin{proof}
+We give details of the counting method of
+\cite[Theorems 1.3, 1.4 and 1.7, pp.~7--15]{DGZZ} in the present
+setting. An integral surface is tiled by squares, so the vertical
+flow away from saddle connections is periodic by following vertical
+strips of squares. Cut along the vertical saddle connections.
+There are finitely many possible diagrams: a marked point of angle
+$2\pi\kappa$ has $\kappa$ outgoing vertical rays. The sum of the
+$\kappa$ is $2g-2+\#\{\text{marks}\}=k-1$ by the angle formula.
+The $k-1$ labelled saddle connections group in cyclic orders on the
+two sides of the cylinders. Specify also their endpoint identifications,
+the cylinder pairing of boundary circuits and distinguished starting
+edges on the boundaries. Use finite namings and divide out the
+corresponding finite relabellings with orbifold weights. More explicitly,
+specifying labels for all edges and cylinders and origins for boundary
+lists gives a fixed number of choices for each combinatorial type
+before quotient by automorphisms. An automorphism fixing such data
+fixes a directed saddle connection pointwise and is the identity.
+Consequently this division weights each surface by the reciprocal
+of its automorphism order, including after pulling the data to the
+finite cover.
+
+For a fixed named diagram with $j$ cylinders let $\ell$ be its positive
+vertical edge lengths, $p_i$ the circumference on either boundary of
+cylinder $i$, $m_i$ its horizontal width and $0\le t_i<p_i$ the
+relative twist of the two origins. The two expressions for $p_i$ are
+equal sums of edge lengths. These are incidence equations on the
+connected directed graph with one vertex per cylinder and an edge
+from the cylinder on the left of each saddle connection to the one
+on its right. Connectivity follows by a path on the surface avoiding
+the marked vertices. Thus the length space has dimension
+$(k-1)-(j-1)=k-j$. Each coordinate occurs in a positive solution
+for a realizable diagram. Gluing Euclidean cylinders to the specified
+boundary lists recovers the surface; the lengths, widths and twists
+are integral precisely for the integral surfaces. Indeed paths along
+the edges and paths crossing each cylinder between its origins give
+these periods and generate the relative periods by cutting each
+cylinder open along a crossing. Area is $\sum_i m_i p_i$.
+
+For fixed widths and area at most $A$, the length and twist variables
+therefore run over lattice points in $A$ times a bounded polytope of
+dimension $k$. Use the induced lattice on the length subspace and
+ordinary integer twists. The real period class is constant on this
+cell in a continuously transported basis: crossing a cylinder
+contributes its signed transverse width and boundary paths contribute
+zero. On the half-open twist cell, which is contractible, the choices
+of lifts to the cover component thus give constant multiplicities
+for each allowed residue. This also explains how to compute the
+conditional weights in the statement. For fixed widths the counts
+divided by $A^k$ converge by Riemann sums. The same is true after
+testing the row list by any bounded continuous function. The row
+ratios $p_i/\sum m_l p_l$ extend continuously away from the zero
+area face, of volume zero. Possible changes of order of equal rows
+cause no discontinuity after sorting.
+
+For fixed integral lengths, there are at most
+$\prod_i(A/p_i)\prod_i p_i=A^j$ choices of widths and twists.
+Each edge length is at most $A$. Specifying one edge length costs
+a dimension since that coordinate is nonzero on the length space,
+so at most $O(A^{k-j-1})$ length lists remain for $A\ge1$, by
+projection to independent coordinates. If some $m_i>D$, one of
+its boundary lengths is at most $A/D$. Summing over the finitely
+many diagrams gives $O(A^k/D)$ such surfaces, also on the fixed cover.
+This proves convergence of global counts with the full row test,
+and tightness of the number of rows on this scale.
+
+There is no escape to the boundary of the unit-area stratum.
+For each nonzero integral holonomy vector $v'$ of a saddle connection,
+an element of $\mathrm{SL}_2(\Z)$ sends it to the positive vertical
+vector of length $\gcd(v'_1,v'_2)$. This preserves integral surfaces
+and area. Ignoring residue restrictions, the preceding fixed-edge
+count gives $O(A^{k-1})$ surfaces for this vector. If a surface of
+area at most $A$ has shortest saddle connection below $\eps$ after
+normalization to unit area, one such vector has norm at most
+$\eps\sqrt A$. The sum over nonzero vectors is $O(\eps^2 A^k)$.
+Use the compactness criterion above and finiteness of the cover.
+
+Now put mass $A^{-k}$ at each surface normalized to area one, for
+the unrestricted integral surfaces of area at most $A$. These
+measures converge to the radial projection of period volume below
+area one. Indeed on compact period charts away from area zero this
+is ordinary grid counting at mesh $A^{-1/2}$, and area below
+$\delta A$ costs $O(\delta^k)$ by the same elementary counts.
+The preceding compactness estimate gives tightness. For any bounded
+continuous nonnegative row test with fixed residue restriction, the analogous
+measures are dominated by a constant times the unrestricted measures.
+Every weak limit is invariant under the integer vertical shear:
+it preserves the integral lattice, the recorded real periods, the
+vertical circumferences and transverse widths. By Lemma~\ref{lem:cover}
+the limit is proportional to the unrestricted limit. Its mass
+is fixed by the global polytope counts. By radial differencing,
+first on cones cut by two positive area bounds and then on Jordan
+boxes as in \cite[proof of Theorem 1.7]{DGZZ}, the same proportions
+hold on every precompact period box on meshes $1/y$. This reasoning
+also applies to signed tests by linearity. A residue class alone
+has positive proportion $Q^{-k}$ there by ordinary grid counting.
+
+Finally use small product boxes around the polygons above. In such a
+chart the real and imaginary grids are independent and the real
+residues are precisely those of the input lengths. If necessary
+subdivide off chart boundaries or exceptional stabilizer loci:
+in a finite chart nontrivial effective fixed loci are contained in
+proper linear subspaces, and their grid contributions have zero
+limiting proportion. One can equivalently count on local lifts before
+dividing by the stabilizer order. The edge basis stays in the same
+cover component as $\lambda$ varies. The travel-time comparison
+following Lemma~\ref{lem:occupation} replaces the cylinder statistic
+by $Z(a)$ with error tending to zero for every bounded Lipschitz
+test, uniformly in the imaginary grid of each small box. The latter
+statistic no longer depends on that grid. Divide by its cardinality.
+Approximation by finitely many disjoint small real boxes up to
+arbitrarily small omitted volume proves the region assertion.
+The global width bound ensures a probability law on finite row
+lists: at bounded count the rows range over compact simplices,
+and integral period-box counts have the same tails for fixed
+count cutoffs.
+\end{proof}
+
+In particular $\alpha>0$. A one-cylinder diagram exists in every
+component by \cite[Lemma 18, p.~30]{KZ}, rotating through a right
+angle. Regular marks may be placed at distinct interior points of
+its saddle connections: their configuration space on a punctured
+connected surface is connected. Labelling the singularities can be
+transported along paths from the original component to the chosen
+one-cylinder differential. The named diagram with sole width one
+has positive polytope volume, so the probability of $H=1$ is positive.
+For the full reversals
+used below, the one-band density $p_1$ is the one-cylinder proportion
+of \cite[Corollary 1.15]{DGZZ}. Since a single band is exactly a
+dilation of a transitive input, counting under $|a|<y$ gives
+$p_1=\zeta(k)\alpha$ by summing the dilation factors $b^{-k}$,
+dominated by the unrestricted count. Compare \cite[slide 4]{Z12}.
+
+\section{Selecting the length scale by induction}\label{sec:induction}
+We now prepare for the restriction $|a|=n$. Represent the order by
+two rows on the fixed alphabet. For unequal lengths at their right
+ends, the longer label $i$ wins over the shorter $j$. Subtract the
+losing length from the winning one, leaving the winning row unchanged
+and moving $j$ just after $i$ in the other row. This is Rauzy
+induction \cite[\S1.2]{Viana}, first return after deleting the
+rightmost interval of length $a_j$. When the top wins the deleted
+piece is both part of the top winner and the whole bottom loser.
+The old top loser visits the deleted piece, then the right portion
+of the old bottom winner. Other retained sites return in one step.
+For a bottom win interchange rows and invert. The deleted sites
+leave the deleted piece immediately, so no cycle disappears.
+The inverse length matrix is $I+e_i e_j\T$ on the whole positive
+cone of the new order.
+
+For a path write $B$ for the product of these inverse matrices in
+order, so $a=Bb$ with $b$ the terminal lengths. Each terminal cycle
+with visit vector $u$ expands to an original cycle with visits $Bu$,
+by the same first-return rule. Thus if $c=B\T\one$ then
+\[
+ |a|=c\T b,\qquad\text{length of the expanded cycle}=c\T u.
+\]
+The integral matrix is unimodular. The terminal skew matrix is
+$B\T\Omega B$: at a top win the loser crosses exactly the suffix
+after the winner in the bottom order, adding the winner row to
+its own row with the corresponding skew column change. Interchanging
+rows negates the form and gives the bottom rule too.
+In particular rank is invariant.
+
+\begin{lemma}\label{lem:loops}
+At any irreducible state there is a loop with strictly positive
+inverse product. The group generated by inverse loop matrices
+contains every $U_i=I+e_i e_i\T\Omega$.
+\end{lemma}
+\begin{proof}
+A move preserves irreducibility: any common proper prefix after it
+would omit the winner and hence be unchanged. Repeating the same
+kind of win rotates the losing suffix back to its original order,
+so every path has a return path. Every label can reach a right end.
+Indeed let $E$ be all labels ever appearing at a right end. When
+a label is at an end, every label after it on the opposite row lies
+in $E$ by repeated wins. Thus moves rearrange only terminal segments
+of $E$-letters, leaving the sets of letters of the longest such
+segments unchanged. Each reached end letter is in these segments
+on both rows. Hence both segments have set $E$, forcing the entire
+alphabet by irreducibility.
+
+Take a path $D$ up to the first appearance of $i$ as an end label.
+Then $De_i=e_i$ since $i$ has never lost. A complete round of wins
+of this label gives the loop matrix
+$L=I\pm e_i e_i\T(D\T\Omega D)$ at the reached state. The opposite
+suffix is precisely its inversion neighborhood. With a return
+path $E'$ both $DLE'$ and $DE'$ are loop matrices at the original
+state, so their quotient gives $DLD^{-1}=U_i^{\pm1}$.
+
+All inverse loop products are nonnegative with positive diagonals.
+Their real linear span is an algebra containing their inverses by
+Cayley--Hamilton. For every ordered inversion edge some product
+therefore has positive entry there, since the corresponding $U_i$
+has nonzero entry. Multiply one such product per edge. These entries
+remain positive, and connectivity of the inversion graph makes
+the $k$-th power strictly positive.
+\end{proof}
+
+
+\subsection{How often can the same height column occur?}
+\begin{lemma}\label{lem:multiplicity}
+At a fixed terminal order the primitive columns $c=B\T\one$ lie in
+finitely many translates of the image of its skew matrix. For a
+column with $\max_i c_i\le R$ the number of paths producing it is
+$O_k(R^{k-r})$.
+\end{lemma}
+\begin{proof}
+Track integers $z_i,p_i$ with $z_i-p_i=c_i$, $z_i\ge0$, $p_i\le0$.
+Initially $c_i=1$ and $z_i$ is one at the first bottom label and
+zero elsewhere. At a top win of $A$ over $b$, $c_b$ increases by
+$c_A$. Keep $z$ fixed and decrease $p_b$ by $c_A$. At a bottom win
+keep $p$ fixed and increase the loser's $z$ by the winner's height.
+The top first label always has $z=0$, the bottom first label $p=0$.
+Exchange of rows interchanges $z$ and $-p$.
+
+Write $A,b$ for the top and bottom last labels, $T(i),D(i)$ for
+the top and bottom successors when defined. Record the integers
+\[
+ d_i=z_{T(i)}-p_{D(i)}-c_i\quad(i\ne A,b),\qquad
+ s_T=p_{D(A)}+c_A,\quad s_D=z_{T(b)}-c_b,\quad d_*=s_T-s_D .
+\]
+All $d$'s are initially of absolute value at most one, since $s_T=0$
+and $s_D\in\{-1,0\}$ initially. They stay so. At a top win the
+new $s_T'=p_b$ with the old value on the right. If the old bottom
+predecessor $P$ of $b$ was different from $A$, it is the new bottom
+last label, so $s_D'=z_{T(P)}-c_P=p_b+d_P$. The new interior
+$d_b'=z_{T(b)}-p_{D(A)}-c_b-c_A=-d_*$. Other interior values are
+unchanged. If $P=A$, the order is unchanged, and $s_D'=s_D-c_A$,
+$s_T'=s_T-c_A$. Exchange the rows for the bottom rule.
+
+At the terminal order prescribing the $d$'s and the first-label
+conditions gives linear equations in $(c,z)$ with homogeneous solutions
+precisely
+\[
+ z_i=\sum_{j\text{ before }i\text{ on top}}\tau_j,\qquad
+ p_i=\sum_{j\text{ before }i\text{ on bottom}}\tau_j,\qquad
+ c=-\Omega_{\rm end}\tau .
+\]
+Indeed set the two terminal after-prefixes equal to the common
+$s_T=s_D$. Each top increment then equals the corresponding bottom
+increment, giving the vector $\tau$. Conversely these prefix sums
+solve the homogeneous equations. This proves the finite translate
+claim. At given $c$ the space of possible $z$ with prescribed $d$'s
+has dimension $k-r$ when nonempty: the free variations correspond
+injectively to the kernel, since a common zero prefix list on both
+rows forces every increment to vanish. Projection onto independent
+coordinates gives $O_k(R^{k-r})$ integral possibilities as
+$0\le z_i\le c_i$.
+
+Given a last winner side, the loser is immediately after the winner
+in the opposite row. Undoing the move recovers the preceding state,
+heights and auxiliary coordinates. A top win leaves $s_T'\le0$ and
+a bottom win leaves $s_D'\ge0$. At an ambiguity both hold and
+$|s_T'-s_D'|\le1$. Hence the coordinate of $z,-p$ actually increased
+at that step previously had value at most one, by $s_T'=p_b$ or
+its reflected counterpart. Each of the $2k$ nondecreasing integer
+coordinates can increase at most twice from such a value. In the
+tree of valid inverse histories there are at most two children per
+node and at most $4k$ branchings along any history. The tree is
+finite since the height sum decreases backwards to $k$. This gives
+at most $2^{4k}$ histories per terminal choice.
+\end{proof}
+
+\subsection{A collection of disjoint cones}
+\begin{lemma}\label{lem:scale}
+For every $\eps>0$ and all sufficiently large $R$ there are disjoint
+open path cones returning to the initial state, of total relative
+simplex volume at least $1-\eps$, for which
+$\delta R\le c_i\le C R$ with positive constants depending only
+on $\eps$ and the order. For $n=RM$ integral with $M/R\to\infty$,
+the cones also cover at least $1-\eps-o(1)$ of the positive integral
+compositions of total $n$.
+\end{lemma}
+\begin{proof}
+Fix a positive loop product $P$ from Lemma~\ref{lem:loops}.
+For projectivized induction on the positive unit simplex the time
+of a step with inverse matrix $D$ is $-\log |D^{-1}x|$, positive
+and at most $\log 2$ off ties. The suspension over this map with
+these step times carries a finite invariant probability equivalent
+to simplex Lebesgue measure times age within the step interval.
+More explicitly, the invariant base measure $\nu$ of
+\cite[Theorem 4.1]{Viana} has positive density. The integral of the
+step time against $\nu$ is finite by projecting the finite flow
+suspension, forgetting the imaginary suspension vector; see
+\cite[Theorem 4.13, Lemma 4.16 and (5.18)--(5.20), p.~171]{Viana}.
+The suspension domain over the length and imaginary data has
+precisely this time interval, independent of the imaginary data.
+Use the product of $\nu$ and age restricted to that interval
+and normalize. Almost every orbit completes $P$ infinitely often by
+base recurrence and ergodicity \cite[Corollary 4.27]{Viana}, since
+the cylinder of its wins has positive volume. The cumulative times
+diverge almost surely, for instance by returns to a positive-measure
+cylinder with step time bounded below.
+
+Start a uniform point on the chosen simplex and an age uniform in
+its step interval. This initial probability is absolutely continuous
+relative to the invariant probability, so all its forward images
+are uniformly absolutely continuous: the preimage of a small set
+has the same small invariant measure. The invariant probability of
+no completion of $P$ within the next $K$ time units tends to zero
+as $K\to\infty$. Apply this at time $\log R$ and choose $K$ depending
+on $\eps$. With probability at least $1-\eps$ a completion occurs
+at cumulative time from the original section in
+$[\log R,\log R+K+\log 2]$. For its inverse product $B$,
+$|B^{-1}x|$ is the exponential of minus this time and
+$c\T B^{-1}x=1$. The column sums of $B$ have bounded ratio because
+$B$ ends with the fixed positive factor $P$. Hence all $c_i$ lie
+between fixed positive multiples of $R$. Select the first prefix
+ending in $P$ satisfying these height bounds, which depend only on
+the word. Such prefix cones are disjoint, and their union in the
+simplex has at least the stated measure. There are finitely many
+by increase of the height sums.
+
+The relative volume of the path simplex is $1/\prod_i c_i$, by
+unimodularity and integrating over all totals below one. Each positive
+integral $b$ with $c\T b=n$ lifts through the prescribed strict
+comparisons, and the number of such $b$ is uniformly
+\[
+ \frac{n^{k-1}}{(k-1)!\prod_i c_i}\big(1+O_\eps(R/M)\big).
+\]
+In fact eliminate one coordinate $i$. The congruence in the others
+has fraction $1/c_i$ of solutions in each complete cube of side
+$c_i$, by primitivity. The projected simplex has side scales comparable
+to $M$, so boundary cubes cost relative $O_\eps(R/M)$ by bounding
+their contributions by full cubes. The projected volume is
+$n^{k-1}/((k-1)!\prod_{l\ne i}c_l)$. Summing the counts gives the
+grid assertion without any uniform boundary assumption on the
+moving union of cones.
+\end{proof}
+
+\section{An incidence estimate}\label{sec:incidence}
+We compare the integer equation to a congruence in a thin slab.
+Neither approximation alone would suffice. Here $\N$ starts at one.
+\begin{lemma}\label{lem:incidence}
+Fix a rational $r$-plane in $\R^k$, $r\ge4$, and finitely many
+translates of it. Let $R,M\to\infty$, $n=RM$ integral, with
+\[
+ R^2/M\to0,\qquad M/R^{r-1}\to0 .
+\]
+Let $\mathcal C$ be any multiset of primitive integral columns $c$
+in the translates, with $\delta R\le c_i\le CR$ and multiplicity
+at most $CR^{k-r}$ for fixed $0<\delta<C$. For $0<\eta<1/2$ define
+\[
+ F_c(b)=n\ind_{c\T b=n},\qquad
+ G_c(b)=\frac{Q}{2\eta}\ind_{c\T b\equiv n\bmod Q}
+                  \ind_{|c\T b/n-1|<\eta},
+ \qquad
+ F=R^{-k}\sum_{c\in\mathcal C}F_c,\quad
+ G=R^{-k}\sum_{c\in\mathcal C}G_c .
+\]
+For every $\eps>0$ there is $D$ such that for every fixed $Q$
+divisible by $1,\ldots,D$,
+\[
+ \limsup_{\eta\downarrow0}\limsup_{n\to\infty}
+ M^{-k}\sum_{b\in\N^k}|F(b)-G(b)|^2\le\eps ,
+\]
+uniformly in the multiset.
+\end{lemma}
+\begin{proof}
+Enlarge the summation to all $b\in\Z^k$ with a nonnegative smooth
+compactly supported weight $\psi(b/M)$ equal to one on $[0,2/\delta]^k$.
+This dominates the original sum by positivity and the support in
+the positive orthant. Denote the resulting $M^{-k}$-normalized
+summation by brackets. Projection to $r$ coordinates independent
+on the fixed plane gives $O(R^k)$ elements with multiplicity.
+Dependent pairs have $c=d$ by positivity and primitivity.
+Their total contribution is $O_{Q,\eta}(R^{-r}(n+1))=o(1)$:
+there are $O(R^{2k-r})$ such pairs, and one equation $c\T b=n$
+has $O(M^{k-1}/R)$ solutions in the support by the same congruence
+boxes as in Lemma~\ref{lem:scale}. Thus $\langle F_c^2\rangle=O(n)$,
+while $\langle G_c^2\rangle$ is bounded at fixed $Q,\eta$.
+
+\paragraph{Independent pairs.}
+Put $A=(c,d)\T$, $J=\|c\wedge d\|_2/R^2$, and let $\Delta$ be
+the gcd of the two-row minors. Let $I(s,t)$ be the density of the
+pushforward of $\psi(y)\dd y$ by $y\mapsto Ay/R$. It is smooth
+and $O(1/J)$, by eliminating two coordinates with largest absolute
+minor $L\asymp_k JR^2$. Its first derivatives are uniformly bounded
+for $J$ bounded away from zero. Write $\chi_l$ for the indicator
+that $Ab\equiv(n,n)\bmod l$ is solvable. The elementary divisors
+are $1,\Delta$ by primitivity. Thus with $q=\gcd(Q,\Delta)$ the
+image modulo $Q$ has index $q$, and $\chi_Q=\chi_q$. Unrestricted
+integral solvability of the exact pair is equivalent to
+$\chi_\Delta=1$. We claim
+\begin{align*}
+ \langle F_c F_d\rangle&=\Delta\chi_\Delta I(1,1)+o(1),\\
+ \langle F_c G_d\rangle&=\frac{q\chi_q}{2\eta}
+       \int_{|t-1|<\eta} I(1,t)\dd t+o(1),\\
+ \langle G_c G_d\rangle&=\frac{q\chi_q}{4\eta^2}
+       \int_{|s-1|,|t-1|<\eta} I(s,t)\dd s\dd t+o(1).
+\end{align*}
+The errors are uniform for $J\ge j_0>0,\ \Delta\le D_0$ with
+$j_0,D_0,Q,\eta$ fixed. The other mixed term interchanges coordinates.
+All four products are bounded in average by $O(\Delta/J)$ for
+sufficiently large $n$ at each fixed $Q,\eta$, with the implied
+constant independent of $Q,\eta$.
+
+For the exact pair solve for the two coordinates of the largest
+minor. In the other $k-2$ variables the solvable set is empty or
+a coset of a lattice of index $L/\Delta$ containing the step
+lattice of spacing $L$. Indeed the remaining columns generate the
+full image modulo the two chosen columns. Each complete cube of
+side $L$ therefore has solution fraction $\Delta/L$ when feasible.
+The affine solved coordinates have slopes at most one in absolute
+value by maximality of the minor. The free integral of $\psi$ at
+the solved coordinates, after scaling by $M$, is $(L/R^2)I(1,1)$.
+The Riemann sum error after including $n^2/M^2=R^2$ is
+$O((\Delta/J)L/M)$ by uniform Lipschitz continuity. This proves
+the first formula and bound since $L=O(R^2)=o(M)$.
+
+For the mixed product eliminate one coordinate with coefficient
+$c_i\asymp R$. The projection of the integral kernel of $c\T$
+has index $c_i$. The second congruence costs an additional factor
+$Q/q$ when compatible: the image of $d\T$ on this kernel is
+$\Delta\Z$ by unimodular reduction of the primitive row. Compatibility
+is the same as for the two congruences since the first equation
+can be made exact by adding a multiple of $Q$ times an integral
+vector. Cubes of side $Qc_i$ count this combined coset exactly.
+The free integral on the indicated slab equals
+$(c_i/R)\int I(1,t)\dd t$ over its $t$ interval. Within a fixed
+bounded cube the neighborhood of each of the two slab faces of
+width $O(QR/M)$ has volume $O(QR/M)$ independently of orientation.
+This gives the mixed formula with error $O_{Q,\eta}(R/M)$ even at
+small $J$. For the last product use cubes of side $Q$ with solution
+fraction $q\chi_q/Q^2$. The flat-face estimate gives error
+$O_{Q,\eta}(1/M)$. The majorants follow from $I=O(1/J)$ since $J$
+is bounded above and $\Delta\ge1$.
+
+\paragraph{Exceptional pairs.}
+Write $H_*=\|c\wedge d\|_2/\Delta$ for the covolume of the lattice
+of all integral points in their real two-plane, by Smith reduction.
+The majorant is $R^2/H_*$. When $J<1/D$ or $\Delta>D$,
+$H_*\ll R^2/D$. Project by an integral linear map to $\R^r$,
+injectively on the fixed $r$-plane and preserving independence of
+this particular pair. A finite list of maps suffices. For any
+two-plane a generic real map has both properties. Approximate by
+a rational matrix, clear denominators, and use compactness of the
+Grassmannian to take a finite subcover. Assign each pair to one
+such map. Projected vectors have length $O(R)$ and each occurs
+$O(R^{k-r})$ times including the finitely many translates. Their
+saturated plane determinant $H'$ satisfies $H'\ll H_*$ by projecting
+a basis of the old plane lattice and saturating again. Thus the
+majorant is $O(R^2/H')$ and $H'\ll R^2/D$ on these pairs.
+
+The number of saturated two-plane lattices in $\Z^r$ of determinant
+at most $X$ is $O_r(X^r)$. Take a shortest nonzero vector of length
+$a$, primitive in its lattice. Complete to a basis and reduce the
+projection of the other vector along the first to absolute value at
+most $a/2$. Its perpendicular length lies between $\sqrt3\,a/2$
+and $X/a$, so $a\ll\sqrt X$. At dyadic $a\asymp U$ there are
+$O(U^r)$ first vectors and $O(U(X/U)^{r-1})$ second vectors by
+thickening the cylinder by unit cubes. Sum $O(U^2 X^{r-1})$ over
+dyadic $U$. In a plane containing two independent vectors of size
+$O(R)$ the reduced basis has both lengths $O(R)$, so there are at
+most $O(R^2/H')$ lattice points in the ball, by thickening with
+the fundamental parallelogram.
+
+Including the two multiplicities and $R^{-2k}$, the exceptional
+contribution at dyadic $H'\asymp Z$ is thus
+\[
+ O\!\left(R^{-2r} Z^r (R^2/Z)^2 (R^2/Z)\right).
+\]
+Summing through $O(R^2/D)$ gives $O(D^{3-r})$. On the remaining pairs
+$q=\Delta$ for the stated $Q$, so the four products in the square
+cancel up to $O_D(\eta)+o(1)$ by uniform differentiability. This
+proves the lemma.
+\end{proof}
+
+
+\section{Passing to a single total}\label{sec:prooftransfer}
+Write $f_Q(v)=\int f\dd\nu_{Q,v}$. Let $B$ be any fixed inverse loop
+product at the given order. We first check that
+\begin{equation}\label{eq:orbit}
+ f_Q(Bv)=f_Q(v).
+\end{equation}
+At real scales $M\to\infty$ take $b/M$ in a bounded Jordan region
+of positive volume and $b\equiv v\bmod Q$. The map $b\mapsto Bb$
+takes these grid points bijectively to those in the image region
+with residues $Bv$. For a terminal visit vector $u$ and
+$c=B\T\one$, the corresponding normalized row changes from $|u|/|b|$
+to $c\T u/(c\T b)$. If $e(b)$ denotes the maximum discrepancy in
+Lemma~\ref{lem:occupation}, the difference in absolute value is at
+most
+\[
+ \frac{\max c_i}{\min c_i}\,e(b)\frac{|u|}{|b|}.
+\]
+This follows by subtracting the two mean heights and bounding the
+denominator by $\min c_i$. The same comparison after summation
+and sorting bounds the $\ell^1$ error by the ratio times $e(b)$,
+and $H$ is exactly unchanged. Proposition~\ref{prop:grid} and
+Lemma~\ref{lem:occupation} give \eqref{eq:orbit}. Importantly the
+error bound holds simultaneously for all paths with a fixed bound
+on the ratio of heights.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Take $|f|\le1$ Lipschitz and choose
+\[
+ R=n^\theta,\quad 1/r<\theta<1/3,\qquad M=n/R.
+\]
+These choices are possible even at $r=4$ and fulfill both inequalities
+of scale in Lemma~\ref{lem:incidence}. First fix the tolerated loss
+$\eps$ in Lemma~\ref{lem:scale}. Use the heights from its disjoint
+cones as the multiset $\mathcal C$. Lemma~\ref{lem:multiplicity}
+verifies the arithmetic hypotheses of Lemma~\ref{lem:incidence}.
+
+The quantities $M^{-k}\sum_{b>0} F(b)^2$ are bounded uniformly for
+large $n$, by that lemma with any one sufficiently good fixed
+$Q,\eta$, since $G$ is then bounded and supported in a fixed cube
+in $b/M$. By Cauchy--Schwarz and Lemma~\ref{lem:occupation},
+replacing $f(Z(Bb))$ by $f(Z(b))$ on every cone therefore costs
+$o(1)$ after summing all paths. In detail, the maximum error for
+a given $b$ is bounded by two and by a fixed multiple of $e(b)$
+independently of the path. Its square average on the cube tends
+to zero. We get, since $M^{-k}R^{-k}n=n^{1-k}$,
+\[
+ \E_{|a|=n}f(Z(a))=(k-1)!\,M^{-k}\sum_{b>0} F(b)f(Z(b))
+                   +O(\eps)+o(1).
+\]
+By Cauchy--Schwarz again the incidence lemma lets us replace $F$
+by $G$ with arbitrarily small error, for every sufficiently divisible
+fixed $Q$, on taking $\eta$ sufficiently small and then $n$ large.
+The constants are allowed to depend on the initial loss $\eps$.
+
+The latter sum involves regions
+\[
+ U_{c/R}=\{y>0: |(c/R)\T y-1|<\eta\}.
+\]
+At fixed $Q,\eta$ the region limit of Proposition~\ref{prop:grid}
+is uniform here since $c/R\in[\delta,C]^k$. Indeed take a finite
+net and enclose the symmetric differences in arbitrarily thin slabs
+about the two faces of the net regions, using unrestricted grid
+counts. For each path the residue condition $c\T v=n\bmod Q$ is
+transported bijectively to $\one\T v'=n\bmod Q$ by $v'=Bv$.
+Equation~\eqref{eq:orbit} applies to every such matrix without any
+estimate depending on the path. Consequently
+\[
+ (k-1)! M^{-k}\sum_{b>0} G(b) f(Z(b))=
+ \left(\int f\dd K_{Q,n}\right)
+ \frac{(1+\eta)^k-(1-\eta)^k}{2k\eta}
+     \sum_{c\in\mathcal C}\frac1{\prod_i c_i}+o(1).
+\]
+Here the volume of $U_{c/R}$ is
+$R^k((1+\eta)^k-(1-\eta)^k)/(k!\prod_i c_i)$ and there are
+$O_\eps(R^k)$ paths. The final sum is the total selected simplex
+volume, between $1-\eps$ and one. Thus
+\[
+ \lim_{j\to\infty}\limsup_{n\to\infty}
+ \left|\E_{|a|=n} f(Z(a))-\int f\dd K_{j!,n}\right|=0.
+\]
+Indeed first make the incidence error small at the fixed loss,
+then let $\eta$ decrease to zero for each sufficiently large $j$,
+and finally allow the loss to be arbitrarily small.
+
+The sup norm of the difference of two periodic predictors equals
+the limsup of their absolute difference along the positive integers.
+Each class of their common period is attained arbitrarily far out.
+Thus the predictors are uniformly Cauchy on $\ZZ$, with continuous
+limit. For each $\rho\in\ZZ$ choose an unbounded sequence of totals
+tending to $\rho$, using successive factorial residues. Tightness
+of the counts and normalized rows follows from Theorem~\ref{thm:tight}.
+Every joint limit has the limiting predictions just proved, so is
+unique since bounded Lipschitz tests determine laws. This defines
+$K_\rho$ with \eqref{eq:uniformpred} and \eqref{eq:actualpred}
+and proves weak continuity. Diagonal extraction of residues accounts
+for all subsequential laws.
+
+For \eqref{eq:cycpred} care is necessary with exact coincidences.
+Along any such converging sequence, retain the discrete states of
+Theorem~\ref{thm:subgroup}, meaning the finite combinatorial data
+and ordered widths, excluding the edge lengths and twist parameters.
+By further extraction retain also the limiting fractions $y_i$.
+Almost surely on each state of positive limiting probability all
+$y_i$ agree if and only if the forms $q_i-q_j$ vanish on $V_0$ for
+every pair, by \eqref{eq:rel}. By the potential criterion and its
+converse this is equivalent to all $\Omega b_i$ agreeing for that
+state, regardless of the individual visit vectors. Outside the
+vanishing-probability fixed-point event the common vector is
+primitive, so $g(a)=H$. Conversely $g(a)=H$ forces one cycle per
+residue class modulo $H$ and lengths differing by at most one.
+On a nonrectangular limiting state the latter event therefore has
+probability tending to zero, by the closed-set inequality applied
+to successively smaller closed neighborhoods of equality. It follows
+for fixed $h$ that
+\[
+ \Prob_{|a|=n}(g(a)=H=h)\ \longrightarrow\ K_\rho\{(h,u_h)\}.
+\]
+The right side is continuous in $\rho$: given a converging sequence
+of profinite arguments choose large ordinary totals matching their
+first successively many residues and approximating each corresponding
+atom probability to successively smaller error. Apply the preceding
+limit to this diagonal sequence. Finally use Theorem~\ref{thm:cyc}
+and truncate heights, whose upper tails are uniformly $O_k(1/h)$
+by Theorem~\ref{thm:tight}. This gives the continuous prediction
+and \eqref{eq:cycpred}.
+\end{proof}
+
+\section{Arithmetic factors}\label{sec:arithmetic}
+We now reduce the predictors to finite congruence data at each
+fixed height, together with the one Euler product of Section~\ref{sec:main}.
+The proof also computes the transitive constant in terms of a binary
+orbit. None of these computations requires an assumption that the
+matrix has full rank.
+
+\subsection{Elementary actions on residues}
+By Lemma~\ref{lem:loops} and \eqref{eq:orbit}, the full-dimensional
+law at each residue is invariant under the action on residues of
+the group generated by the $U_i$. Each $U_i$ preserves the alternating
+form $\Omega$, and
+$U_i^t=I+t e_i e_i\T\Omega$ for integral exponents $t$.
+Thus one can act independently at different prime powers by Chinese
+remaindering the exponents. All unit vectors are in one orbit modulo
+any modulus: along an inversion edge $ij$ one can pass from $e_i$ to
+$e_i+e_j$ and then to $e_j$ since both off-diagonal entries are
+units. Use connectivity.
+
+\begin{lemma}\label{lem:oddaction}
+For an odd prime $p$, the orbit of $e_1$ modulo $p^a$ consists of
+all vectors $x$ with $\Omega x\ne0\bmod p$.
+\end{lemma}
+\begin{proof}
+First work in $\mathbb F_p$. Call a coordinate $i$ available if
+$(\Omega x)_i\ne0$. Its entry can then be set arbitrarily without
+changing the others. Start outside the kernel and minimize the
+support in the orbit. No supported coordinate is available.
+
+An available exterior vertex $j$ has exactly one supported neighbor.
+It has at least one by availability. If there were two, put a
+nonzero value $t$ at $j$, clear the first neighbor, then clear the
+second. Before clearing the second its translation is a nonconstant
+affine function of $t$, since the first clearing merely removes the
+original value at the first neighbor. At most one nonzero choice
+is excluded, leaving a choice even at $p=3$. This contradicts minimality.
+The sole supported neighbor $i$ of $j$ is isolated in the support.
+Indeed after activating $j$ and clearing $i$, another supported
+neighbor of $i$ would become available in a minimal representative.
+Also $x_i$ can be changed to any other nonzero value without changing
+the support: activate $j$, set $i$, then clear $j$.
+
+If other supported vertices exist, take a shortest path from $i$
+to the remaining support. At distance two change $x_i$ to make the
+intermediate vertex available, contradicting the one-neighbor rule.
+At larger distance the next vertex has only $i$ as supported neighbor
+and is available. Activate it and clear $i$. Its old neighbor $i$
+is now available, and the distance to the remaining support has
+decreased. Repetition is impossible. Thus minimal support is one,
+and the nonzero scalar is arbitrary.
+
+To lift from $p^s$ to $p^{s+1}$, $s\ge1$, it suffices to act
+transitively on the fiber of $e_i$. The directions $v$ in the unit
+orbit pairing nontrivially with $e_i$ modulo $p$ span the whole
+vector space there. Neighbors give their unit vectors, and
+$e_i+e_j$ for a neighbor supplies the missing direction $e_i$.
+Farther away use successive sums of basis vectors along a shortest
+path out of $i$, omitting $i$. Each is in the orbit by adding one
+neighbor at a time since the path has no chords. Only its first
+vertex pairs with $e_i$, and differences recover all directions.
+Conjugating a generator gives $I+vv\T\Omega$ for these vectors.
+Taking powers divisible by $p^s$ gives all corrections in the fiber,
+which add modulo $p^{s+1}$. An element taking any prescribed
+lower-level orbit vector to $e_i$ transfers this to its fiber.
+\end{proof}
+
+\begin{lemma}\label{lem:binary}
+Every transitive input reduces modulo two to an element of $S$.
+\end{lemma}
+\begin{proof}
+Induce until only one site remains, allowing ties. At a tie choose
+either winner, remove its new zero-length block, and retain the
+order of all other labels. The deleted interval still returns
+immediately, since the two last labels differ. A transitive exchange
+must remain irreducible after removing zeros and the total decreases
+at every step. A single remaining block must have length one.
+
+Lift the unit vector backwards through this procedure. For a step
+$D=I+e_i e_j\T$ the next form is $D\T\Omega D$. Each $De_l$
+belongs to the original unit orbit: it is unchanged or equals
+$e_i+e_j$. The new transvections conjugate by $D$ into the old
+group, since transvections along orbit vectors are conjugates of
+generators. At a deletion of a zero label the reduced transvections
+act on the subspace with that coordinate zero by the corresponding
+principal submatrix, so adjoining that zero preserves membership in
+the unit orbit. This proves the assertion backwards to the input.
+\end{proof}
+
+\subsection{The weight at a fixed row count}
+For a bounded Lipschitz test $f$ supported on $H=h$ let
+$\mu_{d,z}(f)$ denote its limiting full-dimensional average with
+the additional indicators $g(a)=d$, $|a|\equiv z\bmod 2d$, where
+$1\le d\le h$. The average uses the original denominator.
+These are finite-modulus data of Proposition~\ref{prop:grid}.
+Indeed $g(a)<|a|$ because the permutation moves some site and
+each displacement is smaller than the total in absolute value.
+Every residue class modulo $g(a)$ contains at least one cycle, so
+$g(a)\le H$. At $H=h$ the gcd is therefore determined by testing
+divisibility through $h$, and the modulus $\operatorname{lcm}(1,\ldots,2h)$
+suffices.
+
+\begin{proposition}\label{prop:local}
+For every positive integer $n$ and each such test,
+\[
+ \int f\dd K_n=
+ \begin{cases}
+ \displaystyle\sum_{d\mid n,\ d\le h}2d\,\mu_{d,n\bmod 2d}(f)\,P(n/d),
+                &\one\in\operatorname{im}_{\R}\Omega,\\[4pt]
+ \displaystyle\sum_{1\le d\le h}2d\,\mu_{d,n\bmod 2d}(f),
+                &\one\notin\operatorname{im}_{\R}\Omega .
+ \end{cases}
+\]
+For the rectangular atom at $h$ use $f=\ind_{H=h}$ and keep only
+$d=h$ in this formula.
+\end{proposition}
+\begin{proof}
+The prefix equations in Theorem~\ref{thm:subgroup} show that
+$\ker\Omega$ has a coordinate parametrization by the free prefix
+classes over every $\Z/m$. In particular the rank is unchanged
+over every prime, all nonzero Smith factors are one, and the
+image is a direct summand over each prime power ring. The total
+functional on the kernel either vanishes integrally or can take
+the value one, according to the image dichotomy. Thus membership
+of $\one$ in the image is the same over each of these rings as
+over the reals, using skew symmetry and the Smith factors.
+
+In the predictor at modulus $Q=j!$, the congruence
+$\one\T v=n\bmod Q$ can be averaged over the transpose group acting
+on $\one$ since the conditional test is invariant. Take $j$
+sufficiently large that the data $d,z$ are detected and every
+prime exponent in $Q$ at primes $p\le2h$ exceeds $\log_p(2h)$.
+Fix an input residue $v$ with nonzero contribution, so these data
+are determined. For $p^a\parallel Q$, write $L=\operatorname{im}\Omega$
+over $\Z/p^a$, $t=\ord_p(d)<a$. The evaluation of $L$ on $v$ has
+image the ideal generated by the entries of $\Omega v$, namely
+$p^t\Z/p^a$. We multiply local probabilities by $p^a$ since the
+unrestricted probability of the total congruence is $1/Q$.
+
+At two average over the subgroup generated by $U_i^2$. Its transpose
+orbit is exactly $\one+2L$. At each step the current coordinate
+is odd, so the corresponding transposed generator power can add
+any even multiple of $\Omega\T e_i$. Thus the local factor is
+$2^{t+1}$ times the indicator that the input total agrees with $n$
+modulo $2^{t+1}$.
+
+If $\one$ is outside the image, at each odd prime the transpose orbit is
+$\one+L$. Indeed every $I+xx\T\Omega$ for $x$ outside the radical
+modulo $p$ is a conjugate of a generator by Lemma~\ref{lem:oddaction}.
+Given the current covector $w\in\one+L$ and a primitive increment
+$\Omega\T x$, change $x$ by a kernel vector to have $w\T x=1$.
+This is possible because $\one$ pairs to one with a kernel vector.
+The transposed transvection adds the required increment.
+Nonprimitive increments are sums of two primitive ones. The factor
+is therefore $p^t$ times agreement modulo $p^t$.
+
+If $\one$ belongs to the image, at each odd prime the orbit consists of the
+primitive elements of $L$, by Lemma~\ref{lem:oddaction} and
+$U_i\T\Omega=\Omega U_i^{-1}$. Uniform evaluation is distributed
+as $p^t$ times the first coordinate of a uniform primitive $r$-tuple:
+divide the coefficients of the evaluation by $p^t$ and use a unit
+coefficient to change basis. The factor vanishes unless $p^t\mid n$,
+and otherwise equals
+\[
+ p^t\,\frac{1-p^{1-r}\ind_{p\mid n/d}}{1-p^{-r}},
+\]
+where the test means $\ord_p(n)>t$ whenever the local divisibility
+condition holds. This follows by removing the tuples all of whose
+coordinates are divisible by $p$. In this case $d$ divides the input
+total since $\one$ is in the integral image.
+
+The group averages are uniform on their orbits and factor across
+prime powers by Chinese remaindering. Their product is exactly
+$2d$ times the matching indicator modulo $2d$, and in the image
+case also the indicated product truncated to odd primes dividing
+$Q$. The omitted factors tend uniformly to one, since $r\ge4$.
+This proves the formula by \eqref{eq:uniformpred}.
+For the last assertion the extra test $g(a)=h$ on $H=h$ is a
+fixed congruence condition and is unchanged by loops, since
+$\Omega B=B^{-\mathsf T}\Omega$. Thus the same transfer proof
+applies with this test included (take $Q$ divisible by $h$).
+The rectangle identification in the proof of Theorem~\ref{thm:main}
+gives the stated atom.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:transitive}]
+At $H=1$ we have $d=1$. The full-dimensional mass on the binary
+residues is supported on $S$ by Lemma~\ref{lem:binary} and is
+uniform there by \eqref{eq:orbit} and Lemma~\ref{lem:loops}.
+Its sum is $\alpha$. Proposition~\ref{prop:local} gives the claimed
+term and \eqref{eq:actualpred} gives the error.
+\end{proof}
+
+A consequence in the image case is that two profinite arguments
+give the same diagram law if and only if they pass exactly the same
+divisibility tests. Indeed in every nonzero summand $d\mid n$, so
+$n\bmod 2d$ is determined by whether $2d\mid n$. The factors in
+$P(n/d)$ are likewise determined by divisibility. The converse is
+Theorem~\ref{thm:subgroup}. Thus in this case the diagram laws
+along a sequence converge precisely when all fixed divisibility
+tests stabilize, by compactness. Outside the image case each fixed
+height contribution to the law is periodic with period dividing
+$\operatorname{lcm}(1,\ldots,2h)$.
+
+
+\section{Applications and scope}\label{sec:applications}
+\subsection{Full reversals}
+\begin{corollary}\label{thm:parity}
+For a reversal on $k\ge4$ letters put $\delta=(k-3)/(k+1)$.
+With $\alpha=p_1/\zeta(k)$ as above,
+\begin{align*}
+ T_n&=\alpha\big(1+(-1)^n\delta\big)P(n)+o(1),\\
+ C_n&=\alpha\sum_{b\mid n} b^{1-k}
+                  \big(1+(-1)^{n/b}\delta\big)P(n/b)+o(1).
+\end{align*}
+Here $P$ is the product with $r=k$ for even $k$ and is identically one
+for odd $k$. Neither probability nor the normalized diagram law
+converges over unrestricted totals.
+\end{corollary}
+\begin{proof}
+Successive differences of the translations equal $a_i+a_{i+1}$.
+Thus any kernel vector alternates, and the first translation
+$\sum a_i-a_1$ forces zero for even $k$. For odd $k$ the kernel
+is generated by $(1,-1,\ldots,1)$ of sum one.
+The binary generators toggle entry $i$ if the sum of all other
+entries is odd. Their unit orbit consists of all vectors of weights
+one and two: one may extend a singleton to any containing pair and
+remove either element from the pair. There are $k$ odd and
+$\binom{k}{2}$ even vectors in this orbit, giving the stated
+$A_2$. Use Theorem~\ref{thm:transitive} and \eqref{eq:lift}. At fixed
+$b$ the ratio $B_k(n/b)/B_k(n)$ tends to $b^{1-k}$ through multiples
+and is bounded by this value, so absolute summability justifies the
+divisor formula with $o(1)$ error.
+
+For odd primes $p$ tending to infinity the limits of $P(p)$ and
+$P(2p)$ equal the same positive number $P(1)$. The transitive limits
+at $p$ and $2p$ therefore differ. In the cyclic prediction the only
+additional nonvanishing term occurs at $2p$ from $b=2$ and is positive.
+Finally transitivity is detected in the limiting row law. The
+continuous function $\max(0,1-(1-X_{n,1})/\eta)$ of the largest
+entry differs in expectation from $T_n$ by at most
+$\Prob(M\le\eta n)\ll_k\eta$. Thus even coordinatewise convergence
+of the laws would imply convergence of $T_n$.
+\end{proof}
+
+For these orders the ambient components at $k=2g,2g+1$ are the
+hyperelliptic ones with profiles $(2g-1)$ and $(g,g)$ in the
+angle convention of \cite[p.~5, after Theorems 2.2--2.3]{Del}.
+At four blocks $p_1=4/9$ by \cite[slide 25, PDF p.~38]{Z11}, giving
+$\alpha=40/\pi^4$. This explains the difference between the cutoff
+value in that source and the fixed-total formula on the first page.
+For comparison the ordinary averages over even and odd totals have
+limits $\alpha(1+\delta)$ and $\alpha(1-\delta)$ for transitivity.
+Indeed the conditional mean of every finite product of odd-prime
+factors is one by Chinese remaindering, and the product converges
+uniformly. The corresponding signed average of cyclicity is
+\[
+ \lim_{X\to\infty}\frac1X\sum_{n\le X}(-1)^n C_n
+ = p_1\big(2^{-k}+(1-2^{-k})\delta\big).
+\]
+In the divisor sum each even $b$ removes the sign and each odd $b$
+retains it, with weights $b^{-k}$ after averaging. The unsigned
+average is $p_1$. The same averages with logarithmic weights
+$1/(n\log X)$ follow by partial summation.
+
+\subsection{Which residue information survives for reversals?}
+For even $k\ge4$ the answer is exactly the divisibility tests by
+the image criterion above. In contrast, even with fixed divisibility
+tests the remaining unit residues can matter for odd $k$.
+
+\begin{corollary}\label{cor:odd}
+For an odd reversal on $k\ge5$ letters a sequence of totals tending
+to infinity has a convergent normalized diagram law if and only if
+the unordered pair $\{n,-n\}\bmod d$ stabilizes for every integer
+$d\ge2$. Equivalently $K_\rho=K_{\rho'}$ precisely for
+$\rho'=\pm\rho$.
+\end{corollary}
+\begin{proof}
+For any irreducible pattern in Theorem~\ref{thm:main},
+$\nu_{Q,v}=\nu_{Q,-v}$. Rotate the surfaces of
+Proposition~\ref{prop:grid} by $\pi$ with the same transported
+homology basis. This remains on the chosen connected component by
+the rotation path. At its endpoint it negates the real periods,
+preserves the integral lattice, area, vertical cylinder statistics
+and stabilizer orders, reversing only the direction of vertical
+travel. Compare the global counts on the cover, then apply the
+proposition in both classes. This proves $K_\rho=K_{-\rho}$.
+
+For necessity take a profinitely converging sequence and write
+$n=dq+z$ with $0\le z<d$ fixed eventually. Restrict the limiting
+law to $1/d\in L(X)$. By the proof of Theorem~\ref{thm:subgroup}
+this is the limit restricted to $d\mid g(a)$, since the latter
+event is determined by the discrete state and agrees almost surely
+with the former in the limit. The kernel calculation for odd
+reversals holds modulo $d$ as well, so the restricted compositions
+are precisely of the form
+\[
+ a=db+ze,\qquad e=(1,-1,\ldots,1),\qquad \sum_i b_i=q.
+\]
+Apart from $O_{k,d}(q^{k-2})$ boundary cases, $b$ and $b+e$ are
+positive compositions of $q$ and $q+1$. Either list ranges over
+all such compositions up to the same boundary error. The input
+prefix residues alternate between $z$ and zero. Counting sites
+on the $d$ residue classes starting at site zero therefore gives
+$z$ copies of the pattern on $b+e$ and $d-z$ copies on $b$ after
+increasing relabelling. These classes are invariant by $d\mid g(a)$.
+
+In the limit each such layer contributes a row of size $1/d$
+precisely when it is transitive. To justify this, retain the two
+transitivity indicators on further extraction. If a nontransitive
+layer contributes a row within $\eta$ of $1/d$, it also contributes
+a row of size at most $\eta+1/n$. Theorem~\ref{thm:tight} bounds
+the probability by $O_k(\eta+1/n)$. The two compositions cannot
+both be transitive: their binary supports are complementary and a
+transitive reversal has at most two odd entries by
+Lemma~\ref{lem:binary}. Each present layer type has positive
+probability of being transitive in every limit, since both parity
+factors in Corollary~\ref{thm:parity} are positive and the restricted
+event has limiting mass $d^{1-k}$.
+
+Thus the positive multiplicities of $1/d$ occurring with positive
+probability on the restricted law are exactly the nonzero distinct
+values among $z,d-z$. This recovers the unordered residue pair.
+Agreement up to sign at every modulus gives a single sign working
+at all moduli by taking a sign recurring infinitely often along
+factorials. Compactness and Theorem~\ref{thm:main} finish the proof.
+\end{proof}
+
+\subsection{Arbitrary direct sums}
+For completeness, consider at least two irreducible pieces, of
+block counts $s_j$, without a rank restriction. The transitive and
+cyclic conclusions are in Corollary~\ref{cor:reducible}. The next
+description includes the normalized row laws when some pieces have
+higher rank. A singleton contributes only fixed sites.
+
+\begin{corollary}
+Along totals tending to $\rho\in\ZZ$ draw real component mass
+proportions $P_j$ from the Dirichlet law with parameters $s_j$.
+Independently draw $Z_j\in\ZZ$ uniformly subject to $\sum Z_j=\rho$:
+take all but the last independently Haar and subtract from $\rho$
+for the last. Haar here means uniform reduction modulo each
+integer. Conditionally on these data make the following independent
+choices.
+\begin{itemize}
+\item For a component of rank at least four use its law $K_{Z_j}$.
+\item For a rank-two three-run component use the equal-row law
+in Section 2.
+\item For a two-run component take an independent Haar integer $U_j$
+and use $u_{\gcd(U_j,Z_j)}$. The gcd is defined by taking the smaller
+valuation at each prime.
+\item For a singleton take no positive limiting rows.
+\end{itemize}
+Scale the selected rows by $P_j$, combine and sort them. This is
+the limiting normalized row law in $\ell^1$ jointly with the sum
+of the counts if there are no singletons. With singletons the
+convergence is coordinatewise, the counts tend to infinity in
+probability, and the missing mass is the sum of the singleton shares.
+\end{corollary}
+\begin{proof}
+The component totals $m_j$ have weights proportional to
+$\prod_j\binom{m_j-1}{s_j-1}$ subject to $\sum m_j=n$. Polynomial
+Riemann sums on the simplex, with residues prescribed modulo any
+fixed common modulus in all but the last total, give exactly the
+stated product of the Dirichlet law and finite reductions of the
+Haar law. Split each two-run piece into its two run totals before
+taking this limit. Summing the real coordinates gives back the
+original Dirichlet parameters. The first run residues supply the
+independent Haar variables, since keeping the first coordinate and
+the sum on each pair is an invertible integer change of coordinates.
+Each $Z_j$ marginal is Haar because there are at least two pieces.
+
+The probability that both run totals of a given piece are divisible
+by $d$ is $O_k(d^{-2})$ uniformly. Indeed there are at most $(n/d)^2$
+pairs of totals and $O_k(n^{k-3})$ choices for the internal compositions
+and remaining blocks at each pair, since there is at least one
+remaining block. Thus gcd tails above $R$ are $O_k(1/R)$ by a
+union bound. The limiting gcd is finite by the same argument with
+divisibility probability $d^{-2}$. This justifies finite congruence
+truncation. Other component totals tend to infinity in probability,
+and internal choices conditional on totals are independent. Use
+\eqref{eq:uniformpred}--\eqref{eq:actualpred} for finitely many
+bounded Lipschitz tests and Theorem~\ref{thm:weighted} for the
+three-run pieces. Approximation of each test by fixed residue
+predictions thus proves convergence on products of tests.
+Uniform count tails for nonsingleton pieces give tightness, and
+sorting is continuous at bounded count. Singleton counts tend to
+infinity in probability and each such row has size $1/n$.
+\end{proof}
+
+Together with the single-component results this specifies the
+subsequential laws in the indicated topologies. In particular the
+separate $\varphi(n)/n$ parameter for an irreducible two-run
+rotation in Section 5 is essential. No claim of $\ell^1$ compactness
+is made when mass escapes into rows of vanishing relative size.
+
+\section*{Verification and limitations}
+The argument is a candidate proof for uniform ordered compositions,
+with a fixed number of blocks. The higher-rank predictions are
+pointwise $o(1)$ statements. They give no effective rate in the
+transfer, and the constants defined through marked surfaces can
+require enumeration of cylinder diagrams. We have not classified
+when different profinite arguments give identical laws for every
+possible order outside the image case. The normalized row law by
+itself does not decide arbitrary tests of the integer partition.
+The exact cyclic event required a separate argument. Sampling
+distinct resulting permutations uniformly when encodings repeat
+would require different weights.
+
+The statement and both source headings were checked against the
+English scan. Independent derivations and source audits are in
+\texttt{work/2002-8/attempts/} and \texttt{work/2002-8/proofs/}.
+For finite cross-checks, run from the repository root
+\begin{verbatim}
+python3 work/2002-8/experiments/15-enumerate.py
+python3 work/2002-8/experiments/12-rauzy.py
+python3 work/2002-8/experiments/14-orbits.py
+\end{verbatim}
+These check actual small permutations, induction products and
+finite residue orbits. No finite sample is used to infer a limit.
+
+\begin{thebibliography}{99}
+\bibitem{Arnold} V.~I. Arnold (ed.), \emph{Arnold's Problems}, English edition,
+Springer and PHASIS, Problem 2002-8, p.~144 and both headings on p.~626.
+\href{../../book/arnolds-problems.pdf\#page=159}{Repository edition, scan pp.~159 and 640}.
+\bibitem{ABMP} P.~Arnoux, V.~Berth\'e, Z.~Mas\'akov\'a and E.~Pelantov\'a,
+\emph{Sturm numbers and substitution invariance of 3iet words},
+Integers 8 (2008), A14, \S3. \url{https://emis.de/ft/4758}.
+\bibitem{LY} X.~Li and G.~Yu, \emph{The skew-rank of oriented graphs},
+author manuscript (2014), Theorem 3.3.
+\href{https://cfc.nankai.edu.cn/_upload/article/files/a2/6c/13dd3d364f9ebbcd4a9072ff7912/5d0d05f4-254c-4b56-b790-42dff7a688cf.pdf}{Nankai University copy}.
+\bibitem{PR} I.~Pak and A.~Redlich, \emph{Long cycles in abc-permutations},
+Functional Analysis and Other Mathematics 2 (2008), Main Theorem,
+Lemma 1 and \S5.2. \url{https://www.math.ucla.edu/~pak/papers/abc4.pdf}.
+\bibitem{Err} I.~Pak and A.~Redlich, \emph{Erratum for Long cycles in
+abc-permutations}, 15 February 2010, p.~1.
+\url{https://www.math.ucla.edu/~pak/papers/abcfix.pdf}.
+\bibitem{Wolfe} S.~Wolfe, \emph{Cycle structure and pattern avoidance
+of abc-permutations}, MIT SPUR Abstracts (2010), p.~4.
+\url{https://math.mit.edu/documents/spur/SPURAbstracts2010.pdf}.
+\bibitem{Bay} D.~Baygoushev, \emph{On geometry of Young diagrams for
+Arnold permutations}, Lobachevskii Journal of Mathematics 33 (2012),
+109--114, published as D.~Baygushev,
+\href{https://doi.org/10.1134/S1995080212020023}{doi:10.1134/S1995080212020023}.
+Page and table references use the author's copy, pp.~4--12.
+\url{https://www.sch2.ru/images/Metod_materials/Baygushev_paper.pdf}.
+\bibitem{Sanna} C.~Sanna, \emph{On the closure of the image of the
+generalized divisor function}, Uniform Distribution Theory (2017),
+Theorem 1.1, example $r=2$. \url{https://arxiv.org/pdf/1507.08091}.
+\bibitem{Del} V.~Delecroix, \emph{Cardinality of Rauzy classes},
+\S2, p.~5. \url{https://arxiv.org/pdf/1106.0807}.
+\bibitem{DGZZ} V.~Delecroix, \'E.~Goujard, P.~Zograf and A.~Zorich,
+\emph{Square-tiled surfaces of fixed combinatorial type}, Theorems 1.3,
+1.14 and Corollary 1.15. \url{https://arxiv.org/pdf/1612.08374}.
+\bibitem{KZ} M.~Kontsevich and A.~Zorich, \emph{Connected components
+of the moduli spaces of Abelian differentials with prescribed
+singularities}, Lemma 18. \url{https://arxiv.org/pdf/math/0201292}.
+\bibitem{AGY} A.~Avila, S.~Gou\"ezel and J.-C.~Yoccoz,
+\emph{Exponential mixing for the Teichm\"uller flow}, Theorem 2.8,
+Propositions 2.10--2.11 and the compactness statement before
+Corollary 2.13.
+\url{https://arxiv.org/pdf/math/0511614}.
+\bibitem{Viana} M.~Viana, \emph{Dynamics of Interval Exchange
+Transformations and Teichm\"uller Flows}, 6 July 2008, \S\S1.2, 1.4, 2.4, 2.10, Chapters 4--5. \url{https://w3.impa.br/~viana/out/ietf.pdf}.
+\bibitem{Z11} A.~Zorich, \emph{Arnold's problem on interval exchange
+permutations}, Lecture 11 (2026), slides 15, 20, 22 and 25.
+\url{https://webusers.imj-prg.fr/~anton.zorich/Lectures2026/2026_M2_11.pdf}.
+\bibitem{Z12} A.~Zorich, \emph{Solution of Arnold's Problem on interval
+exchange permutations}, Lecture 12 (2026), slide 4.
+\url{https://webusers.imj-prg.fr/~anton.zorich/Lectures2026/2026_M2_12.pdf}.
+\end{thebibliography}
+\end{document}

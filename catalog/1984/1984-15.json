@@ -22,14 +22,20 @@
     "note": "Napolitano’s comment on 1993-27 gives pseudo-homology groups depending only on the isotopy class and independent of projections and base points."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Napolitano associates noncommutative pseudo-homology groups to the hypersurface. The quotients of kernels by relation subgroups give invariants independent of the loop presentation. The article states invariance for algebraic equivalence and the author’s account in the volume explains invariance under projection and base-point choices.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1999,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "F. Napolitano, Pseudo-homology of complex hypersurfaces, C. R. Acad. Sci. Paris Sér. I Math. 328 (1999), 1025–1030",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0764444299803188",
+        "locator": "Abstract on the invariant groups. For the quotient description and independence of choices see Napolitano’s account in Arnold’s Problems, pp. 540–541."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The first group recovers the complement group while the higher groups retain information from successive projections."
 }

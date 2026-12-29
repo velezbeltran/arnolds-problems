@@ -1,7 +1,7 @@
 {
   "id": "2003-4",
   "title": "Trace congruences for integer matrices",
-  "statement": "Investigate the integer polynomials associated with the matrix version of Fermat’s little theorem and possible extensions to other symmetric functions.",
+  "statement": "Study the integer quotient ((tr A)ᵖ − tr(Aᵖ))/p in elementary symmetric functions for prime p and A in SL(n,ℤ). Extend the congruence to other coefficients and composite exponents, and analyze multinomial divisibility and the size, recurrence and patterns of valuations of scaled binomial differences, including the twisted case at 2.",
   "topics": [
     "linear algebra",
     "symmetric functions"
@@ -10,18 +10,29 @@
     "page": 157,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Pages 157–158 give the prime trace formula and prove divisibility in the coprime binomial case. Pages 159–162 distinguish empirical valuation patterns from proofs and ask about boundedness and recurrence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Arnold proves congruences modulo p² for scaled binomial and multinomial coefficients and treats Girard–Newton coefficients and trace congruences. He also gives a failure of the unrestricted matrix Euler extension at modulus six. Zarelua proves the prime-power trace conjecture for integer matrices. These results do not supply a general account of the quotient polynomials, all symmetric-function variants, or the exact valuation patterns and frequency questions on pp. 159–162.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, The matrix Euler–Fermat theorem, Izvestiya Mathematics 68 (2004), 1119–1128",
+        "url": "https://doi.org/10.1070/IM2004v068n06ABEH000510",
+        "locator": "Introduction on modulus six, Theorems 1–3 on coefficient congruences and Theorems 4–5 on traces and power sums."
+      },
+      {
+        "citation": "A. V. Zarelua, On matrix analogs of Fermat’s little theorem, Mathematical Notes 79 (2006), 783–796",
+        "url": "https://www.mathnet.ru/eng/mzm2758",
+        "locator": "Abstract, prime-power trace congruence for algebraic integers and application to matrices."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Exact valuations distinguish systematic divisibility from additional cancellation in individual coefficients."
 }

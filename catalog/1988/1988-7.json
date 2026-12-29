@@ -21,14 +21,30 @@
     "note": "Kozlovskii’s comment on 1988-6 distinguishes analytic intersection examples from the unanswered question about periodic orbits of analytic diffeomorphisms."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes, in the sense of absence of an exponential upper bound. Asaoka gives real analytic Hamiltonian diffeomorphisms of the two-torus with all periodic points nondegenerate. For a prescribed sequence such as 2^(n²), the counts of hyperbolic and elliptic points of least period n both exceed it along a common subsequence. Dividing by n counts trajectories and still beats every exponential there. This is a limsup result. The 2016 preprint used generic analytic families. The revised proof addresses the failure of the Baire property, so the date here uses the 2017 density theorem.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2017,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, Communications in Mathematical Physics 356 (2017), 1–17",
+        "url": "https://doi.org/10.1007/s00220-017-2972-0",
+        "locator": "Abstract and Theorem 1.1, real analytic torus examples."
+      },
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics, arXiv:1603.08639v2 (2017)",
+        "url": "https://arxiv.org/pdf/1603.08639",
+        "locator": "§1, Theorem 1.1, definitions preceding it, following example and acknowledgments on the Baire issue."
+      },
+      {
+        "citation": "M. Asaoka, Fast growth of the number of periodic points in generic families of two-dimensional real-analytic area-preserving diffeomorphisms, preprint (2016)",
+        "url": "https://arxiv.org/abs/1603.08639v1",
+        "locator": "Original abstract and submission history, superseded formulation."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The analytic examples separate exponential bounds on periodic orbits from bounds on orbit complexity at a fixed spatial resolution."
 }

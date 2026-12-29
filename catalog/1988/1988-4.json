@@ -1,7 +1,7 @@
 {
   "id": "1988-4",
   "title": "Cycles of elliptic-function circle maps",
-  "statement": "Bound periodic orbit counts for circle diffeomorphisms built from elliptic functions such as x ↦ x+a+ε sn(x).",
+  "statement": "What is the maximum number of periodic orbits of a circle diffeomorphism defined using elliptic functions, such as x ↦ x + a + ε sn(x)?",
   "topics": [
     "dynamical systems"
   ],
@@ -20,14 +20,25 @@
     "note": "Kozlovskii reports a solution bounding the orbit count by the number of roots of f′ = −1 in a fundamental parallelogram for a map x ↦ x+a+f(x)."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kozlovskii reports a bound for x ↦ x + a + f(x) by the number of solutions of f′ = −1 in a fundamental parallelogram. The argument counts critical points in immediate basins and is attributed to work in 1990. His later paper concerns cyclicity of general periodic perturbations. I could not verify attainment of the bound for the Jacobi sn family or a sharp maximum, despite the book’s solution label.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. S. Kozlovskii, comment on 1988-4, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 465–466, attribution, immediate basins and upper bound."
+      },
+      {
+        "citation": "O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory and Dynamical Systems 33 (2013), 1502–1518",
+        "url": "https://doi.org/10.1017/etds.2013.24",
+        "locator": "§1, family Fᵣ,ₐ and cyclicity in terms of attracting periodic orbits."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The remaining issue is whether all critical points allowed by the complex bound can contribute to distinct real cycles."
 }

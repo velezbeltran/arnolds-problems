@@ -1,7 +1,7 @@
 {
   "id": "1999-14",
   "title": "Birth of a figure-eight tacnodal line",
-  "statement": "Explain rigorously how inflection points of asymptotic curves trace a figure eight meeting the parabolic boundary when a convex surface develops a hyperbolic region.",
+  "statement": "Explain the figure eight seen by A. Ortiz-Rodríguez when an initially convex graph in a smooth one-parameter family first develops a hyperbolic region. The inflections of asymptotic curves trace a curve tangent to the parabolic boundary at two points.",
   "topics": [
     "differential geometry",
     "bifurcation theory"
@@ -10,18 +10,34 @@
     "page": 131,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement describes Ortiz-Rodríguez’s computer experiment and requests a rigorous explanation of the two tangencies and crossing."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Uribe-Vargas explicitly identifies Arnold’s question and proves that a generic hyperbolic disk birth gives a flecnodal figure eight with two tangencies to the parabolic boundary. Theorem 5.2 assumes a Morse transition with a unique asymptotic direction in general position. This explains the observed pattern without asserting universality for degenerate families. Kabata already records the result in 2017 and credits Aicardi with the observation, while Uribe-Vargas cites Ortiz’s experiment. The 2020 preprint mentions a thesis and a 2002 precursor without dating this specific proof. It appeared in a journal in 2025.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2017,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "R. Uribe-Vargas, Evolving Surfaces and Evolving Implicit Differential Equations Via Contact Geometry and Singularities, J. Dynamical Control Systems 31 (2025), article 22",
+        "url": "https://doi.org/10.1007/s10883-024-09697-x",
+        "locator": "Publication of the transition classification. Detailed locators refer to the preprint."
+      },
+      {
+        "citation": "R. Uribe-Vargas, Evolving Surfaces and Evolving Implicit Differential Equations Via Contact Geometry and Singularities, arXiv preprint (2020)",
+        "url": "https://arxiv.org/pdf/2008.00967",
+        "locator": "Fig. 2 and p. 7, explicit statement of Arnold’s question and history. Theorem 5.2 and §7, A₃ transition."
+      },
+      {
+        "citation": "Y. Kabata, Recognition of plane-to-plane map-germs and its application to projective differential geometry, Hokkaido University dissertation (2017)",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/65334/Yutaro_Kabata.pdf",
+        "locator": "Remark 6.4, figure eight and tangencies at the two cusps of Gauss."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The space-time Whitney umbrella explains the crossing as a stable feature of the transition."
 }

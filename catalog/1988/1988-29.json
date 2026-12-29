@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The comment points back to Arnold’s symplectic topology problem 3°, I.C, without deciding either existence question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Asselle and Benedetti obtain constant-angle global sections for rotationally invariant systems with metric dx²+a(x)²dy² and field b satisfying |a′| < ab. Sanjay announces symmetric examples without a closed global section. The seminar abstract does not specify strict positivity in those examples or exclude every transverse surface isotopic to a section. I could not confirm the general verdict.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Asselle and G. Benedetti, Integrable magnetic flows on the two-torus: Zoll examples and systolic inequalities, arXiv (2019)",
+        "url": "https://arxiv.org/abs/1909.13821",
+        "locator": "Lemma 3.3, equivalence of conditions (2), (4) and (6)."
+      },
+      {
+        "citation": "S. Sanjay, A dynamical dichotomy for symmetric twisted geodesic flows on T², RWTH Aachen seminar (9 July 2026)",
+        "url": "https://www.mathga.rwth-aachen.de/en/news/home",
+        "locator": "Abstract, final paragraph on systems without closed global surfaces of section."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The weaker transverse-surface requirement matters because a return map needs recurrence to the chosen surface."
 }

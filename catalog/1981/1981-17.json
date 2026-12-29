@@ -10,18 +10,24 @@
     "page": 45,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement proposes the orbit-space limit for analytic circle diffeomorphisms and asks about singularities without reporting an answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Buff and Goncharuk prove continuity up to real parameters for analytic orientation-preserving circle diffeomorphisms. The boundary modulus equals the rotation number for irrational rotation and for parabolic cycles. For hyperbolic rational dynamics it lies strictly in the upper half-plane. The resulting analytic arcs over rational intervals describe part of the boundary behavior. This does not classify all singularities of analytic continuation in the parameter.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "X. Buff and N. Goncharuk, Complex rotation numbers, preprint (2013)",
+        "url": "https://arxiv.org/abs/1308.3510",
+        "locator": "Main Theorem, p. 2, and abstract on the analytic loops."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Rational intervals separate the real rotation number from the boundary value of the complex modulus."
 }

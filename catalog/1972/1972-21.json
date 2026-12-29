@@ -22,14 +22,20 @@
     "note": "Sevryuk gives reducibility results for scalar Diophantine systems and examples of both reducible and irreducible quasiperiodic matrix systems."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Eliasson obtains a Floquet representation for almost every energy in the upper spectrum of a one-dimensional Schrödinger operator with analytic quasiperiodic potential under Diophantine conditions. Small potentials allow the whole spectral range with the almost-everywhere qualification. This gives a family of reducibility results for a particular two-dimensional system, leaving general smooth matrix systems outside its scope.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. H. Eliasson, Floquet solutions for the 1-dimensional quasi-periodic Schrödinger equation, Comm. Math. Phys. 146 (1992), 447–482",
+        "url": "https://scixplorer.org/abs/1992CMaPh.146..447E/abstract",
+        "locator": "p. 447, abstract, high-energy and small-potential regimes."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Controlling the exceptional energies in a quasiperiodic Schrödinger family is a concrete step toward sharper reducibility criteria."
 }

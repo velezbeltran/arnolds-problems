@@ -23,14 +23,25 @@
     "note": "Khesin points to Schwarz’s treatment of the relation between the Hopf invariant and Ray–Singer torsion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Schwarz obtains analytic torsion as a partition function of a degenerate quadratic action. Khesin identifies the Hopf-invariant connection. The distinction is between a quadratic functional evaluated on one field and the partition function formed from it. The sources checked do not supply a fieldwise recovery of torsion from asymptotic linking.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. S. Schwarz, The partition function of degenerate quadratic functional and Ray-Singer invariants, Letters in Mathematical Physics 2 (1978), 247–252",
+        "url": "https://scixplorer.org/abs/1978LMaPh...2..247S/abstract",
+        "locator": "Abstract, interpretation of analytic torsion via quadratic functionals."
+      },
+      {
+        "citation": "B. A. Khesin, comment on 1973-24, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 301, attribution of the Hopf-invariant connection."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A precise comparison requires specifying the space of fields and the treatment of zero modes in the partition function."
 }

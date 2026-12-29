@@ -9,18 +9,24 @@
     "page": 70,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement gives the vanishing centroid criterion when the map has no singularities. It leaves the multivalued case untreated."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "In the convex case the classical Minkowski existence criterion for a surface area measure is zero centroid and absence of concentration on a great subsphere. Positive smooth density is the single-sheet setting. Searches for immersed-sphere Gauss map realization and nonconvex Minkowski problems did not yield conditions for a multivalued Jacobian across folds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Dorrek, Minkowski Endomorphisms, Geometric and Functional Analysis 27 (2017), 466–488",
+        "url": "https://doi.org/10.1007/s00039-017-0405-z",
+        "locator": "p. 475, statement of the classical Minkowski existence theorem for the surface area measure."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The total area measure does not record how individual inverse branches join along a fold."
 }

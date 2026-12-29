@@ -17,18 +17,24 @@
     "related": [
       "2002-16"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment traces the question to §4, item 6 of Arnold and Krylov (1963). It gives no equidistribution result for the level manifold."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Arnold–Krylov uniform distribution of solutions, hyperbolic solution surfaces and bounded monodromy located work on discrete group orbits. I could not verify a result for surface averages over the punctured sphere with the specified fibre metric. The question assumes bounded monodromy without requiring dense fibre orbits.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold and A. L. Krylov, Uniform distribution of points on a sphere and some ergodic properties of solutions of linear ordinary differential equations in a complex region, Dokl. Akad. Nauk SSSR 148 (1963), 9–12",
+        "url": "https://www.mathnet.ru/rus/dan27408",
+        "locator": "§4, item 6, identified on p. 214 of the book as the original question."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between an orbit closure in a fibre and the entire Hermitian level is central to the choice of limiting measure."
 }

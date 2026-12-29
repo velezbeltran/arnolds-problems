@@ -1,7 +1,7 @@
 {
   "id": "2002-11",
   "title": "A quaternionic analogue of the tetrahedron",
-  "statement": "Define quaternionization of symmetry groups in a way that explains the proposed transition from tetrahedral to icosahedral symmetry and its planar analogue.",
+  "statement": "Define quaternionization taking tetrahedral A₃ to icosahedral H₃ and complexification taking octahedral B₃ to H₃. Seek analogous operations on triangle, square and pentagon symmetries A₂, B₂, H₂.",
   "topics": [
     "reflection groups",
     "quaternions"
@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement credits the complex tetrahedron–octahedron construction and explicitly asks for a definition of quaternionization. The comment supplies provenance only."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s projective construction gives A₃ → B₃. Searching for the A₃, B₃, H₃ trinity and quaternionic reflection groups led to Dechant’s spinor construction, which takes the three root systems separately into four dimensions. I could not verify an operation producing H₃ from A₃ and H₂ from A₂ together with the proposed complexifications.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Complexification of tetrahedron and pseudo-projective transformations, Functional Analysis and Its Applications 35 (2001), 241–246",
+        "url": "https://doi.org/10.1023/A:1013188721655",
+        "locator": "Abstract, extension from real to complex projective transformations preserving a quadruple."
+      },
+      {
+        "citation": "P.-P. Dechant, From the Trinity (A₃, B₃, H₃) to an ADE correspondence, Proceedings of the Royal Society A, accepted manuscript (2018)",
+        "url": "https://eprints.whiterose.ac.uk/id/eprint/137902/1/PPD_Trinity.pdf",
+        "locator": "§2, Theorem 2.3, spinor induction from three to four dimensions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A natural operation would need to account for both ranks while retaining the geometry behind the known complex case."
 }

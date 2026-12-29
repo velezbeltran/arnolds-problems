@@ -10,18 +10,24 @@
     "page": 168,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "open",
+    "note": "Arnold explicitly calls the problem open on p. 168. He distinguishes the function and inverse-integral claims, sketches a possible argument for functions, and separates both from his result on dependence of periods on parameters (pp. 169–170)."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Khovanskii publishes a theorem attributed to Arnold’s December 2003 letter. A meromorphic function on a plane domain left-right topologically equivalent to an elliptic function is itself elliptic, hence nonelementary. The subsequent letter excerpt recalls an argument for inverse integrals with uncertainty about rigor. I could not verify a proof for the multivalued integrals or the enlarged class allowing arbitrary univalent functions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. G. Khovanskii, On solvability and unsolvability of equations in explicit form, Russian Math. Surveys 59 (2004), 661–736",
+        "url": "https://doi.org/10.1070/RM2004v059n04ABEH000759",
+        "locator": "§5.1.2, Theorem 5.4 and following discussion, pp. 704–705. The separate recollection about inverse functions follows the proof."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The meromorphic theorem uses the translation group of the source. The inverse integral has a different projection from its Riemann surface."
 }

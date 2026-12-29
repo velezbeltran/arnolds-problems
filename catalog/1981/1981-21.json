@@ -29,14 +29,20 @@
     "note": "Davydov explains why generic reachable-set singularities on the torus differ between circle-valued and two-valued controls."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Davydov classifies boundary singularities for zones of nontransitivity of systems in general position on compact orientable surfaces. This addresses a reachability aspect of the program. Higher dimensions and singularities of the Bellman function require separate results.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. A. Davydov, Structural stability of control systems on orientable surfaces, Math. USSR-Sbornik 72 (1992), 1–28",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=1258&wshow=paper",
+        "locator": "Theorem 6 and §7, boundary singularities and positive orbits"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The dependence of the classification on the control space makes surface models a useful test case."
 }

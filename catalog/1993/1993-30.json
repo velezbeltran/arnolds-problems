@@ -21,14 +21,20 @@
     "note": "Baryshnikov describes contractible chambers and polyhedral links in a polynomial model of Stokes sets without directly comparing the proposed normal forms."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Neishtadt and Lando together with Stokes surfaces and Maxwell sets found Baryshnikov’s combinatorial treatment of the polynomial case. Its comparison with other bifurcation diagrams and Stasheff polyhedra does not establish a correspondence between the two proposed lists of normal forms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Y. Baryshnikov, On Stokes sets, New Developments in Singularity Theory (2001), 65–86",
+        "url": "https://doi.org/10.1007/978-94-010-0834-1_3",
+        "locator": "Abstract and the polynomial definition identified there in §5"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The comparison requires checking which critical-value coincidences actually give a connecting trajectory."
 }

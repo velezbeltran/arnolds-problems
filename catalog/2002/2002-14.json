@@ -29,14 +29,25 @@
     "note": "Arnold illustrates the decomposition for the cubic golden ratio and discusses statistics, leaving the general realization question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Karpenkov exhibits marked torus decompositions in infinite families, including two triangles sharing a diagonal with variable lattice marks. His 2017 problem list asks for all realizable periodic decompositions in a formulation recording lattice congruence types and face distances. This richer inverse problem does not on its own settle the precise marked version here.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. N. Karpenkov, On tori triangulations associated with two-dimensional continued fractions of cubic irrationalities, arXiv:0911.3025 (2009 posting)",
+        "url": "https://arxiv.org/pdf/0911.3025",
+        "locator": "Proposition 3.1 and accompanying diagram, marked diagonal and fundamental domain"
+      },
+      {
+        "citation": "O. Karpenkov, Open problems in geometry of continued fractions, preprint (2017)",
+        "url": "https://arxiv.org/pdf/1712.01450",
+        "locator": "Problems 9 and 11 and definition before Conjecture 10, periodic realizability and extra integer data"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The two-triangle families allow one to vary the marks while holding the underlying cell structure fixed."
 }

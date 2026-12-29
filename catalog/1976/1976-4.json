@@ -21,14 +21,25 @@
     "note": "Tabachnikov connects the problem to transverse direction fields and describes Cartan connections as differential invariants."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Under local point transformations the canonical Cartan connection gives the required obstruction. Its curvature vanishes identically precisely for equations locally equivalent to y″ = 0. Doubrov and Komrakov’s 1996 lectures, posted in 2016, give the criterion explicitly. Hachtoudi attributes the earlier projective connection construction to Cartan in 1924. The lecture date is a conservative bound for the explicit criterion.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "B. Doubrov and B. Komrakov, The geometry of second-order ordinary differential equations, Nordfjordeid lectures (1996), preprint posted 2016",
+        "url": "https://arxiv.org/abs/1602.00913",
+        "locator": "Theorem 3 on the connection and Theorem 6(2)(ii), pp. 29–30, including the curvature interpretation in the proof."
+      },
+      {
+        "citation": "M. Hachtoudi, Les espaces d’éléments à connexion projective normale, thesis (1937)",
+        "url": "https://www.numdam.org/item/THESE_1937__195__1_0.pdf",
+        "locator": "Introduction, discussion of Cartan’s application to point invariants of scalar second-order equations."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The choice of equivalence matters because the curvature compares paths under coordinate changes on the plane."
 }

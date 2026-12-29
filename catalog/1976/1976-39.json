@@ -25,14 +25,25 @@
     "note": "Sevryuk’s comment on 1972-33 identifies the hypothesis as Hamiltonian and credits Conley and Zehnder with stronger fixed-point bounds on standard tori."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Conley and Zehnder give at least three fixed points for a Hamiltonian diffeomorphism of the standard two-torus, allowing degeneracies. The book defines “homologous to the identity” in this Hamiltonian sense (p. 285, note 1). Mere triviality on homology would allow fixed-point-free translations. Zehnder dates the proof to 1982. The 1983 publication supplies an upper bound on public availability, with an earlier surface announcement noted by Sevryuk.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1983,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "C. C. Conley and E. Zehnder, The Birkhoff–Lewis fixed point theorem and a conjecture of V. I. Arnold, Invent. Math. 73 (1983), 33–49",
+        "url": "https://doi.org/10.1007/BF01393824",
+        "locator": "Opening fixed-point result for the two-torus, p. 33."
+      },
+      {
+        "citation": "E. Zehnder, The beginnings of symplectic topology in Bochum in the early eighties, arXiv version, 2019",
+        "url": "https://arxiv.org/pdf/1906.08618",
+        "locator": "Discussion of the torus conjecture and translations, and the proof through p. 14."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Translations show why the volume’s Hamiltonian convention matters even for the weakest fixed-point claim."
 }

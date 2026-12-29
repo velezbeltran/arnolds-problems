@@ -19,14 +19,25 @@
     "note": "The statement attributes a counterexample to the uniqueness of the unbounded component to Panov."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Panov constructs a stable pseudoperiodic map ℝ³ → ℝ² with multiple unbounded components on every regular level. The book explicitly identifies this negative answer for the incommensurable kernel condition. The abstract states stability and the regular-level conclusion without spelling out that arithmetic condition. The publication supplies an upper bound on the date.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "D. A. Panov, Multicomponent pseudoperiodic mappings, Funct. Anal. Appl. 30 (1996), 23–29",
+        "url": "https://doi.org/10.1007/BF02509553",
+        "locator": "Abstract and pp. 23–29, stable counterexample."
+      },
+      {
+        "citation": "V. I. Arnold, Arnold’s Problems, Springer (2005)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 79, problem 1991-10, exact kernel condition and attribution."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Stability distinguishes a robust failure of uniqueness from multiplicity caused by a resonant period."
 }

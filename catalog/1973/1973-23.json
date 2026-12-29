@@ -24,14 +24,20 @@
     "note": "Arnold and Khesin call the three-sphere question open and cite Gambaudo and Ghys for a class of fields on a solid torus."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Edtmair and Seyfaddini’s 2025 preprint proves equality of helicities for smooth, nowhere vanishing exact fields whose flows are conjugate for all times by a volume- and orientation-preserving homeomorphism. On S³ exactness follows from H²(S³) = 0. This goes beyond the earlier solid-torus suspension case of Gambaudo and Ghys. The printed question allows fields with zeros, which the theorem excludes.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Edtmair and S. Seyfaddini, A universal extension of helicity to topological flows, arXiv:2508.10609v1 (2025), preprint",
+        "url": "https://arxiv.org/pdf/2508.10609v1#page=3",
+        "locator": "§1.1, pp. 2–3, definition of conjugacy and Theorem 1.3. See §1.2, pp. 4–5, for the closing arcs and earlier suspension results."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A homeomorphism may entangle the short arcs used to close long trajectories. The symplectic approach uses local transverse sections, which fail at rest points."
 }

@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The preceding problem describes the flat case. The comment on 1988-28 identifies Arnold’s source, without extending that calculation to every metric."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For rotationally invariant torus systems with a regular first integral, Asselle and Benedetti exhibit a global angular section and a return map (I,y) ↦ (I,y+Δ(I)) with real periodic displacement. This gives the claimed homology action in that family. Searches on strong magnetic flows and global sections did not verify the claim for arbitrary metrics.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Asselle and G. Benedetti, Integrable magnetic flows on the two-torus: Zoll examples and systolic inequalities, preprint (2019)",
+        "url": "https://iris.sissa.it/bitstream/20.500.11767/150926/1/unpaywall-bitstream--979337348.pdf",
+        "locator": "§3, Lemma 3.3 and the explicit first-return formula immediately before Lemma 3.6."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A global section and control of its return map are distinct from a lower bound on periodic orbits."
 }

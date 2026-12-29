@@ -10,18 +10,24 @@
     "page": 17,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The statement credits A. N. Shoshitaishvili with a construction for all the simple types except E₇."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Shoshitaishvili’s construction, E₇ ideals and ADE quivers located a derived equivalence for graded matrix factorizations. This does not supply the requested arrangement of subspaces extracted from ideals. I could not verify an extension of the book’s construction to E₇.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Kajiura, K. Saito and A. Takahashi, Matrix Factorizations and Representations of Quivers II: type ADE case, preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0511155",
+        "locator": "Abstract, derived equivalence for the path algebra."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "E₇ tests whether ideal incidence alone can recover the diagram."
 }

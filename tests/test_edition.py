@@ -45,10 +45,19 @@ class EnglishEditionTests(unittest.TestCase):
             row["book"]["comments"].pop()
             catalog.check_edition([row, *self.rows[1:]])
 
+    def test_two_headings_for_block_permutations(self):
+        row = next(item for item in self.rows if item["id"] == "2002-8")
+        self.assertEqual(row["book"]["comments"], [
+            {"page": 626, "authors": []},
+            {"page": 626, "authors": ["V.I. Arnold"]},
+        ])
+        export = next(csv.DictReader(io.StringIO(catalog.export_csv([row]))))
+        self.assertEqual(export["comment_pdf_pages"], "640 640")
+
     def test_comment_index_totals(self):
         comments = [r["book"]["comments"] for r in self.rows]
         self.assertEqual(sum(bool(g) for g in comments), 526)
-        self.assertEqual(sum(map(len, comments)), 636)
+        self.assertEqual(sum(map(len, comments)), 637)
         self.assertEqual(sum(any(c["authors"] for c in g) for g in comments), 316)
         names = [a for g in comments for c in g for a in c["authors"]]
         self.assertEqual(len(names), 402)

@@ -10,18 +10,24 @@
     "page": 60,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The entry requests a reformulation including factorization but gives no construction or separate commentary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Durán and Otero express absence of conjugate points in higher-order variational problems by transversality of a Jacobi curve of Lagrangian subspaces, and derive positivity of the quadratic functional. This supplies a symplectic nonoscillation criterion in a variational setting. I did not find a corresponding symplectic version of Pólya’s full factorization for general disconjugate operators.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Durán and D. Otero, The projective symplectic geometry of higher order variational problems: minimality conditions, preprint (2015)",
+        "url": "https://arxiv.org/pdf/1510.02762",
+        "locator": "Theorems 4.9 and 4.11, positivity and the Lagrangian Jacobi curve."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The challenge is to recover the individual first-order factors from geometric data beyond the Jacobi curve’s transversality."
 }

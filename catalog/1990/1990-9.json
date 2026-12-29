@@ -9,18 +9,29 @@
     "page": 74,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement on p. 74 asks for a precise interpretation of Berry’s assertion. It gives no hypotheses or verdict, and there is no separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Berry truncates near the least term of the divergent expansion. The multiplier of a subdominant exponential then changes smoothly across a Stokes line. Howls and coauthors prove a uniform complementary-error-function approximation for the first hyperterminant, with a correction and a remainder estimate. This makes the ordinary transition precise for integrals admitting their expansion (3.1) with a bounded singulant bounded away from zero. It does not justify subtracting an entire divergent series or cover arbitrary oscillatory integrals. Higher-order transitions can have a different profile.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. V. Berry, Uniform asymptotic smoothing of Stokes’s discontinuities, Proc. R. Soc. Lond. A 422 (1989), 7–21",
+        "url": "https://michaelberryphysics.wordpress.com/wp-content/uploads/2013/07/berry181.pdf",
+        "locator": "p. 7, abstract and §1. Optimal truncation and the scaled variable for the transition."
+      },
+      {
+        "citation": "C. J. Howls, J. R. King, G. Nemes and A. B. Olde Daalhuis, Smoothing of the Higher-Order Stokes Phenomenon, Studies in Applied Mathematics (2025)",
+        "url": "https://doi.org/10.1111/sapm.70008",
+        "locator": "§3, (3.1) and (3.6), and §9.2, Theorem 9.1, (9.5) for ordinary smoothing. The abstract contrasts the higher-order case."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The choice of truncation determines whether the exponentially small term can be distinguished from the error."
 }

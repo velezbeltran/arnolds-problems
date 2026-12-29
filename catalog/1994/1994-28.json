@@ -19,8 +19,8 @@
     "related": [
       "1981-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Ya. B. Zeldovich asks about diffusion and fast growth on the three-torus. The pointer on p. 563 leads to Khesin’s report on pp. 404–405 of growth with diffusion in a ball. That report gives neither the specified torus construction nor a growth bound uniform as diffusivity vanishes."
   },
   "review": {
     "status": "solved",

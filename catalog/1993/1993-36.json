@@ -1,7 +1,7 @@
 {
   "id": "1993-36",
   "title": "Counting homoclinic excursions",
-  "statement": "For a planar diffeomorphism with a hyperbolic fixed point, bound the number of homoclinic points whose orbits spend n iterates outside a chosen neighborhood by an exponential in n.",
+  "statement": "For a planar diffeomorphism with a hyperbolic fixed point, is the number of homoclinic points of order n at most exponential in n, where order counts all iterates outside a chosen neighborhood?",
   "topics": [
     "dynamical systems"
   ],
@@ -14,18 +14,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned note on p. 549 gives the source on p. 265 of Arnold’s earlier article. It does not specify a convention for counting iterates."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for Arnold’s growth question, homoclinic order and exponential orbit counts found work on single-round periodic orbits near tangencies, with no verified estimate using total time outside U. The printed count needs clarification. Iterates along one nontrivial homoclinic orbit have the same order, so counting individual points and counting orbits give different questions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. V. Gonchenko, I. I. Ovsyannikov and D. Turaev, On the effect of invisibility of stable periodic orbits at homoclinic bifurcations, Physica D 241 (2012), 1115–1122",
+        "url": "https://www.ma.imperial.ac.uk/~dturaev/mypapers/physd12.pdf",
+        "locator": "Theorem 1, single-round periodic bifurcations near a saddle-focus tangency, a different counting problem."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Specifying orbit representatives and the treatment of nontransverse intersections is essential before comparing growth rates."
 }

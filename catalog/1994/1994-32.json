@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment traces the question to §1.7 of Arnold’s article without giving an asymptotic estimate."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for maximal oscillation indices, degrees of singularity and generic parameter families located Arnold’s discussion of Varchenko’s Newton-boundary formula and uniform estimates for small parameter counts. Neither a fixed-phase exponent nor a uniform estimate in low dimension gives the growth in p of β(p) and βₙ(p).",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Singularities of Ray Systems, ICM Warsaw (1983)",
+        "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1983.1/ICM1983.1.ocr.pdf",
+        "locator": "Page 38, Newton boundary and parameter-uniform estimates for oscillatory integrals."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The distinction between fixed and varying phase dimension matters when maximizing over allowable singularities."
 }

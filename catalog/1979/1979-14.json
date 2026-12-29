@@ -23,14 +23,25 @@
     "note": "Davydov describes robust discontinuities of minimum time even inside the reachable set, incompatible with the continuity of generic minimum functions under consideration."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Davydov gives a planar minimum-time realization of the largest-root singularity of a cubic. The jump at a fold is incompatible with the continuous minimum functions in the comparison. His subsequent comment also describes robust interior jumps for a system with drift, and distinguishes the positive result when a smoothly varying quadratically convex velocity set contains zero in its interior.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1995,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. Davydov, Singularities of the maximum function over a preimage, Banach Center Publications 32 (1995)",
+        "url": "https://matwbn.icm.edu.pl/ksiazki/bcp/bcp32112.pdf",
+        "locator": "Theorem 3, model (10), and §2, explicit minimum-time realization."
+      },
+      {
+        "citation": "A. A. Davydov, comment on 1979-14, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 372–373, persistence in the interior and extra hypotheses for continuity."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The position of zero relative to the feasible velocities changes the local regularity of the value function."
 }

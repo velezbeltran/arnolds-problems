@@ -20,14 +20,30 @@
     "note": "Sedykh points to Anisov’s 1997 proof that every such curve lies in an affine chart."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold’s 1996 survey explicitly attributes hyperplane avoidance in RP²ⁿ to Anisov and Shapiro. Sedykh identifies the proof in Anisov’s chapter, published in 1997 although Arnold’s bibliography lists 1995. The cited 1991 Shapiro paper concerns nondegenerate curves and I could not locate this precise theorem there, so the date records the confirmed survey statement.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Topological problems of the theory of wave propagation, Russian Math. Surveys 51:1 (1996), 1–47",
+        "url": "https://www.mathnet.ru/eng/rm919",
+        "locator": "§9, theorem on p. 31 and references [49]–[50]."
+      },
+      {
+        "citation": "S. Anisov, Projective convex curves, The Arnold-Gelfand Mathematical Seminars (1997), 93–99",
+        "url": "https://doi.org/10.1007/978-1-4612-4122-5_3",
+        "locator": "Chapter abstract on affinity, identified as a proof in Sedykh’s comment on p. 561."
+      },
+      {
+        "citation": "B. Z. Shapiro and M. Z. Shapiro, On the number of connected components in the space of closed nondegenerate curves on Sⁿ, Bull. Amer. Math. Soc. 25 (1991), 75–80",
+        "url": "https://staff.math.su.se/shapiro/Articles/CurvRn.pdf",
+        "locator": "pp. 75–80, component classification cited as [49] in Arnold’s survey."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The affine chart permits Euclidean convexity methods in even projective dimension."
 }

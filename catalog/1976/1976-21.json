@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 334 traces the question to Problem 10 in Arnold’s 1976 list. The comment gives no extension of the classical properties."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for multivariable Chebyshev morsifications and folding polynomials found constructions concentrating many singularities at chosen levels. The construction below compares counts of points sharing a value. I found no verification that these families minimize the number of levels for the prescribed germ, nor a transfer theorem for classical extremal or composition properties under that constraint.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. García Escudero, Hypersurfaces with many Aⱼ-singularities: explicit constructions, arXiv preprint (2012)",
+        "url": "https://arxiv.org/abs/1203.3691",
+        "locator": "Abstract, comparison of two line arrangements and folding polynomials."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An extremal claim requires both a lower bound on the number of critical levels and a deformation attaining it."
 }

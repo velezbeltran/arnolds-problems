@@ -3,6 +3,9 @@
 /scratch/
 *.pdf
 !/book/arnolds-problems.pdf
+# Project manuscripts and the companion diagram linked from the README
+!/work/[0-9][0-9][0-9][0-9]-*/paper.pdf
+!/work/1983-4/arrangement.pdf
 *.djvu
 *.epub
 

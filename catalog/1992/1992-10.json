@@ -9,18 +9,29 @@
     "page": 83,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement asks both for the moduli of germs and for rationality off exceptional sets. No calculation or verdict accompanies it."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kruglikov gives the generic counts of independent invariants by jet order in dimension 4n and a rational generating function, correcting the order-two coefficient in Shmelev’s series. His stratified rationality theorem covers transitive algebraic pseudogroup actions on algebraic differential equations outside infinite-codimension exceptions. These counts address the Poincaré question. I did not verify a full description of the quotient of actual germs by local diffeomorphisms.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. S. Shmelev, On differential invariants of some differential geometric structures, Proc. Steklov Inst. Math. 209 (1995), 203–234",
+        "url": "https://www.mathnet.ru/eng/tm1176",
+        "locator": "Theorem 3.15, original series, subject to the correction below."
+      },
+      {
+        "citation": "B. Kruglikov, Poincaré Function for Moduli of Differential-Geometric Structures, Moscow Math. J. 19 (2019), preprint (2018)",
+        "url": "https://arxiv.org/pdf/1802.01322",
+        "locator": "Theorem 3, p. 7, gives stratified rationality. §3.2.5, pp. 15–16, treats hyper-Kähler structures and corrects Shmelev."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Jet dimensions quantify local freedom but do not themselves separate equivalence classes of germs."
 }

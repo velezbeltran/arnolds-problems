@@ -10,18 +10,24 @@
     "page": 73,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement requests both a translation of the classification and conjectures on topological necessity, without offering either."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Izumiya, Saji and Takeuchi explain the Lagrangian description of a generic surface evolute as the focal surface of a normal line congruence, with elliptic and hyperbolic umbilics among its generic types. This gives the local comparison in three-space. It does not say when global topology forces those types in general optical Lagrangian maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Izumiya, K. Saji and N. Takeuchi, Singularities of line congruences, Hokkaido University Preprint Series in Mathematics 556 (2002)",
+        "url": "https://doi.org/10.14943/83701",
+        "locator": "Introduction, paragraph on generic evolutes and the comparison with three-dimensional Lagrangian singularities."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Normal congruences provide a concrete setting in which to compare indices of surface umbilics with signs of Lagrangian singularities."
 }

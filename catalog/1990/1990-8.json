@@ -1,7 +1,7 @@
 {
   "id": "1990-8",
   "title": "Electrostatic attraction near contact",
-  "statement": "Express the asymptotic force between approaching conductors at unit potential difference through the singularities of their limiting tangency.",
+  "statement": "For two conducting k-dimensional surfaces in ℝⁿ at unit potential difference, express the attraction as the gap tends to zero through the singularities of their limiting tangency.",
   "topics": [
     "mathematical physics",
     "singularity theory"
@@ -10,18 +10,24 @@
     "page": 74,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement singles out Sakharov’s cylinder problem as an example without supplying a force law."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Banerjee and collaborators obtain the near-contact force for two spheres of arbitrary radii at fixed voltages, including unit difference. This covers isolated quadratic tangency in three dimensions. General k-dimensional conductors in ℝⁿ and degenerate contact types are outside the calculation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. Banerjee, T. Peters, N. Brown and Y. Song, Exact closed-form and asymptotic expressions for the electrostatic force between two conducting spheres, arXiv:2011.00090 (2020), preprint version",
+        "url": "https://arxiv.org/pdf/2011.00090",
+        "locator": "§4, pp. 11–13, fixed-voltage asymptotics"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "high",
+  "interest": "The sphere model gives a benchmark for isolating how higher-order contact changes the force exponent."
 }

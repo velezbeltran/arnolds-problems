@@ -12,18 +12,29 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The global polynomial problem and its local real-morsification variant are stated without an extremal bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev lists possible critical-point counts of Morse quartics with nondiscriminantal leading part. For example, when it vanishes on two real lines, Theorem 4 allows nine real critical points with four maxima, five saddles and no minima, giving difference four. This classification does not settle general degree or arbitrary local real morsifications.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², Moscow Mathematical Journal (2025)",
+        "url": "https://mathjournals.org/mmj/2025-025-002/2025-025-002-004.html",
+        "locator": "Abstract, completeness through degree four."
+      },
+      {
+        "citation": "V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², preprint (2023)",
+        "url": "https://arxiv.org/pdf/2311.11113",
+        "locator": "§2.1, index relation, and §2.4, Theorems 3–5, especially Theorem 4 for X₉¹."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The index at infinity controls the sum of extremum counts, leaving their distribution as the extra constraint."
 }

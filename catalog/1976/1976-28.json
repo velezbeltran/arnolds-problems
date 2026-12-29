@@ -24,14 +24,20 @@
     "note": "Vassiliev’s linked discussions of 1975-19 and 1980-15 give stabilization results with more limited information for function bifurcation diagrams."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev constructs stable cohomology rings for complements of zero-level discriminants at fixed and at unrestricted dimension. The groups in degrees at least two are finite, with the unrestricted calculation expressed via symmetric groups. This leaves the analogous ring for collisions and degeneracies of critical values unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Stable cohomologies of complements to discriminant manifolds of singularities of holomorphic functions, Russian Math. Surveys 42:2 (1987), 307–308",
+        "url": "https://doi.org/10.1070/RM1987v042n02ABEH001330",
+        "locator": "pp. 307–308, definitions of stability and calculation for bifurcation diagrams of zeros."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The comparison of zero-level and critical-value discriminants tests which stable classes detect the ordering of critical values."
 }

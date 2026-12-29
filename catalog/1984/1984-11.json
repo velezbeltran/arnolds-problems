@@ -17,18 +17,24 @@
     "related": [
       "1973-15"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The cross-reference to 1973-15 leads to a bibliography on boundary points and cobordisms, with no explicit translation of relative Morse theory."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Katić, Milinković and Nikolić’s preprint identifies Morse homology of a compact submanifold with boundary with Floer homology defined using conormal approximations. Their admissible functions compute the ordinary homology of the submanifold. This gives an intersection model for boundary data but leaves a general relative-pair formulation unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Katić, D. Milinković and J. Nikolić, Spectral numbers and manifolds with boundary, preprint (2019)",
+        "url": "https://arxiv.org/pdf/1901.07995",
+        "locator": "Theorem A and §3, especially p. 8 on admissible functions and ordinary homology."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Boundary conditions on gradient trajectories determine which homology group the intersection model should recover."
 }

@@ -34,14 +34,25 @@
     "note": "Sevryuk gives heuristic obstacles to a reversible fixed point theorem and explains how translations can defeat naive analogues."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sevryuk’s reversible torus translations obstruct a positive fixed-point count based on reversibility alone. Lu obtains a cuplength bound for contractible symmetric one-periodic solutions with a compact nonempty real locus, geometric boundedness and a symmetric Hamiltonian of Hofer norm below the rationality index. This gives a reversible Hamiltonian case, leaving the proposed broader theory unspecified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. B. Sevryuk, comment on 1983-3, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 420–421, family of reversible translations admitting fixed-point-free examples."
+      },
+      {
+        "citation": "G. Lu, On the degenerated Arnold-Givental conjecture, preprint (2008)",
+        "url": "https://arxiv.org/abs/0806.0122",
+        "locator": "Abstract, assertion (ii) and the following cuplength estimate for brake orbits."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful replacement for Hamiltonian exactness would have to exclude fixed-point-free translations while preserving nontrivial reversible examples."
 }

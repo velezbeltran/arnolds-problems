@@ -21,14 +21,20 @@
     "note": "In the linked discussion of 1970-10, Arnold and Khesin credit independent proofs by Nikishin and Simon using a planar index bound."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Nikishin proves the exact two-point bound for C¹ orientation- and area-preserving sphere diffeomorphisms. The book also credits Simon. Priority between proofs is left unspecified.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1974,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "N. A. Nikishin, On fixed points of diffeomorphisms of the two-dimensional sphere preserving oriented area, Funktsional. Anal. i Prilozhen. 8:1 (1974), 84–85",
+        "url": "https://www.mathnet.ru/eng/faa2319",
+        "locator": "Theorem on p. 84, two geometrically distinct fixed points"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The planar index estimate supplies the second distinct point beyond the Lefschetz existence assertion."
 }

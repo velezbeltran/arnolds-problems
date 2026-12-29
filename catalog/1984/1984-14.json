@@ -10,18 +10,24 @@
     "page": 54,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The question asks for information about complex contact structures on affine three-space and gives no global examples."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Forstnerič constructs a holomorphic contact structure on ℂ³ admitting only constant entire Legendrian curves. It is globally inequivalent to the standard structure, which has Legendrian lines. This distinguishes at least two global types without classifying all of them.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Forstnerič, Hyperbolic complex contact structures on ℂ²ⁿ⁺¹, preprint (2016)",
+        "url": "https://arxiv.org/abs/1607.05010",
+        "locator": "Theorem 1.1 with n = 1 and the subsequent comparison with the standard form."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Entire Legendrian curves detect global differences invisible in local Darboux coordinates."
 }

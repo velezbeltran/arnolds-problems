@@ -1,7 +1,7 @@
 {
   "id": "1965-1",
   "title": "Distinct intersections of a torus with its image",
-  "statement": "Must a constant-momentum interior n-torus meet its image under a globally canonical homeomorphism of the toroidal annulus in at least n+1 distinct points?",
+  "statement": "Let A be a homeomorphism of Tⁿ × Bⁿ, with Bⁿ homeomorphic to a closed ball, homotopic to the identity and preserving ∮ p dq on every closed curve. Must the torus at each interior momentum meet its image in at least n+1 distinct points?",
   "topics": [
     "symplectic geometry"
   ],
@@ -22,18 +22,24 @@
       "1983-3",
       "2002-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The pointer to 1972-33 leads to fixed-point results for smooth maps. It gives no explicit verdict for intersections under homeomorphisms preserving the action of every closed curve."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For smooth Hamiltonian isotopies supported inside the annulus, the cotangent-bundle cup-length estimate gives n+1 distinct intersections on the torus. Buhovsky, Humilière and Seyfaddini also construct a Hamiltonian homeomorphism of the cotangent bundle of any closed connected surface, including the two-torus, with a single zero-section intersection. Their C⁰ definition does not verify that every image loop admits the action integral and preserves it as required on pp. 5–6. The literal homeomorphism question therefore remains unsettled by this comparison.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "L. Buhovsky, V. Humilière and S. Seyfaddini, An Arnold-type principle for non-smooth objects, manuscript (2021)",
+        "url": "https://webusers.imj-prg.fr/~vincent.humiliere/papers/c0LSLagLeg.pdf",
+        "locator": "Introduction p. 2 for the smooth cup-length bound, Proposition 1.2 and §4.3 for the single-intersection construction."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Clarify the regularity needed to interpret the loop integral before applying C⁰ examples."
 }

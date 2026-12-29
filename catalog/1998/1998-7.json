@@ -21,14 +21,20 @@
     "note": "Sedykh’s joint comment on 1996-9 characterizes projection centers via osculating hyperplanes and gives strongly convex curves without convex projections."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh excludes simple flattenings on the boundary of the convex curves and, when inflections are absent, excludes odd flattening multiplicities. He also describes the admissible projection centres for a fixed curve. Neither the latter chamber description nor the flattening restrictions give all transverse types and incidence relations in the three spaces of curves.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, On some classes of curves in a projective space, Banach Center Publ. 50 (1999), 237–266",
+        "url": "https://bibliotekanauki.pl/articles/1341479.pdf",
+        "locator": "§2, Remarks 1–2, boundary constraints. Theorem 4 describes the complement component in the space of projection centres."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first admissible multiple flattenings are candidates for modelling low-codimension boundary strata."
 }

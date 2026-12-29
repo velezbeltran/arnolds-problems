@@ -15,18 +15,29 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note identifies §1.2 of Arnold’s 1994 paper. It does not specify a jet criterion or an equivalence group."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Mardešić and coauthors give finite formal normal forms for two classes of one-variable power-log transseries. Peran explains why, for more general parabolic logarithmic series, finite normal forms cannot always be expected when the first correction has power exponent one. The choice of normalizing transformations matters. A finite normal form alone does not show that an ordinary finite input jet determines it.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P. Mardešić, M. Resman, J.-P. Rolin and V. Županović, Normal forms and embeddings for power-log transseries, Advances in Mathematics 303 (2016), 888–953",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0001870816302638",
+        "locator": "§4.3, Theorem A on formal normal forms."
+      },
+      {
+        "citation": "D. Peran, Normal forms of parabolic logarithmic transseries, Topological Methods in Nonlinear Analysis 63 (2024), 349–412",
+        "url": "https://arxiv.org/abs/2112.12187",
+        "locator": "Introduction pp. 3–4 and Main Theorem p. 7 of the preprint, scope of the finiteness assertion."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An order cutoff in the power of the variable can leave infinitely many logarithmic terms."
 }

@@ -18,18 +18,24 @@
       "1994-41",
       "1994-42"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment identifies §3 of Arnold’s 1994 essay as the source of the conjecture, without a proof."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for analytic unsolvability and complete integrability of polynomial Hamiltonians located the higher variational equation obstruction of Morales-Ruiz, Ramis and Simó. Their necessary condition for meromorphic integrability along individual solutions does not decide whether the integrable coefficient locus is feasible under the operations of 1994-38 for every d > 2 and n > 1.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. J. Morales-Ruiz, J.-P. Ramis and C. Simó, Integrability of Hamiltonian Systems and Differential Galois Groups of Higher Variational Equations, manuscript (2005)",
+        "url": "https://www.maia.ub.edu/dsg/2005/0506simo.pdf",
+        "locator": "Abstract, p. 1, commutativity condition at all variational orders."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An exclusion test for specific Hamiltonians leaves the complexity of the entire decision set undetermined."
 }

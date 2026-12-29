@@ -1,7 +1,7 @@
 {
   "id": "1980-4",
   "title": "Demekhin’s periodic bifurcations",
-  "statement": "Explain the bifurcations of 2π-periodic solutions of k³x⁽⁴⁾ + kx″ + (x′)² = 0 as k varies.",
+  "statement": "E. A. Demëkhin asks for an explanation of the bifurcations of 2π-periodic solutions of k³x⁽⁴⁾ + kx″ + (x′)² = 0 as k varies.",
   "topics": [
     "differential equations",
     "bifurcation theory"
@@ -21,14 +21,25 @@
     "note": "Sevryuk explains branching by reversibility and Floquet multipliers for an equation with right-hand side Q, whereas the printed question has zero there."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Demekhin studies secondary bifurcations of periodic traveling waves as the wave number varies. Sevryuk explains the branching by resonant Floquet multipliers in a formulation with flux parameter Q. The difference from p. 41 is substantive. Averaging the printed equation over a period leaves the mean of (x′)² equal to zero, incompatible with a nonconstant real periodic wave. The intended normalization remains unclear.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. A. Demekhin, Bifurcation of the solution to the problem of steady traveling waves in a layer of viscous liquid on an inclined plane, Fluid Dynamics 18 (1983), 687–694",
+        "url": "https://doi.org/10.1007/BF01090989",
+        "locator": "Abstract, second paragraph, branching of periodic solutions and numerical continuation in wave number. The comparison of period averages is a check on the printed formulas."
+      },
+      {
+        "citation": "M. B. Sevryuk, comment on 1980-4, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Pages 384–385, equation (1), branching curves in (s,Q) and reference [4]."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The mean flux distinguishes the traveling-wave bifurcation problem from the zero right-hand side in the question."
 }

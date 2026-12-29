@@ -10,18 +10,29 @@
     "page": 59,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The text suggests a phase transition and allows optimal behavior more complex than periodic control. It gives no genericity or bifurcation result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Colonius gives a sufficient frequency-domain test for local improvement over an optimal steady state by periodic controls under regularity conditions. His monograph treats a scenario related to Hopf bifurcation. This leaves general genericity, comparisons with all fixed controls including nonstationary responses, and aperiodic optimizers unresolved here.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Colonius, Optimal Periodic Control, Lecture Notes in Mathematics 1313 (1988)",
+        "url": "https://doi.org/10.1007/BFb0077931",
+        "locator": "Book synopsis, second-order conditions and Hopf scenario for local properness."
+      },
+      {
+        "citation": "F. Colonius, Optimal periodic control of retarded Liénard equations, Distributed Parameter Systems, Lecture Notes in Control and Information Sciences 75 (1985)",
+        "url": "https://d-nb.info/1248483634/34",
+        "locator": "§2, Theorem 1(ii), negative direction of the frequency-dependent Π matrix."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Loss of local optimality near a steady state can be compared with the onset of a globally superior oscillation."
 }

@@ -14,14 +14,25 @@
     "note": "Arnold records closure for products of three represented values. The frequency question concerns closure for pairs."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Aicardi counts perfect forms in small coefficient cubes and gives a growth lower bound from a sufficient parametrization. Aicardi and Timorin classify integral bilinear composition laws that realize multiplication of values. Their Conjecture 0.1 is the converse from value-set closure to existence of such a law. These results do not give a limiting probability or describe every resulting semigroup.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "F. Aicardi, On the number of perfect binary quadratic forms, Experimental Mathematics 13:4 (2004)",
+        "url": "https://doi.org/10.1080/10586458.2004.10504554",
+        "locator": "Abstract, coefficient cubes and lower bound from the image of Q."
+      },
+      {
+        "citation": "F. Aicardi and V. Timorin, On binary quadratic forms with semigroup property, preprint (2004), published in Proc. Steklov Inst. Math. 258 (2007)",
+        "url": "https://arxiv.org/pdf/math/0412145",
+        "locator": "Conjecture 0.1, p. 2, and Theorem 1.1 on integral normed pairings."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The counting problem requires a sampling convention and a distinction between closure of values and bilinear composition of representations."
 }

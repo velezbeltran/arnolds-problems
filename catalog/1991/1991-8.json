@@ -21,14 +21,20 @@
     "note": "Sevryuk cites Rosales-González for the existence of an arithmetic progression of intersection times whenever infinitely many such times occur."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Rosales-González gives eventual periodicity of the intersection dimension for Grassmannian automorphisms induced by invertible complex linear maps. In particular infinite occurrence entails an arithmetic progression. I did not verify an explicit criterion in the original data covering every operator, including singular A where dim AⁿX may drop.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "E. Rosales-González, Intersection dynamics on Grassmann manifolds, Boletín de la Sociedad Matemática Mexicana (3) 2 (1996), 129–138",
+        "url": "https://www.smm.org.mx/boletin_anterior/v2/n2.pdf#page=8",
+        "locator": "p. 129, abstract, Grassmannian automorphism and intersection-dimension strata."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful criterion should identify the recurring strata from the input planes and operator."
 }

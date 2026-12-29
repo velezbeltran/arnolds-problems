@@ -12,18 +12,24 @@
     "related": [
       "1972-26"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The definition uses fewer than (n−1)² different critical values. The statement gives no comparison of total Betti numbers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches on the Petrovskii M-property and components of spaces of strictly Morse polynomials led to Vassiliev’s quartic classification. Its distinctness condition concerns values at real critical points. The component count alone neither enforces distinctness at all complex critical points nor compares the two total Betti numbers.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Isotopy classification of Morse polynomials of degree 4 in ℝ², arXiv:2311.11113v12 (2026), preprint version",
+        "url": "https://arxiv.org/pdf/2311.11113v12",
+        "locator": "Definition 1 and §2.6, strict Morse condition and isotopy counts"
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A low-degree test requires the real locus of the complex complement, including conditions on conjugate critical points."
 }

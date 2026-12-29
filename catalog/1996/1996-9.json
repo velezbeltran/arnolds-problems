@@ -23,14 +23,20 @@
     "note": "Sedykh finds open sets of strongly convex curves with no convex projection and characterizes the possible sets of projection centers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Sedykh constructs an open family of Barner-convex curves without a convex projection. For a fixed curve, the admissible centres for convex projections, if any, form one component cut out by the osculating hyperplanes at flattenings. This distinguishes two classes of curves but does not count components of the space of Barner curves or settle its boundary, duality, strongly convex projections and suspensions.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. D. Sedykh, On some classes of curves in a projective space, Banach Center Publ. 50 (1999), 237–266",
+        "url": "https://bibliotekanauki.pl/articles/1341479.pdf",
+        "locator": "Theorem 1 on the open family and Theorem 4 on projection centres."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Projection to a convex curve is strictly more restrictive than Barner convexity. The gap persists under small perturbations."
 }

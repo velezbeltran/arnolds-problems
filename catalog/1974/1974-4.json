@@ -21,14 +21,25 @@
     "note": "Arnold identifies Givental’s classification of simple singularities of projections of singular Lagrangian manifolds as the requested correspondence."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Givental gives the requested classification problem. For complex Lagrangian sources locally diffeomorphic to products of plane curve germs, simple projection germs are suspensions of the models attached to irreducible finite Coxeter groups, and the models are simple. The date uses the Russian publication.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1988,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian mappings, Itogi Nauki i Tekhniki 33 (1988), 55–112",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=intd&option_lang=eng&paperid=107&wshow=paper",
+        "locator": "Original publication and translation dates."
+      },
+      {
+        "citation": "A. B. Givental, Singular Lagrangian manifolds and their Lagrangian mappings, J. Soviet Math. 52 (1990), 3246–3278",
+        "url": "https://math.berkeley.edu/~giventh/papers/sing_lag_var.pdf#page=21",
+        "locator": "§9, Theorem 14, both directions."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Allowing singular sources brings noncrystallographic groups into the classification of projection germs."
 }

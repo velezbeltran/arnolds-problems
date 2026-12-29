@@ -1,7 +1,7 @@
 {
   "id": "1998-13",
   "title": "Additional conservation laws for ideal fluids",
-  "statement": "Does the Euler equation admit further conserved quantities, either globally or on particular coadjoint orbits of volume-preserving diffeomorphisms?",
+  "statement": "Does ideal Euler flow have conservation laws beyond the classical ones? Which additional quantities are constant on entire coadjoint orbits of volume-preserving diffeomorphisms?",
   "topics": [
     "fluid dynamics",
     "Lie theory"
@@ -19,17 +19,28 @@
     ],
     "related": [],
     "status": "open",
-    "note": "Arnold and Khesin conjecture that classical integrals exhaust conserved local densities for generic Riemannian manifolds and note extra invariants in symmetric cases."
+    "note": "Arnold and Khesin distinguish Euler integrals from functions constant on coadjoint orbits. They conjecture exhaustion by classical local integrals for generic metrics and cite Serre for densities of first order in Euclidean space."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "On closed Riemannian three-manifolds, Khesin, Kuksin and Peralta-Salas find extra Euler integrals for Cᵏ velocities with noninteger k > 2. They measure the volume occupied by ergodic invariant tori of the vorticity in each isotopy class. These quantities are nonlocal. For the coadjoint action on closed three-manifolds with H₁(M, ℝ) = 0, Khesin, Peralta-Salas and Yang show that every regular Casimir is a function of helicity. Their derivative condition restricts the class of functionals. Neither result classifies all finite-order local densities conserved along Euler trajectories on generic Riemannian manifolds.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "B. Khesin, S. Kuksin and D. Peralta-Salas, KAM theory and the 3D Euler equation, Advances in Mathematics (2014), arXiv:1401.5516v3",
+        "url": "https://arxiv.org/pdf/1401.5516v3#page=22",
+        "locator": "Theorem 6.1 and Lemma 6.2, pp. 22–23 of the preprint, on the integrability spectrum and examples with fixed energy and helicity."
+      },
+      {
+        "citation": "B. Khesin, D. Peralta-Salas and C. Yang, The helicity uniqueness conjecture in 3D hydrodynamics, Trans. Amer. Math. Soc. 375 (2022), 909–924",
+        "url": "https://www.math.utoronto.ca/khesin/papers/helicityTAMS.pdf#page=2",
+        "locator": "Theorem 1.1 on exact Cᵏ fields for k ≥ 4, Corollary 1.2 on regular Casimirs, and Definition 2.2 on the derivative kernel."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "An integral can be constant along Euler trajectories while varying across a coadjoint orbit. Energy is the classical example."
 }

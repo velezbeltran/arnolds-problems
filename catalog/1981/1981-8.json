@@ -20,14 +20,30 @@
     "note": "Ferrand attributes the extension criterion to Pushkar’s 1999 preprint on relative Morse theory."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Ferrand credits a complete solution to Pushkar’s 1999 preprint, which I could not verify. Seigneur gives a necessary Morse-complex condition and shows its insufficiency in general. He obtains a determinant criterion on Sⁿ for n ≥ 6 with unique extrema, two allowed consecutive intermediate indices and an ordering of critical values by label. I could verify only restricted criteria for the given collar.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Seigneur, Extending functions from a neighborhood of the sphere to the ball, preprint (2018)",
+        "url": "https://arxiv.org/pdf/1805.06840",
+        "locator": "Introduction p. 2, Theorem 3.1, §4 and Theorem 5.4."
+      },
+      {
+        "citation": "V. Seigneur, Extensions de fonctions d’un voisinage de la sphère à la boule, C. R. Math. 356 (2018), 712–716",
+        "url": "https://numdam.org/articles/10.1016/j.crma.2018.05.016/",
+        "locator": "Abstract, necessary condition on integral Morse complexes when the boundary restriction is Morse."
+      },
+      {
+        "citation": "E. Ferrand, comment on 1981-8, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "p. 395, attribution to P. E. Pushkar’, Relative Morse theory, preprint (1999)."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Homological data may allow a different extendible germ while failing to decide extendibility of the specified one."
 }

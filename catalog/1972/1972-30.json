@@ -10,18 +10,24 @@
     "page": 15,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement refers to the characteristic class in 1972-28 without giving a deformation or cobordism criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching holomorphic foliation deformations, Bott residues and Godbillon–Vey rigidity found explicit variation of the degree-three Bott class for a diagonal linear field in complex dimension two on a homothety quotient. The book does not specify the class or coefficients. I could not identify the cocycle with this invariant or verify a preservation criterion on the punctured projective plane under coefficient changes or cobordism.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Asuke, On deformations and rigidity of the Godbillon–Vey class, author manuscript (2014, revised 2015)",
+        "url": "https://www.ms.u-tokyo.ac.jp/~asuke/works/asuke_gdf_web.pdf",
+        "locator": "Discussion before Theorem 1.15 and Example 2.4, formula (2.5) with q = 1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A family with fixed singular points would allow comparison of the same cohomology group as the polynomial coefficients change."
 }

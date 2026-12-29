@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Pages 27–28 define variations and ask for their asymptotics. The comment cites the earlier problem and a translation with an added note, without reporting an estimate."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lion and Rolin prove log-analytic dependence of finite volumes in globally subanalytic families. This covers the top variation for bounded local preimages of shrinking balls in that setting. I did not locate a classification of branch mergers by the full collection of multiplicity-weighted projection integrals. The scan says diffeomorphism although the following discussion requires singular maps.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J.-M. Lion and J.-P. Rolin, Intégration des fonctions sous-analytiques et volumes des sous-ensembles sous-analytiques, Ann. Inst. Fourier 48 (1998), 755–767",
+        "url": "https://doi.org/10.5802/aif.1637",
+        "locator": "Abstract, conclusion on k-dimensional volumes of fibres."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Intermediate variations record how many connected pieces a typical projected fibre has, information lost by total volume."
 }

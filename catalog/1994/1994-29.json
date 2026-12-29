@@ -1,7 +1,7 @@
 {
   "id": "1994-29",
   "title": "Energy growth under a ball diffeomorphism",
-  "statement": "Can repeated pushforward by a volume-preserving diffeomorphism of the three-ball amplify the energy of a divergence-free field exponentially?",
+  "statement": "Ya. B. Zeldovich and A. D. Sakharov ask whether a volume-preserving diffeomorphism of the three-ball can amplify the energy of some divergence-free field exponentially under repeated pushforward.",
   "topics": [
     "fluid dynamics",
     "dynamical systems"
@@ -17,18 +17,24 @@
     "related": [
       "1981-18"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "solved",
+    "note": "Khesin’s comment on 1981-18 (p. 404) states that an ideal L² dynamo exists on any manifold. The time-one map of such an incompressible flow gives the requested iterates."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Arnold and Khesin give a local sufficient condition for nondissipative exponential energy growth on any manifold, a divergence-free flow with a stagnation point having one positive eigenvalue. This applies inside a ball, and the time-one volume-preserving map gives the integer iterates. The authors describe the result as folklore, so 1998 is only a publication bound.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1998,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. I. Arnold and B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)",
+        "url": "https://www.math.utoronto.ca/khesin/papers/5dyn.pdf",
+        "locator": "Chapter V, Theorem 1.7 and Fig. 59, local estimate for magnetic energy under pushforward."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The magnetic energy can grow through stretching near a single saddle even if the volume of particles remaining nearby decreases."
 }

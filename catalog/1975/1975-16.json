@@ -9,18 +9,24 @@
     "page": 22,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The cancellation question on p. 22 does not specify the equivalence relation or supply an argument."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For analytic right equivalence over the reals or complexes, uniqueness in the splitting lemma covers cancellation of a nondegenerate quadratic summand when the remaining germs have order at least three. Searches for Thom–Sebastiani cancellation and uniqueness of direct sums did not verify cancellation for an arbitrary isolated common summand.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "G.-M. Greuel and G. Pfister, The Splitting Lemma in any Characteristic, preprint (2025)",
+        "url": "https://arxiv.org/pdf/2507.17078",
+        "locator": "Theorem 2.4, uniqueness of the residual analytic germ up to right equivalence."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The first case beyond the splitting lemma has a common summand with a degenerate Hessian."
 }

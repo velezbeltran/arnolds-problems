@@ -1,7 +1,7 @@
 {
   "id": "1997-9",
   "title": "Natural triples across mathematics",
-  "statement": "Can triples such as the real, complex and quaternionic systems be related systematically through commuting diagrams whose arrows form further natural triples?",
+  "statement": "Do the proposed triples of mathematical objects fit together in commuting diagrams whose connecting arrows themselves form natural triples? Study the system, including the suggested quaternionic analogues of connection and curvature.",
   "topics": [
     "mathematical structures",
     "geometry"
@@ -32,14 +32,25 @@
     "note": "Arnold links several triples and Khesin describes a complex counterpart of curvature via meromorphic forms and polar homology."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Dechant gives a uniform spinor construction from the root systems A₃, B₃, H₃ to D₄, F₄, H₄ and relates the binary groups to E₆, E₇, E₈ by McKay correspondence. In the direction suggested by Khesin, polar homology in degree q agrees with Dolbeault cohomology of type (n,n−q) for a smooth projective n-fold. These constructions explain specific links. Neither provides commuting diagrams across the entire table on p. 122 or a general rule for triples of arrows.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "P.-P. Dechant, From the Trinity (A₃, B₃, H₃) to an ADE correspondence, arXiv:1812.02804 (2018)",
+        "url": "https://arxiv.org/pdf/1812.02804#page=8",
+        "locator": "Abstract and §2.2, Theorem 2.3. Even products of roots yield the four-dimensional root system."
+      },
+      {
+        "citation": "B. Khesin, A. Rosly and R. Thomas, A Polar de Rham Theorem, arXiv:math/0305081v2 (2003)",
+        "url": "https://arxiv.org/pdf/math/0305081v2#page=8",
+        "locator": "Theorem 3.1 specifies the projective case of the homology analogy in Khesin’s comment on p. 594."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A checkable diagram must specify its arrows and the sense in which the two compositions agree."
 }

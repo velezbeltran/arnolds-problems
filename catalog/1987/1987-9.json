@@ -10,18 +10,24 @@
     "page": 61,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The printed question names the diagrams but gives no second classification."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Kazarian’s list describes simple flattenings of projective curves up to diagram duality. A search for the same Young diagrams in classifications of singularities and Schubert strata did not identify an independent problem with exactly that list. Several orbits can share an index, making orbit counts alone insufficient.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. E. Kazarian, Flattenings of projective curves, singularities of Schubert stratifications of Grassmannians and flag varieties, and bifurcations of Weierstrass points of algebraic curves, Russian Math. Surveys 46:5 (1991), 91–136",
+        "url": "https://www.mathnet.ru/eng/rm4657",
+        "locator": "Page 118, allowed diagrams up to duality, orbit multiplicity and enveloping indices."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Comparing minimal excluded diagrams could distinguish an exact coincidence from a shared list of small examples."
 }

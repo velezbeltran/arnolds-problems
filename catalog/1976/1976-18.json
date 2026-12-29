@@ -14,18 +14,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned heading identifies Problem 7 in Arnold’s 1976 list and mentions a 1981 annotation without stating a normal form."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Böhm, Marais and Pfister give a normal form family covering the μ-constant stratum in the complex corank-at-most-two setting. Their construction uses a regular basis of the Milnor algebra of a special fibre. The fixed Newton polygon result does not establish a uniform construction for arbitrary corank.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Böhm, M. S. Marais and G. Pfister, Classification of Complex Singularities with Non-Degenerate Newton Boundary, preprint (2020)",
+        "url": "https://arxiv.org/pdf/2010.10185",
+        "locator": "Theorem 3.20, with the scope of the classifier on pp. 1–2."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Higher corank requires controlling simultaneous changes on intersecting faces of the Newton boundary."
 }

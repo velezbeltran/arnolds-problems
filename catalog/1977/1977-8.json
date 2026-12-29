@@ -27,14 +27,25 @@
     "note": "Vassiliev suggests refining Morse complex invariants of morsifications with Whitehead torsion without establishing the proposed construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Némethi and Nicolaescu compute refined Reidemeister torsion from negative definite plumbings for rational homology sphere links. Hartmann and Spreafico report a comparison of analytic and intersection torsions on spaces with isolated cones, with an odd-dimensional link correction. These preprints give two settings for torsion. Neither abstract establishes the proposed distinction of real morsifications.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Némethi and L. I. Nicolaescu, Seiberg–Witten invariants and surface singularities, arXiv preprint (2001)",
+        "url": "https://arxiv.org/abs/math/0111298",
+        "locator": "Abstract, plumbing description of sign-refined torsion."
+      },
+      {
+        "citation": "L. Hartmann and M. Spreafico, Intersection torsion and analytic torsion of spaces with conical singularities, arXiv preprint (2020)",
+        "url": "https://arxiv.org/abs/2001.07801",
+        "locator": "Abstract, comparison by parity and dependence on the link."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Link computations provide a test for torsion information invisible to ordinary homology."
 }

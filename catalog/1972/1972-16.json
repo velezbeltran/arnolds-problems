@@ -21,14 +21,25 @@
     "note": "Arnold specifies a phase curve and cites Roytvarf’s studies of self-gravitating media without spelling out a completeness argument."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Straub constructs single-well potentials for prescribed mass using a plane-symmetric energy ansatz. Integrating out the two conserved transverse velocities yields the line model. This family does not classify arbitrary stationary distributions, especially singular ones. Roytvarf’s abstract concerns generic evolving singularities.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "C. Straub, Pulsating Galaxies, Bayreuth dissertation (2024)",
+        "url": "https://epub.uni-bayreuth.de/id/eprint/7639/1/Straub-PulGal2023.pdf",
+        "locator": "§7.1, (7.1.9)–(7.1.30), reduction and construction of steady states."
+      },
+      {
+        "citation": "A. A. Roytvarf, On the dynamics of a one-dimensional self-gravitating medium, Physica D 73 (1994), 189–204",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0167278994901562",
+        "locator": "Abstract, singularities of velocity and density."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "An inverse description would distinguish potentials supported by ordinary densities from those requiring concentrated phase measures."
 }

@@ -1,7 +1,7 @@
 {
   "id": "1977-10",
   "title": "Lyashko’s Poincaré polynomial formulas",
-  "statement": "Prove the weight formulas for quasihomogeneous maps and compare their Poincaré polynomials to those of the Hamm–Gruel filtration across dimension gaps.",
+  "statement": "Prove Lyashko’s weight formulas for the deformation Poincaré polynomial of a quasihomogeneous isolated complete intersection. Compare with the Hamm–Greuel filtration in dimensions one and two and test equality at t = 1 in higher dimension.",
   "topics": [
     "singularity theory",
     "algebraic geometry"
@@ -21,14 +21,20 @@
     "note": "Goryunov credits Aleksandrov with proving Lyashko’s conjectures for isolated complete intersection singularities."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Aleksandrov gives residue and weight formulas for the graded cohomology of a nondegenerate quasihomogeneous complete intersection. The q = 1 case gives the deformation polynomial by duality. The dimensions at t = 1 equal the Milnor number in every positive dimension, covering the question beyond dimension two. This assessment follows the isolated complete intersection interpretation in Goryunov’s comment.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1985,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. G. Aleksandrov, Cohomology of a quasihomogeneous complete intersection, Math. USSR-Izvestiya 26 (1986), 437–477, Russian original 1985",
+        "url": "https://doi.org/10.1070/IM1986v026n03ABEH001155",
+        "locator": "§3.2, theorem and corollary, pp. 446–448, especially Remarks 1–2 on evaluation and T¹. See also p. 467 on Lyashko’s complex."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Equality of total dimensions survives even where a shift of the graded polynomials fails."
 }

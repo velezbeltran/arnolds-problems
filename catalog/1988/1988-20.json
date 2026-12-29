@@ -10,18 +10,24 @@
     "page": 66,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Page 66 asks both questions and mentions S¹ × D² as an example. It supplies no criterion."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "On a connected compact oriented manifold with smooth boundary, Banyaga’s relative Moser theorem corrects an orientation-preserving extension to preserve the volume form. Apply it to the given volume and its pullback, composing with the boundary-fixing correction. This also works for positive densities without an orientation condition. It does not characterize boundary data forcing fixed points, including on the solid torus.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Bruveris, P. W. Michor, A. Parusiński and A. Rainer, Moser’s theorem on manifolds with corners, Proc. Amer. Math. Soc. 146 (2018)",
+        "url": "https://www.mat.univie.ac.at/~michor/Moser-corners.pdf",
+        "locator": "Introduction on Banyaga’s boundary theorem and the main theorem on positive densities, specialized to smooth boundary."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The solid torus provides a concrete setting to separate the extension question from forced fixed points."
 }

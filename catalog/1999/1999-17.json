@@ -21,14 +21,25 @@
     "note": "Kazarian and Uribe rule out projective and affine astroids among ellipse offsets, and Aicardi describes higher-dimensional duals and a cusp-free shifted-tangent curve."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The literature supports the negative answer to Question 1. Krasauskas and Peternell describe nonzero offsets of a noncircular ellipse as nonrational octics, whereas the standard astroid has a rational parametrization via the circle. This is consistent with the English correction of the Russian edition. I did not independently verify the higher-dimensional duals in Question 2 or a full analysis of the shifted-tangent dual in Question 3.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Krasauskas and M. Peternell, Rational offset surfaces and their modeling applications, Nonlinear Computational Geometry, IMA Volumes 151 (2009), 109–136",
+        "url": "https://www.geometrie.tuwien.ac.at/geom/ig/peternell/Krasauskas_Peternell.pdf",
+        "locator": "Introduction, ellipse example giving degree eight and nonrationality of the offset."
+      },
+      {
+        "citation": "J. Cufí and A. Reventós, A lower bound for the isoperimetric deficit, arXiv preprint (2016)",
+        "url": "https://arxiv.org/pdf/1605.06254",
+        "locator": "§4, p. 6, astroid parametrization and support function preceding Proposition 4.1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The evolute, the offsets and the dual of translated tangents arise from distinct operations on the same ellipse."
 }

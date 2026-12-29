@@ -19,14 +19,25 @@
     "note": "The printed entry attributes a counterexample to uniqueness of the noncompact component to Panov."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Panov constructs a stable pseudoperiodic map ℝ³ → ℝ² for which every regular level has multiple unbounded components. Arnold explicitly identifies Panov’s example as a negative answer to the maximal-rank nonperiodic question. The publication gives an upper date for the counterexample.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1996,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "D. A. Panov, Multicomponent pseudoperiodic mappings, Functional Analysis and Its Applications 30 (1996)",
+        "url": "https://doi.org/10.1007/BF02509553",
+        "locator": "Abstract, stable three-dimensional counterexample for all regular levels."
+      },
+      {
+        "citation": "V. I. Arnold, problem 1994-44, Arnold’s Problems, English edition (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 106 gives the rank and periodicity assumptions and credits Panov."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Stability of the counterexample shifts the question to geometric conditions on the map that can guarantee uniqueness."
 }

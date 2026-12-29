@@ -1,7 +1,7 @@
 {
   "id": "1987-10",
   "title": "Critical points of high eigenfunctions",
-  "statement": "Determine how the critical point count of the Nth Laplace eigenfunction on an n-dimensional domain grows with N.",
+  "statement": "How does the number of critical points of the Nth Laplace eigenfunction on an n-dimensional domain grow as N tends to infinity? Is the scale N^(1/n)?",
   "topics": [
     "spectral theory"
   ],
@@ -20,14 +20,25 @@
     "note": "Karpushkin records linear upper bounds on spheres and real projective spaces for finite counts and proposes two-sided bounds for general domains."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For Gaussian spherical harmonics of degree ℓ on S² the expected count grows as 2ℓ²/√3, of linear order in the spectral index counted with multiplicity. In the broader smooth Riemannian setting Buhovsky, Logunov and Sodin exhibit infinitely many isolated critical points at infinitely many eigenvalues. Neither result establishes a deterministic growth law for arbitrary domains with finite counts.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Cammarota and I. Wigman, Fluctuations of the total number of critical points of random spherical harmonics, arXiv preprint (2015)",
+        "url": "https://arxiv.org/pdf/1510.00339",
+        "locator": "Introduction, p. 1, expected number and variance."
+      },
+      {
+        "citation": "L. Buhovsky, A. Logunov and M. Sodin, Eigenfunctions with infinitely many isolated critical points, arXiv preprint (2018)",
+        "url": "https://arxiv.org/pdf/1811.03835",
+        "locator": "Abstract, smooth metric on the two-torus."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Multiplicity permits very different eigenfunctions at the same energy, so a deterministic estimate must specify which counts it controls."
 }

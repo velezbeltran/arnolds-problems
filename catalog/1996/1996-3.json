@@ -21,14 +21,30 @@
     "note": "Duzhin and Mostovoy credit Dupont and Lusztig with the homeomorphism and sketch a proof via meromorphic functions on the sphere."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Dupont and Lusztig’s projective-bundle theorem for nonorientable surfaces gives ℝP²ⁿ for the projective plane, with base a point. Mostovoy also gives the identification by antipodal root pairs and notes the much earlier spherical-harmonic formulation. The first explicit topological formulation is uncertain.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1971,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J. L. Dupont and G. Lusztig, On manifolds satisfying w₁² = 0, Topology 10 (1971), 81–92",
+        "url": "https://doi.org/10.1016/0040-9383(71)90031-0",
+        "locator": "Appendix on nonorientable surfaces, projective-bundle result restated in Theorem 2.10 of the survey below."
+      },
+      {
+        "citation": "P. Blagojević, V. Grujić and R. Živaljević, Symmetric products of surfaces, a unifying theme for topology and physics, survey preprint (2004)",
+        "url": "https://arxiv.org/pdf/math/0408417",
+        "locator": "Theorem 2.10 with g = 0, attribution to Dupont and Lusztig."
+      },
+      {
+        "citation": "J. Mostovoy, Symmetric Products and Quaternion Cycle Spaces, Edinburgh doctoral thesis, 1997",
+        "url": "https://era.ed.ac.uk/server/api/core/bitstreams/491fb37d-67d2-4a3d-9f71-419c4d45ef5f/content",
+        "locator": "Example 1.4 and the subsequent remark on Maxwell, pp. 11–12."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The binary form description includes repeated antipodal pairs, hence the entire symmetric product."
 }

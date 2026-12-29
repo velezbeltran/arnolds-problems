@@ -17,18 +17,24 @@
     "related": [
       "1981-14"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "Bogaevsky’s comment on 1981-14, pp. 402–403, reports the first caustic bifurcation for one-dimensional analytic data. It highlights loss of smoothness of the self-consistent force and gives no general three-dimensional result."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Roytvarf analyzes generic velocity and density singularities for a self-gravitating medium in one spatial dimension. This lower-dimensional model addresses the onset of caustics. Searches for post-crossing Vlasov–Poisson caustics did not verify either matching topology or matching density exponents in Euclidean three-space for generic initial Lagrangian sections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Roytvarf, On the dynamics of a one-dimensional self-gravitating medium, Physica D 73 (1994), 189–204",
+        "url": "https://doi.org/10.1016/0167-2789(94)90156-2",
+        "locator": "Abstract, one-dimensional velocity and density singularities in general position."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Self-gravity changes the regularity of the force precisely where the usual smooth classification is needed."
 }

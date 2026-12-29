@@ -10,18 +10,29 @@
     "page": 80,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "Givental’s analogy with a train in a Lagrangian Grassmannian suggests a model but supplies neither group nor cohomology."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For parametrized Legendrian immersions, the h-principle reduces the problem to the free loop space of the circle of contact directions over the knot complement. For embeddings, Fernández and Min compute homotopy types of certain positive Legendrian link spaces in standard S³. Their links may move all components. This does not compute the requested groups for arbitrary fixed-knot complements.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. Tchernov, Isomorphism of the groups of Vassiliev invariants of Legendrian and of pseudo Legendrian knots in contact 3-manifolds, arXiv version (2000)",
+        "url": "https://arxiv.org/pdf/math/0012065",
+        "locator": "p. 5, h-principle for Legendrian curves immediately before §2.0.2."
+      },
+      {
+        "citation": "E. Fernández and H. Min, Spaces of Legendrian cables and Seifert fibered links, arXiv preprint (2023)",
+        "url": "https://arxiv.org/pdf/2310.12385",
+        "locator": "Theorem 1.9, positive Seifert links with maximal Thurston–Bennequin invariant."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Fixing one component leads to the fibre of the map that forgets the other components."
 }

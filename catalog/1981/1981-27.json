@@ -10,18 +10,29 @@
     "page": 46,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The problem asks for a theory at both scales without stating an obstruction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a closed exact Lagrangian immersion in ℂⁿ whose Legendrian lift has a good differential graded algebra, Ekholm, Etnyre and Sullivan bound double points below by half the total homology dimension over ℤ/2. In contrast, every closed orientable three-manifold admits an exact immersion in ℝ⁶ with one transverse double point. Neither result gives the full local theory or a classification for Legendrian self-intersections.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "T. Ekholm, J. Etnyre and M.G. Sullivan, Orientations in Legendrian Contact Homology and Exact Lagrangian Immersions, arXiv version (2004)",
+        "url": "https://arxiv.org/abs/math/0408411",
+        "locator": "Abstract, double-point bound and coefficient choices."
+      },
+      {
+        "citation": "T. Ekholm, Y. Eliashberg, E. Murphy and I. Smith, Constructing exact Lagrangian immersions with few double points, arXiv version (2013)",
+        "url": "https://arxiv.org/abs/1303.0588",
+        "locator": "Abstract, corollary for orientable three-manifolds."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The algebraic condition on the lift matters when comparing homological bounds with constructions having very few double points."
 }

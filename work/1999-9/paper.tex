@@ -1,0 +1,1071 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\cov}{\operatorname{covol}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\D}{\mathcal D}
+\newcommand{\F}{\mathcal F}
+\newcommand{\X}{\mathcal X}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\law}{\xrightarrow{\ \mathrm{law}\ }}
+\setlength{\emergencystretch}{2em}
+\title{How much of the interval below the conductor\\does a random numerical semigroup fill?}
+\author{Research draft for Arnold's Problem 1999-9}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix \(n\ge3\) and sample primitive positive integer tuples uniformly in an
+expanding bounded Jordan domain. We give a candidate proof that the
+proportion of represented integers below the conductor converges in law
+to an absolutely continuous random variable. Its support is an interval
+with upper endpoint \(1/2\) and lower endpoint strictly greater than \(1/n\).
+For triples the interval is exactly \([4/9,1/2]\), and we compute both endpoint asymptotics. The limiting law is a
+ratio of two functionals of the \emph{same} random lattice. We use a
+published equidistribution theorem to identify the lattice. The gap from
+\(1/n\) also admits an elementary geometric proof independent of that theorem.
+\end{abstract}
+
+\section{Question and results}
+\noindent\textbf{Status.} Candidate proof, subject to independent review.
+The catalog record is \path{catalog/1999/1999-9.json}. The statement
+\cite[p.~129]{Arnold} uses the notation of 1999-8. Take
+\(a=(a_1,\ldots,a_n)\in\Z_{>0}^n\) with joint gcd one, and set
+\[
+ S(a)=\left\{\sum_i a_i k_i:k_i\in\Z_{\ge0}\right\},\;
+ K=\min\{k\in\Z_{\ge0}:[k,\infty)\cap\Z\subseteq S(a)\},\;
+ R(a)=\frac{\#(S(a)\cap[0,K))}{K}.
+\]
+We count zero once and count every represented integer once regardless
+of its number of representations. The value \(K=0\) occurs exactly when
+a generator is one. We omit these tuples when sampling. Write \(g\) for the
+number of gaps, so \(g=K(1-R)\) when \(K>0\). For \(K>0\), the reflection \(z\mapsto K-1-z\)
+sends represented integers in this interval injectively to gaps, since
+their sums with their reflections would otherwise represent \(K-1\).
+Thus \(R\le1/2\). For two generators equality always holds
+\cite[pp.~614--616]{Arnold}.
+
+Arnold asks for the fraction for large vectors and predicts concentration
+at \(1/n\). The statement leaves the sampling law implicit. We use the
+expanding-domain convention suggested by the comment on 1999-10
+\cite[p.~616]{Arnold}. Fix a bounded \(\D\subset(0,\infty)^n\) of
+positive volume and boundary of Lebesgue measure zero. Give each admissible
+ordered tuple in \(T\D\) equal probability. No pairwise coprimality
+or minimality of the generators is assumed.
+
+Put \(d=n-1\), \(s(a)=(\prod_i a_i)^{1/d}\). Let \(\X_d\) be the
+space of covolume-one lattices in \(\R^d\) with its invariant probability
+measure \(\mu_d\). For a full lattice \(L\), let \(P_L\) be uniform
+probability on \(\R^d/L\). With \(\ell(x)=\sum_{i=1}^d x_i\) put
+\begin{align*}
+ h_L(x)&=\min\{\ell(y):y\in(x+L)\cap\R_{\ge0}^d\},\\
+ \rho(L)&=\sup_x h_L(x),\qquad
+ m(L)=\int h_L\dd P_L,\qquad
+ H(L)=1-\frac{m(L)}{\rho(L)}.
+\end{align*}
+Thus \(\rho\) is the covering radius of the simplex
+\(\Delta=\{x\ge0:\ell(x)\le1\}\). Vector inequalities are coordinatewise.
+
+\begin{theorem}\label{main}
+For every fixed \(n\ge3\) and \(\D\) as above, with \(L\sim\mu_d\),
+\[
+ \left(\frac{K}{s(a)},\frac{g}{s(a)},R(a)\right)
+ \law \big(\rho(L),m(L),H(L)\big).
+\]
+The scalar \(H\) has an absolutely continuous law. The support of \(H\) is
+\([r_d,1/2]\), where \(r_d=\inf_{\X_d}H\) satisfies
+\[
+ \frac1{d+1}+\eta_d\le r_d\le
+ \frac12-\frac{d-1}{2(d+1)^2},\quad
+ b_d=\left(\frac{2^d}{\binom{2d}{d}}\right)^{1/d},\qquad
+ \eta_d=\frac{(1-b_d)^d}{d(d+1)}>0.
+\]
+In particular \(r_2=4/9\).
+\end{theorem}
+
+For example, for primitive quadruples in \([T,2T)^4\),
+\[
+ \lim_{T\to\infty}\Prob\{R(a)>0.30\}
+   =\mu_3\{L:H(L)>0.30\}>0.
+\]
+More strongly, for every fixed \(n\ge3\) the probability of
+\(R(a)\le 1/n+\eta_{n-1}/2\) tends to zero. All moments of \(R\)
+converge by boundedness. The law describes individual tuples. A ratio
+of pooled counts weights tuples by \(K\), a different operation.
+
+\section{An exact common lattice}
+A bounded fundamental parallelepiped for \(L\) can be shifted into
+the positive orthant by a lattice vector. Indeed, approximating a
+large positive multiple of \(\one\) by a lattice point costs a bounded
+error. Thus \(h_L\) is uniformly bounded and its minimum is achieved
+by discreteness. Its sublevel set at \(t\ge0\) is the image of \(t\Delta\)
+on the torus. It follows that \(h_L\) is measurable and
+\(\rho(L)\ge(d!\cov L)^{1/d}\) by volume.
+
+Write \(a=(p_1,\ldots,p_d,q)\), \(p=(p_i)\), and define
+\[
+ \Lambda=\{z\in\Z^d:p\cdot z\equiv0\pmod q\},\qquad
+ L_a=s(a)^{-1}\operatorname{diag}(p_i)\Lambda,\qquad
+ B=\frac{q+\sum_i p_i-1}{s(a)} .
+\]
+The homomorphism to residues is surjective by primitivity, so
+\([\Z^d:\Lambda]=q\) and \(L_a\) has covolume one.
+\begin{lemma}\label{exact}
+The following identities hold for each primitive tuple:
+\[
+ \rho(L_a)=K/s(a)+B,\qquad
+ m(L_a)=g/s(a)+B/2 .
+\]
+Consequently \(0\le H(L_a)-R(a)=(1/2-R(a))B/\rho(L_a)\)
+when \(K>0\).
+\end{lemma}
+\begin{proof}
+Let \(w_j\) be the least \(p\cdot z\) for \(z\in\Z_{\ge0}^d\)
+in residue class \(j\) modulo \(q\), \(0\le j<q\).
+Every class occurs since adding \(q\) to coordinates preserves residues.
+The represented elements in this class are exactly \(w_j+q\Z_{\ge0}\).
+Counting gaps and taking the largest missed integer give
+\[
+ g=q^{-1}\sum_j w_j-(q-1)/2,\qquad K=\max_j w_j-q+1 .
+\]
+Choose one \(z_j\) for each \(w_j\).
+The cubes \(z_j+[0,1)^d\) together represent \(\R^d/\Lambda\)
+once. For \(u\in[0,1)^d\), the condition \(z_j+u+z\ge0\)
+for \(z\in\Lambda\) is equivalent to \(z_j+z\ge0\), by integrality.
+Hence
+\[
+ h_{L_a}\big(s(a)^{-1}\operatorname{diag}(p_i)(z_j+u)\big)
+       =s(a)^{-1}(w_j+p\cdot u).
+\]
+When \(K=0\), all \(w_j=j\), so the same formula for \(K\) applies. Taking the supremum and the mean proves both identities. Substitution
+of \(g=K(1-R)\) gives the difference formula.
+\end{proof}
+In particular, when all \(a_i\in[cT,CT]\), with \(0<c<C<\infty\),
+\begin{equation}\label{box}
+ R(a)\ \ge\ \inf_{\X_d}H-O_{c,C,n}(T^{-1/d})
+\end{equation}
+uniformly, by the volume bound for \(\rho\). This comparison needs
+no distributional input.
+
+\section{Passage to random lattices}
+\begin{lemma}\label{continuous}
+The functions \(\rho,m,H\) are continuous on the space of full lattices.
+The function \(H\) is invariant under positive scalar dilation.
+\end{lemma}
+\begin{proof}
+Use the translated simplex \(C_0=\Delta-\one/(d+1)\), with zero
+in its interior. For every \(t\) the images of \(tC_0\) and \(t\Delta\)
+in the torus are translates, with equal probability and the same
+covering property. For matrices \(A\) close to the identity and any
+fixed \(0<\varepsilon<1\),
+\[
+ (1-\varepsilon)C_0\subset A^{-1}C_0\subset(1+\varepsilon)C_0 .
+\]
+This follows by compactness and the interior ball at zero.
+The map \(A^{-1}\) identifies the uniform torus measures for \(AL\)
+and \(L\). Hence the distribution function at \(t\) for \(AL\) lies
+between those at \((1-\varepsilon)t\) and \((1+\varepsilon)t\) for \(L\).
+Integration of the complementary probabilities bounds \(m(AL)\) between
+\(m(L)/(1+\varepsilon)\) and \(m(L)/(1-\varepsilon)\).
+The covering property yields the same bounds for \(\rho\).
+Nearby lattices have nearby bases, and both quantities scale linearly.
+\end{proof}
+
+Use columns for lattices, transposing the row convention in
+Marklof and Str\"ombergsson \cite[Theorem 3, (2.30)]{MS}.
+The precise external input, with all edge lengths one, is that on
+any bounded Jordan measurable \(U\subset\{x>0:x_i\le x_n,\ i<n\}\)
+and for every bounded continuous \(f\) on \(\X_d\),
+\begin{equation}\label{eq}
+ T^{-n}\!\!\sum_{\substack{a=(p,q)\in TU\cap\Z^n\\\gcd(a)=1}}
+ f(q^{-1/d}\Lambda)
+ \ \longrightarrow\
+ \frac{\vol(U)}{\zeta(n)}\int_{\X_d} f\dd\mu_d .
+\end{equation}
+Apply this separately on each piece of \(\D\) obtained by
+moving a largest coordinate to the last place. Ties and generators
+equal to one contribute \(O(T^{n-1})\) points, negligible by
+\eqref{eq} with \(f=1\). Work on a positive-volume piece \(U\).
+Applying \eqref{eq} also on intersections with coordinate boxes gives
+joint weak convergence of \(a/T\) and \(q^{-1/d}\Lambda\) to
+independent variables \(X,L\), uniform on \(U\) and Haar on \(\X_d\).
+Indeed the marginals are tight, and box indicators times bounded
+continuous \(f\) identify every subsequential limit since box
+boundaries are null for \(X\).
+
+The weighted lattice is exactly
+\[
+ L_a=\frac{\operatorname{diag}(x_1,\ldots,x_d)}
+             {(x_1\cdots x_d)^{1/d}}\,(q^{-1/d}\Lambda),
+ \qquad x=a/T .
+\]
+The multiplier is continuous in the positive orthant with determinant
+one. Conditional on \(X\), it preserves Haar probability. Thus \(L_a\)
+converges to the same Haar law on every piece. Also \(B\to0\) in
+probability since it is bounded by \(T^{-1/d}\sum_i x_i/(\prod_i x_i)^{1/d}\),
+whose factor after \(T^{-1/d}\) has a finite limiting random value.
+This allows domains approaching coordinate hyperplanes. Lemmas
+\ref{exact} and \ref{continuous} and the continuous mapping theorem
+give the asserted joint convergence on each piece and hence on their
+union. This argument uses the lattice theorem before taking either
+functional, avoiding any independence assumption on the numerator
+and denominator.
+
+
+\section{A strict gap from one forbidden orthant}
+For each coset choose the nonnegative representative minimizing \(\ell\),
+breaking ties by the lexicographically least vector. Call the set of
+chosen representatives \(D\). It is Borel by countable comparison with
+lattice translates, is bounded, and tiles by \(L\) with exactly one
+representative per coset. Thus \(\vol D=\cov L\) and uniform volume on
+\(D\) projects to \(P_L\). The cell \(D\) is a \emph{down-set}:
+if \(0\le y\le x\in D\), a preferred alternative for \(y\) could be
+translated by \(x-y\) to improve \(x\). In particular \(y\in D\).
+We have \(\rho=\sup_D\ell\), and \(m\) is the mean of \(\ell\) on \(D\).
+
+\begin{lemma}\label{orth}
+Let \(D\subset\Delta\) be any Borel down-set of positive volume,
+disjoint from \(w+\R_{\ge0}^d\) for \(w\ge0\) and
+\(0<\alpha=\ell(w)<1\). If \(X\) is uniform on \(D\), then
+\[
+ \E\ell(X)\le \frac{d}{d+1}-
+ \frac{\alpha(1-\alpha)^d}{(d+1)(1-(1-\alpha)^d)}.
+\]
+\end{lemma}
+\begin{proof}
+Partition by a minimizing index \(i\) of \(x_i/w_i\) among \(w_i>0\),
+allowing overlaps on null hyperplanes. Use the coordinates
+\[
+ x=(y/\alpha)w+z,\qquad z_i=0,\qquad y=\alpha x_i/w_i .
+\]
+The full sector of the simplex outside the forbidden orthant becomes
+\[
+ E=\{0\le y<\alpha,\ z_{-i}\ge0,\ y+\ell(z)\le1\},
+\]
+with constant Jacobian \(w_i/\alpha\) for the map to \(x\).
+The preimage of \(D\) is a down-set in these \(d\) variables.
+
+For a uniform point of \(E\), condition on \(t=y+\ell(z)\).
+With \(p=d-1\), the radial coordinate \(r=\ell(z)\) has density
+proportional to \(r^{p-1}\) on \([(t-\alpha)_+,t]\), by the
+Jacobian of radial scaling on the positive orthant. The proportions
+\(z_{-i}/r\) are independently uniform on the sum-one simplex
+(a point for \(p=1\)). Couple these distributions for all \(t\)
+by fixing the proportions and using one uniform \(u\in(0,1)\):
+\[
+ r(t)=\left(u t^p+(1-u)(t-\alpha)_+^p\right)^{1/p}.
+\]
+This is nondecreasing and \(1\)-Lipschitz by the reverse triangle
+inequality for the weighted \(p\)-norm. Consequently \(y=t-r(t)\)
+and every coordinate of \(z\) increase weakly with \(t\).
+The conditional probability of the down-set is therefore nonincreasing.
+Its covariance with \(t\) is nonpositive, as seen by multiplying the
+differences at two independent draws and taking expectations.
+Restricting to the down-set can only lower the mean of \(t\).
+
+The full simplex has mean cost \(d/(d+1)\). Cutting it at \(y=\alpha\)
+removes a simplex of relative volume \((1-\alpha)^d\) and mean
+\(\alpha+(1-\alpha)d/(d+1)\). Subtracting its moment and dividing
+by the remaining volume gives the stated bound for \(E\), hence for
+each positive-volume sector and for their union.
+\end{proof}
+
+\begin{proposition}\label{gap}
+For every full lattice \(L\) in dimension \(d\ge2\),
+\(1/(d+1)+\eta_d\le H(L)\le1/2\).
+\end{proposition}
+\begin{proof}
+Scale \(L\) to have \(\rho=1\). The set \(D\) then lies in \(\Delta\).
+Write \(v=v^+-v^-\) using its coordinatewise positive and negative parts.
+The convex symmetric body \(\Delta-\Delta\) is the unit ball of
+\(\max(\ell(v^+),\ell(v^-))\). Its volume, summed over orthants, is
+\[
+ \sum_{k=0}^d\binom dk\frac1{k!(d-k)!}
+   =\binom{2d}{d}\vol(\Delta).
+\]
+Let \(\alpha>0\) be the smallest such norm of a nonzero lattice vector.
+The lattice translates of \((\alpha/2)(\Delta-\Delta)\) have disjoint
+interiors, by the triangle inequality. Thus
+\[
+ (\alpha/2)^d\binom{2d}{d}\vol(\Delta)
+ \le\cov L=\vol D\le\vol(\Delta).
+\]
+In particular \(\alpha\le b_d<1\), since
+\(\sum_k\binom dk^2>\sum_k\binom dk\) for \(d\ge2\).
+Orient a shortest vector \(v\) so that \(v^-\) is preferred to \(v^+\)
+by cost and then lexicographic order. Then \(\ell(v^+)=\alpha\),
+and \(x-v\) beats \(x\) whenever \(x\ge v^+\).
+Apply Lemma~\ref{orth} with \(w=v^+\), using
+\(1-(1-\alpha)^d\le d\alpha\).
+For the opposite inequality, \(h_L(q)\le h_L(x)+h_L(q-x)\) by adding
+representatives. Integration in \(x\) and a supremum over \(q\)
+give \(\rho\le 2m\).
+\end{proof}
+
+\section{Why the limit has a density}
+We work first in the open set of positive-determinant real matrices
+\(A\), with \(L=A\Z^d\). Outside a countable union of hyperplanes,
+no nonzero \(v\in L\) has a zero coordinate or \(\ell(v)=0\).
+Call such a basis generic. At these bases
+\[
+ D=\{x\ge0:\ x\not\ge v\ \text{for every }v\in L
+                     \text{ with }\ell(v)>0\}.
+\]
+Write \(m_j\) for the \(j\)-th centroid coordinate of \(D\), so that
+\(m=\sum_j m_j\).
+
+\paragraph{Finite local description.}
+Choose a cube \([0,C]^d\) strictly larger than the uniform local
+bound on \(\rho\) from Lemma~\ref{continuous}. A vector \(v=Ak\)
+that can cut this cube must have positive entries at most \(C\).
+Its negative entries are bounded in magnitude by \(dC\), since
+\(\ell(v)\ge0\). Local boundedness of \(A^{-1}\) leaves only finitely
+many possible integer labels \(k\ne0\). Shrink the neighborhood of a
+generic basis so all these sums keep their signs and the coordinate
+orders in each row, including zero, stay fixed. We can choose the
+artificial cube walls away from the relevant values. No zero-sum tie
+affects the comparison in the cube throughout this neighborhood.
+
+Cutting the axes at the resulting coordinate levels exhibits \(D\)
+as a fixed pattern of half-open boxes. The unnormalized first moments
+are polynomials in the entries of \(A\), by integration on boxes,
+and \(\rho\) is the maximum of the linear sums at their upper corners.
+No maximizing corner needs an artificial wall, since the cube strictly
+contains the cell away from its lower faces. After deleting ties between
+distinct linear forms, again a null set of hyperplanes, one maximizing
+corner \(p\) applies locally. Each \(p_j\) depends only on row \(j\)
+of \(A\), with a fixed integer label. These descriptions can be covered
+by countably many open neighborhoods.
+
+\begin{lemma}[Shear derivative]\label{shear}
+At a generic basis, if \(i\ne j\) and \(A(t)\) adds \(t\) times
+row \(j\) to row \(i\), then
+\(\frac{d}{dt}m_j(A(t)\Z^d)|_{t=0}>0\).
+\end{lemma}
+\begin{proof}
+Project \(D\) away from coordinate \(i\) onto \(U\subset\R^{d-1}\),
+writing \(u\) for the remaining coordinates with their original indices.
+The interval above \(u\) has the form \(0\le x_i<v_i\) where
+\(v\) is the positive-sum lattice vector of least positive height with
+\(v_{-i}\le u\). This follows from the finite description and boundedness
+of the cell. Denote the base pieces by \(U_v\). Both \(U\) and this
+partition are unchanged under the shear for small \(t\): only the
+heights change, their signs and order are fixed, and comparisons in the
+other coordinates are untouched.
+
+The pieces \(U_v-v_{-i}\) partition \(U\) up to measure zero.
+Indeed, for a roof point \(x_i=v_i,\ x_{-i}=u\in U_v\),
+the point \(y=x-v\) is nonnegative and \(y_i=0\). If
+\(y\ge w\) for a positive-sum lattice vector \(w\), genericity gives
+\(w_i<0\). Hence \(x-\epsilon e_i\ge v+w\) for small \(\epsilon>0\),
+contradicting membership just below the roof. Thus \(y\in D\).
+Two different roof points giving the same \(y\) would, after the
+same small downward displacement, give distinct representatives of
+one coset. This is impossible. The translated pieces are disjoint
+subsets of \(U\) with total measure \(\vol_{d-1} U\), proving the claim.
+
+The shear preserves volume and changes each height to \(v_i+t v_j\).
+With \(|U_v|\) denoting base measure,
+\[
+ \left.\frac{d}{dt}m_j\right|_{t=0}
+ =\frac{1}{\vol D}\sum_v\int_{U_v}u_j v_j\dd u
+ =\frac{1}{2\vol D}\sum_v |U_v|v_j^2>0 .
+\]
+The second equality follows by integrating
+\(u_j^2-(u_j-v_j)^2\) over the two partitions. Every active \(v_j\)
+is nonzero by genericity.
+\end{proof}
+
+On each open piece with a fixed maximizing corner, \(m/\rho\) is a
+rational function with nonvanishing denominator. Suppose it were
+constant \(c\) on an open subset. Independently scaling the rows by
+factors \(s_j>0\) near one rescales each coordinate of the cell and of
+its maximizing corner by the same factor, by the fixed local pattern.
+Thus \(\sum_j s_j m_j=c\sum_j s_j p_j\), forcing \(m_j=c p_j\)
+throughout that open subset. At a generic point there, the shear of
+row \(i\ne j\) preserves \(p_j\) and strictly increases \(m_j\) to
+first order, a contradiction.
+
+Consequently some partial derivative on each piece has a nonzero
+polynomial numerator. Its zero set has measure zero by Fubini and
+induction on the number of variables. Where that derivative does
+not vanish, the inverse function theorem makes \(H\) a local coordinate.
+Preimages of null subsets of the line are therefore null by Fubini,
+using a countable cover. This proves absolute continuity on the
+matrix cone in the sense of inverse images of null sets. It transfers
+to \(\mu_d\) because the decomposition into positive scalar and
+determinant-one matrix is a smooth product parametrization, \(H\)
+is scale invariant, Haar measure has smooth positive local density,
+and the quotient by integer basis changes is locally a diffeomorphism.
+
+\section{Support and the three-generator endpoint}
+The matrix cone is connected by polar decomposition, and \(\mu_d\)
+gives positive measure to every nonempty open set of \(\X_d\).
+Thus continuity and scale invariance identify the support as the
+closure of the interval of values on all full lattices.
+For \(\Z^d\), the cell is the unit cube and \(H=1/2\).
+For the kernel in \(\Z^d\) of
+\(z\mapsto\sum_{j=1}^d jz_j\bmod(d+1)\), the minimal nonnegative
+coordinate sums in the \(d+1\) residue classes are \(0,1,\ldots,1\).
+Decomposing into unit cubes as in Lemma~\ref{exact} gives
+\[
+ m=\frac d2+\frac d{d+1},\qquad \rho=d+1,\qquad
+ H=\frac12-\frac{d-1}{2(d+1)^2}.
+\]
+Together with Proposition~\ref{gap} this proves the support bounds.
+
+For \(d=2\) we show \(H\ge4/9\). By continuity it suffices to consider
+generic bases. Inside the bounding rectangle of the cell, each active
+cut removes an upper-right rectangle beginning at a positive lattice
+point. There is at most one minimal such point. Indeed, two incomparable
+ones \(v,w\) can be ordered by \(\ell(v)>\ell(w)\). Then \(v-w\)
+has positive sum and exactly one positive coordinate, strictly smaller
+than the corresponding coordinate of \(v\). This forces a side bound
+strictly inside \(v\), a contradiction. Here the bounding rectangle is
+obtained by cuts with exactly one positive coordinate: these bound both
+axes since the cell is bounded, and positive two-coordinate cuts cannot
+shorten an axis. A rectangular cell gives \(H=1/2\).
+
+Otherwise write its three rectangles as the base \([0,x)\times[0,y)\),
+a right extension of width \(z\) and height \(y\), and an upper
+extension of width \(x\) and height \(w\). Exchange the two axes so
+that \(z\ge w>0\). Direct integration gives
+\[
+ V=xy+zy+xw,\qquad \rho=x+y+z,\qquad
+ (2m-\rho)V=xw(y+w-z)\le xyw .
+\]
+By Cauchy--Schwarz,
+\[
+ V\rho\ge(xy+wy+xw)(x+y+w)\ge9xyw .
+\]
+Thus \(2m/\rho-1\le1/9\), as desired. The index-three example above
+attains \(4/9\). This completes the proof of Theorem~\ref{main}.
+
+\medskip
+\noindent\textbf{Scope of the remaining sections.}
+Theorem~\ref{main} and its proof above give the answer under the
+specified expanding-domain convention. The rest of the mathematical
+results are optional supplements. They address the joint density,
+triple tails, pooling, unbalanced generators and an effective box
+estimate in Appendix~\ref{rate}. No supplement is used in the main proof.
+
+
+\section{Joint density of the two lattice functionals}
+\begin{proposition}\label{joint}
+The law of \((\rho,m)\) on \(\X_d\) is absolutely continuous with
+respect to planar Lebesgue measure. The same holds for \((\rho,H)\).
+\end{proposition}
+\begin{proof}
+Write \(V=\det A\). On the local pieces used above it suffices to
+show that \((m,\rho,V)\) has rank three somewhere on every open
+piece. Then a nonzero rational minor gives rank three almost everywhere.
+The submersion theorem and Fubini apply as in the scalar proof.
+The smooth invertible target change to
+\((m/V^{1/d},\rho/V^{1/d},V)\) isolates the two scale-invariant
+outputs, so a product with a bounded scale interval and passage to
+the quotient give the pair density. The change to \((\rho,H)\) is
+smoothly invertible for \(\rho>0\).
+
+First let \(d\ge3\) and suppose rank three fails on an open patch.
+Evaluate the differentials along logarithmic row scalings at each
+nearby rescaled matrix. Up to a common factor in the last row, the
+three resulting rows are
+\[
+ (s_j m_j)_j,\qquad (s_j p_j)_j,\qquad (1)_j.
+\]
+For any distinct \(i,j,k\), the coefficient of \(s_i s_j\) in the
+vanishing three-column determinant gives \(m_i p_j=m_j p_i\).
+Consequently \(m_j=c p_j\) throughout the patch, \(c=m/\rho\).
+Shrink to a ball on which two \(p_j\) differ, possible by independent
+row scaling of the positive corner coordinates. Then \(\mathrm d\rho\)
+and \(\mathrm dV\) are independent, and
+\(\mathrm dm=a\,\mathrm d\rho+b\,\mathrm dV\).
+Row scaling gives \(c p_j=a p_j+bV\) for all \(j\), whence
+\(a=c,\ b=0\). It follows that \(\mathrm dc=0\), contradicting
+Lemma~\ref{shear} as before.
+
+For \(d=2\), a rectangle is impossible at a generic basis since a
+single roof piece would translate its bounded base interval onto
+itself by a nonzero displacement. In the preceding planar notation
+take \(z>w\) away from the corner tie. The roof perpendicular to
+the first axis sends the upper base interval \([y,y+w)\) to
+\([0,w)\) by subtracting \(y\). Thus the interval \([0,y)\)
+must translate by \(w\), by the partition in Lemma~\ref{shear}.
+The same argument for the other axis gives a pair of lattice vectors
+\[
+ a=(x+z,-w),\qquad b=(-z,y+w).
+\]
+Their determinant is \(V\), so they give a basis. On the local piece
+these are fixed labels, and \(x,y,z,w\) are free linear coordinates.
+Indeed the identities on generic points extend to the piece by
+continuity. Use coordinates \(x+z,y,xw,x\). In them
+\(\rho=x+y+z,\ V=y(x+z)+xw\) are independent of each other and of
+the last coordinate. Holding the first three coordinates fixed, the
+derivative of \((2m-\rho)V=xw(y+w-z)\) in \(x\) is
+\(xw(1-w/x)\), generically nonzero. This gives the required rank.
+\end{proof}
+
+\section{An explicit triple law and its two tails}
+\begin{proposition}\label{triplelaw}
+For \(d=2\) draw \((u,v,w)\) in
+\(\mathcal T=\{u,v,w>0:\ s=u+v+w<1\}\)
+with density \(J^{-2}/Z\), where
+\[
+ J=uv+uw+vw+(1-s^2)/4,\qquad Z=\pi^2/3.
+\]
+Then \((\rho,H)\) has the law of
+\[
+ \left(J^{-1/2},\ \frac12\left(1-\frac{uvw}{J}\right)\right).
+\]
+In particular as \(\epsilon\downarrow0\),
+\[
+ \Prob(H<4/9+\epsilon)\sim\frac{324\sqrt3\pi}{5Z}\epsilon^2,
+ \qquad
+ \Prob(H>1/2-\epsilon)\sim\frac{10}Z\epsilon\log^2(1/\epsilon).
+\]
+\end{proposition}
+\begin{proof}
+Use \(x,y,z,w_0\) for the planar parameters of the previous section,
+with \(z>w_0\). The basis vectors there have positive sum, so
+\(y+w_0-z>0\). Conversely any such positive parameters give this
+shape. The vectors \(a,b,a+b\) cut out exactly its bounding sides
+and missing corner. The resulting region has area \(\det(a,b)\),
+so no other comparison can take away positive area. This suffices
+also for the supremum since every open neighborhood just inside a
+maximal corner has positive area. The generic lattice recovers its
+parameters uniquely from the region. Swapping the two axes accounts
+for the other ordering, with the same measure and functionals.
+
+Put \(r=\rho=x+y+z\) before normalizing covolume. Use
+\(u=x/r,\ v=w_0/r,\ w=(y+w_0-z)/r\).
+Then \((z-w_0)/r=(1-s)/2\), so the parameters describe exactly
+\(\mathcal T\) and \(r>0\). Substitution gives \(V=r^2J\) and
+\(2m/\rho-1=uvw/J\). The linear map from the four shape lengths
+to the basis entries has absolute determinant one. The volume element
+in the new variables is \(r^3\dd r\dd u\dd v\dd w/2\), by first
+using \(x,w_0,y+w_0-z,r\). Doubling for the two axis orders gives
+\[
+ \frac{V\dd V}{2}\frac{\dd u\dd v\dd w}{J^2}.
+\]
+Lebesgue volume on positive-determinant matrices is invariant under
+left and right determinant-one multiplication. On the quotient by
+integer basis changes it therefore induces Haar probability upon
+restricting \(V\) to a fixed bounded positive interval and normalizing.
+
+For clarity the total quotient volume element in \(V\) is
+\(\pi^2 V\dd V/6\). Indeed choose a shortest primitive first vector
+of length \(l\) and angle \(\psi\in[0,\pi)\). Complete to an oriented
+basis with the second vector given in complex notation by the first
+times \(t+i h\), where \(h=V/l^2,\ |t|\le1/2\). Shortest length
+requires \(t^2+h^2\ge1\). Conversely these inequalities suffice,
+since a combination with second coefficient of magnitude at least
+two has perpendicular projection of length at least \(2hl>l\),
+and coefficients \(0,\pm1\) are immediate. Away from boundary ties
+this selects one basis. The Jacobian is
+\(l\dd l\dd\psi\dd t\dd V=V\dd h\dd\psi\dd t\dd V/(2h^2)\)
+in absolute value. Integrating uses
+\(\int_{-1/2}^{1/2}(1-t^2)^{-1/2}\dd t=\pi/3\).
+Comparing the two volumes gives \(Z\).
+
+Write \(P=uvw/J\). Its unique maximum on the closed tetrahedron is
+at \(u=v=w=1/3\), with the continuous value zero assigned where
+\(J=0\). Indeed \(uvw/(uv+uw+vw)\le s/9\) by the reciprocal mean
+inequality, and the same quotient is bounded above by the smallest
+coordinate. Put \(a=u-s/3,\ b=v-s/3,\ t=1-s,\ Q=a^2+ab+b^2\);
+the absolute Jacobian is one. Taylor expansion gives
+\[
+ 1/9-P=5t/18+2Q/3+o(t+Q),\qquad J^{-2}=9+o(1).
+\]
+The region \(Q<B\) has area \(2\pi B/\sqrt3\).
+Sandwiching the sublevel sets between those of the leading expression
+with thresholds \(2\epsilon(1\pm o(1))\), then integrating \(t\)
+from zero to \(36\epsilon/5\), proves the first asymptotic.
+
+For the other end, fix small \(\delta>0\). Near the vertex \(u=1\)
+write
+\[
+ b=v+w+(1-s)/2<\delta,\qquad v=b\alpha,\quad w=b\beta .
+\]
+Here \(\alpha,\beta>0,\ \alpha+\beta<1\), and the volume element is
+\(2b^2\dd b\dd\alpha\dd\beta\). Uniformly there,
+\(J=b(1+O(\delta))\) and \(P=b\alpha\beta(1+O(\delta))\).
+For fixed \(\delta\), the volume in \((b,\alpha,\beta)\) with
+\(b\alpha\beta<z\) is asymptotic to
+\(z\log^2(1/z)/2\). Indeed the triangle lies between squares of
+sides \(1/2\) and \(1\). On either resulting box rescale to the unit
+cube, where the product has distribution function
+\(x(1+\log(1/x)+\log^2(1/x)/2)\) by successive integration.
+Away from the three such vertex regions \(J\) is bounded below.
+There \(P<z\) forces \(uvw<O(z)\), but this alone would give
+a further logarithm at the origin. In fact at the origin \(J\)
+tends to \(1/4\), so it too contributes at leading order.
+
+In the cube \(0<u,v,w<\delta\) we have \(J=(1+O(\delta))/4\),
+giving a contribution \(2(1+O(\delta))z\log^2(1/z)\) to the
+unnormalized mass as \(z\downarrow0\), by the same product formula.
+Each of the other vertices contributes
+\((1+O(\delta))z\log^2(1/z)\). On the remaining region at least
+one coordinate exceeds or equals \(\delta\), so a two-factor product
+bound gives only \(O_\delta(z\log(1/z))\) mass. Letting
+\(\delta\downarrow0\) after \(z\downarrow0\) and taking
+\(z=2\epsilon\) gives the result.
+\end{proof}
+
+\section{Two consequences for sampling}
+\paragraph{Positivity of the density.}
+In fact Lebesgue measure restricted to \([r_d,1/2]\) and the limit
+law have the same null sets. To see the converse direction, take two
+positive-determinant bases whose \(H\)-values straddle a given compact
+interval inside the support. Join them by a polygonal path in the cone.
+Its vertices can be perturbed slightly to generic points avoiding all
+distinct corner-form ties, while preserving the straddling. The path
+has uniform bounds for \(\rho\) and inverse basis norm, hence only
+finitely many relevant labels as in the shear argument. The finitely
+many row order, sign and corner comparison hyperplanes for these labels
+cut the path into finitely many open segments and points. On each
+segment \(H\) is a rational function of the path parameter. Constant
+segments give single values and each other segment has only finitely
+many critical points. Outside a finite exceptional set every value in
+the interval therefore has a preimage where \(H\) is a smooth local
+coordinate on the cone. In a small product neighborhood there, a set
+of values of positive length has preimage of positive volume by Fubini.
+The transfer from the cone to the quotient works in both directions.
+A countable cover and then a countable exhaustion of the support
+interior prove the assertion.
+
+\paragraph{Pooling all intervals.}
+Sampling tuples with weight \(K\) gives another limiting law. For any
+continuous \(\varphi\) on \([0,1/2]\),
+\[
+ \lim_{T\to\infty}\frac{\sum_a K(a)\varphi(R(a))}{\sum_a K(a)}
+    =\frac{\E[\rho(L)\varphi(H(L))]}{\E\rho(L)} ,
+\]
+with sums over our admissible tuples. Indeed \(K/T^{n/d}\) converges
+jointly with \(R\) to \((\prod_i X_i)^{1/d}\rho(L)\) and \(H(L)\),
+where \(X\) is uniform on \(\D\), independent of \(L\). Coordinate
+permutation does not affect the product. Uniform integrability follows
+from Str\"ombergsson \cite[(1.12)--(1.15), Theorem 3]{St}. In his notation
+the adjusted Frobenius number \(f=K-1+\sum_i a_i\) dominates \(K\)
+and his scale is \(O_n(\|a\|^{n/d})\). The theorem bounds the upper
+tail of their ratio by \(O_{n,\D}(u^{-d})\) at \(u>0\), uniformly
+in \(T\). Discarding tuples with a unit coordinate costs a bounded
+factor for large \(T\), and \(d\ge2\). Thus one may take expectations
+and cancel the positive finite factor \(\E(\prod_i X_i)^{1/d}\).
+Since \(\rho\) is positive and finite, the two laws have the same null
+sets. Taking \(\varphi(t)=t\) gives the ratio of total represented
+counts to total interval lengths.
+
+\section{A gap without comparability of the generators}
+\begin{proposition}\label{unbalanced}
+Suppose \(H(L)\ge (1+\theta)/(d+1)\) for every full lattice in
+dimension \(d\), where \(\theta>0\). For primitive tuples of length
+\(d+1\), allowing redundant entries,
+\[
+ \liminf_{\min_i a_i\to\infty} R(a)
+ \ \ge\ \frac1{d+1}+\frac{2\theta}{(d+1)(d^2+1)} .
+\]
+One may take \(\theta=(d+1)\eta_d\) by Proposition~\ref{gap}.
+\end{proposition}
+\begin{proof}
+Let \(q=\min_i a_i\) be the last generator and \(W=\max_j w_j\)
+in Lemma~\ref{exact}. Set
+\(h_i=p_i/W,\ \tau=\sum_i h_i,\ \sigma=\min_i h_i\).
+Break ties between optimal integer representatives lexicographically.
+The \(q\) representatives form a down-set in \(\Z_{\ge0}^d\)
+by the same translation argument as for \(D\).
+After multiplying coordinate \(i\) by \(h_i\), take a uniform random
+point \(X\) of this finite set in \(\Delta\). Counting points gives
+\[
+ q\le(1+1/\sigma)^d\le(1+W/q)^d .
+\]
+Thus \(q/W\le\sigma\to0\), and the residue identities give
+\(R=1-\E\ell(X)+O(q/W)\).
+
+With all coordinates except \(i\) fixed, the conditional distribution
+is uniform on a grid from zero to some \(M_i\) with step \(h_i\).
+Define
+\[
+ D_i=1-\sum_{k\ne i}X_k-M_i\ge0,\qquad
+ \delta=\sum_i\E D_i=d-(d+1)\E\ell(X).
+\]
+Here \(\E M_i=2\E X_i\), so \(\E X_i=(1+\delta)/(d+1)-\E D_i\).
+The continuous cell obtained by appending the boxes
+\(\prod_i[0,h_i)\) to the grid points has mean cost
+\(\E\ell(X)+\tau/2\) and supremum \(1+\tau\).
+It is the scaled common-lattice cell from Lemma~\ref{exact}, giving
+\begin{equation}\label{pad}
+ \theta\le(d+1)H(L_a)-1
+   =\frac{\delta+(d-1)\tau/2}{1+\tau}.
+\end{equation}
+
+We bound the effect of a large \(\tau\) by averaging remainders.
+Choose \(j\) with \(h_j=\sigma\). For \(i\ne j\), write
+\(r_h(t)=t-h\lfloor t/h\rfloor\) and \(A=1-\sum_{k\ne i,j}X_k\).
+Since \(M_i\) is a multiple of \(h_i\), we have
+\(D_i\ge r_{h_i}(A-X_j)\). On a fixed \(j\)-fiber, replace each
+\(X_j\) by the uniform interval \([X_j-\sigma,X_j]\). This increases
+the mean remainder by at most \(\sigma\) since
+\(r_h(t+s)\le r_h(t)+s\) for \(s\ge0\). The new argument is uniform
+on an interval of length \(b=M_j+\sigma\). For \(b=kh+v\),
+\(k=\lfloor b/h\rfloor\), the integral of \(r_h\) on any such interval
+is at least
+\[
+ (kh^2+v^2)/2\ge b^2/(2(k+1))\ge hb^2/(2(b+h)).
+\]
+Indeed each full period contributes \(h^2/2\), and the remaining
+piece has smallest integral starting at a multiple of \(h\).
+Since \(M_j\le1\), we get
+\[
+ \E D_i\ge\frac{h_i}{1+h_i}\E X_j-\sigma.
+\]
+Sum over \(i\ne j\) and add \(\E D_j\). Using
+\(\sum_{i\ne j} h_i/(1+h_i)\ge(\tau-\sigma)/(1+\tau)\)
+and the expression for \(\E X_j\) gives
+\[
+ \delta\ge\frac{\tau}{(d+1)(1+\tau)}-d\sigma .
+\]
+Insert this bound on \(\tau/(1+\tau)\) into \eqref{pad} to obtain
+\(\theta\le(d^2+1)\delta/2+O_d(\sigma)\).
+The formula for \(R\) now proves the assertion.
+\end{proof}
+
+\section{Context, scope and verification}
+The lattice input is well established. Marklof and Str\"ombergsson
+\cite[\S\S5.1--5.2, (5.1)--(5.7)]{MS} treat variable lengths in
+the Frobenius problem and distance moments on circulant graphs.
+Our application takes the mean and the supremum on a common torus.
+For triples Ustinov \cite[p.~1047]{Ust} already discusses an analogous
+distribution for the adjusted genus divided by the adjusted Frobenius
+number. Fel \cite[Lemma 1, (18)--(20)]{Fel25} states a corresponding
+\(5/9\) bound for that ratio. Our planar proof uses only the shape of
+the cell. In Lemma~\ref{exact} the adjusted ratio is exactly
+\(m/\rho\), and the correction to \(1-R\) vanishes for comparable
+large generators. The pooling convention in Fel
+\cite[(64)--(66), (97)]{Fel05} concerns local averages. Our fixed
+expanding domains do not justify a passage to shrinking neighborhoods.
+
+Recent preprints by Svoray \cite[Theorem C]{Sv} and Tanaka
+\cite[\S1.1]{Ta} report strict asymptotic gaps for fixed embedding
+dimension at least three. Taken as stated, these already preclude
+concentration at \(1/n\) as the least generator grows. Indeed the
+number of minimal generators is at most \(n\), and dimension two gives
+\(1/2\). The down-set and box arguments are closely related to
+\cite[Lemma 4.2]{Sv}. Proposition~\ref{unbalanced} records an
+alternative transfer via one-dimensional remainders. We make no
+priority claim for the strict gap or for the other results here.
+
+The book statement and its comment pointer were checked against the
+English edition \cite[pp.~129, 614--616]{Arnold}. The main proof uses
+the published lattice theorem in \eqref{eq} and the additional tail
+estimate only for pooling. No simulation, external proof assistant
+run or unpublished assertion is required for Theorem~\ref{main}.
+Research notes in \path{work/1999-9/} include
+\path{attempts/03-shear.md} for the derivative, \path{proofs/04-shear-audit.md} for the rank argument, \path{proofs/05-shear-audit.md} for positivity and
+\path{proofs/05-downset-audit.md} for the sector coupling and
+discrete estimates. Two additional AI reviewers checked the main
+argument in Sections~1--6 against the printed question and the
+published lattice theorem. Their independent reports are
+\path{proofs/14-independent.md} and \path{proofs/19-independent.md}.
+They did not review the supplements as part of that check.
+The results remain candidates for external scrutiny. We have no exact lower endpoint
+for \(d\ge3\), no closed density formula, and no assertion of this
+limiting law under a sampling convention outside the stated hypotheses.
+
+\appendix
+\section{A quantitative estimate from integer frames}\label{rate}
+This appendix gives a separate candidate proof for the box, with an
+error estimate. It can be read independently of \eqref{eq}.
+The route and its checks are recorded in
+\path{attempts/02-effective-law.md} and \path{proofs/04-frame-audit.md}.
+We use row lattices in this appendix, identifying rows with their
+transposes for the functions in the main text.
+
+\begin{theorem}\label{effective}
+For \(\D=[1,2)^n\), any Lipschitz \(f:[0,1/2]\to\R\), and \(T\ge2\)
+with admissible tuples, one has
+\[
+ \left|\E f(R(a))-\int_{\X_d} f(H(L))\dd\mu_d(L)\right|
+   \ll_d (\|f\|_\infty+\operatorname{Lip} f)\,T^{-1/d}\log(2T).
+\]
+\end{theorem}
+This is a bound for Lipschitz tests. It does not give the displayed
+rate directly for indicator functions.
+\begin{proof}
+Normalize the test norm on the right to be at most one. Put
+\(U=T^{1/d},\ N=d(d+1)\), so \(U^N=T^n\).
+Lemma~\ref{exact} allows replacing \(R\) by \(H(L_a)\) at cost
+\(O_d(U^{-1})\). We also use the uniform estimate
+\[
+ |H(L(I+E))-H(L)|\ll_d\|E\|
+\]
+for small \(E\), with Frobenius norm throughout. This follows from
+Lemma~\ref{continuous} since the centered simplex contains a fixed
+ball and is bounded, allowing \(\varepsilon=O_d(\|E\|)\) in its
+inclusions.
+
+\paragraph{Coordinates.}
+For a real \(d\)-by-\((d+1)\) frame \([C\mid-b]\) put
+\[
+ s=\det C>0,\quad v=C^{-1}b,\quad t=(sv,s),\quad
+ G=s^{-1/d}C,\quad \Gamma=\mathrm{SL}_d(\Z).
+\]
+Here \(t\) is the vector of signed maximal minors with positive last
+coordinate. Lebesgue volume decomposes as
+\begin{equation}\label{framevolume}
+ \dd C\dd b=\dd t\dd\nu(G).
+\end{equation}
+Indeed \(\dd C=s^{d-1}\dd s\dd\nu(G)\) by invariance under left
+and right determinant-one matrices and scaling of \(C\), fixing
+the normalization of group Haar volume \(\nu\).
+At fixed \(C\), \(\dd b=s\dd v\), and
+\(\dd t=s^d\dd v\dd s\). Integration on the group can be performed
+by summing over each left \(\Gamma\)-orbit and integrating on the
+quotient with its induced measure, by a countable partition into
+local charts. Such charts exist because for compact \(B\) the set
+\(\Gamma\cap BB^{-1}\) is finite.
+
+For an integral matrix \(Y=U[C\mid-b]\) with \(t\in\D\), let
+\(g_0\) be the gcd of its maximal minors, writing \(Tt=g_0 a\)
+with \(a=(p,q)\) primitive. Its rows are orthogonal to \(a\).
+The rows of \(UC\) thus belong to \(\Lambda\) of Lemma~\ref{exact}
+and span a sublattice of index \(g_0\) in it, by determinant \(g_0q\).
+Conversely for a primitive \(a\in(T/g_0)\D\), every positively
+oriented basis of any such sublattice gives exactly one matrix
+by adjoining the forced last column. Left \(\Gamma\)-orbits therefore
+correspond bijectively to pairs consisting of \(a\) and the sublattice.
+When \(g_0=1\), the lattice \(\Z^d C\operatorname{diag}(v)\)
+is homothetic to \(L_a\).
+
+\paragraph{Basis weights.}
+For \(J_0=4d^3+4\), set
+\[
+ w(C)=(1+\|C^{-1}\|)^{-J_0},\qquad
+ W(C)=w(C)\bigg/\sum_{\gamma\in\Gamma}w(\gamma C).
+\]
+The denominator converges locally uniformly by comparison with the
+sum over all integral matrices indexed by \(\gamma^{-1}\).
+The orbit sum of \(W\) is one. Right multiplication by \(I+E\)
+changes each summand and \(W\) by a relative \(O_d(\|E\|)\) for
+small \(E\). For bounded scalar dilations bounded away from zero,
+weights stay comparable, with constants depending on the bounds.
+
+Let \(\lambda\) be the shortest length in \(\Z^d C\) and
+\(l=\min(1,\lambda)\). For \(1\le s\le2\),
+\begin{equation}\label{inverse}
+ \sum_{\gamma\in\Gamma}W(\gamma C)\|(\gamma C)^{-1}\|
+       \ll_d l^{-3/2}.
+\end{equation}
+First there is a basis matrix \(B\) with \(\|B^{-1}\|\ll_d1/\lambda\).
+Project orthogonally off a shortest vector, which is primitive and
+extends to a basis. The projected lattice has shortest length at least
+\(\sqrt3\lambda/2\), by lifting with component along that vector of
+absolute value at most \(\lambda/2\). Do this for an inductively chosen
+basis of the projection. In adapted coordinates the lifted basis has
+block rows \((\lambda,0)\), \((z,B_0)\), with \(\|z\|\ll_d\lambda\).
+The block inverse proves the claim, starting in dimension one.
+Change a sign as needed for orientation. The adjugate formula gives
+\(\|B\|\ll_d l^{1-d}\). Hence the denominator defining \(W\) is
+\(\gg_d l^{J_0}\), and the number of inverse bases of norm at most
+\(P\ge1\) is \(O_d((P l^{1-d})^{d^2})\) by counting integral
+basis changes relative to \(B\). Norms up to \(l^{-3/2}\) already
+satisfy \eqref{inverse} after weighting. The remaining dyadic sum
+is bounded by
+\[
+ O_d\left(l^{-J_0-(d-1)d^2}(l^{-3/2})^{1-J_0+d^2}\right)=O_d(1).
+\]
+
+\paragraph{Counting orbits.}
+Write \(\sigma(g)=\sum_{k\mid g}1/k\), \(\tau(g)=\sum_{k\mid g}1\).
+Let \(\mathcal B_g\) denote the orbits above with \(g_0=g\).
+We claim
+\begin{align}
+ \#\mathcal B_g&\ll_d U^N g^{-2}\sigma(g) &&(1\le g\le 2T),\label{orbits}\\
+ \sum_{[Y]\in\mathcal B_g}\sum_{\gamma\in\Gamma}
+ W(\gamma C)\|(\gamma C)^{-1}\|
+ &\ll_d U^N g^{-2}\sigma(g) &&(1\le g\le U).\label{moment}
+\end{align}
+Here \(C\) is always the leading block of \(Y/U\).
+If \(N_d(g)\) counts index-\(g\) sublattices of a rank-\(d\)
+lattice, then \(N_1(g)=1\) and
+\(N_d(g)=\sum_{m\mid g}m^{d-1}N_{d-1}(g/m)\).
+Indeed a fixed primitive vector has order \(m\) modulo the sublattice,
+and projecting modulo its span gives index \(g/m\). The lifts of a
+fixed projected basis can be chosen independently modulo \(m\) in
+the primitive direction. Dividing the recurrence by \(g^{d-1}\)
+and iterating gives
+\[
+ B_d(g):=\frac{N_d(g)}{g^{d-1}}
+ =\sum_{u_1\cdots u_{d-1}\mid g}\prod_{i=1}^{d-1}u_i^{-i}
+ =\sum_{m\mid g}m^{1-d}B_{d-1}(g/m)
+ \ll_d\sigma(g).
+\]
+Put \(A=T/g\). Counting \(O_d(A^{d+1})\) normals gives
+\eqref{orbits}.
+
+For \eqref{moment} we have \(A\ge U\). Count orbits with
+\(\lambda<\delta\le1\). A shortest integral vector before division by
+\(U\) is \(mh\), where \(h\) is primitive in \(\Lambda\) and \(m\mid g\)
+is its order in the quotient. Thus \((h,-hv)\) is a primitive
+integer relation on \(a\) of height \(O_d(\delta U/m)\), since
+a common divisor would divide \(h\) inside \(\Lambda\).
+A fixed primitive relation of height \(r\ll_d A\) annihilates
+\(O_d(A^d/r)\) normals in \(A\D\). Solve for a coordinate having
+coefficient of absolute value \(r\). The other \(d\) coordinates
+must satisfy a surjective congruence modulo \(r\), and one can
+cover by complete blocks of side \(r\). Summing over the \(O_d(r^d)\)
+possible relations per height gives \(O_d(A^d(\delta U/m)^d)\)
+pairs. For each pair at most \(m^{d-1}N_{d-1}(g/m)\) sublattices
+are possible. Thus the count is
+\[
+ \ll_d A^d(\delta U)^d g^{d-2}\sum_{m\mid g}m^{1-d}B_{d-1}(g/m)
+ \ll_d\delta^d U^N g^{-2}\sigma(g).
+\]
+Dyadic summation of \eqref{inverse} gives \eqref{moment} since \(d>3/2\).
+
+In particular
+\begin{equation}\label{intmoment}
+ \int W(G)(1+\|G^{-1}\|)\dd\nu(G)<\infty.
+\end{equation}
+To verify this without an equidistribution input, truncate
+\(\one_{\{t\in\D\}}W(C)(1+\|C^{-1}\|)\) at \(\|C^{-1}\|\le P\).
+For fixed \(P\) this has compact support by the adjugate formula
+and \(b=Cv\), and boundary discontinuities on null algebraic sets.
+Its integral equals the limit of full-grid Riemann sums of mesh
+\(1/U\). Terms with \(g\le U\) cost \(O_d(1)\) by
+\eqref{orbits}--\eqref{moment} and
+\(\sum_g\sigma(g)/g^2=\zeta(2)\zeta(3)\).
+Larger indices cost \(O_d((1+P)\sum_{g>U}\sigma(g)/g^2)=o_P(1)\)
+at fixed cutoff. Monotone convergence, \eqref{framevolume} and
+comparability under dilation give \eqref{intmoment}.
+
+\paragraph{Sieve and error estimate.}
+Extend by zero outside the chart and set
+\[
+ F(C,b)=\one_{\{t\in\D\}} W(C)
+     f\big(H(\Z^d C\operatorname{diag}(v))\big).
+\]
+The integral of \(F\) equals a fixed positive constant times
+\(\int f(H)\dd\mu_d\) by \eqref{framevolume}, orbit summation and
+right invariance under \(\operatorname{diag}(v)/(\prod v_i)^{1/d}\).
+Finiteness follows from \eqref{intmoment}. For squarefree \(k\),
+the fraction of residue matrices with all maximal minors divisible
+by \(k\) is
+\[
+ \beta(k)=\prod_{p\mid k}\left(1-\prod_{j=2}^{d+1}(1-p^{-j})\right)
+ \ll k^{-2}\sigma(k).
+\]
+This follows by counting independent rows successively modulo each
+prime, then using the Chinese remainder theorem and
+\(\prod_{p\mid k}(1-p^{-1})^{-1}\le\zeta(2)\sigma(k)\).
+We use the elementary estimates
+\[
+ \sum_{g\le X}\sigma(g)^2\ll X,\qquad
+ \sum_{g\le X}\sigma(g)\tau(g)\ll X\log(2X).
+\]
+Expand over divisor pairs for the first, using
+\(\operatorname{lcm}(a,b)\ge\sqrt{ab}\). For the second write \(g=ab\)
+with \(a\) the divisor contributing \(1/a\). Use
+\(\tau(ab)\le\tau(a)\tau(b)\), \(\sum_{b\le Y}\tau(b)\le Y(1+\log Y)\)
+and \(\sum_a\tau(a)/a^2<\infty\).
+
+For each \(k\le U\) squarefree compare
+\(U^{-N}\sum_{Y:\,k\mid g_0}F(Y/U)\) with \(\beta(k)\int F\).
+For each allowed residue class separately, tile frame space with
+cubes of side \(h=k/U\) centered at the points \(x=Y/U\) in that class.
+Integrate \(|F(x)-F(y)|\) over \(y\) in each cube, with prefactor
+\(k^{-N}\). A pair is good if one member lies over \(\D\) with
+\(h\|C^{-1}\|\le c_d\) for a sufficiently small fixed \(c_d>0\).
+Then the other member lies over a fixed enlarged compact positive
+box \(E\). Indeed \(C'=C(I+E_1)\), with
+\(\|E_1\|\ll_d h\|C^{-1}\|\),
+\(v'=(I+E_1)^{-1}(v+C^{-1}(b'-b))\), and \(s'=s\det(I+E_1)\).
+Thus the inverse norms are comparable, the changes in \(v,s,t\)
+are \(O_d(h\|C^{-1}\|)\), and the weighted lattice changes by right
+multiplication by \(\operatorname{diag}(v)^{-1}(I+E_1)
+\operatorname{diag}(v')\), within the same order of the identity.
+On good pairs the difference is therefore bounded by
+\[
+ C_d\one_{\{t_y\in E\}}W(C_y)
+ \left(h\|C_y^{-1}\|+
+ \one_{\{\operatorname{dist}(t_y,\partial\D)\le C_d h\|C_y^{-1}\|\}}\right)
+\]
+for a suitable constant \(C_d\). This also controls \(|F(y)|\)
+on bad pairs by enlarging the constant. The integral over all \(y\)
+is \(O_d(h)\). Indeed \(W(C_y)\asymp_d W(G)\),
+\(\|C_y^{-1}\|\asymp_d\|G^{-1}\|\) on \(E\), and at fixed \(G\)
+the boundary strip in \(t\) has volume \(O_d(h\|G^{-1}\|)\).
+Apply \eqref{framevolume} and \eqref{intmoment}. Summing over the
+\(\beta(k)k^N\) classes and all \(k\le U\) costs
+\(O_d(\sum_{k\le U}\beta(k)k/U)=O_d(\log(2U)/U)\),
+where the sum is restricted to squarefree \(k\).
+
+For bad centers with \(g\le U\) the indicator of badness at a
+contributing center is bounded by \(h\|C^{-1}\|/c_d\).
+The cube volume cancels the prefactor up to \(U^{-N}\), so
+\eqref{moment} bounds their aggregate contribution by
+\[
+ \ll_d\sum_{g\le U}\frac{\sigma(g)}{g^2}
+       \sum_{k\mid g}\frac{k}{U}
+ =\frac1U\sum_{g\le U}\frac{\sigma(g)^2}{g}
+ \ll\frac{\log(2U)}U .
+\]
+For \(g>U\), \eqref{orbits} and the unit orbit weight bound all
+center terms, even allowing all divisors \(k\), by
+\(O_d(\sum_{g>U}\sigma(g)\tau(g)/g^2)=O_d(\log(2U)/U)\).
+This also handles the discrete tail in M\"obius inversion.
+The continuous sieve series has absolute tail \(O_d(U^{-1})\)
+and sum \(\prod_{j=2}^{d+1}\zeta(j)^{-1}>0\).
+Consequently
+\[
+ U^{-N}\sum_{Y:\,g_0=1}F(Y/U)=
+ \left(\prod_{j=2}^{d+1}\zeta(j)^{-1}\right)\int F
+ +O_d(\log(2U)/U).
+\]
+Every primitive tuple contributes once by the orbit weights.
+Dividing by the same estimate for the constant test one cancels
+the positive normalization constant and proves the theorem.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{Arnold} V.~I. Arnold (ed.),
+\emph{Arnold's Problems}, Springer and PHASIS, 2004.
+\url{https://doi.org/10.1007/b138219}.
+\bibitem{Fel05} L.~G. Fel, Arnold's conjectures on weak asymptotics
+and statistics of numerical semigroups \(S(d_1,d_2,d_3)\), 2005.
+\url{https://arxiv.org/abs/math/0512637}.
+\bibitem{Fel25} L.~G. Fel, Revisiting Wilf's question for numerical
+semigroups \(S_3\) and inequalities for rescaled genera,
+\emph{Mathematics} \textbf{13} (2025), 3771.
+\url{https://doi.org/10.3390/math13233771}.
+\bibitem{MS} J. Marklof and A. Str\"ombergsson,
+Diameters of random circulant graphs.
+\url{https://arxiv.org/abs/1103.3152}.
+\bibitem{St} A. Str\"ombergsson,
+On the limit distribution of Frobenius numbers,
+\emph{Acta Arith.} \textbf{152} (2012).
+\url{https://arxiv.org/abs/1104.0108}.
+\bibitem{Sv} Y. Svoray,
+A proof of Wilf's conjecture and its equality case for (almost)
+every numerical semigroup, preprint, 2026.
+\url{https://arxiv.org/abs/2612.15621}.
+\bibitem{Ta} T. Tanaka, A kernel-verified strict asymptotic gap in
+Wilf's density, fixed-dimension finiteness, and refutation of Zhai's
+equality question, preprint, 2026.
+\url{https://hexagonmath.org/pdf/2612.01240v1}.
+\bibitem{Ust} A.~V. Ustinov, On the distribution of Frobenius numbers
+with three arguments, \emph{Izv. Math.} \textbf{74} (2010), 1023--1049.
+\url{https://doi.org/10.1070/IM2010v074n05ABEH002514}.
+\end{thebibliography}
+\end{document}

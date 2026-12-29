@@ -22,18 +22,24 @@
       "1983-3",
       "2002-12"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned note cites Remark D of Arnold’s 1965 paper. The discussion at 1972-33 treats closed manifolds and gives no conclusion under the linking condition on this boundary."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Fonda and Ureña give the 2ⁿ count for nondegenerate fixed points of Hamiltonian time maps satisfying a boundary twist condition, including positive outward angular displacement on a round ball. Their assumptions on the time map and displacement are stronger than the stated linking test. The degenerate multiplicity count and general globally canonical map are unverified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Fonda and A. J. Ureña, On the higher dimensional Poincaré–Birkhoff theorem for Hamiltonian flows (2013 manuscript)",
+        "url": "https://mige-web.units.it/fonda/2013_Fonda-Urena.pdf",
+        "locator": "Theorems 1.1(a) and 1.3, taking the identity matrix for the outward twist."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The gap between a linking condition and a pointwise twist inequality matters even for a smooth round momentum ball."
 }

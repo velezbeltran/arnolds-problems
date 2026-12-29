@@ -23,14 +23,20 @@
     "note": "Arnold regards the basic caustic analysis as largely complete and reports limited results on the additional physical effects."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Feldbrugge and collaborators derive caustic conditions using deformation eigenvalues and eigenvectors, allow vorticity and dissipation, and treat the three-dimensional Zel’dovich approximation. This does not establish a classification for a self-gravitating flow with particle fusion.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "J. Feldbrugge et al., Caustic Skeleton & Cosmic Web, JCAP 05 (2018), 027",
+        "url": "https://doi.org/10.1088/1475-7516/2018/05/027",
+        "locator": "Abstract, general Lagrangian fluids and the three-dimensional approximation."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "Caustic formation and the physical merger of streams impose different conditions on a model of gravitational collapse."
 }

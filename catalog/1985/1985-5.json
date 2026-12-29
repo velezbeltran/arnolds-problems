@@ -21,14 +21,25 @@
     "note": "Ferrand reports Mohnke’s existence of at least one chord for every contact form defining the standard structure on S³."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hutchings and Taubes establish a chord for every Legendrian knot and every contact form on a closed contact three-manifold. A December 2026 preprint reports infinitely many geometrically distinct chords unless there are exactly two simple periodic orbits, the knot meets both and every chord lies on them. This exception matters on S³. A sharp minimum for each knot type in the exceptional case was not verified.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "M. Hutchings and C. H. Taubes, Proof of the Arnold chord conjecture in three dimensions I, Mathematical Research Letters 18 (2011), 295–313",
+        "url": "https://arxiv.org/abs/1004.4319",
+        "locator": "Theorem 1.1, existence in all closed contact three-manifolds, with the cobordism input deferred to Part II."
+      },
+      {
+        "citation": "D. Cristofaro-Gardiner and O. Edtmair, Every Reeb flow on a closed three-manifold has a Birkhoff section, arXiv preprint (2026)",
+        "url": "https://arxiv.org/pdf/2612.27157",
+        "locator": "Corollary 4, p. 4, finiteness of the set of chord images."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The remaining count depends on how a Legendrian knot can meet both exceptional orbits."
 }

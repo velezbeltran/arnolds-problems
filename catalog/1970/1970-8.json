@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment cites Faddeev on plane-parallel flows without stating a result on genericity."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Following the Faddeev reference and searching for Rayleigh eigenvalue bifurcations at nonmonotone shear extrema led to a bounded-channel damping theorem. Its spectral assumption excludes discrete and generalized embedded eigenvalues. I could not verify a classification of their birth at a velocity maximum or at critical values of f′ on the torus.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A.D. Ionescu, S. Iyer and H. Jia, On the stability of shear flows in bounded channels, II: non-monotonic shear flows, arXiv preprint (2022)",
+        "url": "https://arxiv.org/abs/2301.00288",
+        "locator": "§1, spectral hypothesis on p. 3, and §2, discussion preceding Definition 2.1."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful test is whether an eigenvalue can approach the end of the continuous spectrum under perturbation of a shear with a single quadratic maximum."
 }

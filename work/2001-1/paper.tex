@@ -1,0 +1,3411 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\title{Ten Hessian ovals for a quintic}
+\author{Research notes for Arnold's Problems, 2001-1}
+\date{29 December 2026 \quad Partial results, draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a quintic polynomial with rational coefficients whose
+Hessian sextic is smooth and has ten unnested ovals, all affine.
+A different quintic has twelve affine components, eight compact and
+four unbounded. We give exact certificates for both examples, realize
+every mixture of isolated points and regular unnested ovals totaling
+nine, and bound the number of regular ovals by nine for several
+families of quintics. For quintics even in one variable the compact
+and total counts are at most ten and thirteen respectively. The
+unrestricted eleven-oval question remains undecided here.
+
+For real polynomial graphs of degree $d$, the maximum compact and
+total counts of connected components of the Hessian zero set are
+both $2d^2+o(d^2)$. In degree four we obtain all attainable pairs
+of compact and unbounded counts, including singular curves.
+The maximum total is six. For global $C^2$ single-valued algebraic
+graphs of equation degree at most $d$, both counts grow on the order
+of $d^3$, with at least $\tfrac43d^3-O(d^2)$ regular ovals attainable.
+For rational functions and odd roots of polynomials under the degree
+bounds specified below the order is $d^2$.
+\end{abstract}
+
+\setcounter{tocdepth}{1}
+{\small\tableofcontents}
+\clearpage
+
+\section{Question and scope}
+Write $\HH f=f_{xx}f_{yy}-f_{xy}^2$. Projection identifies the parabolic
+locus on the graph of $f$ with $\{\HH f=0\}$. A.~Ortiz-Rodr\'iguez
+asks for maximal compact and total component counts and the possible
+arrangements, with further questions about asymptotics and algebraic
+graphs \cite[pp.~137--138, comment pp.~621--622]{book}.
+See \path{catalog/2001/2001-1.json} in the repository.
+For quartics, Theorems~\ref{quartic} and~\ref{pairs} address both
+counts. They do not classify mutual placement. For degree five, Theorem~\ref{ten} gives ten disjoint compact
+components on which $\nabla\HH f$ never vanishes.
+We call these components regular ovals. A sextic has at most eleven
+such ovals by Harnack's inequality \cite[pp.~1--2]{OS}. Indeed any finite
+collection persists in disjoint thin annuli under small perturbations
+of the sextic to a smooth projective sextic. The perturbation for this
+upper bound need not itself be a Hessian. Proposition~\ref{example}
+attains nine regular ovals. Theorem~\ref{mixtures} treats isolated
+points and proves the sharp compact bound for odd quintics.
+Proposition~\ref{twelve} gives twelve
+components for the separate total-count question.
+
+For the degree-five bounds, Sections~5--7 treat restrictions on the
+homogeneous parts. Appendix~\ref{reflect} treats a different restriction,
+reflection symmetry of the potential in suitable affine coordinates.
+The examples in Propositions~\ref{example} and~\ref{twelve} lie in this class.
+Theorem~\ref{symmetry} narrows the ranges there to nine or ten compact
+components and twelve or thirteen in total.
+Appendix~\ref{angular} gives necessary tests for eleven compact
+components without restrictions on the homogeneous layers.
+
+The versions of Bertrand and Brugall\'e differ. The preprint
+\cite[Theorem~1.1]{BB} states $(d-2)^2$ for $d\ge4$, while the
+published theorem \cite[Theorem~1.1, p.~288]{BBjournal} gives at
+least $(d-4)^2$. Section~4 supplies a direct argument for the larger
+count, including the coordinate boundaries. G\'omez-Guti\'errez and Ortiz-Rodr\'iguez
+\cite[p.~1]{GO} report no known quintic attaining eleven. Their statement
+does not settle ten. Section~\ref{algebraic}
+addresses the growth questions for algebraic graphs. The general
+arrangement problem remains undecided.
+
+\subsection{The leading asymptotic}
+\begin{theorem}\label{bands}
+For degree $d$, each of the following three maxima is
+$2d^2+o(d^2)$: the number of regular ovals, of compact connected
+components, and of all affine connected components of the Hessian
+zero set. More precisely the first is at least
+\[
+ 2d^2-O(d^{5/4}),
+\]
+and the last is at most $2d^2+O(d)$.
+\end{theorem}
+\begin{proof}
+For the upper estimate, factor the determinant and use
+Proposition~\ref{normalization} below. Each real irreducible factor
+of degree $r$ contributes at most $r^2/2+O(r)$ components, including
+the case of a conjugate pair. The degrees sum to at most $2d-4$.
+
+For the construction we use only mixed monomials, with actual
+exponents $p=(i,j)$ in the set $i,j\ge1$, $i+j\le d$. Put
+\[
+ V_p=\begin{pmatrix}i(i-1)&ij\\ij&j(j-1)\end{pmatrix}.
+\]
+For $f=\sum c_p x^iy^j$ and $xy\ne0$, the sign of $\HH f$ is the
+sign of $\det\sum c_p x^iy^j V_p$ by congruence with
+$\operatorname{diag}(x,y)$. Each $\det V_p=-ij(i+j-1)<0$.
+We arrange that selected pairs give the opposite sign when their
+monomials have equal positive values.
+
+\paragraph{A triangulation by ordered heights.}
+Put $K=\lceil d^{1/4}\rceil$, $\theta=(\sqrt5-1)/2$, and
+\[
+ L(i,j)=i+j+j/(K+\theta),\qquad h(p)=T^{L(p)}.
+\]
+Choose $T>1$ large enough that successive heights in the strict
+$L$-order increase by factors exceeding two. We also require no
+four lifted points spanning the plane in projection to be coplanar.
+Their coplanarity determinant is a nontrivial linear combination of
+distinct powers of $T$, so a single sufficiently large $T$ works.
+Every point lies strictly below the chords, by the tangent inequality
+for the exponential and injectivity of $L$ on the lattice.
+Hence the lower faces project to a triangulation using all points.
+Every triangle is primitive by Pick's theorem.
+
+If $a,b$ are joined by an edge with $L(a)<L(b)$, then
+\begin{equation}\label{flip}
+ 0<L(w)<L(b-a),\qquad a+w,b-w\text{ allowed exponents}
+\end{equation}
+is impossible for a lattice vector $w$. The two new heights sum to
+less than $h(b)$, contradicting a lower supporting plane through
+$a,b$ by comparing the two pairs at their common midpoint.
+
+\paragraph{A test for pairs.}
+Call an edge $pq$ good if $\det(V_p+V_q)>0$. We prove this holds
+for every edge with at least one endpoint $p=(i,j)$ satisfying
+\begin{equation}\label{deep}
+ i-1,j-1,d-i-j\ge 200K
+\end{equation}
+once $d$ is large enough. Write $q=(k,l)$ and
+$(D,E)=q-p$, $M=\max(|D|,|E|)$, $m=\min(i,j)$,
+$R=\max(i+j,k+l)$.
+First $|L(q-p)|\le1$. Otherwise use $w=(1,0)$ in
+\eqref{flip}. If the lower endpoint has total degree $d$,
+it cannot be $(1,d-1)$, the maximum of $L$. Use $w=(-1,1)$
+instead, since the higher endpoint is then $p$. If the higher
+endpoint has first coordinate one, it has second coordinate
+greater than one and the lower endpoint is $p$, so the same
+replacement works.
+
+Suppose the edge fails the test. Then $M\le16\sqrt m$.
+Indeed for $K,M\ge4$ the bound
+$|D+E|\le1+M/K\le M/2$ forces opposite signs and
+$\min(|D|,|E|)\ge M/2$. Thus
+$|il-jk|=|iE-jD|=|kE-lD|\ge MR/2$. Moreover
+$il+jk\le R(2m+M)$ and $ij+kl\le R(2m+M)$.
+Expanding gives
+\[
+ \det(V_p+V_q)=(il-jk)^2-il(i+l-1)-jk(j+k-1)
+ -ij(i+j-1)-kl(k+l-1).
+\]
+Consequently $M^2\le12(2m+M)$, which implies the claimed
+bound, also immediate when $M<4$.
+
+Put $N_0=8(K+M)$ and $z=(D+E)(K+\theta)+E$. Then
+\[
+ |L(q-p)|=|z|/(K+\theta)>1/N_0 .
+\]
+For $|z|<1$ use that its product with its algebraic conjugate is
+a nonzero integer, whereas the conjugate has magnitude at most
+$1+3|D+E|\le4+3M/(K+\theta)$. For $|z|\ge1$ the bound
+is immediate. Among the $N_0+1$ fractional parts of $b/(K+\theta)$,
+$0\le b\le N_0$, two lie in a common interval of the partition
+of $[0,1)$ into $N_0$ equal parts. Taking their difference gives
+a lattice vector $w=(u,v)$ with
+\[
+ 0<L(w)<1/N_0,\quad |v|\le N_0,\quad |u+v|\le1+N_0/K,
+ \quad |u|\le2N_0+1 .
+\]
+All four points $p\pm w,q\pm w$ are allowed. Indeed
+$m-1-M>2N_0+1$ uniformly for sufficiently large $K$, since
+$m>200K$ and $M\le16\sqrt m$. The total degree can change
+from that at $p$ by at most
+$2+(M+N_0)/K\le10+144\sqrt d/K<200K$.
+This contradicts \eqref{flip} and proves the test.
+
+\paragraph{Retained triangles.}
+Only $O(dK)$ points fail \eqref{deep}. The graph induced by
+these points is simple and planar, so it has only $O(dK)$ edges.
+Discard every triangle having a bad edge. This costs $O(dK)$
+triangles. In a retained triangle the sum of all three matrices
+has positive determinant, since this determinant is the sum
+of the three pair determinants minus the sum of the individual
+determinants. On every good edge the linear coefficient in
+$\det(V_p+zV_q)$ is positive.
+
+Now take $\lambda>1$ sufficiently large after fixing $T,d$ and put
+\[
+ f_\lambda=\sum_{p=(i,j)}\lambda^{-h(p)} x^i y^j .
+\]
+\paragraph{Regions in the positive quadrant.}
+In each open quadrant put $Z=(\log_\lambda |x|,\log_\lambda |y|)$.
+The exponents of largest monomial magnitude maximize
+$p\cdot Z-h(p)$. For an interior vertex $p$ with all incident
+triangles retained, its closed region of dominance is a bounded
+convex polygon with nonempty interior. Indeed a strict supporting
+plane at $p$ gives an interior point by taking its slope, and a
+recession direction would give a supporting line at an interior
+point of the exponent triangle. Two maximizers correspond to a
+lower edge and three to a lower triangle by the supporting plane
+of slope $Z$. Thus at the polygon boundary only retained pairs
+and triples can tie.
+
+In the positive quadrant, the determinant is negative at a fixed interior point
+for large $\lambda$ by single-term dominance, and strictly positive
+on the entire boundary. To check uniformity, take any sequence on
+the boundary with $\lambda\to\infty$. Pass to a convergent subsequence
+with a fixed tied pair. After normalization by the greatest monomial
+magnitude, only maximizers at the limit can contribute. Two weights
+equal one. A possible third weight lies in $[0,1]$. The determinant
+is concave in that weight by the negative individual determinant,
+so positivity follows from the pair and triple tests. This excludes
+every sequence of boundary failures. Distinct polygons have disjoint
+interiors.
+
+\paragraph{Regions in the other three quadrants.}
+For every edge between two retained triangles the set where its
+endpoints $p,q$ both maximize is a closed segment in $Z$ coordinates,
+even if the full polygons at $p,q$ are unavailable. On the line of
+equal scores, the two opposite vertices cut out precisely this segment
+because they lie on opposite sides of the edge. The other inequalities
+follow by interpolation from the two strict supporting planes.
+At each end of the segment only one additional monomial ties.
+
+Choose the unique quadrant other than the positive quadrant where
+the endpoint monomials have the same sign. Indeed the parity vectors
+of the three sides of a primitive triangle are the three distinct
+nonzero vectors modulo two, since the triangle has determinant
+of absolute value one. In each nontrivial sign quadrant exactly
+one side has equal signs at its ends, and the third vertex has the
+opposite sign. Consequently the chosen segments within a single
+quadrant are disjoint. A common point would require two matching
+pairs among the three maximizers of one such triangle.
+
+Take sufficiently thin closed neighborhoods of the segments given
+by a fixed small distance in the $Z$ plane. They can be made disjoint
+within each quadrant. At a segment midpoint the limiting determinant
+after normalization is positive by the pair test, even when both
+signs are negative. On the boundary of the neighborhood only one
+monomial can maximize or two of opposite signs can tie. To justify
+the latter assertion, the interior of the segment has only the two
+endpoint labels as possible maximizers locally. Near an end only
+the labels of its own triangle can maximize. Compactness gives these
+local restrictions throughout a sufficiently thin neighborhood, and
+an equal-sign tie there would lie on the segment itself. A single
+winner gives negative determinant. For an opposite-sign pair both
+diagonal contributions are nonpositive, one strictly negative after
+normalization, and the mixed contribution is nonpositive by the pair
+test. The same subsequence argument as above gives strict negativity
+on the whole boundary for large $\lambda$.
+
+\paragraph{Regularity and count.}
+All tests involve finitely many compact sets for fixed $d,\lambda$.
+We may perturb in the full polynomial space while retaining the strict
+signs and degree. We can require the entire affine determinant zero
+set to be regular. At any given point a zero Hessian matrix imposes
+three independent conditions on the quadratic Taylor coefficients.
+At a rank-one singularity with kernel direction $v$ the two equations
+$D^2f\,v=0$ and the two equations $\nabla D_v^2f=0$ impose four
+independent conditions on quadratic and cubic Taylor coefficients.
+The point and direction vary in only three dimensions. Solving these
+linear conditions in local charts gives smooth parameterizations
+of lower dimension than coefficient space, so their images have
+measure zero. This follows by covering with countably many bounded
+subcharts and subdividing each into small cubes. The rank-zero case
+uses only the two point dimensions. Every test region therefore
+traps at least one regular oval in its interior by its opposite
+interior and boundary signs. The logarithmic coordinate change at
+fixed $\lambda$ sends each such compact region back to a compact set
+in the corresponding open quadrant.
+
+With $n=d-2$ there are $n^2$ triangles by area, hence
+$(3n^2-3n)/2$ internal edges by counting triangle sides, and
+$(n-1)(n-2)/2$ interior vertices. Each discarded triangle
+excludes at most three edges and three vertices. The surviving
+test regions thus number at least
+$2n^2-3n+1-O(dK)=2d^2-O(d^{5/4})$.
+\end{proof}
+
+\section{Exact examples for the two component counts}
+\subsection{Ten compact ovals}
+
+\begin{theorem}\label{ten}
+Set $u=.2$, $t=.201$, $v=.21$, $\epsilon=10^{-7}$ and
+$\rho=10^{-9}$, with all decimals exact. Let
+\[
+\begin{aligned}
+ f(x,y)={}&\tfrac1{20}\prod_{i=1}^5(y+i\rho x)
+   +\tfrac13(x^3y+xy^3)-\tfrac{2u+t}{12}y^4\\
+ &-\tfrac{u+t}2xy^2+\tfrac{u^2+2tu-1-\epsilon}{6}y^3\\
+ &-\tfrac t2 x^2+(ut-\tfrac14)xy+
+   \tfrac12\big((t+u)/2-tu^2+v\epsilon\big)y^2 .
+\end{aligned}
+\]
+Then the sextic $\HH f=0$ is smooth over $\mathbb C$ after projective
+closure. Its real locus consists of ten unnested ovals, all affine.
+\end{theorem}
+
+The design of the example can be seen by putting $\rho=0$ and
+$z=x-1/2$. The Hessian entries are then
+\[
+ y-t+2yz,\qquad z^2+z+(y-t)(y-u),\qquad
+ (y-t)(y-u)^2+(2y-t-u)z+\epsilon(v-y).
+\]
+At $\epsilon=0$ the determinant has the line $z=0$ as a factor.
+The other factor cuts that line where
+$(y-t)(2y(y-u)^2+u-t)=0$. The perturbation separates the branches
+at four real crossings. The fifth-degree product supplies additional
+ovals at a much larger scale. We verify the fixed coefficients directly.
+
+\begin{proof}
+Write $H=\HH f$, and form $D(y)=\operatorname{Res}_x(H,H_x)$.
+The coefficient of $x^6$ in $H$ is a nonzero constant. Indeed the
+highest part of $H$ is negative in all real directions. To see this,
+write the top form of $f$ as $x^5 g(y/x)$.
+Its Hessian determinant at $(1,s)$ is
+$4(5gg''-4(g')^2)$, strictly negative by Cauchy--Schwarz applied
+to the five reciprocals $1/(s+i\rho)$ and by direct evaluation at
+the roots. The swapped chart handles the vertical direction.
+
+Up to a constant $D$ is the discriminant, of degree at most 30
+in $y$ since the fifteen squared differences in the root formula
+are each $O(y^2)$ as $|y|$ grows, by scaling $x$ by $y$.
+The following arithmetic details give a reproducible check.
+Use the primitive integer multiple of $H$ with positive scaling.
+Compute $D$ by interpolating its Sylvester determinants of size
+eleven at $y=0,\ldots,30$, with an extra check at $31$.
+The resultant and the degree-six
+homogeneous part of $H$ at $(x,1)$ both retain their full degrees
+modulo 53. In each Euclidean algorithm with the derivative the
+nonzero degrees decrease one at a time down to zero, so both
+polynomials are squarefree in characteristic zero.
+
+This gives smoothness at infinity and ordinary folds for the finite
+projection onto $y$. Indeed a root of $D$ gives exactly one double
+root in the fiber. Otherwise the Sylvester matrix would have
+corank at least two, forcing the derivative of its determinant to
+vanish. Locally the two roots are given by a monic quadratic
+factor with analytic coefficients, by separating it from the
+coprime remaining factor. Its discriminant has a simple zero, since
+the other factors in the discriminant formula are units. Completing
+the square gives a smooth point and the fold. At real critical
+heights the double root must be real by conjugation.
+
+Here is the full real-root calculation. Each row gives heights
+$a,b$, counts $l,r$ of real $x$ roots at $a,b$ respectively,
+an index $j$ starting at zero, and a list of $x$ cuts.
+In this table $\mathrm e n$ denotes multiplication by $10^n$.
+\begin{center}
+\footnotesize
+\begin{tabular}{rrcccl}
+\toprule
+$a$&$b$&$l$&$r$&$j$&cuts\\
+\midrule
+$-2.4\mathrm e28$&$-2.3\mathrm e28$&$0$&$2$&$0$&$5\mathrm e36$\\
+$-1.7\mathrm e28$&$-1.6\mathrm e28$&$2$&$4$&$2$&$3.4\mathrm e36, 5\mathrm e36, 6.6\mathrm e36$\\
+$-3\mathrm e26$&$-2.9\mathrm e26$&$4$&$2$&$2$&$4\mathrm e34, 1\mathrm e35, 1.4\mathrm e35$\\
+$-1\mathrm e26$&$-9\mathrm e25$&$2$&$4$&$0$&$-1\mathrm e35, -4\mathrm e34, 1\mathrm e34$\\
+$-0.73$&$-0.72$&$4$&$6$&$2$&$-2\mathrm e35, -5\mathrm e33, -0.8, -0.1, 0.8$\\
+$-0.26$&$-0.25$&$6$&$4$&$2$&$-2\mathrm e35, -5\mathrm e33, -0.5, 0.02, 0.52$\\
+$0.0042$&$0.0043$&$4$&$2$&$2$&$-2\mathrm e35, -5\mathrm e33, 0.50006$\\
+$0.028$&$0.029$&$2$&$4$&$2$&$-2\mathrm e35, -5\mathrm e33, 0.49994$\\
+$0.11$&$0.12$&$4$&$2$&$2$&$-2\mathrm e35, -5\mathrm e33, 0.49997$\\
+$0.17$&$0.18$&$2$&$4$&$2$&$-2\mathrm e35, -5\mathrm e33, 0.50001$\\
+$0.19$&$0.2$&$4$&$2$&$2$&$-2\mathrm e35, -5\mathrm e33, 0.500005$\\
+$0.2005$&$0.2006$&$2$&$4$&$2$&$-2\mathrm e35, -5\mathrm e33, -0.5$\\
+$0.2009$&$0.201$&$4$&$6$&$4$&$-2\mathrm e35, -5\mathrm e33, -0.5, 0.01, 0.5000000002$\\
+$0.23$&$0.24$&$6$&$4$&$4$&$-2\mathrm e35, -5\mathrm e33, -0.5, 0.08, 0.49999$\\
+$0.25$&$0.26$&$4$&$6$&$4$&$-2\mathrm e35, -5\mathrm e33, -0.5, 0.1, 0.50003$\\
+$1.5$&$1.6$&$6$&$4$&$2$&$-2\mathrm e35, -5\mathrm e33, -1.4, -0.3, 1$\\
+$1.2\mathrm e26$&$1.3\mathrm e26$&$4$&$2$&$2$&$-3\mathrm e35, -4\mathrm e34, 1\mathrm e34$\\
+$3.8\mathrm e26$&$3.9\mathrm e26$&$2$&$4$&$2$&$-5\mathrm e35, -2\mathrm e35, -1.1\mathrm e35$\\
+$1.8\mathrm e27$&$1.9\mathrm e27$&$4$&$2$&$0$&$-1.4\mathrm e36, -9\mathrm e35, -5\mathrm e35$\\
+$3.5\mathrm e28$&$3.6\mathrm e28$&$2$&$0$&$0$&$-9.9\mathrm e36$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The checks are as follows.
+\begin{enumerate}
+\item $D$ has one real root in each $(a,b)$ and none elsewhere.
+\item At the endpoint with more roots, the listed cuts give one
+root in each open interval, including both tails.
+\item Omit cut $j$, numbering from zero. At the other endpoint
+the resulting intervals have one root each except interval $j$,
+which has none. For every retained cut $c$ the polynomial $H(c,y)$
+has no zero on $[a,b]$.
+\end{enumerate}
+All endpoints are checked nonzero in their respective tests.
+For clarity, the arithmetic rule to reproduce these counts for a
+polynomial of degree $n$ on $(a/b,c/d)$ with positive denominators
+is to substitute $(a+cs)/(b+ds)$ and clear $(b+ds)^n$.
+On a tail use $(a\pm s)/b$, splitting the full line at zero if
+needed. Ignore zero coefficients when counting sign variations.
+Zero or one variation gives the exact count by Descartes' rule.
+For more, split at one by substituting $s=w/(2+w)$ and
+$s=1+2w$, clearing denominators and checking the split point.
+The calculation terminates with just the counts stated above.
+It is implemented in \path{experiments/06-ten.py}.
+
+Consequently the two roots that appear or disappear in each row
+have indices $j,j+1$ in increasing $x$ order. No root can cross a
+retained cut during that event. Between events the order is
+preserved. All $j$ are even. Pairing consecutive roots from the
+left therefore gives ten separate births, each pair persisting
+intact until its own death. The intervals between paired roots
+sweep out disks with disjoint closures. This proves the assertion.
+\end{proof}
+
+\subsection{A smaller example with nine ovals}
+For a benchmark without a small parameter let
+\[
+ \begin{aligned}
+ f(x,y)&=p(x)+q(x)y^2/2+(3x+5)y^4/12,\\
+ P=p''&=k(x-1)(x+1/4)(x-3/8),\qquad q=-x^3+x-3/10 .
+ \end{aligned}
+\]
+\begin{proposition}\label{example}
+For $k=99/20$ the affine Hessian curve has exactly nine components,
+all regular unnested ovals. For $k=501/100$ it has seven regular
+ovals and four unbounded components.
+\end{proposition}
+\begin{proof}
+Set $t=y^2$. Direct differentiation gives
+\[
+ H=(P-3xt)(q+(3x+5)t)-t(q'+t)^2=A+Bt+Ct^2-t^3 .
+\]
+Only $t\ge0$ matters. As $x$ increases, the ordered positive roots
+can change their number only at zeros of $A=Pq$ or of
+\[
+ D=C^2B^2+4B^3-4C^3A-27A^2-18ABC ,
+\]
+the discriminant in $t$. Here is a finite rational certificate for
+the events. An integer $j$ in the table denotes
+$I_j=((j-1)/10^5,(j+2)/10^5)$. The three roots of $q$ lie in
+$I_{-112542},I_{33894},I_{78648}$ by endpoint signs. The columns
+headed $j$ list all roots of $D$ in order, one simple root per interval.
+The $N$ columns count positive roots of $H$ at the right endpoints.
+\[
+\begin{array}{c|rrc|rrc}
+\toprule
+ &\multicolumn{3}{c|}{k=99/20}&\multicolumn{3}{c}{k=501/100}\\
+ &j&N&\operatorname{sgn}V&j&N&\operatorname{sgn}V\\
+\midrule
+ 1&-890309&2&+&-181106&0&+\\
+ 2&-287059&0&+&-177165&2&+\\
+ 3&-181118&2&+&-94949&1&+\\
+ 4&-82752 &1&+&-11108&2&+\\
+ 5&-10494 &2&+&30785&0&+\\
+ 6&30461 &0&+&33891&0&-\\
+ 7&33885 &0&-&104165&0&-\\
+ 8&104220&0&-&6515598&2&+\\
+\bottomrule
+\end{array}
+\]
+Here $U=C^2+3B$, $V=-9A-CB$. On all displayed intervals $U>0$
+and $3V-2CU>0$. For clarity the following gives the short arithmetic
+check, including the gaps between the intervals. For a polynomial
+$L$ of degree $m$ on $(l,r)$ count changes of sign, omitting zeros,
+in the coefficients of
+\[
+ \sum_{i=0}^m [x^i]L\,(l+rz)^i(1+z)^{m-i}.
+\]
+Use $L(r-z)$ or $L(l+z)$ on the two infinite tails. By Descartes'
+rule zero or one change counts roots exactly with multiplicity.
+For $D$ the eight intervals each give one change. Every gap and tail
+gives zero changes after splitting the gap containing $-3/10$ at
+that point. For $U,V,3V-2CU$ each interval gives zero changes and
+the indicated signs by substitution. No tested endpoint is a root.
+For $N$, at a right endpoint with $D<0$ the only real root has sign
+$\operatorname{sgn}A$. With $D>0$ all roots are real and the count
+is the sign variation of $(A,B,C,-1)$. The counts at far left are
+zero and two respectively, by the leading coefficients.
+
+At each discriminant zero the repeated root is $w=V/(2U)$ and the
+remaining root $C-2w$ is strictly smaller. This follows by coefficient
+comparison and $3V-2CU>0$. Thus a positive fold always involves the
+upper two roots. It is regular since the simple third root splits
+off smoothly and the residual quadratic discriminant vanishes simply,
+forcing $H_x\ne0$ at the double root. At a zero of $A$ the lowest
+nonnegative sheet crosses the axis $t=0$ and $H_x=A'\ne0$ there. Elsewhere on the
+curve with $y\ne0$ regularity follows from $2yH_t\ne0$.
+
+In the first example the pairs of rows $(1,2),(3,4),(5,6)$ close
+three loops above the axis. In the second they are $(2,3),(4,5)$,
+with one additional pair of sheets joined at row 1 toward $-\infty$
+and another at row 8 toward $+\infty$. In each case the first zero
+of $q$ inserts a lowest sheet below an existing pair. This lowest
+sheet survives the upper fold and ends at $x=-1/4$. The remaining
+four axis events pair consecutively. Thus there are three arcs
+ending on the axis in each example. Reflection in $y$ gives one
+oval for each such arc and two for each loop above the axis.
+Each unbounded pair above the axis gives two unbounded components.
+The bounded positive intervals on vertical fibers in the first
+example show that the nine disks have disjoint interiors.
+\end{proof}
+
+\paragraph{Independent verification by subdivision.}
+For the nine-oval case, a second exact check starts from the
+coefficients of $f$, with no discriminant calculation. Use the
+rectangle $[-11,11]\times[-9,9]$ and the four exterior charts
+\[
+ (x,y)=(\pm11/t,9(2u-1)/t),\quad
+ (x,y)=(11(2u-1)/t,\pm9/t),
+ \qquad 0\le u\le1,\quad 0<t\le1 .
+\]
+Multiply the exterior equations by $t^6$ and include $t=0$ to test
+infinity. On each square, rescaling the central rectangle linearly,
+expand in the product Bernstein basis of degree six in each variable.
+For $B_i(u)=\binom6i u^i(1-u)^{6-i}$ the identity
+$u^j=\sum_{i\ge j}\binom ij B_i(u)/\binom6j$ gives this conversion
+over the rationals.
+
+Accept an empty cell if all coefficients have one strict sign.
+Accept a single arc if one partial derivative has fixed strict sign by
+consecutive coefficient differences, no corner vanishes, and each
+edge has zero or one sign change with two changes in total.
+The latter test counts simple crossings by Descartes' rule under
+$u=z/(1+z)$. The derivative test makes the projection onto the other
+coordinate injective, excluding a closed curve or singularity.
+Otherwise bisect and repeat. Pair the crossings in order on common
+edges, including edges divided more finely on one side. This gives
+the connectivity because every retained arc has just two endpoints.
+
+The archived calculation made 1211 binary splits, with 636 empty and
+580 single-arc cells. There were nine closed chains, no endpoint at
+infinity, and nine separate positive disks adjacent to the same
+negative exterior. To reproduce both checks from
+\path{work/2001-1/experiments/}, run the following with Python 3.11
+or later, assertions enabled. The first two commands use recursive
+interval refinement in place of the fixed intervals above.
+\begin{verbatim}
+python3 08-certificate.py
+python3 08-certificate.py --unbounded
+r='-3/20 0 297/1280; 0 1/2 0 33/1280; 5/12 0 0 0 -891/1920;'
+python3 09-certify.py --box 11 9 --rows="$r 0 1/4 0 -1/2 0 99/400"
+\end{verbatim}
+
+\subsection{Twelve affine components}
+Here is a different example for the total count in part (b). It has
+one fewer compact component than the first example of
+Proposition~\ref{example}.
+
+\begin{proposition}\label{twelve}
+Set $s=1/1000$ and take
+\[
+\begin{aligned}
+ f={}&xy\big[1+s(x-y)-s^3(x^2+y^2)+s^6(x^3-y^3)\\
+ &\hspace{48mm}+s^{-5}(xy+x^2y-xy^2)\big]\\
+ &+\tfrac12 s^{11}(x^3-y^3)+\tfrac9{20}s^{17}(x^5-y^5).
+\end{aligned}
+\]
+Its affine Hessian curve is regular and has exactly eight compact
+and four unbounded connected components.
+\end{proposition}
+\begin{proof}
+Substitute $x=X+Y$, $y=Y-X$. The determinant acquires only the
+squared determinant of the coordinate transformation as a factor.
+Write the transformed potential as $p(X)+q(X)Y^2/2+r(X)Y^4/12$.
+In ascending powers its coefficient lists are
+\[
+\begin{aligned}
+p&=(0,0,-1,-2s+s^{11},2s^3+s^{-5},-2s^6+2s^{-5}+\tfrac9{10}s^{17}),\\
+q&=2(1,2s+3s^{11},-2s^{-5},-4s^6-4s^{-5}+9s^{17}),\\
+r&=12(-2s^3+s^{-5},6s^6+2s^{-5}+\tfrac92s^{17}).
+\end{aligned}
+\]
+Set $t=Y^2$, $e=r'/3$. The Hessian divided by $e^2$ is
+\[
+ A+Bt+Ct^2-t^3=
+ e^{-2}\big[(p''+q''t/2)(q+rt)-t(q'+et)^2\big].
+\]
+Use the discriminant $D$ and coefficient sign variation test of
+Proposition~\ref{example}. For a short exact certificate take the
+following fifteen endpoints from left to right, with $h=10^{-8}$:
+\[
+\begin{gathered}
+ -6\cdot10^8,\ -5\cdot10^8,\ -10^8,\ -200000,\ -40000,\ -2000,\ -200,\\
+ -1/2,\ -2/5,\ -1/4,\ -1/10,\ -2h,\ 0,\ 2h,\ 3h .
+\end{gathered}
+\]
+On the fourteen successive gaps, the sign variations of the
+transformed coefficient lists are
+\[
+\begin{array}{c|rrrrrrrrrrrrrr}
+ \text{gap}&1&2&3&4&5&6&7&8&9&10&11&12&13&14\\ \hline
+ D&1&1&1&1&1&1&1&0&0&1&0&0&0&0\\
+ A&0&0&0&0&0&0&0&1&1&0&1&1&1&1
+\end{array}
+\]
+Both tails give zero variations for both polynomials, with no endpoint
+zero. The counts of positive $t$ at the fifteen endpoints are
+\[
+ 2,\ 0,\ 2,\ 0,\ 2,\ 0,\ 2,\ 0,\ 1,\ 0,\ 2,\ 1,\ 0,\ 1,\ 2.
+\]
+These rows can be verified by integer operations alone. For each
+gap $(l,r)$ and $L=A,D$, write $m=\deg L$ and sum the coefficient
+lists of $L_i(l+rz)^i(1+z)^{m-i}$ for $i=0,\dots,m$, where $L_i$
+denotes the coefficient of $X^i$. For the last row use the sign of
+$A$ when $D<0$, and the variations of $(A,B,C,-1)$ otherwise.
+The script \path{experiments/09-twelve.py}, run from
+\path{work/2001-1/} with Python 3.11 or later and assertions enabled,
+checks these rows and the two tails by exact rational arithmetic.
+
+Thus all events are simple and all folds are between zero and two
+positive roots. The regularity argument of Proposition~\ref{example}
+applies. The three pairs of gaps $(2,3),(4,5),(6,7)$ close three
+loops with $t>0$. Gaps 8 and 9 give an arc ending twice on the axis.
+The pair born at 10 has its lower sheet reach the axis at 11 and
+its remaining sheet reach the axis at 12, giving a second such arc.
+These yield $2\cdot3+2=8$ compact ovals after reflection. The fold
+in gap 1 connects two sheets extending to $-\infty$ and gives two
+unbounded components after reflection. The final two axis events
+give separate arcs each extending to $+\infty$, hence two more
+unbounded components. There is no escape at finite $X$ because the
+cubic in $t$ has constant leading coefficient.
+\end{proof}
+
+\subsection{Nine isolated points and all mixtures}
+A solitary point means an isolated real zero. We now allow such
+points in the compact count.
+
+\begin{theorem}\label{mixtures}
+A quintic odd about a center up to affine summands has at most nine
+compact Hessian components. Nine solitary points are possible.
+Among general quintics, every combination of $j$ solitary points and
+$9-j$ regular unnested ovals, $0\le j\le9$, occurs with no further
+zeros and all solitary points outside the ovals.
+\end{theorem}
+\begin{proof}
+Translate to the origin. At most one component contains it.
+For a unit vector $w$ and $\rho>0$, $\rho^{-2}\HH f(\rho w)$ is
+a quadratic in $\rho^2$ with binary coefficients of degrees $2,4,6$.
+No compact component off zero meets an identically vanishing ray.
+Each endpoint of its image arc under radial projection requires a
+positive double root by implicit continuation. A component projecting
+onto the whole circle therefore excludes all components with proper
+image, since the endpoint root is unique. There can be at most two
+with full image. Otherwise each proper arc costs two zeros of the
+binary octic discriminant on the oriented circle. A singleton costs
+two as well, since a simple discriminant zero allows continuation
+on one side by the quadratic formula. Distinct components cannot
+share endpoints. Identically zero discriminant allows no endpoints,
+by local continuation of the double root. Thus at most sixteen
+endpoints, or eight components, occur off zero.
+
+For a sharp example let $f=F_3+F_5$ with homogeneous coefficients
+in increasing powers of $y$ given by
+\[
+ \begin{aligned}
+ F_3 &: (-901,7584,-15033,1517),\\
+ F_5 &: (-24333,77845,6540,-4790,5240,-881).
+ \end{aligned}
+\]
+Define $A,B,C$ by $\HH f(r,rt)=r^2(A+Br^2+Cr^4)$.
+Expansion gives
+\[
+ \begin{aligned}
+ A&=1647108(-41+247t-465t^2),\\
+ B&=1830120(2795-7993t+5343t^2-366t^3+495t^4),\\
+ 4AC-B^2&=219614400\,P^2,\\
+ P&=89141-484459t-898563t^2+392040t^3+6075t^4 .
+ \end{aligned}
+\]
+Here $A<0$. The signs of $P$ at $-\infty,-1,0,1/4,+\infty$
+alternate and $P(2)<0$. Thus its four roots are simple. All have $B>0$,
+immediate on $t<0$, $0<t<1/4$, and $t>2$ by pairing terms.
+Hence $C<0$ everywhere, including the vertical direction by
+homogenization. The only zeros besides the origin are the four
+opposite pairs with $P(t)=0$, $r^2=-2A/B$. They are ordinary
+strict maxima since
+\[
+ 4A(A+Br^2+Cr^4)=(2A+Br^2)^2+219614400\,r^4P^2
+\]
+and the two squared factors have independent differentials there.
+At zero the quadratic part itself is negative definite.
+
+The eight noncentral critical values are independent local parameters.
+Put $M_i=D^2F_i(1,t)$ and
+$[U,V]=U_{11}V_{22}+U_{22}V_{11}-2U_{12}V_{12}$.
+The first variation in a homogeneous direction $h$ of degree $k$
+is the variation at the fixed point, since that point is critical.
+It equals
+\[
+ \frac{r^{k-1}}{B}\,[BM_3-2AM_5,D^2h(1,t)] .
+\]
+For $h=x^{k-j}y^j$, $j=0,1,2,3$, take the four bracketed
+polynomials modulo $P$ and write their coefficients in ascending
+order as rows. Reducing modulo seven gives for $k=4,5$ respectively
+\[
+ \begin{pmatrix}
+ 6&0&0&5\\6&6&1&3\\5&3&3&0\\6&1&5&4
+ \end{pmatrix},\qquad
+ \begin{pmatrix}
+ 3&0&0&6\\6&5&2&3\\4&1&5&6\\4&1&4&1
+ \end{pmatrix}.
+\]
+The leading coefficient of $P$ is a unit modulo seven. The determinants
+are $1,2$ modulo seven, so evaluation at the four distinct roots
+is invertible in each degree. The opposite parities of $r^{k-1}$
+give independence on all eight points.
+
+Add also $\eta(x^2+y^2)/2$. For each small $\eta$ the implicit
+function theorem allows prescribed sufficiently small noncentral
+critical values by varying the eight indicated coefficients.
+The origin remains a solitary point when $\eta=0$ and has positive
+determinant $\eta^2$ otherwise. On disjoint small disks the
+determinant stays strictly concave with negative boundary.
+Thus a zero maximum gives an isolated point and a positive one
+gives a single regular oval by radial restriction from the maximum.
+Strict negativity elsewhere persists by compactness after
+homogenization, including at infinity. This proves the assertion.
+\end{proof}
+
+\section{How many directions can go to infinity?}
+\begin{proposition}\label{infty}
+If the Hessian determinant of a real quintic has degree six, its
+projective closure meets the line at infinity in at most four distinct
+real points. If this projective sextic is smooth it has at most
+fourteen affine real components, of which at most four are unbounded.
+\end{proposition}
+\begin{proof}
+Write $F$ for the homogeneous quintic part. The restriction at
+infinity is $\HH F$, nonzero by hypothesis. Euler's identity, or
+differentiating $F(x,y)=y^5p(x/y)$, gives
+\[
+ \HH F(x,1)=4\big(5pp''-4(p')^2\big).
+\]
+If there is no simple real projective root of $F$, there is a real
+root of multiplicity at least three by odd degree. The formula shows
+that it is at least a quadruple root of $\HH F$, leaving at most
+three distinct real roots altogether.
+
+Otherwise send a simple root to infinity by a real linear substitution.
+It is not a root of $\HH F$. Scaling and translating the resulting
+quartic gives $p=x^4+u x^2+v x+w$. Up to a nonzero factor the
+polynomial at infinity becomes
+\[
+ S=x^6-\tfrac32u x^4-7v x^3+
+ (\tfrac32u^2-15w)x^2+\tfrac32uvx+v^2-\tfrac52uw .
+\]
+If $S$ had at least five distinct real roots, all six would be real
+with multiplicity and their squared sum would be $3u>0$. Rescale
+the variable to set $u=1$, renaming $v,w$ accordingly. For
+$L=15x^2+5/2$ one obtains
+\[
+ L^2(S/L)'=\tfrac{15}4\big((1-2x^2)^2-8vx\big)
+                  \big(v+2x+4x^3\big).
+\]
+The cubic is strictly increasing. For $v=0$ the first factor has
+two distinct real roots. Otherwise $x$ must have the sign of $v$,
+and for $r=|x|>0$ the function $(1-2r^2)^2/(8r)$ first decreases
+and then increases, as its derivative has the sign of
+$(2r^2-1)(6r^2+1)$. Again there are at most two roots. This gives
+at most three distinct critical points of $S/L$, contradicting
+Rolle's theorem.
+
+For a smooth projective sextic, deleting $j>0$ real points at infinity
+cuts the circles carrying them into $j$ open arcs in total. This adds at
+most $j-1$ components to the projective count of at most eleven. If
+$j=0$ there is no increase.
+\end{proof}
+The example $k=501/100$ realizes four unbounded components. The
+direction count alone need not control the number of branches through
+a singular point at infinity.
+
+\section{A patchwork with no extra components}
+We use the three kinds of triangles in \cite[pp.~3--4]{BB}.
+The exponent restrictions $i,j\ge2$ in their local lemmas leave too
+little room for nine triangles at degree five. Here the actual
+exponents of $x,y$ begin at one. Some limiting ovals touch an axis,
+so we work in charts that include that axis. The argument works
+uniformly in the degree.
+
+Let $n=d-2$, $S=\{(u,v)\in\mathbb Z_{\ge0}^2:u+v\le n\}$ and put
+\[
+ h(u,v)=3u^2+3uv+v^2,\qquad
+ f_t=xy\sum_{(u,v)\in S} c_{uv}t^{h(u,v)}x^u y^v .
+\]
+\begin{theorem}
+Fix $d\ge4$ and any nonzero real coefficients $c_{uv}$. For all
+sufficiently small $t>0$, the real zero set of $\HH f_t$ consists
+of $(d-2)^2$ regular ovals with pairwise disjoint interiors.
+\end{theorem}
+\begin{proof}
+For $a=(u,v)$, write $(i,j)=(u+1,v+1)$ and set
+$p_a=c_{uv}t^{h(u,v)}x^u y^v$. For a second index $b$, let $(k,l)=b+(1,1)$.
+Direct differentiation gives
+\[
+ 2\HH f_t=p^TDp,\quad
+ D_{ab}=i(i-1)l(l-1)+k(k-1)j(j-1)-2ijkl .
+\]
+Write $00,10,01$ etc.\ for ordered pairs of small integers. The lower
+triangles of the lifted points $(a,h(a))$ are obtained by adding
+$(u,v)$ to the following triples. The last column is the affine
+interpolant to $h$ on the untranslated triple, with arguments $(w,z)$.
+\[
+\begin{array}{ccll}
+\toprule
+ &\text{triple}&\text{translations}&\text{plane}\\
+\midrule
+ A&(00,10,01)&v=0,\quad 0\le u<n&3w+z\\
+ B&(01,10,02)&u,v\ge0,\quad u+v\le n-2&5w+3z-2\\
+ C&(10,02,11)&u,v\ge0,\quad u+v\le n-2&7w+4z-4\\
+\bottomrule
+\end{array}
+\]
+Indeed translation changes the height function only by an affine
+summand. For B and C, completing the square in $z$ leaves respectively
+$(3w^2-2w-1)/4$ and $(3w^2-4w)/4$, positive for integers outside
+$\{0,1\}$. For A the remainder is $(3w^2-6w-1)/4$, positive for $w<0$,
+and for $w\ge1$ use $z\ge0$ directly. Substitution at $w=0,1$ gives
+exactly the listed equalities. The triangles each have area $1/2$,
+and there are $n+2\binom n2=n^2$ of them, so they cover the triangle
+of area $n^2/2$ without interior overlap.
+
+For each triangle $T$ let $M$ have rows $(k(k-1),l(l-1),kl)$ indexed by
+its actual exponents $(k,l)$. Then $\det D_T=2(\det M)^2$ by factoring
+$D_T=MJM^T$, where $J$ interchanges the first two coordinates and
+multiplies the third by $-2$. Expanding, with $i=u+1,j=v+1$ for the
+translation, gives $|\det M|$ in order A, B, C as
+\[
+ 2ij(i+j),\qquad 2i(i+j)(i+j+1),\qquad 2i(i+1)(i+j+1).
+\]
+All diagonal entries of $D$ are negative. For the horizontal edge
+from $(i,j)$ to $(i+1,j)$ in actual exponents the principal minor
+is $4ij^2(j-1)(i+j)$, with the vertical formula given by symmetry.
+For the edge from $(i+1,j)$ to $(i,j+1)$ it is $4ij(i+j)^2(i+j+1)$.
+For $(i+1,j)$ to $(i,j+2)$ the minor divided by $4i$ is
+\[
+ j^2(j+1)(j+2)+i(5j^3+9j^2+2j-1)
+ +i^2(8j^2+6j-2)+i^3(4j-1)>0.
+\]
+Thus only horizontal and vertical edges on the coordinate boundaries
+of $S$ have zero minor.
+
+For the translated supporting plane $sw+rz+m$ use $X=t^s x$, $Y=t^r y$.
+Then $t^{-2m}2\HH f_t$ in these coordinates converges with all
+derivatives on compact sets to $D_T$ evaluated on the three weighted
+monomials $c_{uv}X^uY^v$ of $T$. In the given order, after removing
+$X^uY^v$ corresponding to the translation, the unweighted triples
+and the ratios to their first entries are
+\[
+\begin{array}{c|c|c}
+ A&(1,X,Y)&(X,Y)\\
+ B&(Y,X,Y^2)&(X/Y,Y)\\
+ C&(X,Y^2,XY)&(Y^2/X,Y).
+\end{array}
+\]
+The quadratic form on the last two entries is negative definite by
+the edge formulas. The full determinant is positive, even after
+coefficient scaling. Completing squares therefore gives an ellipse
+enclosing a positive region in the ratio plane. A coordinate can
+vanish on its closed disk only if the minor on the other two entries
+is zero, in which case the ellipse is tangent to that axis. Thus
+in B the disk avoids $Y=0$ and in C both coordinates stay nonzero.
+In A or B contact with $X=0$ requires $u=0$, and only A can meet
+$Y=0$, with $v=0$. The disk misses the origin of the ratio plane by
+the negative first diagonal entry. All coordinate changes are
+consequently invertible near the disks, with all removed factors
+nonzero there.
+
+Each limiting oval has a compact annular neighborhood in its chart
+with one regular oval of the rescaled polynomial for small $t$.
+Indeed, in thin normal coordinates the normal derivative retains a
+strict sign and the values on opposite boundaries have opposite signs.
+The disks can be slightly enlarged while preserving the axis and
+origin exclusions. The enlarged disks are disjoint in original
+coordinates for small $t$. Otherwise along a sequence of intersections
+as $t\to0$, pass to convergent subsequences in both compact charts
+and normalize $p$ by $\sum|p_a|$. In each chart the limiting vector
+is supported on its triangle, since after scaling by $t^{-m}$ at
+least the base entry is nonzero in the limit. Its support is the
+full triangle or a zero-minor edge by the exclusions. Each such
+support identifies a unique triangle, a contradiction.
+
+To exclude further zeros, take a sequence of zeros with $t\to0$
+outside the annuli and pass to a convergent subsequence of the
+normalized vectors. Their limiting support $L$ lies in one triangle.
+Indeed the mean of $L$ belongs to a lower triangle in projection and
+is a rational convex combination of its vertices. Unless $L$ is
+contained in that triangle, the mean height of $L$ strictly exceeds
+the corresponding convex combination of heights, by the supporting
+plane inequality. Clearing denominators, the product of the normalized
+magnitudes on $L$, each raised to the same positive integer power,
+is then a constant times a positive power of $t$ times a product
+of normalized magnitudes on the triangle. The powers of $x,y$ and
+of the normalizer agree on both sides. This contradicts the nonzero
+limit on the left.
+
+The limiting vector is null for $D$. A singleton is impossible, and
+a pair must be a zero-minor edge. For a triangle with all three entries
+nonzero, their ratios recover finite nonzero chart coordinates by the
+displayed triples. For a horizontal zero-minor edge the two entries
+fix a finite nonzero limiting $X$ and the vanishing third ratio
+forces $Y\to0$ in A. For a vertical one they fix a finite nonzero
+limiting $Y$ and force $X\to0$ in A or B. The chart limit therefore
+lies on one of the regular ellipses in every case. This contradicts
+avoidance of the annuli.
+\end{proof}
+
+\section{An obstruction near centrally odd quintics}
+An odd polynomial with a cubic term has a central singularity on its
+Hessian curve, with off-center ovals appearing in antipodal pairs.
+We give a local obstruction to obtaining ten regular ovals by perturbing
+such a polynomial. In particular the perturbation may break the symmetry.
+
+\begin{theorem}\label{odd}
+Let $F_5,F_3$ be real homogeneous forms of degrees five and three with
+$\HH F_5<0$ off the origin and $F_3\ne0$. In a coefficient neighborhood
+of $G=\HH(F_5+F_3)$ every real sextic has at most nine regular ovals.
+If $\HH F_3$ is indefinite the bound is eight. Consequently the same
+bounds hold for Hessians throughout a coefficient neighborhood of
+$F_5+F_3$.
+\end{theorem}
+
+We can always count on regular sextics $g$ close to $G$. Indeed a
+further arbitrarily small perturbation preserves any specified finite
+list of regular ovals in disjoint thin annuli. One can obtain smoothness
+even over $\mathbb C$ by giving the leading form simple complex roots,
+so that the two partial derivatives have no common zero at infinity and
+thus no common factor. Avoid their finitely many common zeros on the
+curve by changing the constant term. All estimates below hold in fixed
+neighborhoods, which may depend on $F_5$ and $F_3$.
+
+A real binary cubic with distinct roots can be changed by real linear
+coordinates and scaling to $x^3-3xy^2$ or $x^3+3xy^2$, according as it
+has three real roots or one. Indeed move one real factor to $x$ and
+diagonalize the remaining quadratic by a shear and rescaling. These
+cases give respectively a negative definite and an indefinite Hessian
+determinant. The two repeated-factor cases reduce to $x^2y$ and
+$x^3/6$. Such transformations preserve the sign of a Hessian determinant
+and the component count. We prove the theorem in these four cases.
+
+\subsection{Radial tangencies}
+Write $P=D^2F_3$ and $Q=D^2F_5$. For a unit direction $e$ and $\rho>0$,
+\[
+ K_G(\rho,e)=\rho^{-2}G(\rho e)=\det(P(e)+\rho^2 Q(e))
+ = C(e)+B(e)\rho^2+A(e)\rho^4.
+\]
+Here $C$, $B$, $A$ have degrees $2,4,6$ and $A<0$ on the circle.
+For now suppose $\Delta=B^2-4AC$ is a nonzero binary octic.
+Call its real projective roots with $B>0$ admissible. They have $C<0$
+and are exactly the directions giving a double positive radius,
+at $\rho^2=-B/(2A)$. Take $a>0$ sufficiently small, below all such
+radii, and $b$ large enough that every nearby $g$ is negative for
+$\rho\ge b$, possible by the strict leading sign.
+
+In $a\le\rho\le b$ each ray has at most two roots of $g$ counted
+with multiplicity. Otherwise a converging sequence of directions and
+coefficients would give three roots of $K_G$ counted with multiplicity
+by Rolle's theorem, impossible for this quadratic in $\rho^2$.
+Each admissible root of multiplicity $j$ allows at most $j$ radial
+tangencies near each of its two oriented lifts. Indeed at the
+corresponding radius $\partial_{\rho\rho}K_G=8A\rho^2<0$. The equation
+$\partial_\rho K_g=0$ for $K_g=\rho^{-2}g(\rho e)$ therefore solves for
+a unique nearby smooth radius depending on angle and coefficients.
+The critical value at the limit is $-\Delta/(4A)$. Its $j$th angular
+derivative stays nonzero locally for nearby $g$, so Rolle's theorem
+gives the asserted bound. Compactness excludes other tangencies.
+
+If an oval in the open annulus surrounds the origin, there are at most
+two annular ovals in total. Indeed such an oval meets every ray, while
+any oval missing the origin in its interior has two crossings on some
+ray. Each of the latter ovals costs at least two radial tangencies
+by taking extrema of a real lift of the angle. This lift exists by
+zero winding number.
+
+\subsection{Negative definite quadratic part}
+In this case $\Delta$ is nonzero. Work over the rational function field
+$\R(x,y)$. If $\Delta=0$, then
+$M=Q-(B/2C)P$ has determinant zero and $\det(M+zP)=Cz^2$.
+If $M$ has rank one, take a basis with its second vector in the
+kernel. The vanishing linear coefficient implies the second vector
+is isotropic for $P$. But $-C$ is a positive definite binary quadratic,
+irreducible over $\R$ and hence not a square in $\R(x,y)$, precluding
+such a vector by the quadratic formula. If $M=0$, write $Q=\lambda P$.
+Equality of mixed third derivatives gives
+$\lambda_y P_{i1}=\lambda_x P_{i2}$ for $i=1,2$, so invertibility
+forces $\lambda$ constant. The degrees exclude this as well.
+
+On the closed central disk of radius $a$ the function $g$ is strictly
+concave and negative on the boundary for sufficiently small $a$ and
+sufficiently close $g$. Thus it contributes at most one oval.
+The annulus contributes at most eight by the sixteen-tangency bound.
+
+\subsection{Four crossings of the inner circle}
+We record a refinement for the next two cases. Suppose $G$ has four
+transverse crossings of $\rho=a$, with two negative angular intervals
+each containing one lift of every admissible direction. Suppose also
+that if all eight projective roots counted with multiplicity are
+admissible then $\partial_\rho K_G>0$ at all four crossings.
+The crossings persist for nearby $g$, and each negative interval
+allows at most eight radial tangencies by the preceding estimates.
+We claim there are at most six annular ovals.
+
+It suffices to consider ovals not surrounding the origin. Each projects
+inside a single negative interval, since every positive interval has
+just one annular root per ray by the opposite endpoint signs and the
+two-root bound. A ray through an endpoint already has a root at $a$,
+so cannot meet such an oval twice counting multiplicity. Seven or
+fewer allowed tangencies per interval give at most three ovals there.
+If all eight are available and an interval contains an oval, take an
+angle in it cutting that oval twice transversely. The arcs entering
+the annulus from the two endpoints initially move into this interval
+by the positive radial derivative at the crossings. Each must turn
+before reaching the chosen angle, where the two roots are already
+accounted for. Indeed a monotone arc must continue until it meets a
+boundary or turns, since the regular curve in the closed annulus is
+a compact one-manifold with boundary only at the four crossings.
+These two turns occur on opposite sides of the chosen angle and
+consume two tangencies on arcs. At most six remain for ovals, proving
+the claim.
+
+\subsection{Indefinite quadratic part}
+Here $\Delta>0$ wherever $C>0$. For small $a$ the four crossings
+follow from the simple zeros of $C$, and each admissible direction
+has a lift in each negative interval. If all eight roots are admissible,
+$B$ is positive at both projective zeros of $C$. Indeed zero would
+give an inadmissible root. If $B$ were negative there, move through
+the projective interval $C<0$ toward an admissible root. At the first
+zero of $B$ we have $\Delta<0$, whereas initially $\Delta>0$. This
+forces an intervening inadmissible root. Thus at the four crossings
+$\partial_\rho K_G=2a(B+2a^2 A)>0$ for small $a$ in the required case.
+
+The central disk contains no closed oval since $D^2g$ is indefinite
+throughout it, excluding an interior extremum. At most two ovals cross
+its boundary. With the six allowed in the annulus this proves eight.
+
+\subsection{A double linear factor}
+For $F_3=x^2y$,
+\[
+ C=-4x^2,\qquad B=2y(F_5)_{yy}-4x(F_5)_{xy},\qquad B_0=B(0,1).
+\]
+On a small fixed rectangle $g_{xx}<0$, and the unique critical
+abscissa in each horizontal slice is $x=\xi_g(y)$ by the implicit
+function theorem. Take the central disk strictly inside this rectangle.
+An oval inside the disk has two extreme heights, both zeros of
+$m_g(y)=g(\xi_g(y),y)$. Distinct ovals cannot share an extreme
+height by uniqueness. Between these heights $m_g>0$ since each
+intermediate horizontal line meets the oval at least twice. The
+extreme zeros are simple by regularity.
+
+If $B_0\ne0$, then $\Delta(0,1)=B_0^2$ and
+$\xi_G(y)=O(y^3)$, $m_G(y)=B_0y^4+O(y^6)$. Hence $m_g^{(4)}$
+retains strict sign and at most two central ovals occur. For $B_0>0$
+at most one occurs, since $m_g$ is positive at both ends of a slightly
+larger fixed height range. Two positive intervals bounded by simple
+zeros would then force more than four zeros. In this case $K_G(a,e)$
+has two simple zeros near each vertical direction, by strict concavity
+in $e_x$ there, positivity at $e_x=0$ and negativity away from the
+vertical. The four-crossing estimate applies since $B_0>0$ and each
+admissible direction has $C<0$. Thus there are at most $1+2+6=9$ ovals.
+
+If $B_0<0$, the inner circle is negative, and the vertical ray has
+no annular root, also for nearby $g$. If an admissible root exists,
+travel from the vertical projective direction toward it along either
+side of the projective circle. As in the indefinite case, $\Delta$
+must first vanish with $B<0$ on each side. This leaves at most six
+admissible roots, hence six annular ovals and at most eight in total.
+
+Finally if $B_0=0$ then $F_5=cxy^4+O(x^2)$ as a polynomial in $x$,
+with $c\ne0$ since $A(0,1)<0$. Direct expansion gives
+\[
+ B(x,1)=8cx+O(x^2),\quad A(0,1)=-16c^2,\quad
+ \Delta(x,1)=-192c^2x^2+O(x^3).
+\]
+The lowest terms of $G$ for weights $(3,1)$ are
+$-4(x-cy^3)^2-12c^2y^6$. Thus $\xi_G(y)=cy^3+O(y^4)$ and
+$m_G(y)=-12c^2 y^6+O(y^7)$. The punctured central disk has $G<0$
+by concavity in $x$, so the small circle has no crossings for nearby
+$g$. The sixth derivative bound permits three central ovals. The
+vertical direction gives a double inadmissible root and has no annular
+zero. At most six annular ovals remain possible.
+
+\subsection{A cube as the cubic term}
+Choose coordinates with $F_3=x^3/6$. Then
+\[
+ G=W+A,\qquad W=x(F_5)_{yy},\qquad A=\HH F_5 .
+\]
+The quartic $W$ is nonzero by strict negativity of $A$ at $(0,1)$,
+which requires a nonzero coefficient of $xy^4$ or $y^5$ in $F_5$.
+For the same reason $W$ cannot be proportional to $x^4$. The number
+$k$ of distinct complex projective roots of $W$ is thus at least two.
+Every multiple root is real, since $W$ already has a real linear
+factor. Thus $A$ is nonzero at each multiple root.
+
+We bound the topology in a small neighborhood of the origin by a
+local projection. The details are included to account for repeated
+tangents. Use real orthonormal coordinates $(s,z)$ in which $W(0,1)\ne0$.
+In the complex bidisk $|s|\le\epsilon$, $|z|\le R\epsilon$, for $R$
+large and then $\epsilon>0$ small, each fiber of $G=0$ contains
+exactly four roots in $z$, counted with multiplicity, and none lies
+on the vertical cutoff $|z|=R\epsilon$. Indeed on that cutoff the
+term $W(0,1)z^4$ dominates all others. This persists for every
+sufficiently close sextic $g$. The monic polynomial of those four
+roots has holomorphic coefficients on a neighborhood of the base
+disk, varying continuously with $g$. Its power sums are contour
+integrals of $z^j g_z/g$ divided by $2\pi i$.
+
+For $G$, its local discriminant has just one zero in the disk, at
+$s=0$, of order
+\[
+ N=12+2(4-k).
+\]
+To see this set $z=sw$. The equation becomes
+$W(1,w)+s^2 A(1,w)=0$. A root $w_0$ of $W(1,w)$ of multiplicity
+$m>1$ gives $m$ roots separated from one another by distances
+comparable to $|s|^{2/m}$ in $w$. Indeed substituting
+$w=w_0+s^{2/m}v$ and dividing by $s^2$ gives a limiting binomial
+with $m$ distinct nonzero roots. Simple roots persist separately.
+The six squared differences in $z$ contribute order twelve from the
+common factor $s$ and an extra $2(m-1)$ in each cluster. This proves
+the formula and excludes other zeros for small $\epsilon$. Hence the
+local discriminant of $g$ has $N$ zeros with multiplicity by the
+argument principle.
+
+We can take $g$ smooth over $\mathbb C$ by an arbitrarily small real
+perturbation preserving any specified regular ovals. For example,
+give the leading form simple complex roots, so the two derivatives
+have no common zero at infinity and therefore no common factor.
+Their finitely many common zeros can be avoided on the curve by
+changing the constant term. Let $S_g$ be the resulting compact
+surface with boundary over the closed base disk. Then
+$\chi(S_g)=4-N$. Indeed at a point of ramification index $e>1$
+smoothness implies $g_s\ne0$, so $z$ is a local parameter and
+$s-s_0$ vanishes to order $e$. The cluster of $e$ roots contributes
+$e-1$ to the discriminant order, as seen by using an $e$th root of
+$s-s_0$ as parameter. Lifting a triangulation with the branch values
+among its vertices gives four copies of each cell except for those
+vertex deficits.
+
+Moreover $S_g$ is connected for all such nearby $g$. Otherwise take
+a sequence tending to $G$ with a separation into two nonempty unions
+of components. Each projects onto the base disk, by openness in the
+interior and compactness. The two groups of roots give two monic
+holomorphic factors of fixed positive degrees after passage to a
+subsequence. Their coefficients, bounded by the root bound, converge
+along a further subsequence on compact subdisks by the normal family
+theorem. The limit factors multiply to the local polynomial of $G$.
+Their resultant vanishes at zero, since all roots there coincide,
+and nowhere else on the open disk. The argument principle on a smaller
+circle then forces a common root of the approximating factors, contrary
+to the separation.
+
+Let the real part of $S_g$ consist of $m$ circles and $r$ arcs.
+The arcs have endpoints over $s=\pm\epsilon$, so $r\le4$. The
+quotient $T$ by conjugation is a connected compact surface with
+boundary, allowing corners at those endpoints. It has at least $m+1$
+boundary circles, counting the image of the original boundary as
+contributing at least one in addition to the real circles. Consequently
+\[
+ \frac{4-N+r}{2}=\chi(T)\le 2-(m+1).
+\]
+The equality follows by lifting a cell decomposition, counting the
+fixed arcs and circles once and everything else twice. The inequality
+follows by capping all boundary circles by disks and using the Euler
+characteristic bound two for a connected closed surface. Hence
+$m+r\le9-k+r/2\le9$.
+
+Finally every ray has at most one zero at radius $\rho\ge\epsilon/2$
+for all nearby $g$. For $G$ the expression $\rho^{-4}G(\rho e)$
+equals $W(e)+\rho^2 A(e)$, strictly decreasing there with a uniform
+negative derivative bound. This persists on any fixed compact radial
+range, and sufficiently far out there are no zeros by the leading
+sign. An oval missing the real projection box must therefore surround
+the origin, as otherwise some ray meets it twice. There can be at
+most one such oval, and if $r>0$ even one would contradict radial
+uniqueness on a ray through an arc endpoint. If $r=0$ we have
+$m\le9-k$, leaving room in the bound for this one additional oval.
+This completes the proof of Theorem~\ref{odd}.\hfill$\square$
+
+\section{A bound independent of the quadratic and cubic terms}
+The next obstruction allows large quadratic perturbations. It also
+allows repeated factors in the leading form, where the strict sign
+at infinity used in Theorem~\ref{odd} can fail.
+
+\begin{theorem}\label{split}
+Let the top homogeneous part $F_5$ of a real quintic $f$ be a
+product of five real linear factors, repetitions allowed. If its
+quartic term is a linear combination of $(F_5)_x,(F_5)_y$, then
+$\HH f$ has at most nine regular ovals.
+\end{theorem}
+\begin{proof}
+Translate to remove the quartic term. It suffices to prove the
+assertion for a dense set of the remaining coefficients, since any
+finite collection of regular ovals persists. Thus take five distinct
+real factors. In a fixed projective direction $[v]$, consider
+\[
+ g_v(X)=D_v^2f(X)=h_v(X)+L_v\cdot X+q_v,\qquad X=(x,y),
+\]
+where $h_v=D_v^2 F_5$ is cubic, $L_v\cdot X=D_v^2 F_3$, and
+$q_v=D_v^2 F_2$. All coefficients are homogeneous quadratic in $v$.
+
+\paragraph{Critical points.}
+The binary cubic $h_v$ has three distinct real factors. Indeed choose
+$v$ horizontal and apply Rolle twice on $y=1$. If a factor $y$ is
+present, it persists, and the remaining four roots give two simple
+derivative roots after two differentiations. Otherwise five roots
+give three. Also $\HH F_5<0$ off the origin. In the formula of
+Proposition~\ref{infty} choose the chart so the polynomial $p$ has
+five finite simple roots $r_i$. At a nonroot the expression
+$(5pp''-4(p')^2)/p^2$ equals
+$(\sum_i (x-r_i)^{-1})^2-5\sum_i(x-r_i)^{-2}<0$ by strict
+Cauchy--Schwarz, and the sign at a root is immediate.
+
+We may assume $L_v\ne0$ in every direction by taking a squarefree
+cubic $F_3$, since $L_v=2\nabla F_3(v)$. By a linear substitution
+$h_v$ becomes $x^3-3xy^2$ up to scale. Its gradient is a scaled
+complex squaring followed by reflection. Hence $g_v$ has exactly two
+critical points $\pm X_v$, both nondegenerate saddles. They vary
+smoothly locally for unit $v$. Their values are
+$q_v\pm(2/3)L_v\cdot X_v$ by Euler's identity.
+
+We can take $F_3$ so that $h_v(JL_v)$ is not identically zero in
+$v$, where $J$ is a quarter turn. Indeed at any one direction we
+can prescribe $L_v$ arbitrarily by varying $F_3$. The condition thus
+excludes a proper algebraic set. Coincidence of the two critical
+values requires $L_v\cdot X_v=0$ and hence $h_v(X_v)=0$ by Euler's
+identity. The possible directions are therefore finite. We choose
+$F_2$ generically so that neither critical value vanishes at these
+directions and all vanishing critical values cross zero transversely
+as the angle varies. To justify the latter choice, vary $q_v$ by a
+constant on the unit circle. On a finite cover by compact angle
+intervals the two local critical values are real analytic. A
+nonconstant branch has only finitely many stationary points on such
+an interval, and a constant branch excludes just one shift.
+
+We also avoid $D^2 f(X)=0$ everywhere. Indeed varying $F_2$ translates
+the matrix by an arbitrary constant symmetric matrix. The bad
+translations form a set of zero three-dimensional volume, since the
+polynomial image of each bounded square in the plane has zero such
+volume by a subdivision into $O(n^2)$ squares of diameter $O(1/n)$.
+The preceding transverse and noncoincidence conditions are open.
+
+\paragraph{The degree-sixteen equation.}
+At a critical zero of $g_v$ the following are three linear equations
+in the three unknowns $(x^2,xy,y^2)$ given by
+\[
+ (h_v)_x=-L_{v,1},\qquad (h_v)_y=-L_{v,2},\qquad
+ (L_v\cdot X)^2=9q_v^2/4 .
+\]
+The matrix is invertible in every real direction. Indeed in the
+normal form of $h_v$ the first two rows span the traceless quadratics
+and the final nonzero square has nonzero trace. The row degrees,
+including the right sides, are $2,2,4$. Thus the Cramer numerators
+$U,V,W$ are binary octics and
+\[
+ UW-V^2=0
+\]
+is necessary. This binary form of degree sixteen is nonzero for
+generic $F_2$. At a fixed direction the unique solution matrix
+$\left(\begin{smallmatrix}x^2&xy\\xy&y^2\end{smallmatrix}\right)$
+of the linear system, interpreted as three formal unknowns, varies
+affinely in $q_v^2$. Its slope in the normal coordinates is a nonzero
+scalar matrix, since the first two homogeneous constraints annihilate
+only scalar matrices. Its determinant is therefore a genuine quadratic
+in $q_v^2$. We may exclude the finitely many exceptional values there.
+There are at most sixteen projective directions with a critical zero,
+each with just one such point.
+
+\paragraph{Counting by two projections.}
+Homogenize $g_v$ to degree three in $(x,y,z)$ and let $Y$ be its real
+zero set in $\mathbb{RP}^2\times\mathbb{RP}^1$. At infinity each cubic
+fiber is smooth by the simple roots of $h_v$. At an affine critical
+zero the angle derivative is nonzero by transversality of the critical
+value, so $Y$ is a compact smooth surface. Its projection to the
+direction circle has only saddle critical points, since solving
+locally for angle gives Hessian proportional to the saddle Hessian of
+$g_v$ there. If $N$ is their number, $\chi(Y)=-N$. Indeed cutting at
+a regular fiber of circles does not change Euler characteristic.
+Between critical levels the pieces are cylinders by following the
+normalized gradient, and crossing a saddle attaches one band, reducing
+the Euler characteristic by one.
+
+On the other hand the projection to the plane has two points above
+an indefinite Hessian matrix, one above a rank-one matrix, and none
+above a definite matrix. Here the matrix entries are homogenized
+cubics. Rank zero has been excluded, including at infinity. Its
+determinant has regular zero set, since at a rank-one point its
+differential is a nonzero multiple of the spatial differential of
+$g_v$ for the kernel direction, which cannot vanish there. Indeed
+the angular differential already vanishes in that direction and
+$Y$ is smooth.
+
+All ovals are unnested. The determinant is negative near infinity,
+so just inside any outermost oval the matrix is definite of a fixed
+sign. Take a close inner parallel curve. For every nonzero $v$,
+$g_v$ has the corresponding strict sign on this curve and hence
+throughout its disk, since it has no local extrema. This rules out
+any further oval inside. With $m$ ovals the negative region is the
+projective plane minus $m$ closed disks. Counting the two sheets
+over its interior and one over the boundary circles gives
+$\chi(Y)=2(1-m)$. Hence $2(m-1)=N\le16$, as required.
+\end{proof}
+
+\section{Small quartic terms in arbitrary directions}
+Call a binary form strictly split if it factors into distinct real
+linear factors. A quartic term need not be removable by translation
+for the preceding obstruction to persist locally.
+
+\begin{theorem}\label{nonremovable}
+Let $F$ be a strictly split real binary quintic, and $B,C$ binary
+forms of degrees three and two, not both zero. In a coefficient
+neighborhood of $f_0=F+B+C$, every quintic has at most nine regular
+Hessian ovals. All coefficients may vary.
+
+More precisely, for any compact set of strictly split $F$ there is
+$\epsilon>0$ such that the same bound holds for $F+A+B+C$ whenever
+the quartic $A$ satisfies
+\[
+ \|A\| < \epsilon \max(\|B\|^{1/2},\|C\|^{1/3})
+\]
+in fixed coefficient norms.
+\end{theorem}
+The second assertion follows from the first by substituting $X=rU$
+and dividing by $r^5$, with $r$ the maximum on the right before
+multiplication by $\epsilon$. The normalized pair belongs to a compact
+set avoiding zero. We prove the first assertion in several steps.
+
+\subsection{A necessary count of singular directions}
+For a nearby quintic homogenize $g_v=D_v^2 f$ to a ternary cubic
+$G_v$. Its discriminant $R(v)$ is a binary form of degree 24, possibly
+zero, since the ternary cubic discriminant has degree twelve and
+vanishes precisely on singular complex projective cubics
+\cite[pp.~3--4]{Poonen}. The coefficients of $G_v$ are quadratic
+in $v$. Strict splitting of the top term implies that the determinant
+curve misses real infinity and no real direction has a singular cubic
+at infinity, by the argument of Theorem~\ref{split}.
+
+For a dense set of nearby potentials the surface $Y$ of
+Theorem~\ref{split} is smooth, the matrix has no rank-zero point,
+and projection to the direction circle has only nondegenerate critical
+points with distinct critical directions. Here is the dimension check.
+At fixed $v$, the map from potentials to affine cubics $g_v$ is
+surjective by double integration. At a specified affine point a singular
+zero imposes three independent conditions. Degeneracy of its quadratic
+part imposes a fourth. Vanishing of the angular derivative also gives
+a fourth independent condition if imposed instead, since a mixed
+quadratic in coordinates parallel and perpendicular to $v$ changes
+that derivative without changing $g_v$. The point and direction
+vary in three dimensions. Two distinct singular points at the same
+direction impose six independent linear conditions with five position
+and direction parameters. Indeed in projective coordinates moving
+the points to two coordinate vertices, the two groups of three
+coefficients are disjoint. These bad sets project to sets of measure
+zero. Explicitly the linear equations solve locally for the indicated
+coefficients, and singular symmetric quadratic parts are covered by
+the two-parameter families $\pm ww^t$. Thus countably many smooth
+charts of smaller dimension suffice, using bounded subcharts and
+the volume estimate of Theorem~\ref{split}. Rank zero is excluded
+as there by varying the quadratic part. These exclusions give the
+stated genericity by the implicit function theorem. They also give
+a regular determinant curve by the same adjugate argument as before.
+
+For such a generic potential with $m\ge4$ ovals we claim that there
+are at least $2(m-1)$ critical directions. Three nested ovals together
+with any fourth are impossible by taking a line through interior
+points of the innermost and fourth. Write $a$ for the number of
+outermost ovals and $b$ for the number inside them. The closed negative
+regions consist of the exterior with $a$ holes and the $b$ inner disks.
+The corresponding parts of $Y$ have Euler characteristics $2(1-a)$
+and $2$ per inner disk by projection to the plane. The number of
+critical points on each part is at least the absolute value of its
+Euler characteristic. Indeed the circle projection contributes
+$-1$ per saddle and $+1$ per extremum by cutting along a regular
+fiber and attaching bands or disks. Summing gives $2(a-1)+2b$.
+Each critical direction is a root of $R$.
+
+\subsection{The case of a nonzero discriminant at the limit}
+At $f_0$ write
+\[
+ G_v=h_v(X)+z^2 L_v\cdot X+q_v z^3,\qquad
+ h_v=D_v^2F,\quad L_v=2\nabla B(v),\quad q_v=D_v^2C.
+\]
+The octic $D(v)=\operatorname{disc}(h_v)$ has no real projective
+root. Every complex root gives a singular $G_v$ at infinity because
+the $z$ derivative vanishes there. In fact $D$ divides $R$ with
+multiplicities. Perturb $h_v$ within all families of binary cubics
+depending quadratically on $v$, retaining the displayed form of $G_v$.
+Generically $D$ is squarefree, as witnessed by
+\[
+ h_{s,t}=s^2(x^3-3xy^2)+t^2(3x^2y+y^3),\quad
+ D=108(s^8-s^4t^4-t^8).
+\]
+Divisibility for simple roots passes to the limit by polynomial
+division in a chart where the leading coefficient of $D$ is nonzero.
+Thus if $R\ne0$ at the limit, at least eight roots remain nonreal
+counting multiplicity for all nearby potentials, leaving at most
+sixteen real roots. Ten regular ovals would persist for a further
+generic perturbation, contradicting the necessary count of eighteen.
+
+\subsection{Repeated complex roots of the leading Hessian}
+For a strictly split form $P$ of degree $d=4$ or $5$, the binary form
+$\HH P$ is squarefree over $\mathbb C$ unless $P$ is a multiple of
+$\operatorname{Re}(x+iy)^d$ after a real linear substitution.
+Indeed $\HH P<0$ on nonzero real vectors as in Theorem~\ref{split},
+using $d$ roots in the logarithmic derivative argument.
+Suppose $u$ represents a multiple complex root and let $v$ span the
+kernel of $D^2P(u)$. Rank zero or $v$ proportional to $u$ would
+force $\nabla P(u)=0$, contrary to simple roots. For the polarized
+symmetric tensor $T$ of $P$, writing powers for repeated entries,
+the kernel equation and the derivative of the determinant give
+\[
+ T(u^{d-2},v,\cdot)=0,\qquad T(u^{d-3},v,v,\cdot)=0.
+\]
+The latter uses that the adjugate is proportional to $vv^t$. Since
+$u,v$ are independent, $T(u^{d-3},v,\cdot,\cdot)=0$. Thus the cubic
+$D_u^{d-3}P$ is killed by differentiation along $v$.
+
+In the basis $u,\bar u$ let $c_j=T(u^{d-j},\bar u^j)$, so
+$c_{d-j}=\bar c_j$. The coefficients $c_0,\dots,c_3$ in binomial
+convention give a pure cube or zero. If $c_0=0$, then $c_1=c_2=0$
+and conjugacy makes all coefficients zero. Otherwise
+$c_j=c_0 r^j$ for $0\le j\le3$. If $r\ne0$, then $|c_1|=|c_3|$
+for $d=4$, or $|c_2|=|c_3|$ for $d=5$. Thus $|r|=1$ and conjugacy
+extends the progression to all coefficients, an impossible pure
+power. If $r=0$ only the conjugate pure powers survive, giving the
+claimed real normal form.
+
+\subsection{The identically singular family}
+Suppose now $R\equiv0$ at $f_0$. We show that there is a common real
+point $p\ne0$ with $D^2 f_0(p)=D^3 f_0(p)=0$. We must have $B\ne0$,
+since otherwise a direction with $q_v\ne0$ gives a smooth cubic.
+
+First suppose $\HH F$ is squarefree. The affine determinant $\HH f_0$
+is then squarefree too, by taking top parts, so it has only finitely
+many complex singular points. On an open arc of real directions where
+$L_v\ne0$ the affine critical points of $g_v$ over $\mathbb C$ are
+simple. Indeed put $h_v$ in the real normal form $x^3-3xy^2$. The
+two critical equations in $x\pm iy$ are independent squares equal to
+nonzero conjugate constants. Thus four critical points vary locally
+analytically, and at least one has identically zero critical value
+on a smaller arc, since finitely many isolated zero sets cannot cover
+an interval. Differentiating this value shows the angular derivative
+also vanishes. Hence $D^2 f_0(X)v=0$ at the moving point $X$, and
+the spatial critical equations imply by the adjugate formula that $X$
+is singular on the determinant curve. Finiteness makes this branch
+constant. Polynomial dependence on $v$ gives both tensor identities
+at this common point.
+
+In the exceptional case use conjugate complex coordinates with
+$F=x^5+y^5$. For $v=(s,t)$ the critical equations are
+\[
+ 60s^2 x^2=-L_{v,1},\qquad 60t^2 y^2=-L_{v,2}.
+\]
+At a critical zero also $2L_v\cdot X+3q_v=0$. As $s\to0,t=1$,
+the term $L_{v,2}y$ stays bounded. If $L_{(0,1),1}\ne0$ then
+$L_{v,1}x$ diverges in modulus, impossible since a singular point
+exists and is affine for $st\ne0$. Interchanging the coordinates
+gives $L_{(1,0),2}=0$ as well. Both mixed coefficients of $B$ vanish,
+so the critical equations give a fixed finite set of points for
+$st\ne0$. One has zero critical value identically, giving both tensor
+identities again.
+
+At any common point $p$, Euler's identities imply
+\[
+ D^2 B(p)=-3D^2F(p),\qquad D^2C=2D^2F(p).
+\]
+Thus $p=0$ would force $B=C=0$, and $C=0$ would force $D^2F(p)=0$,
+impossible off zero. Take a real direction with $q_v\ne0$ and
+$L_v\ne0$. The four critical points in the real normal form above
+consist of two real and two purely imaginary points, by the two
+choices of signs for the conjugate square roots. The latter cannot
+satisfy $2L_v\cdot p+3q_v=0$. Hence $p$ is real. Taylor expansion
+now gives, up to affine terms,
+\[
+ f_0(p+X)=F(X)+P(X),\qquad P=D_p F .
+\]
+The quartic $P$ is strictly split by Rolle.
+
+\subsection{Rescaling the common point}
+At $f_0$ the two real critical points of $g_v$ are $p,-p$. Indeed
+$p$ solves the even gradient equations and $L_v\ne0$ since
+$\nabla h_v(p)\ne0$. Both are nondegenerate saddles, with values
+zero and $2q_v$ respectively. The quadratic $q_v$ has two simple
+projective roots since $D^2 C=2D^2F(p)$ is indefinite. For nearby
+quintics the critical points continue smoothly, uniformly on the
+direction circle. No others appear at large radii since the gradient
+of the leading cubic is uniformly nonzero on the product of real
+unit circles in the direction and spatial variables. Thus at most
+two singular directions arise from the branch near $-p$.
+
+Suppose a sequence of generic counterexamples tends to $f_0$.
+Translate each to center at $p$ and then by a further vector tending
+to zero so that its cubic term belongs to a fixed linear complement
+to $\{D_aP:a\in\R^2\}$. The implicit function theorem applies since
+the derivative in translation is $a\mapsto D_aP$, an injection.
+Denote the new parts by $F_j,P_j,B_j,C_j$ of degrees five down to
+two. We have $P_j\to P$, $B_j,C_j\to0$. Set
+$\rho_j=\max(\|B_j\|,\sqrt{\|C_j\|})>0$, since otherwise every fiber
+would be singular. Substituting $X=\rho_j U$ and dividing by $\rho_j^4$
+gives after passage to a subsequence the limit
+$P+B_*+C_*$ with $(B_*,C_*)\ne(0,0)$ and $B_*$ in the complement.
+
+Each limiting directional polynomial is quadratic in $U$, with
+invertible indefinite matrix $M_v=D^2D_v^2P$ by Rolle. Write
+$\ell_v$ for its linear coefficient vector and $c_v$ for its constant.
+Its critical value
+\[
+ c_v-\tfrac12\ell_v^t M_v^{-1}\ell_v
+\]
+has a degree-six numerator after multiplication by $\det M_v$.
+This numerator is nonzero. Indeed if $\HH P$ is squarefree, identical
+vanishing gives a common critical zero $u$ by the finite singular-locus
+argument above, real by the invertible linear critical system. Then
+$B_*=-D_uP$ by the third derivative identity, forcing $u=0$ by the
+complement and then $B_*=C_*=0$. Otherwise choose conjugate coordinates
+with $P=x^4+y^4$. In these coordinates identical vanishing requires
+\[
+ c_v=\ell_{v,1}^2/(48s^2)+\ell_{v,2}^2/(48t^2).
+\]
+Taking the two coordinate limits forces both mixed cubic coefficients
+to vanish. Then $B_*$ lies in the complexified span of derivatives of
+$P$, hence in their real span by taking real parts in the original
+coordinates. This again forces $B_*=C_*=0$.
+
+The rescaled critical point continues smoothly by uniform invertibility
+on the direction circle. Reversing the scaling gives precisely the
+unique branch near $p$. Its rescaled critical value converges with
+all angular derivatives. As in Theorem~\ref{odd}, a zero of order $k$
+allows at most $k$ nearby zeros by Rolle. Thus at most six projective
+directions arise here and at most eight in total, below the eighteen
+required. This completes the proof of Theorem~\ref{nonremovable}.
+\hfill$\square$
+
+\section{Singular curves and the exact total in degree four}
+We first extend the upper estimate for the total count to curves
+with singularities. We then use the conic version of the direction
+surface to rule out the last possible quartic configuration.
+
+\begin{proposition}\label{normalization}
+A geometrically irreducible affine plane curve of degree $m$ with
+$k$ distinct real points at infinity has at most
+\[
+ (m-1)(m-2)/2+1+\max(0,k-1)
+\]
+real affine connected components. In particular the affine Hessian
+curve of an arbitrary real quintic has at most fourteen components.
+\end{proposition}
+\begin{proof}
+Write $g$ for the genus of the normalization of the projective curve.
+Then $g=(m-1)(m-2)/2-\delta$ with $\delta=\sum_P\delta_P$, and
+each fiber of the normalization has at most $1+\delta_P$ points.
+Here $\delta_P$ is the complex dimension of the quotient of the
+normalized local ring by the local ring at $P$. The genus formula
+follows by taking Euler characteristics in this normalization sequence.
+The branch inequality follows by taking residues separately on the
+branches, since functions downstairs have diagonal residues
+\cite[Tags 0BY4, 0BYA, 0C42]{Stacks}.
+
+There are at most $g+1$ real normalization circles. Indeed the
+quotient of the complex surface by conjugation has Euler characteristic
+$1-g$ and one boundary per real circle, so capping gives the bound.
+Removing real preimages at infinity cuts away at most
+$k+\delta_\infty$ points, with $\delta_\infty$ the sum of the
+defects there. This adds at most $\max(0,k+\delta_\infty-1)$
+components. Mapping down cannot increase the count. Each missing
+affine real point has at least two conjugate preimages, so there are
+at most $\delta-\delta_\infty$ such points. Adding gives the claim.
+
+For a geometrically irreducible sextic Hessian use
+Proposition~\ref{infty}. For other polynomials, factor over the reals,
+ignoring multiplicities. A real irreducible factor of degree $m$
+splitting over $\mathbb C$ gives at most $m^2/4$ real points by
+intersecting the conjugate factors. For $m=1,\ldots,5$ the bounds
+per factor, allowing $k\le m$, are $1,2,4,7,11$. Thus a reducible
+sextic contributes at most twelve by addition. Constant and zero
+determinants give at most one component.
+\end{proof}
+
+\begin{theorem}\label{quartic}
+For a real polynomial of degree at most four the affine Hessian curve
+has at most six connected components, including isolated points.
+This is sharp.
+\end{theorem}
+Ortiz-Rodr\'iguez and Sottile \cite[Fig.~2(b), pp.~5--6]{OS} give
+two ovals and four unbounded components. The subdivision verification
+described above gives 49 empty and 72 single-arc leaves in 116 splits
+for their example. From \path{work/2001-1/experiments/} run
+\begin{verbatim}
+python3 09-certify.py --rows='-2 -35 -70; -70 41 -14 -93; 91 37 -30 7 31'
+\end{verbatim}
+
+\begin{proof}
+Suppose seven affine components occur. By
+Proposition~\ref{normalization} this requires a geometrically
+irreducible quartic with four distinct real points at infinity.
+All four are smooth transverse intersections and must belong to one
+normalization circle, since otherwise deletion adds at most two
+components. Equality also forces all $\delta=3-g$ units of genus
+defect to occur at distinct affine points missed by the real
+normalization. Each is isolated in the real curve by compactness of
+the image of the projective real normalization. All other points are
+smooth.
+
+\paragraph{Removing the isolated singularities.}
+There are at most three such points, no three collinear by B\'ezout.
+The Hessian matrices at these points can be prescribed independently
+by a quartic perturbation of the potential. Complete to a noncollinear
+triple and use coordinates sending it to $(0,0),(1,0),(0,1)$.
+Quadratic terms prescribe the first matrix. The terms $xy^2,x^2y$
+set the $yy$ entry at $(1,0)$ and the $xx$ entry at $(0,1)$,
+respectively. Then $x^4,x^3y,xy^3,y^4$ set the four remaining entries
+independently. Congruence under coordinate change is invertible.
+
+At each isolated point choose a perturbation matrix giving determinant
+sign opposite to the fixed sign on a small surrounding circle, for
+all sufficiently small positive perturbation parameters. At rank one
+use the nonzero differential of the determinant, and at rank zero
+choose the determinant sign of the perturbation itself. These strict
+signs force a compact component inside each of the disjoint circles.
+The old smooth projective circles persist, with their transverse
+intersections at infinity. Thus the seven components persist as a
+lower bound on an open set of potentials, and we may impose the
+generic conditions justified below.
+
+\paragraph{Normal form at infinity.}
+Let $F$ be the leading quartic. Since $\HH F$ has four simple real
+roots, $F$ has no repeated factor. Four simple real factors would give
+$\HH F<0$ by the logarithmic derivative calculation used above.
+With two real factors, put $F=xy(x^2+bxy+y^2)$ up to scaling and
+linear change, $|b|<2$. Neither axis is a Hessian root. At $(t,1)$,
+dividing $\HH F$ by $t^2$ gives
+$-9u^2-12bu+36-12b^2$ with $u=t+1/t$. This is monotone on each ray
+$|u|\ge2$ and has values $-12b^2\mp24b$ at $\pm2$. It gives at most
+two real directions.
+
+Thus up to sign $F$ is a product of positive definite quadratics.
+Simultaneous diagonalization and scaling give $x^4+Cx^2y^2+y^4$
+with $C\ge2$. Its determinant is
+$24C(x^4+y^4)+(144-12C^2)x^2y^2$, requiring $C>6$ for four roots.
+Substitute $(x+y,x-y)$ and rescale to get
+\[
+ F=x^4-6ax^2y^2+y^4,\qquad a=(C-6)/(3(C+2))\in(0,1/3).
+\]
+Translate to eliminate the pure cubic terms. Homogenizing
+$D^2 f/12$ gives
+\[
+ M=\begin{pmatrix}
+ x^2-a y^2+b yz+pz^2&-2a xy+b xz+c yz+qz^2\\
+ -2a xy+b xz+c yz+qz^2&y^2-a x^2+c xz+rz^2
+ \end{pmatrix}.
+\]
+For $v=(t,1)$ the conic $v^t Mv=0$ has matrix
+\[
+ T=\begin{pmatrix}Q&L\\L^t&P\end{pmatrix},\quad
+ Q=\begin{pmatrix}t^2-a&-2at\\-2at&1-at^2\end{pmatrix},\quad
+ L=\binom{bt+c/2}{bt^2/2+ct},\quad P=pt^2+2qt+r.
+\]
+Here $h(t)=\det Q=-at^4+(1-3a^2)t^2-a=\det M(t,1,0)$.
+Its zeros are $\pm\alpha,\pm1/\alpha$ with $0<\alpha<1$.
+The two negative intervals are $|t|<\alpha$ and $|t|>1/\alpha$,
+the latter including infinity. Elsewhere off the endpoints $Q$ is
+positive definite by its positive trace.
+
+\paragraph{Six saddle directions.}
+Set $R=\det T=hP-L^t\operatorname{adj}(Q)L$, a binary sextic.
+We can assume $R$ squarefree and nonzero at all four zeros of $h$.
+Indeed the endpoint evaluations below exclude just four lines in
+$(b,c)$. Choose $p$ to avoid a root at infinity, then vary $r$
+to avoid the finitely many critical values, with sign reversed, of
+the nonconstant rational function $R/h$ at $r=0$. Also $M$ may be
+assumed nowhere zero as a real matrix. Its trace at infinity is
+positive, and in the affine plane varying $(p,q,r)$ avoids a smooth
+image of the plane of three-dimensional measure zero.
+
+Use the same real surface $Y=\{(X,v):v^t M(X)v=0\}$ as in
+Theorem~\ref{split}. At a simple real root of $R$, $T$ has rank two.
+Its adjugate is a nonzero multiple of $XX^t$ for a kernel generator
+$X$, so the determinant derivative forces the angular derivative of
+the conic there to be nonzero. Thus $Y$ is smooth. Each singular conic
+gives one Morse critical point of the direction projection, affine
+since $h\ne0$, and it is a saddle exactly if $h<0$. Hence $\chi(Y)$
+is the number of extrema minus the number of saddles. As before,
+the other projection gives regularity of the determinant curve and
+$\chi(Y)$ equals twice the Euler characteristic of the closed negative
+region.
+
+The four projective components required here are unnested ovals.
+Indeed any nontrivial mod-two classes would have to occur in pairs
+by even degree, and two such curves cannot be disjoint. A line
+through an inner disk and a third disk precludes nesting by B\'ezout.
+If the exterior were positive, the four negative disks would give
+$\chi(Y)=8$, impossible with at most six critical points. Therefore
+the exterior is negative, giving $\chi(Y)=2(1-4)=-6$. All six
+roots of $R$ are real saddle directions.
+
+\paragraph{Both negative intervals are needed.}
+If all six roots $t_i$ were in the same interval, interchange the
+axes if necessary to put them in $|t|<\alpha$. Set
+$\rho=2\alpha/(1+\alpha^2)$. For either sign,
+$|\pm\alpha-t_i|/|\pm1-\alpha t_i|<\rho$ by monotonicity. Hence
+\[
+ |R(\pm\alpha)|<\rho^6\alpha^6 |R(\pm1/\alpha)|.
+\]
+Set $B=(1+3a\alpha^2)/2$. Completing the rank-one adjugate square
+at the endpoints gives
+\[
+ \begin{aligned}
+ -(1-a\alpha^2)R(\pm\alpha)&=(\pm b\alpha+cB)^2,\\
+ -(1-a\alpha^2)\alpha^6 R(\pm1/\alpha)&=(\pm c\alpha+bB)^2.
+ \end{aligned}
+\]
+Adding the two strict comparisons now gives
+$b^2\alpha^2+c^2B^2<\rho^6(c^2\alpha^2+b^2B^2)$.
+This is impossible since both $\alpha/B$ and $B/\alpha$ exceed
+$\rho$, and $0<\rho<1$. The first ratio bound follows from $3a<1$.
+For the second use $h(\alpha)=0$ to obtain
+\[
+ (1+3a\alpha^2)(1+\alpha^2)-4\alpha^2
+ =(1-3a)(1+3a\alpha^2)>0 .
+\]
+
+\paragraph{Separation.}
+Choose one saddle in each negative interval and one real line factor
+from each singular conic, possible by the indefinite quadratic part.
+The spatial direction $w$ of such a line is null for $Q(v)$ and
+lies in the closure of the opposite negative interval. Indeed
+$w^t Q(v)w=v^t Q(w)v$ in homogeneous notation, so $Q(w)$ cannot be
+positive definite. Two vectors from the closed small interval cannot
+pair to zero since for $v=(t,1)$, $w=(s,1)$ the pairing is
+\[
+ 1+s^2t^2-a(s^2+t^2+4st)>0 .
+\]
+At $a=0$ this is clear and at $a=1/3$ its triple is
+$2(1-st)^2+(1-s^2)(1-t^2)>0$. Exchange coordinates for the large
+interval.
+
+Thus the two chosen lines meet infinity in the closures of distinct
+negative intervals. Their product of linear equations has opposite
+signs on the two positive arcs at infinity. Both arcs must lie inside
+the single oval carrying all four points at infinity, because the
+exterior is negative. Its open disk consists of definite matrices and
+therefore avoids both lines. The product cannot change sign on this
+connected disk, a contradiction.
+\end{proof}
+
+\begin{theorem}\label{pairs}
+The attainable pairs of compact and unbounded component counts $(C,U)$
+for polynomials of degree exactly four are the integer pairs
+\[
+ 0\le U\le4,\qquad 0\le C\le4-\lceil U/2\rceil .
+\]
+The upper bounds include singular curves.
+\end{theorem}
+\begin{proof}
+In the normalization argument of Proposition~\ref{normalization},
+let $j$ be the number of real marks above infinity, and $i$ the
+number of circles carrying them. The pulled-back line divisor has
+degree $m$, so $j\le m$. Each open arc from a cut circle has unbounded
+image. Images may merge, so
+\[
+ U\le j,\qquad
+ C\le (m-1)(m-2)/2+1-i-\delta_\infty .
+\]
+The second inequality counts unmarked circles and the isolated
+points missed by the real normalization. Degrees one, two, three
+give at most zero, one, two compact components, respectively, including
+conjugate splittings. A reducible quartic has at most two compact
+components. A real irreducible quartic splitting over $\mathbb C$
+has at most four isolated points. For a geometrically irreducible
+quartic we have $C\le4$, and $C\le3$ when $U>0$. By
+Theorem~\ref{quartic} only $(3,3)$ remains to exclude.
+
+Equality $C=3$ with $U=3$ requires $i=1$, $\delta_\infty=0$,
+and exactly $\delta$ isolated points missed by the real normalization,
+accounting for every singularity. Thus $j=U=3$. The three marks are
+two transverse crossings and one ordinary tangency, since the fourth
+intersection multiplicity cannot come from a nonreal pair. Use the
+same interpolation at the isolated points as in
+Theorem~\ref{quartic}. At the tangency direction $v$ the top Hessian
+matrix has rank one, since a zero matrix would give a singularity.
+Let $w$ be its kernel direction. In the interpolation coordinates
+choose $L=x,y$ or $x+y$ so both $L(v)$ and $L(w)$ are nonzero.
+The Hessian of $L^3-L^4/2$ vanishes at all three interpolation points,
+while $D_w^2(-L^4/2)(v)=-6L(v)^2L(w)^2\ne0$.
+Adding a multiple of this polynomial to the perturbation therefore
+sets the first variation of the determinant at the tangency
+independently. Choose the sign opposite to its sign on either side
+of the double root at infinity. The tangency splits into two roots
+and the two simple crossings persist, so all four are simple by degree.
+The marked circle persists, carrying all four intersections, while
+each isolated point gives a compact component as before. This
+contradicts Theorem~\ref{quartic}.
+
+\paragraph{Realizing the pairs.}
+Take
+\[
+ f=x^4+sx^2y^2+cxy^2+dy^3+ex^2+jxy+gy^2 .
+\]
+The middle column below lists cuts on the $x$ axis. The binary words
+are the sign variations for the cubic discriminant on successive
+intervals, including both tails.
+\[
+\begin{array}{clcc}
+\toprule
+(s,c,d,e,j,g)&\text{cuts}&\text{variations}&(C,U)\\
+\midrule
+(-1,-2,2,1,2,2)&-8,-4,0&0101&(1,1)\\
+(-1,0,2,-2,-2,1)&-4,-1,-1/2,1/2,3/4&011011&(2,1)\\
+(-1,2,3,0,-1,-2)&-4,-1/4,-1/8,-1/16,0,2&0111111&(3,1)\\
+(1,1,2,2,0,1)&-14,-8,0,12&01010&(0,3)\\
+(1,2,2,0,1,3)&-16,-1/2,-9/64,5/32,8,12&0110110&(1,3)\\
+(1,-1,-1/25,-5,-2,0)&-32,0,1/4,3/8,1/2,1&0111111&(2,3)\\
+\bottomrule
+\end{array}
+\]
+To verify the table, expand the determinant
+\[
+ (12x^2+2e+2sy^2)(2sx^2+2cx+2g+6dy)-((4sx+2c)y+j)^2
+ =ay^3+by^2+\ell y+h .
+\]
+Here $a=12sd$ is constant. Form
+\[
+ D=b^2\ell^2-4a\ell^3-4b^3h-27a^2h^2+18ab\ell h,\qquad
+ W=27a^2h-9ab\ell+2b^3.
+\]
+The discriminant $D$ has degree ten with leading sign $s$.
+Use the interval test of Proposition~\ref{example} on $D$ and $W$.
+No cut is a zero of $D$. On every interval with one change for $D$,
+the polynomial $W$ gives zero changes and $aW>0$ by substitution.
+The exact arithmetic is reproduced by running
+\path{python3 experiments/09-quartic.py} from \path{work/2001-1/}.
+At each simple discriminant zero the difference of the double root
+and the third root is $W/[2a(b^2-3a\ell)]>0$. Thus all folds join
+the upper two sheets, with regularity as in Proposition~\ref{example}.
+The lowest sheet extends across the real line, while the other two
+give an oval for each bounded interval of $D>0$ and an unbounded
+component for each positive tail. This proves the stated counts.
+
+At infinity the determinant restricts to $12x^2(2s x^2-y^2)$.
+At $[0:1:0]$ the derivative in the homogenizing coordinate is $12sd$,
+so the double root is a smooth tangency. Adding $\eta y^4$ to $f$
+changes the determinant there to $24s\eta$. For sufficiently small
+$s\eta>0$ two marks replace the tangency on the same circle. This
+adds one to $U$ without changing $C$. For $s=-1$ and small $\eta>0$
+the sole mark disappears, giving $U=0$ and one more compact component.
+Smoothness of the compact projective curve prevents other changes.
+
+The remaining pairs $(0,0),(1,0),(0,1),(0,2)$ are realized respectively
+by
+\[
+ x^4+x^2+y^2,\quad
+ (x^2+y^2)^2/4+(x^2-y^2)/2,\quad
+ x^4+y^2,\quad x^4-x^2+y^2 .
+\]
+For the second the determinant $3(x^2+y^2)^2+2(y^2-x^2)-1$
+has exactly one simple positive radial root on each ray. The other
+three determinants are $24x^2+4$, $24x^2$, $24x^2-4$ in order.
+\end{proof}
+
+\section{Single-valued algebraic graphs}\label{algebraic}
+The last paragraph of the problem \cite[p.~138]{book} asks similar
+questions outside the polynomial case. We specify the degree and
+domain conventions because poles and vertical tangencies can affect
+the counts. We first consider global $C^2$ functions $g:\R^2\to\R$
+satisfying a nonzero polynomial equation $F(x,y,g)=0$ of total degree
+at most $d$. Such a graph need not be the whole real surface, and
+the equation can be singular along it. We count connected components
+of $\{\HH g=0\}$ as before.
+
+\begin{theorem}\label{graphs}
+For global $C^2$ graphs of equation degree at most $d$, the maximum
+compact count and maximum total count both have order $d^3$.
+We obtain at least $\tfrac43d^3-O(d^2)$ regular compact ovals
+on a graph of minimal equation degree $d$, and at most
+$\tfrac12 d(4d-4)(5d-4)$ components in total for $d\ge3$.
+\end{theorem}
+
+\subsection{Ovals with and without inflections}
+We first construct a plane curve $P=0$ of degree $d$. We need
+$d$ transverse real intersections with $x=0$, and away from that
+line at least $d^2/3-O(d)$ compact ovals without inflections and
+$d^2/6-O(d)$ other compact ovals with at least six ordinary
+inflections each. We give direct sign tests to control both kinds.
+
+Color $p=(i,j)$ red if $i-j\equiv0\pmod3$. On $i,j\ge0$,
+$i+j\le d$, use
+\[
+ h(i,j)=i^2+ij+j^2-\delta\mathbf1_{\rm red}(i,j),\qquad
+ P(x,y)=\sum (-1)^{ij}t^{h(i,j)}x^iy^j,\qquad \delta=1/10
+\]
+for small $t>0$. We use centers $p$ with $i,j,d-i-j\ge2$.
+One third up to $O(d)$ of the $d^2/2-O(d)$ centers are red,
+by counting residues on each row. The successive height differences
+along $x=0$ increase strictly. Thus each adjacent pair of terms on
+this line gives a simple real root at its own scale. Explicitly,
+substitute $y=t^{h(0,j)-h(0,j+1)}v$ and divide out the least
+power of $t$. The limit $v^j(1+v)$ has a simple root at $-1$.
+
+For each center use the quadrant of signs
+$((-1)^{j+1},(-1)^{i+1})$ and put
+\[
+ X=t^{2i+j}|x|=t^{-U},\qquad Y=t^{i+2j}|y|=t^{-V}.
+\]
+After division by the central monomial, an offset $w=(r,s)$ gives
+\[
+ (-1)^{rs+r+s}t^{c_w} X^rY^s,\quad
+ c_w=r^2+rs+s^2+\delta(\mathbf1_{\rm red}(p)-\mathbf1_{\rm red}(p+w)).
+\]
+The six neighbors $\pm(1,0),\pm(0,1),\pm(1,-1)$ have negative
+sign and $0.9\le c_w\le1.1$. Their inequalities
+$rU+sV\le c_w$ define a hexagon. Every side occurs, as seen by
+scaling the midpoints of the sides for $c_w=1$. For a nonneighbor
+$\ell=\max(|r|,|s|,|r+s|)\ge2$ we have
+$c_w\ge3\ell^2/4-0.1$ and $rU+sV\le1.1\ell$, the latter by
+maximizing over the standard hexagon of radius $1.1$.
+
+On each ray from zero take a point of the hexagon boundary and
+multiply its coordinates by $\rho\in[0.95,1.05]$. The normalized
+equation changes from positive to negative with strictly negative
+derivative in $\rho$. Indeed an active neighbor contributes at least
+$0.9|\log t|t^{0.055}$ in absolute derivative, neighbors of positive
+dot product help, and those of nonpositive dot product and the
+nonneighbors are negligible by the gaps above. This gives a regular
+oval with the positive side inward. In a common quadrant distinct
+centers differ by even coordinates, hence are nonneighbors. Their
+closed hexagons in common log coordinates are disjoint by strict
+dominance over nonneighbors. Use thinner fixed collars if needed.
+The resulting disks are compact and miss the axes.
+
+\paragraph{Red centers.}
+Here the hexagon has radius $a=1+\delta$. At $U=V=a$ set
+$\xi=t^a X,\ \eta=t^aY$. On positive compact coordinate boxes the
+normalized equation is
+\[
+ 1-\xi-\eta-t^{1-2\delta}\xi\eta+o(t^{1-2\delta})=0
+\]
+through two derivatives. The fourth term comes from $(1,1)$.
+The other neighbors have gap at least $a$, and $(1,1)$ is the
+only offset of quadratic value three with $r+s=2$. Larger
+$\ell$ are covered by the gap estimate. At the nearby zero
+$\xi=\eta\to1/2$ the second derivative along $(1,-1)$ is positive
+to first order. More precisely take the actual tangent normalized
+to approach $(1,-1)$, since the limiting function is linear.
+At the opposite corner use $\xi=t^{-a}X,\eta=t^{-a}Y$. The
+limiting equation $1-\xi^{-1}-\eta^{-1}=0$ has strictly negative
+second derivative along the tangent at $(2,2)$.
+
+Cyclically permuting $[X:Y:1]$ gives all six tests. Indeed the
+relative homogeneous exponents are $(r,s,-r-s)$, their quadratic
+value half the squared norm, and the sign is positive precisely
+when all three entries are even. The red offset condition says
+the entries agree modulo three. These rules are permutation
+invariant, and all needed offsets occur by the margin of two.
+Only terms already covered by the uniform gap may be missing.
+Projective changes preserve lines, hence whether the tangent
+locally enters the disk. The two triples of tests alternate
+on the log hexagon and thus on its radial oval, giving at least
+six inflections by continuity.
+
+\paragraph{Other centers.}
+We prove directly that these ovals have no flexes. At any given
+point permute the three coordinates to put the smallest last, so
+$X,Y\ge1$ in the new chart. This can exchange the two nonred
+colors since all relative coordinate differences agree modulo
+three up to sign. Write the normalized equation $1-F=0$ and let
+\[
+ F_0=a+b+c+e,\qquad
+ a=t^uX,\quad b=t^vY,\quad c=t^v X/Y,\quad e=t^uY/X,
+ \qquad \{u,v\}=\{1,0.9\}.
+\]
+These are four neighbors. The others are $t^v/X,t^u/Y$.
+All neighbor magnitudes are bounded by two since all have the
+same sign and all nonneighbors are negligible. In particular
+$\max(a,b,c,e)\ge1/8$. With
+$J_F=(\nabla F)^t\operatorname{adj}(D^2 F)\nabla F$, put
+$m=a+c-e,\ n=b-c+e$. Direct differentiation gives
+\[
+ J_0:=X^2Y^2 J_{F_0}=2en^2+2(c+e)mn+2cm^2
+       =2(a+b)\big(ca+eb+(c-e)^2\big).
+\]
+Each omitted term changes the scaled gradient and Hessian by at
+most a constant times its size, multiplying after differentiation
+by each corresponding coordinate. All scaled entries are bounded.
+Thus it suffices to bound each omitted term by $o(J_0)$.
+
+The three offsets $(1,1),(2,-1),(-1,2)$ have magnitudes
+$t^{1.1}$ times $ab,ac,be$, respectively. The other nine offsets
+of $\ell=2$ are $O(t^{1.9})$ by $1\le X,Y\le2/t$.
+For $\ell\ge3$ use $3\ell^2/4-0.1-\ell>1.9$.
+If $c$ or $e$ is at least $1/8$, the other tends to zero since
+$ce=t^{1.9}$. As $a\ge t^{0.1}c,\ b\ge t^{0.1}e$,
+$J_0\gg t^{0.1}$ and all errors are negligible.
+Otherwise take $a\ge1/8$ by symmetry. Then
+\[
+ J_0\gg ca+eb,\qquad ca=a^2t^{v-u}/Y\gg t^{2v-u}\ge t^{1.1},
+ \qquad ca+eb\ge2t^{0.95}\sqrt{ab}.
+\]
+These bounds handle all nonneighbors and $t^v/X=t^{1.9}/a$.
+Finally $(t^u/Y)/(ca)=t^{2u-v}/a^2=O(t^{0.8})$.
+Thus the scaled tangent test never vanishes.
+
+\paragraph{Generic choices.}
+A small generic perturbation preserves all the strict tests and
+makes every real flex ordinary. An order-four contact at a fixed
+point on a fixed line imposes four independent conditions, while
+such flags vary in dimension three. Smoothness over the complex
+numbers can also be imposed by avoiding the discriminant. We can
+ensure no flex on the line of $d$ intersections by moving it
+slightly. Also require $\HH P<0$ at every real flex in the chart.
+Indeed, writing $P^h$ for the homogenization, take a representative
+$p$ of a flex and independent tangent lift $w$. The covector
+$D^2P^h(p)[w,\cdot]$ vanishes on $p,w$ by Euler and the flex
+condition. Thus it is $\mu\,dP^h(p)$ for some $\mu$.
+Changing the line at infinity to $\ell=0$ replaces $w$ by
+$w-\ell(w)p/\ell(p)$, with new multiplier
+$\mu-(d-1)\ell(w)/\ell(p)$ before rescaling $p$. Its vanishing
+excludes just one hyperplane of choices per flex. Nonvanishing
+gives the required negative determinant since the tangent-tangent
+entry vanishes. Keep both lines off all selected disks and the
+infinity line transverse over the complex numbers. Use affine
+coordinates restoring the other line to $x=0$.
+
+\subsection{Lifting the plane curves}
+Take $m$ the largest odd integer at most $d$ and $b=m-2$.
+Use the same plane construction in degree $b$, now sending its
+line with $b$ intersections to infinity. The resulting polynomial
+$R(X,z)$ has $b^2/2-O(b)$ compact regular ovals and $b$ distinct
+real points at infinity. Make it monic in $z$ by choosing the
+vertical direction off the curve and rescaling. For large $|X|$
+it has $b$ real simple roots in $z$, by substituting $z=Xv$.
+
+Put $Q(x,z)=R(x/\delta,z)$ for a new small $\delta>0$.
+Its selected ovals now lie over a narrow strip around $x=0$
+where $P=0$ has $d$ regular graphs and $J_P\ne0$ on them.
+Elsewhere over all the selected disks of $P$ the polynomial
+$Q$ has $b$ simple real roots in $z$. This is possible by compact
+separation before shrinking $\delta$. Choose $T(x,z)$ of degree
+$m$ by integrating
+\[
+ T_z(x,z)=\int_0^z Q(x,u)\,du+A(1+x^2)^{(b+1)/2}+B .
+\]
+For sufficiently large $A$ and any $B\ge0$, $T_z>0$ everywhere.
+Indeed dividing by $(1+x^2)^{(b+1)/2}$ and using
+$z/\sqrt{1+x^2}$ gives a polynomial of even degree with fixed
+positive leading coefficient and uniformly bounded lower ones.
+For small $\epsilon>0$ the equation
+\[
+ F=P(x,y)-\epsilon T(x,z)=0
+\]
+defines a global smooth graph $z=g(x,y)$ since $T$ is strictly
+increasing onto $\R$ in $z$.
+
+Its minimal equation degree is $d$. In fact the projective
+homogenization has no complex singularity at infinity. For $m=d-1$
+the two binary derivatives of the top part of $P$ would force
+$x=y=0$, where the homogenizing derivative is nonzero. For $m=d$
+the pure $y^d,z^d$ coefficients exclude singularities at $x=0$.
+At $x=1$ the top parts of $P,T$ are univariate polynomials in $y,z$
+with finitely many critical values, none zero for the former.
+Thus equality of critical values after the factor $\epsilon$ is
+excluded for small $\epsilon>0$. Any factorization would have
+an intersection at infinity by B\'ezout and hence a singularity.
+The resultant in $z$ now rules out any lower-degree equation on
+the graph.
+
+\paragraph{The limiting determinant.}
+Use coordinates $(s,w)$ near the selected pieces of $P=0$,
+with $s$ a curve parameter and $w=P$, by flowing along
+$\nabla P/|\nabla P|^2$. For bounded $z$ on a compact range
+containing all selected pieces and root graphs with room to spare,
+solve $w=\epsilon T(x(s,w),z)$ smoothly near $w=0$. This gives
+coordinates $(s,z)$ on the deformed surface, including at
+$\epsilon=0$. Write $a=\nabla_{x,y}F$, $e=(-a_y,a_x)$ where
+$a_x,a_y$ denote its two entries, and $n=a/|a|^2$.
+In the tangent basis $(e,0),(\epsilon T_z n,1)$ the restriction
+of $D^2F$ has the form
+\[
+ \begin{pmatrix}U&\epsilon W\\\epsilon W&-\epsilon V\end{pmatrix},
+ \qquad
+ (U,V,W)|_{\epsilon=0}
+ =(J_P,Q,T_z e^t D^2P\,n-e_x T_{xz}).
+\]
+For positive $\epsilon$ this restriction is congruent to
+$-F_zD^2g$ by implicit differentiation. Hence regular zeros of
+$-UV-\epsilon W^2$ give regular Hessian zeros. At the finitely
+many flex and root intersections $e^tD^2P\,n\ne0$ since
+$\HH P<0$. Vary $B$ to make the limiting $W$ nonzero at all
+such intersections, each excluding just one value.
+
+\paragraph{Counting.}
+In the strip take $s=x$ on each of the $d$ graphs. Each selected
+oval of $Q$ then gives a regular circle since $J_P\ne0$.
+Above each uninflected selected oval of $P$, the $b$ ordered roots
+of $Q$ give $b$ disjoint regular circles. All these circles persist
+for small $\epsilon$ by the implicit function theorem and compactness.
+
+On each remaining selected oval take the consecutive arcs between
+its flexes. The limiting $J_P$ vanishes simply at each flex, since
+in local graph coordinates $y=h(x)$ one has $J_P=-P_y^3 h''$ there
+along the curve. Each arc and each consecutive pair of root graphs
+of $Q$ bound a curvilinear rectangle. In at least
+$\lfloor(b-1)/2\rfloor$ rectangles per arc, $-UV$ is positive
+inside at the limit by alternation. Each gives one regular oval.
+Indeed on the sides away from corners the normal derivative is
+nonzero and the zero arcs persist uniquely. Near each corner $U,V$
+are coordinates by the two simple zeros in independent directions.
+The equation becomes the ordinary hyperbola
+$(U/W^2)V=-\epsilon$ in the coordinates $U/W^2,V$. Thus the
+two side arcs join inside the chosen sign quadrant, with a separate
+join for the diagonally opposite quadrant. This can be seen on
+small coordinate squares whose boundaries meet the limiting branches
+transversely. No side is used twice by sign alternation. The circles
+are disjoint and regular, so each is an entire component. Projection
+to the plane preserves them since the equation defines a smooth graph.
+
+The resulting sum is at least
+\[
+ d\big(b^2/2-O(b)\big)
+ +b\big(d^2/3-O(d)\big)
+ +\lfloor(b-1)/2\rfloor\big(d^2-O(d)\big)
+ =\tfrac43 d^3-O(d^2).
+\]
+The choices of small parameters are made separately for each degree.
+
+\subsection{An upper bound allowing singular equations}
+Remove repeated factors and factors independent of $z$ from $F$.
+The equation persists by continuity from the dense complement of
+the latter factors. Then $\operatorname{Res}_z(F,F_z)$ is nonzero.
+For the bordered determinant
+\[
+ B=\det\begin{pmatrix}D^2F&\nabla F\\(\nabla F)^t&0\end{pmatrix}
+\]
+in three variables, $\deg B\le4d-6$. On the graph
+\[
+ B=-F_z^4\HH g,\qquad \nabla F=F_z(-g_x,-g_y,1).
+\]
+Indeed use the two graph tangent vectors followed by the vertical
+unit vector as a determinant-one change of basis. The tangent block
+is $-F_zD^2g$ and the two tangent border entries vanish.
+
+Unless $\HH g\equiv0$, choose representatives of any finite
+collection of distinct zero components and a point of nonzero value,
+all inside a closed disk. The representatives can be separated by
+relatively open neighborhoods in the disk with disjoint closures and zero-free
+relative boundaries, avoiding a neighborhood of the chosen nonzero
+point. To see this, partition the compact zero set in the disk by
+finite chains in it with step length less than $1/j$. The classes
+are finitely many compact sets at pairwise distance at least $1/j$.
+The nested classes of any one point have connected intersection.
+Indeed a separation would yield disjoint neighborhoods a positive
+distance apart, both meeting and together covering each sufficiently
+late class, contradicting the chain property. Thus a single $j$
+separates the representatives. Slightly thicken the resulting classes.
+
+For all sufficiently small $\epsilon>0$, both levels $\HH g=\pm
+\epsilon$ avoid the relative boundaries. Each selected neighborhood
+contains an interior witness on one of the levels with $F_z\ne0$.
+Follow a segment from its representative to a point near the chosen
+nonzero point where the resultant is nonzero. Before first exit,
+immediately after the last zero of $\HH g$, there is an interval
+free of zeros of both $\HH g$ and the resultant, since the segment
+has only finitely many resultant zeros. Continuity gives all
+sufficiently small levels of the appropriate sign.
+
+Use Sard's theorem to choose a sequence of positive numbers tending
+to zero for which both signed levels are regular values of
+$-B/F_z^4$ on $F=0$, $F_z\ne0$. This map is smooth there even
+for a $C^2$ graph. Shrink the disk slightly while retaining the
+witness segments. By Sard applied to squared distance we can use
+one radius $R$ for which the cylinder over the circle is transverse
+to all these countably many level curves on the indicated locus.
+Take the disk centered at zero.
+
+Write $u$ for a signed level in this sequence and put
+\[
+ P_u=B+uF_z^4,\qquad e=4d-4\ge\deg P_u,\qquad
+ J_u=(\nabla F\times\nabla P_u)\cdot v,\qquad
+ M_u=(x^2+y^2-R^2)J_u.
+\]
+Retain the irreducible complex curves of $F=P_u=0$ meeting the
+real affine part with $F_z\ne0$. There the gradients are independent.
+Each curve is real by uniqueness at a smooth real point.
+Choose a linear form with gradient $v$ nonconstant on each retained
+curve at every level, excluding countably many proper subspaces.
+Thus $J_u$ is generically nonzero on each curve.
+
+\paragraph{Two zeros per witness.}
+On the disjoint projective normalizations take the connected
+piece through a witness on the graph over the smaller open disk
+with $F_z\ne0$. This is a circle or an open arc by the implicit
+function theorem. Its closure maps into the compact graph above
+the closure of its assigned neighborhood, since separating
+boundaries avoid these levels. A limit inside the disk with
+$F_z\ne0$ remains in the indicated open set by transversality
+and continuity. On a circle the two extrema give two distinct
+zeros of $J_u$. At an arc end with $F_z\ne0$ the cylinder
+factor vanishes, and transversality permits only one inside
+end there. At any other end $\nabla F=0$ by the graph identity
+and $\nabla P_u=0$ since each term of $B$ has two gradient
+factors. Thus $J_u$ vanishes to order at least two on this
+branch, covering even coincident ends.
+
+Consequently the complex system
+\[
+ F=P_u=M_u+\delta=0,\qquad F_z\ne0
+\]
+has at least two solutions tending to the assigned compact set
+as $\delta\to0$. Indeed $M_u$ is not identically zero on the
+curve. Each zero of order $q$ on the normalization becomes
+$q$ distinct points locally, by absorbing a holomorphic unit
+into the parameter. They miss $F_z=0$ and exceptional points of
+the normalization since these are isolated on that branch.
+
+\paragraph{A common limit for both signs.}
+Over the algebraic closure of $\mathbb C(u,\delta)$ the system
+has only simple isolated points. At a solution $X$, pair the
+three gradients with the columns $\partial_u X,\partial_\delta X$.
+Parameter derivatives extend by differentiating minimal polynomials
+in characteristic zero. The three rows obtained are
+$(0,0),(-F_z^4,0),(-\partial_u M_u,-1)$, the last partial taken
+at fixed spatial argument. Since $\nabla F\ne0$ the gradients
+are independent. Thus by B\'ezout the number $N$ is at most
+$de(d+e)$ since $\deg M_u\le d+e$. One may first divide out
+common surface factors from the first two equations and ignore
+curve components contained in the third, since neither can meet
+a transverse point.
+
+To see that the signs have a shared budget, adjoin $wF_z=1$
+and take a monomial basis of the finite quotient algebra over
+$\mathbb C(u,\delta)$. It stays a basis after inverting a single
+nonzero polynomial in the parameters. Indeed clear denominators
+in expressions for $1$ and each variable times each basis element,
+including the ideal membership identities. This proves spanning,
+and independence over the localized ring follows from independence
+over its fraction field. Specialization away from the excluded
+polynomial therefore preserves a free basis of size $N$.
+
+Take the determinant of multiplication by $L_0+L_1x+L_2y+L_3z$.
+This is a homogeneous form of degree $N$ in the $L_i$ with
+rational parameter coefficients. At allowed specializations it
+is a product of linear factors representing the solution points,
+by triangularizing the commuting multiplication matrices.
+Every point occurs since evaluation there is a joint eigenvector
+of the dual operators. Clear denominators and divide out the common
+power of $\delta$ before putting $\delta=0$. The resulting coefficient
+vector is nonzero except at finitely many $u$. Discard these and the
+finitely many levels where the excluded polynomial vanishes identically
+in $\delta$. Now divide out the common power of $u$ and set $u=0$.
+The same projective coefficient vector results from either sign.
+
+These successive limits of products determine successive limits
+of multisets of projective points, by compactness and uniqueness
+of factorization up to order and scaling. At each retained level
+at least two points counted with multiplicity land in the compact
+set assigned to each witness of that sign as $\delta\to0$.
+This persists in the common limit as $u\to0$ along its assigned
+sign. Since the compact sets are pairwise disjoint, twice the
+number of representatives is at most $N$. This proves
+Theorem~\ref{graphs}.
+\hfill$\square$
+
+\subsection{Rational functions and odd roots}
+\begin{proposition}\label{subclasses}
+For $g=P/Q$ with $\deg P,\deg Q\le d$, $Q\not\equiv0$, or
+$g=P^{1/m}$ with $\deg P\le d$ and $m$ odd, first require a global
+$C^2$ function, including at all denominator zeros. Both maximum
+counts are at least $2d^2-O(d^{5/4})$. The upper bounds for total
+counts are respectively $(25/2)d^2+O(d)$ and $(9/2)d^2+O(d)$.
+These orders hold also with the additional restriction of total
+equation degree at most $d$ (taking $m\le d$).
+\end{proposition}
+\begin{proof}
+For $U=Q\nabla P-P\nabla Q$ differentiation off $Q=0$ gives
+\[
+ Q^3D^2g=Q(QD^2P-PD^2Q)-U(\nabla Q)^t-(\nabla Q)U^t .
+\]
+Modulo $Q$ the right side is $2P\nabla Q(\nabla Q)^t$, so
+its determinant is divisible by $Q$. Consequently $Q^5\HH g=A$
+with $\deg A\le2\deg P+3\deg Q-4\le5d-4$ by taking the determinant
+and dividing by $Q$. In the odd-root case off $P=0$ one has
+\[
+ m^2P^{3-2/m}\HH g=A=P\HH P-(1-1/m)J_P,\qquad
+ \deg A\le3d-4 ,
+\]
+where powers use real odd roots.
+
+Identically zero $P$ or $A$ gives just the entire plane. Otherwise
+on the dense complement of all factors, write $|\HH g|$ as a
+positive constant times a product of absolute values of irreducible
+real polynomials raised to nonzero rational powers, combining common
+factors. Let $N,D$ be the squarefree products of the factors with
+positive and negative exponents respectively. Then $\deg N\le\deg A$.
+All real zeros of $D$ lie on $N=0$ by continuity, since otherwise
+$|\HH g|$ would diverge nearby. They are finitely many by B\'ezout.
+Off these points the zeros are exactly those of $N$, and every
+nonisolated real point of $N=0$ remains a zero by continuity.
+Deleting isolated singleton components cannot increase the count.
+Apply Proposition~\ref{normalization} to each factor of $N$.
+
+For the lower bound take the largest even $r\le d$ and use
+Theorem~\ref{bands} in degree $r-2$. Add a sufficiently small positive
+multiple of $(x^2+y^2)^{r/2}$, retaining the selected regular ovals.
+The resulting polynomial $p$ is bounded below. As $\epsilon\to0^+$,
+\[
+ \frac{p}{1+\epsilon(x^2+y^2)}\longrightarrow p,\qquad
+ \frac{m}{\epsilon}\big((1+\epsilon p)^{1/m}-1\big)
+ \longrightarrow p
+\]
+smoothly on compact sets for each $d,m$. Both denominator and
+radicand are positive globally for sufficiently small $\epsilon$.
+Rescaling and translating the dependent variable preserves Hessian
+zeros. Thus the ovals persist, with the required degree bounds.
+\end{proof}
+
+\paragraph{Other natural domains.}
+The order $d^2$ persists if rational graphs are taken only on $Q\ne0$
+or if odd-root graphs are taken on the regular locus of the implicit
+equation $z^m=P$. In the latter case projection is a homeomorphism
+onto the plane with $P=P_x=P_y=0$ removed for $m\ge3$. At a regular
+implicit point parabolicity is $B=0$ by using two tangent vectors
+and a normal in the bordered determinant. For $m\ge3$ that determinant
+on the graph equals $-m^2z^{m-2}A$ by the odd-root formula and
+continuity, so the plane equation there is $PA=0$. For $m=1$
+use the polynomial case. This convention includes regular vertical
+tangencies.
+
+In each case the plane set has the form $C=0$, $E\ne0$ with degrees
+$O(d)$, using $E=P^2+P_x^2+P_y^2$ in the odd-root case. For nonzero
+$C,E$ discard common factors from the squarefree support of $C$.
+On each remaining irreducible curve, use the normalization count of
+Proposition~\ref{normalization}, cutting additionally at points above
+$E=0$. By B\'ezout this adds at most $\deg C\deg E$ cuts in all.
+If $C\equiv0$ and $E$ has real zeros but is nonconstant, each of any
+finite collection of components of $E\ne0$ meets one of $E=\pm\eta$
+for all sufficiently small $\eta>0$, by a segment to a first zero.
+Apply the same plane count to these two levels. The empty and
+whole-plane cases are immediate. This proves the asserted orders,
+without allowing arbitrary restrictions of the domain.
+
+\section{Verification and remaining questions}
+This draft combines mathematical arguments and code generated during
+the repository's research session. Theorem~\ref{bands} combines
+the sign arguments of
+\path{attempts/06-asymptotic.md} and \path{attempts/07-asymptotic.md}
+with the ordered heights of \path{attempts/07-placing.md}.
+The intermediate degree-band construction in
+\path{attempts/00-bands.md} suggested the equal-weight test used here.
+The line factor construction of \path{attempts/07-triple.md}
+led to the quintic in Theorem~\ref{ten}. Here we use a different
+leading product and fix both perturbation parameters.
+Run \path{python3 experiments/06-ten.py} for the integer projection
+proof. A shorter alternative in \path{proofs/00-ten.md} uses
+signs on rectangle boundaries and a Sturm count of the critical
+heights. Run \path{python3 experiments/00-ten.py} for that check.
+An independent count by Bernstein subdivision with
+\path{python3 experiments/09-ten.py} gives 1825 splits, 971 empty
+leaves and 859 leaves containing single arcs, with the same ten
+unnested ovals. All three commands run from \path{work/2001-1}.
+The numerical search in
+\path{attempts/08-even.md} led to Proposition~\ref{example}.
+The projection certificate was checked again with the fixed intervals
+above and independently by the subdivision method documented in
+\path{proofs/09-certify.md}. The search itself supplies no upper bound.
+The odd integer example and deformation argument come from
+\path{attempts/08-nine.md}. The polynomial identities and modular
+matrices were recomputed independently.
+The construction of Proposition~\ref{twelve} is due to the patchworking
+strand, \path{attempts/07-twelve.md}. Its rational verification uses
+the independent projection calculation in
+\path{experiments/09-twelve.py}. The bound at infinity and the
+all-degree construction follow \path{attempts/07-affine-bound.md}
+and \path{attempts/07-general-degree.md}. The determinant
+and minor calculations were checked independently by integer arithmetic.
+The cases with indefinite and repeated quadratic
+terms are detailed in \path{attempts/10-indefinite-center.md}.
+Theorem~\ref{split} combines the directional cubic and surface arguments
+of \path{attempts/10-directional-cubics.md} and
+\path{attempts/10-fibration.md} with a direct elimination of degree
+sixteen. Theorem~\ref{nonremovable} uses the direction count from
+the latter argument, the factor at infinity in
+\path{attempts/10-infinity.md}, and the singular-family analysis in
+\path{attempts/06-nonremovable.md}. Internal reviews of the earlier
+draft are recorded in \path{proofs/09-audit.md} and
+\path{proofs/19-independent.md}. The twelve-component example and the small-quartic theorem have separate
+checks in this working group. The quartic total bound is due to the
+argument in \path{attempts/07-quartic.md}, with conic and separation
+checks in \path{proofs/10-independent.md}. The two-count classification
+comes from \path{proofs/09-quartic.md}. Its interval data were also
+verified by independent interpolation from rational samples. Theorem~\ref{graphs}
+combines the narrow strip and rectangle constructions in
+\path{attempts/07-algebraic.md} with the colored plane curves of
+\path{attempts/10-flexes.md}, the curvature estimates of
+\path{attempts/06-colors.md}, and the polar count of
+\path{attempts/06-algebraic.md} with the two-sign specialization
+of \path{attempts/07-algebraic.md}. The polar count note also gives the
+global rational and odd-root arguments.
+Appendix~\ref{reflect} gives the commands for its two finite checks.
+Independent reviews of the appendix are in
+\path{proofs/03-reflection.md} and \path{proofs/14-reflection.md}.
+Appendix~\ref{angular} develops the tests from
+\path{attempts/10-wronskian.md} and \path{attempts/10-c4.md}.
+These are candidate results,
+without a claim of priority or external peer review.
+
+The first unresolved step is to decide whether a quintic can
+attain eleven compact components. Theorem~\ref{nonremovable}
+gives no explicit value for $\epsilon$ and does not control large
+quartic terms after normalization or uniformity as the leading form
+acquires repeated factors. For degree five, the bounds here are ten through eleven
+for compact components (also for regular ovals), and twelve through fourteen for all affine
+components. Neither maximum nor the full range of arrangements is
+determined here. The estimates for other algebraic graphs leave
+the optimal leading constants and exact maxima unresolved.
+
+\appendix
+\section{A reflection of the potential}\label{reflect}
+The restrictions here concern the potential itself. A reflection
+of the determinant curve alone would not provide all the derivative
+identities used below.
+
+\begin{theorem}\label{symmetry}
+Suppose that after a real invertible affine change of coordinates
+and subtraction of an affine function a quintic is even in $y$.
+Its affine Hessian zero set has at most ten compact components
+and at most thirteen components in total, isolated points included.
+Thirteen cannot arise from four transverse real infinity points on
+two projective components exchanged by the reflection.
+\end{theorem}
+These estimates leave gaps of one above the respective symmetric
+examples in the article. We treat three putative configurations together.
+The proof uses the classification of smooth real sextics,
+Fiedler's theorem on symmetric curves, and two finite integer
+certificates. The calculations in this appendix combine the
+mirror restrictions of reviewer 09, the singular transfer and
+large coefficient test of reviewer 10, and the local estimates
+and octic test of reviewer 06.
+
+\subsection{Reduction to three projective configurations}
+Write $M=D^2 f$ with entries homogenized to cubics and $H=\det M$.
+For a geometrically irreducible sextic the normalization has
+genus $10-\sum\delta_P$, with $\delta_P$ the complex local
+normalization defects. It has at most $11-\sum\delta_P$ real
+circles, by capping the quotient by conjugation. Each real point
+missed by these circles costs at least one unit of defect since
+its branches occur in conjugate pairs. Equality of the projective
+real count with eleven therefore requires that every singularity
+be an isolated ordinary real node with conjugate tangents. Indeed
+defect one with at least two branches requires smooth branches of
+intersection multiplicity one, by the local normalization sequence
+for their union. These points have definite quadratic terms.
+A compact affine component is also a projective component, by
+finiteness of the affine components and closedness in the affine
+chart.
+
+For completeness, cutting the normalization over $j$ real points
+at infinity adds at most $\max(0,j+\delta_\infty-1)$ components,
+since each fiber has at most $1+\delta_P$ points by independent
+branch residues. Only defects away from infinity can return extra
+affine points. Thus the affine count is at most $11+\max(0,j-1)$.
+The same proof replaces 11 by $(m-1)(m-2)/2+1$ in degree $m$.
+A real irreducible factor splitting over $\mathbb C$ gives at most
+$m^2/4$ real points by B\'ezout. Adding over factors excludes
+degree below six and reducible or nonreduced sextics for both
+eleven compact and thirteen total. In degree six we verify $j\le4$ directly below.
+
+For an even potential the leading quintic is
+$a x^5+b x^3y^2+cxy^4$. Its Hessian in $t=y^2/x^2$, divided by $x^6$, is
+\[
+ 40ab+(240ac-24b^2)t+24bc\,t^2-16c^2t^3 .
+\]
+If $abc=0$ there are at most three real directions, counting
+vertical infinity once when appropriate. Otherwise a negative
+horizontal determinant requires $ab<0$. In that case one can
+normalize $c=1/4$, $b=s/2$, $a=-sk/20$ with $s=\pm1$ and $k>0$
+by multiplying $f$ by a constant and rescaling the variables.
+The leading determinant becomes
+\[
+ -k-(3sk+6)t+3s t^2-t^3 .
+\]
+For $s=1$ it is strictly negative on $t\ge0$. For $s=-1$
+it is $-(t-1)^2(t+5)+(k-5)(3t-1)$, negative for
+$0<k<5$ (on $0\le t\le 1/3$ compare with $k=0$),
+with two simple positive zeros for $k>5$.
+If instead $ab>0$, two or more distinct positive roots require
+three positive roots with multiplicities. This forces $bc>0$
+by their sum. Normalize $c=1/4,b=1/2,a=k/20$ for $k>0$.
+The resulting cubic is $k+(3k-6)t+3t^2-t^3$.
+Three positive roots require $k<2$, but the discriminant
+$108(k-1)^2(k-5)$ then rules them out unless $k=1$,
+when there is just one triple root. In particular $j=4$
+always means four simple marks with $s=-1,k>5$.
+
+It suffices now to exclude eleven projective real components
+in each of the following cases.
+\begin{enumerate}
+\item No real point lies at infinity.
+\item Four real marks lie on a single component.
+\item Four real marks lie on two components exchanged by reflection.
+\end{enumerate}
+Indeed eleven compact components require the first case. Fourteen
+affine components require the second, since all four marks are
+smooth and cutting circles increases the count by four minus
+the number of marked circles. The last assertion of the theorem
+likewise requires the third. In the first case the leading determinant
+is strictly negative, since the odd matrix changes sign at antipodes
+and cannot be everywhere definite.
+
+After translating $x$ to depress the cubic $q$, use the form
+\[
+ f=p(x)+q(x)y^2/2+(3x+b)y^4/12,\quad
+ P=p'',\quad q=sQ,\quad Q=x^3-\delta x+d,\quad R=s(3x+b),
+\]
+reusing $b$ for the new parameter. Here $P$ has leading coefficient
+$-sk$. From now on $t=y^2$. With $L=sP$, $w=Q'$ and $D=w^2-3xQ$,
+\[
+ H=(L+3xt)(Q+Rt)-t(w+st)^2=A+Bt+Ct^2-t^3,\quad
+ A=LQ,\quad B=LR-D,\quad C=3xR-2s w .
+\]
+
+\subsection{A preliminary smoothing and two real structures}
+
+We may first smooth any nodes in the space of symmetric cubic
+matrices whose diagonals are even in $y$ and whose other entry is
+odd. Indeed the nodes impose independent conditions on ternary
+cubics. To see this, no line contains four and no conic seven
+by B\'ezout. At ten points injectivity, hence surjectivity,
+follows in the same way. At nine points any two nonzero cubics
+through them have proportional restrictions on the normalization,
+since the common divisor there already has degree eighteen.
+Their quotient is constant, so the cubics are proportional.
+For a minimal dependence on $n\le8$ points use the nonzero
+dependence weights as a diagonal bilinear form. The evaluations
+of lines and of conics must then be orthogonal, by taking products.
+For $n\le5$ conics interpolate arbitrary values, since to separate
+one point we can pair the others on lines avoiding it (at most
+two others lie on each line through it). For $6\le n\le8$ the
+line rank is three and the conic rank is at least five, or six
+for $n\ge7$. In each case the sum exceeds $n$.
+
+Prescribe perturbations at the nodes to give the determinant
+sign opposite to its surroundings. At rank one use the adjugate
+differential, at rank zero the determinant of the perturbation
+itself. On the axis diagonal prescriptions suffice. Prescribe
+reflected values in pairs, interpolate, then average equivariantly
+with diagonal conjugator $\operatorname{diag}(1,-1)$. For a small
+positive perturbation the unique determinant critical point near
+each node continues by nonsingularity of its Hessian, also over
+$\mathbb C$. Its value has the required strict sign since even the
+old point does. This gives a small oval and no complex singularity
+there. Elsewhere use compactness and smoothness. The distribution
+of the simple infinity marks persists.
+
+The other real structure, called the mirror, has equation $K=H(x,-y^2)=0$. Here and in the next paragraphs
+$H$ can also denote the perturbed determinant. Its mirror matrix
+has entries $M_{11}(x,iy),iM_{12}(x,iy),-M_{22}(x,iy)$,
+with determinant $-K$. The mirror has just two distinct real
+points at infinity. Indeed its limiting infinity polynomial is
+\[
+ u^3+3su^2+(3sk+6)u-k,\qquad u=(y/x)^2 .
+\]
+For $s=1$ use monotonicity on $u>0$, and for $s=-1,k>5$
+use Descartes' rule. For $s=-1,k<5$ its discriminant is
+$108(k-1)^2(k-5)$. At $k=1$ there is a triple root at one,
+with matrix of rank one. A generic parity-preserving perturbation
+direction has nonzero determinant differential there, compatible
+with the open node conditions above. Scaling the displacement by
+the cube root of the perturbation parameter gives one real root
+and a nonreal pair. In the smooth case we may perturb the potential
+slightly to avoid this exception.
+
+The following two classical facts are the topological inputs.
+A smooth projective real sextic with eleven ovals has a unique
+oval containing other ovals, called the host below, and it contains
+one, five or nine of them \cite[p.~2, below Table~1]{sextic}.
+The mirror of a smooth symmetric sextic with eleven ovals has
+three nested ovals by Fiedler's theorem
+\cite[Theorem~1.4, p.~17]{mirror}.
+
+The original exterior has negative determinant, since a definite
+odd matrix cannot change to its negative along the lift of an
+exterior noncontractible loop. The center $[0:1:0]$ and horizontal
+infinity $[1:0:0]$ are exterior. Indeed in all three cases infinity
+meets only outer ovals, since a projective line cannot lie in
+a disk, and two exchanged ovals cannot be nested. Both points
+have negative determinant. Each invariant oval meets the axis
+twice. Its disk contains a fixed point by Brouwer's theorem,
+necessarily on the axis, and the crossing action on the boundary
+is an orientation reversing involution of the circle. The crossings
+are transverse by parity and smoothness. The host and at least one
+inside oval are invariant. Parity and degree thus force three
+invariant ovals, with six distinct axis marks $x_1<\dots<x_6$.
+There are four exchanged pairs.
+
+In the mirror each nested oval meets the axis twice, since the six
+marks exhaust the intersections by degree and each invariant oval
+has at most two fixed points. Its disk cannot also contain the center, since the two
+lifts of the reflection to the sphere respectively fix lifts
+of the axis and of the center, whereas a disk lifts to two
+disjoint copies. The center thus lies in the mirror exterior,
+where $K>0$. Horizontal infinity has $K<0$ and cannot lie
+in the innermost disk by the infinity count. Therefore it is
+between the outer and middle ovals. Replacing $f$ by $-f(-x,y)$
+if necessary puts the innermost interval at $(x_2,x_3)$, with
+the middle and outer pairs $(1,4),(5,6)$, the latter through
+infinity. Every vertical in that gap cuts all three mirror ovals
+twice. Thus the cubic in $t$ has three negative roots there.
+The vertical misses all original disks and $C\le0$ on the closed
+gap in the limit. The original axis pairs are consequently
+$(1,2),(3,6),(4,5)$, the second being the host, since none of
+their axis intervals crosses infinity.
+
+\subsection{Ordering and the sign of the host}
+
+Call an axis mark a $P$ or $q$ mark according to its vanishing
+diagonal. The host disk with all closed interior disks removed
+has a constant definite sign on a continuous lift to the sphere.
+Hence the signs on $(x_3,x_4)$ and $(x_5,x_6)$ agree in the affine
+chart by lifting along the intervening axis, even across an inner
+disk. Marks 4 and 5 have the same label. Similarly the mirror
+ring between the outer and middle ovals has constant definite
+sign on its lift. On $(-\infty,x_1)$ and $(x_4,x_5)$ this sign
+is $s$, using the axis segment in the mirror outer disk and the
+diagonals $P,-q$. The first four marks thus include two of each
+label, and 5 and 6 have opposite labels.
+
+Keep the discrete data fixed along a sequence tending back to the
+Hessian, retaining the notation $x_i$ for limiting positions. Only
+$x_1=x_2$ or $x_4=x_5$ is possible. Indeed every collision is
+a node and accounts for a shrinking oval, and the host cannot
+shrink. Thus $P,q$ each have three real roots, denoted $p_i,q_i$
+in increasing order with repetitions, and neither has a triple
+root. Rescale both variables so $\delta=1$. For $Q\ne0$ we have
+$D>0$ by logarithmic differentiation, since
+$w^2-QQ''>0$ and $D=(w^2+(w^2-QQ''))/2$.
+
+The strict vertical tests below persist at the limit. Above any
+axis point strictly inside the surviving host disk, follow a vertical
+ray until its first exit. This occurs at finite height since the
+center is exterior. Just before exit it is in the definite shell
+with the same affine sign as on the two axis intervals, since the
+path in the disk stays in the affine chart, and the interior disks
+and nodes are separate from the boundary. For the mirror, above
+$[x_1,x_4]$ strictly before $x_5$, a vertical similarly crosses the
+definite ring before leaving the outer disk. To see this at a
+singular limit, the outer boundary stays away from these axis points,
+and one can take a point just inside its first exit along the ray.
+The exit is off-axis and regular, since any real singularity of the
+mirror comes from an axis node. Thus the outer and middle boundaries
+stay separate near it. Equivalently follow the first exits on the
+smoothings and take a converging subsequence. The limits are away
+from the axis and center, and two distinct boundaries cannot converge
+to the same smooth point. The limiting interval of the ring
+retains its strict sign by regularity.
+
+Suppose 4 and 5 have label $P$. The second $q$ root $v$ is at
+slot 2 or 3. Hence $C(v)\le0$. The host sign is $-s$ because one
+$P$ root precedes slot 4. The first diagonal $P+3sxt$ must have
+this sign somewhere above $x_4$, so $-1/\sqrt3\le v<x_4<0$.
+Here $Q(x_4)\ne0$. At $x_4$ the determinant is
+$t(-D+Ct-t^2)$ and is positive somewhere at $t>0$.
+Thus $C(x_4)>0$ and $S(x_4):=C(x_4)^2/4-D(x_4)>0$.
+For $s=-1$, positivity of $C=-3x^2-3bx-2$ there requires
+$b>\sqrt3$, making $C$ decreasing on $[v,x_4]$, impossible.
+For $s=1$, $R(v)\ge0$ and $Q'<0$ on $(v,x_4]$.
+At a zero of $C$ in $[v,x_4)$ we have $S\le0$. But
+\[
+ S=3xJ,\quad J=Q-RQ'+3xR^2/4,\qquad
+ J'=-2Q'-3xR/2+3R^2/4>0
+\]
+on the open interval. Thus $J$ starts nonnegative at that zero
+and ends positive, another contradiction.
+
+We have proved
+\[
+ \{x_1,x_2,x_3\}=\{p_1,p_2,q_1\},\qquad
+ (x_4,x_5,x_6)=(q_2,q_3,p_3).
+\]
+The host sign is $s$. On $[p_1,p_2]$ the mirror first diagonal
+$P-3sxt$ must attain sign $s$ at positive height, so $p_2<0$.
+The second diagonal $-q+(3x+b)t$ there in the mirror ring
+forces $R>0$ on $[q_1,q_2]$ except possibly at a collision
+$q_2=q_3$. On $[q_2,q_3]$ the host shell supplies $R>0$
+by its original second diagonal, including that collision.
+In particular $\beta=sb>0$.
+
+In case 2 the marked oval cannot be the host. Indeed on the
+smoothings the definite shell would have sign $s=-1$ near
+$(x_3,x_4)$. A path in that shell to the first infinity chord
+must approach via $x\to+\infty$, because projection from the
+center avoids the vertical gap. But the matrix along the open
+positive chords at horizontal coordinate one is positive definite,
+as seen at $t=1$ from $k-3>0$. The chord intervals are exchanged,
+so this sign holds on both. Thus the marked oval has pair $(1,2)$
+and cannot shrink. In all three cases the host disk is compact
+in the affine chart.
+
+\subsection{Which perturbations can be taken among Hessians?}
+
+The preliminary smoothing used arbitrary matrices. We now smooth
+inside the even potential family whenever possible. At rank zero
+an ordinary isolated determinant node opens for a generic even
+potential variation. Indeed the spatial derivatives span a negative
+definite plane for the determinant form of signature $(1,2)$,
+since the spatial quadratic part is definite. A perturbation outside
+this plane leaves a positive determinant to second order after
+cancelling its plane component by a spatial shift. The available
+constant diagonal variations span an indefinite plane, so avoiding
+the exceptional plane is a proper linear exclusion.
+
+At a rank-one node off the axis, $q+(3x+b)t\ne0$. Otherwise
+$q'+t=0$ by vanishing of the mixed entry, and stationarity
+in $x$ would require $q'+3t=0$ as well. A small constant change
+in $q$ first controls any $q_2=q_3$ node. A simultaneous cubic
+change in $P$ can then set the desired determinant differential
+at every rank-one pair off-axis and at a $P$-double node at
+$x_1=x_2$, up to four prescribed abscissas. Distinct off-axis
+pairs have distinct abscissas by cubic degree. A $P$-double
+node there shares no such abscissa by the three nonpositive
+roots on the closed gap. If slots 1 and 2 are of different
+types the node has rank zero. The strict sign choices allow
+the generic exclusions at rank zero as well.
+
+This gives a smooth example in the same case unless case 1 has
+$p_1=p_2=x_1=x_2$ and four rank-one off-axis pairs of nodes.
+In case 2 the first oval survives and in case 3 one off-axis
+pair survives. We first treat smooth curves and then handle
+this sole interpolation exception.
+
+\subsection{Moving the four loops out of the middle interval}
+
+Use $t>0$ to quotient out reflection. Each exchanged pair gives
+one loop. In case 3 one loop passes through infinity in the chart
+$(1/x,t/x^2)$. Each corresponding disk avoids the axis, the center
+and the vertical gap, so its projection onto the abscissa circle
+is a closed interval avoiding the gap. A vertical in the interior
+meets the loop twice, transversely by cubic degree. Its endpoints
+are ordinary folds, since the contact has even multiplicity, hence
+two. They are away from infinity by transversality there. The four
+intervals are disjoint even at the ends by the same degree bound.
+A loop uses the lower two roots precisely when inside the host,
+since $H<0$ outside all disks, and otherwise uses the upper two.
+
+No loop projects into $(x_3,x_4)$ since the mirror already
+uses two negative roots there, or into $(x_4,x_5)$ since the
+two nested original ovals already use two positive ones.
+An inner loop must be on the right because the host misses the
+gap. Its projection would lie strictly in $(q_3,p_3)$, since its
+two roots and a higher root from the host require $A>0$, and at
+either endpoint $q_3,p_3$ an axis root in addition is impossible.
+The same count excludes an upper loop touching $q_3$. We prove
+two local facts:
+\begin{enumerate}
+\item No bounded negative region with zero boundary has closure
+in $q_3<x<p_3$, $y>0$.
+\item There is no upper fold giving birth to a pair as $x$ increases
+in $q_3<x\le p_3$.
+\end{enumerate}
+An upper loop on the right therefore begins strictly after $p_3$,
+also for the one through infinity. We use $\delta=1$ throughout.
+
+\paragraph{Negative regions.}
+In the strip $sf_{xx}>0$, so $sf_{yy}\ge0$ at the boundary.
+It is affine in $y^2$ and positive at zero, hence nonnegative on
+the entire closure by vertical intervals. It cannot vanish at
+a boundary point, for then $f_{xy}=0$ and $sf_{yy}$ decreases
+strictly through zero there. The determinant has negative
+$y$ derivative, so the connected local negative side, which
+meets the region, belongs to it by the boundary condition.
+It contains points farther up on that vertical, impossible.
+
+Minimize $s x^{-3}D^2_{(1,v)} f$ over this closure and
+$v\in\R$. It is uniformly coercive in $v$, nonnegative on the
+boundary and negative somewhere inside. In independent variables
+$u=1/x,\ \tau=t/x^2,\ \lambda=-vy/x$ the expression is
+\[
+ F_0=L_0-2\lambda(3-u^2)+(3s+\beta u)\lambda^2+
+ (3-2s\lambda)\tau+E^2\lambda^2/\tau,
+\]
+\[
+ L_0=k(1-p_1u)(1-p_2u)(p_3u-1),\qquad
+ E=\sqrt{1-u^2+du^3}.
+\]
+Stationarity in $\tau$ gives $\lambda\ne0$ and
+$a=\sqrt{3-2s\lambda}>0$. Eliminating $\tau$ replaces
+the last two terms by $2|\lambda|aE$. We must have
+$\lambda>0$. For $s=1$ a negative $\lambda$ gives a positive
+value. For $s=-1$ it could give a negative value only with
+$3s+\beta u<0$, in which case the reduced function has negative
+second derivative in $-\lambda$, impossible.
+
+Writing $N=-E'$, $B_0=\beta\lambda$ and differentiating
+in $\lambda,u$ gives
+\[
+ B_0u=\tfrac32(a^2-1)(1-E/a)-u^2,\qquad
+ Z_0=L_0'/\lambda=2aN-4u-B_0>0.
+\]
+Also $L_0''<4L_0'/u$. Indeed up to constant factors $L_0$
+is a product of three monic linear factors $A_i$, with
+$A_1,A_2>u$ and $A_3>0$. Then
+$u\sum A_i<2\sum_{i<j} A_i A_j$. The second derivative
+test therefore gives $J_0=4Z_0/u+4-2aN'>0$.
+
+Set
+\[
+ r=a/E,\quad h=E^{-2}-1,\quad \xi=uN/E,\quad
+ T=(r-1)^2(r+1)/r .
+\]
+Since $d=q_3(1-q_3^2)$ and $1/\sqrt3<q_3<2/\sqrt3$,
+we have $-1/3<du<2/3$, $h,\xi>0$,
+$\xi/h=(1-3du/2)/(1-du)\le9/8$, and $u^2/E^2=3h-2\xi$.
+Using $N'=(1-3du+N^2)/E$ gives
+\[
+\begin{aligned}
+ 0<B_0u/E^2&=2\xi-\tfrac32(3-1/r)h+\tfrac32T,\\
+ 0<Z_0u/E^2&=2(r+3)\xi-\tfrac32(5+1/r)h-\tfrac32T,\\
+ 0<J_0u^2/(2E^2)&=3(r-3-1/r)h-r\xi^2+8\xi-3T .
+\end{aligned}
+\]
+If $r^2-3r-1\le0$ the last line is bounded above by
+$-r\xi^2+\tfrac83(r-1/r)\xi-3T$. This is negative for
+$r\le1$ and for $r\ge3/2$, the latter by the discriminant and
+$16(r+1)<27r^2$. For $1<r<3/2$ the first line gives
+$(2-4/(3r))\xi<3T/2$, whence $\tfrac83(r-1/r)\xi<3T$,
+again impossible. Otherwise use the second line to bound $h$
+from above. The last line becomes less than
+\[
+ -r\xi^2+\frac{4(r^3-1)}{5r+1}\xi-\frac{3Tr(r+2)}{5r+1}<0,
+\]
+since $4(r^2+r+1)^2<3r(r+1)(r+2)(5r+1)$ for $r>1$.
+This proves the first local fact.
+
+\paragraph{Upper births.}
+At a fold in the specified range $sf_{xx}>0$ and $sf_{yy}>0$
+since vanishing of both $f_{yy},f_{xy}$ would give a nonzero
+vertical derivative. Minimizing $F_0$ in $\lambda$ gives the
+normalized determinant divided by the positive normalized second
+diagonal. At an upper birth this minimum is zero and stationary
+in $\tau$ with strictly negative second derivative. Its $u$
+derivative is strictly negative since $du/dx<0$. The
+$(\tau,\lambda)$ Hessian has negative determinant, with both
+diagonals positive by $\tau$ stationarity and $E>0$. Hence
+eliminating $\tau$ instead gives strictly negative second
+derivative in $\lambda$.
+
+Now $L_0\ge0$. We again have $\lambda>0$, since for $s=-1$
+a stationary zero at $l=-\lambda>0$ would require
+$L_0=-l(3-u^2+(a+l/a)E)<0$, and for $s=1$ positivity is
+immediate. Use the same $B_0u$ identity as before and put
+$F=3-u^2-(a+s\lambda/a)E$. Stationarity and vanishing give
+$L_0=\lambda F$. The derivative tests give
+\[
+ 2aN-4u-B_0 > L_0'/\lambda>F/u,\qquad
+ F-\lambda^2 E/a^3<0 ,
+\]
+since $uL_0'>L_0$ and the reduced second derivative is
+$2(F-\lambda^2 E/a^3)/\lambda$. The first inequality may
+even be weak, as at an isolated upper double root. Using
+$F/E^2=3+2\xi-r/2-3(h+1)/(2r)$ yields
+\[
+ 4(r+2)\xi>15h+3r^2-4r+3,\qquad
+ 8\xi<9(h+1)^2/r^3+3r-12 .
+\]
+The first implies $r>4/3$ by $\xi\le9h/8$. Now $B_0u>0$
+implies $h<2(r-1)^2(r+1)/(3r-2)<2r^2/3$. Thus the last
+upper bound on $8\xi$ is less than
+\[
+ (6/r+9/r^3)(h+1)+3r-12<
+ (30h+6r^2-8r+6)/(r+2),
+\]
+using $(r+2)(6/r+9/r^3)<30$ for $r>4/3$. This contradicts
+the first inequality. The proof still works with $p_1=p_2$
+or $q_2=q_3$ in the open strip and at $p_3$, since $u<1/q_3$.
+
+\paragraph{The left end.}
+On $(x_1,x_2)$ a loop would require three positive roots,
+so $C=s(3x^2+3bx+2)>0$. This is impossible for $s=-1$
+since $b<0$ and $x_2<0$. Suppose $s=1$. We have $C(x_2)\le0$.
+If $q_1=x_1$ use convexity and $C(q_1)<0$ from
+$R(q_1)>0,w(q_1)>0$. Otherwise $x_2\le q_1$. For $x<q_1$
+and $3x+b\ge0$ we again have $C<0$.
+
+For $x<q_1$ and $3x+b<0$ write
+$v=-1/x,\ m=v^2,\ w_0=3-m,\ Q_0=1-m-dv^3>0$,
+$R_0=3-bv>0$ and $T=t/x^2$. The zero equation becomes
+\[
+ -P(x)/|x|^3=F(T),\qquad
+ F(T)=T\big((T+w_0)^2/(Q_0+R_0T)-3\big).
+\]
+Here $C>0$ requires $3R_0>2w_0$. Since $b>-3q_1>\sqrt3$
+this gives $9-3\sqrt{3m}>6-2m$, hence $m<3/4$ using $m<3$.
+Put $r=3-2m>R_0$, $p_0=2r-3\in(0,3)$.
+Then $w_0=(3+r)/2$ and $p_0/3\le Q_0\le r/3$ by
+$|d|<2/(3\sqrt3)$. For $T>0$,
+\[
+ F'(T)=\frac{(T+w_0)((3T+w_0)Q_0+2R_0T^2)}{(Q_0+R_0T)^2}-3
+\]
+decreases with $R_0$. Replace it by $r$ and clear the denominator.
+The numerator
+\[
+ 2rT^3+(3Q_0-rp_0)T^2-2p_0Q_0T+(w_0^2-3Q_0)Q_0
+\]
+has derivative $2(3T-p_0)(rT+Q_0)$ and thus minimum
+\[
+ Q_0(w_0^2-3Q_0-p_0^2/3)-rp_0^3/27
+ \ge Q_0(w_0^2-r-p_0^2/3-rp_0^2/9)>0 .
+\]
+The last parenthesis is strictly concave for $0\le p_0\le3$,
+positive at zero and zero at three. Hence there is at most one
+positive root. At $x_1$ a positive double root together with
+the axis would require $C>0$, likewise excluded. A loop touching
+$x_2$ from the left would already project into the open interval.
+Thus every loop interval lies in the open projective exterior of
+$[x_1,p_3]$.
+
+\subsection{Eight exterior roots}
+
+Define
+\[
+ V=C^2+3B,\qquad W=-27A-9CB-2C^3,
+\]
+\[
+ Z=(2VW'-3V'W)/27=-2VA'+3V'A+B(CB'-2BC').
+\]
+The degree-nine terms cancel. At a double root $z$ with simple
+root $v$, $V=(z-v)^2$ and $W=2(z-v)^3$.
+Here $4V^3-W^2=27\operatorname{disc}_t H$ has derivative
+$-27WZ/V$ at the fold. A smooth quadratic contact gives a simple
+discriminant root by splitting off the third root. Hence an upper
+birth has $Z<0$ and an upper death $Z>0$. Traverse the exterior
+from $p_3$ to $x_1$ through infinity. Our four loops give the
+signs $(-,+)^4$, with the same octic sign across infinity
+even when an interval contains it.
+
+We need one further upper birth after these loops. In cases
+1 and 3 assume $B(x_1)\ne0$, possible by varying $b$ when
+$x_1=q_1$, automatic otherwise. There is at least one negative
+root at $x_1$ since the axis lies inside the outer mirror disk.
+The remaining nonaxis root is real and distinct, as the outer
+mirror exit has odd crossing multiplicity. If both are negative,
+the axis root continues to a small negative root on the left
+since $A'(x_1)>0$ and $B(x_1)<0$. On that side the middle
+mirror oval supplies two crossings above the axis, giving
+the two highest $t$ roots since the mirror outer crossing
+is farther away. Otherwise $B(x_1)>0$, so the axis root
+continues to a small positive root on the left. The original
+oval through $x_1$ supplies the two positive roots there.
+In each case the relevant disk is compact affine, so the pair
+meets at its leftmost abscissa below $x_1$. Throughout this
+interval we have the two crossings plus an outer mirror crossing,
+leaving no room for any loop. The minimum gives the extra upper birth.
+
+In case 2 the two open chords at infinity cut off two end disks
+from the marked disk. Reflection exchanges the chords and the
+end disks. The middle disk contains the axis segment. Its affine
+side at both chords is $x\to-\infty$, as the vertical gap
+separates its axis interval from $+\infty$. Thus the negative
+side uses two positive roots for every generic $x<x_1$ by
+projection of the middle disk, excluding any left loop. The
+upper end disk approaches $+\infty$ at both ends of its
+boundary arc. The arc has a minimum abscissa, strictly after
+the last loop endpoint since every generic vertical to its right
+uses two positive roots and a shared endpoint would require two
+distinct double roots of a cubic. Thus its fold is above the third root
+since $x>p_3$. This is again the extra upper birth.
+
+We have nine alternating signs. Hence the binary octic $Z$
+has eight simple real roots in the open exterior and $Z<0$
+on $[x_1,p_3]$.
+
+\paragraph{The interpolation exception.}
+Recall that now $p_1=p_2=x_1<q_1$ and all four off-axis
+pairs are isolated rank-one nodes. In the preliminary smoothings
+their small loops must lie left of slots 1--2 or to the right
+of slot 5, by the vertical counts above and the absence of
+nesting on the left. At $x_1$ the limiting gap gives only
+nonpositive roots. At $q_3$ the host still supplies a positive
+root besides the axis, leaving no room for a double positive
+root. Thus the nodes avoid both abscissas. No node can lie
+over $q_3<x\le p_3$. For a lower double root we need $x<p_3$.
+Open just this node by a change in $P$, simultaneously splitting
+the repeated axis factors if necessary by prescription at $x_1$
+and a constant change in $q$. The resulting negative interior
+contradicts the first local fact. For an upper double root use
+the second local fact with zero first derivative, since the
+second derivative in $t$ is still strictly negative.
+Thus all nodes are strictly outside $[x_1,p_3]$ and use upper
+pairs since $A<0$ there.
+
+Apply the nine signs to the preliminary matrix smoothings,
+normalizing their leading cubic coefficient in $t$ to $-1$.
+The extra birth stays strictly left of $x_1$, since at the limit
+$B(x_1)=-D(x_1)<0$ and the two nonaxis roots cannot coincide
+by the odd outer mirror crossing. Each of the eight intervening
+root intervals therefore stays in a compact subset of the
+projective exterior. The limiting octic is nonzero. At each
+off-axis node the local quadratic-factor discriminant has
+a double zero by the definite Hessian, with the third root
+distinct, so $Z$ has a simple zero there. Indeed differentiating
+$4V^3-W^2$ gives $-27WZ/V$ plus a multiple of $4V^3-W^2$
+where $V\ne0$. Thus the same exterior-root conclusion holds
+with multiplicities. This also permits $q_2=q_3$.
+
+\subsection{An endpoint obstruction}
+
+Allow simultaneous dilation again, so $Q=x^3-\delta x+d$.
+At $x=g=p_3$ put $U=-L'(g)>0$. Then
+\[
+ Z(g)=D(CD'-2DC')+U[2(C^2-3D)Q+CDR].
+\]
+Here $w,Q,D>0$. Also $xD'-4D=6\delta x^2+9dx-4\delta^2$
+is nonnegative at $m=q_3$ by
+$(3m^2-\delta)(4\delta-3m^2)\ge0$, and strictly increasing
+thereafter since $d=m(\delta-m^2)$ and $m^2<4\delta/3$.
+For $s=1$ we have $C=3x^2+3\beta x+2\delta$,
+$xC'<2C$, $R>3x$ and $Q<x^3$. Both terms are positive
+since $CR>6Q$. For $s=-1$, $C=3xR+2w$ and
+\[
+ CD'-2DC'=3R(xD'-2D)+12xw^2+Q(18x^2-6w).
+\]
+When $R\ge0$ this is positive and $C^2>3D$.
+We conclude that $s=-1$ and $m<e:=\beta/3<g$.
+
+For $x_1\le a_0<g$, the coefficients of $Z(g-(g-a_0)z)$
+in the basis $z^i(1-z)^{8-i}$ must all be strictly negative.
+Indeed $z=u/(1+u)$ after clearing denominators gives eight
+strictly negative finite roots and negative constant term.
+This also holds if $Z$ has a root at infinity in the original
+chart. We show the signs are impossible.
+
+\paragraph{Bounding $c=k(1-p_1/g)(1-p_2/g)$.}
+Dilate to $g=1$. For the interval $[p_1,1]$ use
+\[
+ A_0=-p_1/(1-p_1),\quad X=1-A_0z,\quad w_0=X+z,\quad
+ x=X/w_0,\quad u=A_0+p_2/(1-p_2).
+\]
+Thus $0\le u\le A_0$ and $w_0^3L(x)=cz(1-uz)$.
+Put $\widetilde V=w_0^4 V(x)$ and $\widetilde W=w_0^6 W(x)$.
+With primes now in $z$,
+\[
+ 3\widetilde V'\widetilde W-2\widetilde V\widetilde W'
+ =27w_0^8 Z(x)=\sum_{i=0}^8 z_i z^i.
+\]
+Here too all $z_i<0$, since the positive half-line maps onto
+the open interval and the roots are all negative. Moreover
+$z_4^2\ge5z_3z_5/4$ by applying the logarithmic derivative
+inequality $(F')^2-FF''\ge0$ to the third derivative at zero.
+
+Suppose $c\ge40$. Use independent unit variables
+$(A_0,Y,m,T,J,H_0)$ with
+\[
+ u=A_0Y,\quad\delta=m^2(3+9T)/4,\quad d=m(\delta-m^2),
+ \quad c=40/(1-J),\quad e=m+(1-m)H_0 .
+\]
+Here $3/4\le\delta/m^2\le3$. Clear $4^4(1-J)^2$.
+For the rows used, the degree bounds are $(6,2,9,4,2,3)$.
+The first integer certificate below covers this box by 52
+terminal cells. In each it verifies nonnegativity of one of
+$z_0,z_1,z_4,z_6$, or simultaneously of $z_4-z_3,z_4-z_5$.
+The latter would imply $z_4^2\le z_3z_5$. Hence $c<40$.
+
+\paragraph{Three bounded charts.}
+For the first two dilate so $g-q_1=3$, and put
+\[
+ p=(g-m)/3,\quad j=1-p,\quad s_0=(q_2-q_1)/(m-q_1),
+ \quad e=m+3pt_0.
+\]
+Then $-q_1=(1+s_0)j$, $m=(2-s_0)j$,
+$\delta=3(1-s_0+s_0^2)j^2$ and $1<g<3$. For
+$z=(g-x)/3$, $\alpha=3/(g-p_1)$, $\gamma=3/(g-p_2)$,
+$\chi=cg^2/9$, we have
+\[
+ Q=27(p-z)(1-s_0j-z)(1-z),\quad R=9(z-p(1-t_0)),
+ \quad L=27\chi z(1-\alpha z)(1-\gamma z).
+\]
+If $\alpha\ge1/4$ use $\alpha=(1+11a)/4$,
+$\gamma=(1+11b_*)/4$ and $\chi=40\kappa$.
+Cover the unit square of $(p,1-s_0)$ by $(P_0,P_0S_0)$
+and $(P_0S_0,S_0)$ respectively. Our six unit variables
+are $P_0,S_0,t_0,a,b_*,\kappa$. The second certificate
+uses the nine coefficients in the indicated basis for $a_0=q_1$.
+It computes $16L,16A,16B,16V$ and differentiates in $z$,
+giving $3\cdot16^2 Z$ with the signs as above.
+
+Otherwise $g-p_1>12$ gives $A_0=-p_1/(g-p_1)>3/4$.
+Return to $g=1$ and use the ordinary coefficients $z_i$
+above with $\delta=m^2(12-9T)/4$, independent unit variables
+$1-m,T,H_0,A_0,Y,c/40$, and $A_0$ restricted to its upper
+quarter. Clear $4^4$. In all three charts the second certificate
+rules out strict simultaneous negativity, except within a small
+region in the first chart.
+
+\paragraph{The exceptional region.}
+Assume $7/32\le p\le9/32$, $S_0,t_0\le2^{-14}$,
+$a,b_*\le3/4$ and $\kappa\ge1/64$. Evaluate at $x=e$
+with primes again denoting $x$ derivatives. We have
+$0.71<e<0.8$, $g-e>0.65$, $R=0$ and
+\[
+ 0<w=9j^2(1-s_0)+3(e^2-m^2)
+ \le9pS_0+18pt_0<0.0005 .
+\]
+Here $0.218<z=p(1-t_0)<0.282$ and $\alpha,\gamma\le2.3125$.
+Thus the last two factors of $L$ both exceed $0.347$, giving
+\[
+ L>0.4,\quad |L'|/L\le 1/(3z)+2(2.3125)/(3\cdot0.347)<6,
+ \quad |L''|/L<36 .
+\]
+The inequality $D\ge0$ gives $Q\le w^2$. We have
+$0\le D\le w^2$, $0\le D'=9ew-3Q\le9w$ and
+$|D''|=|72e^2-6\delta|\le72$. Thus $C=2w$, $C'=3e$,
+$C''=-6$, $B=-D$, $B'=-3L-D'$, $B''=-6L'-D''$, so
+\[
+ \begin{gathered}
+ |V|\le10w^2,\quad |V'+9L|\le39w,\quad
+ |V''|\le235+108L\le700L,\\
+ 3L\le|B'|\le3.02 L,\quad |B''|\le216L,\quad
+ |A|\le Lw^2,\quad |A'|\le1.004Lw,\quad |A''|\le6.01L.
+ \end{gathered}
+\]
+This gives $|Z|<28L^2w^2$. Differentiate to obtain
+\[
+ Z'=V'A'-2VA''+3V''A+C(B'^2+B B'')-3C'B B'-2B^2C'' .
+\]
+The last term is nonnegative. Keeping $CB'^2\ge18L^2w$
+and bounding the rest in absolute value gives
+\[
+ \frac{Z'}{L^2w}\ge18-9.05(1.004)-
+ \left(\frac{20(6.01)+432(0.0005)+9(3.02)}{0.4}+2100\right)
+ (0.0005)>7 .
+\]
+Therefore $(g-e)Z'+8Z>0$. But $Z<0$ and
+$Z'/Z>-8/(g-e)$ by summing the reciprocal differences from
+the exterior roots. This contradiction completes the proof,
+subject to the finite checks detailed next.
+
+\subsection{Replaying the finite checks}
+
+In \path{work/2001-1/experiments} run the following with
+assertions enabled and a C++20 compiler supporting signed
+128-bit integers.
+\begin{verbatim}
+python3 10-large-end.py
+c++ -O3 -std=c++20 06-pockets.cpp -o check-pockets
+python3 06-pockets.py | ./check-pockets 06-pockets.txt
+\end{verbatim}
+Both checks use tensor products of Bernstein polynomials on
+unit intervals. In each variable of degree bound $n$, multiply
+$x^i$ by $(x+(1-x))^{n-i}$ to obtain its coefficients in
+$x^j(1-x)^{n-j}$. These basis elements are nonnegative.
+For the first check the half-interval substitutions $x/2$ and
+$(1+x)/2$ take old index $i$ to new $j$ with multipliers
+$2^{-j}\binom{n-i}{j-i}$ and $2^{j-n}\binom{i}{j}$
+respectively, out-of-range entries zero. Clear denominators
+by $2^n$ after each cut. The script contains its entire tree.
+
+The second check uses degree bounds
+$(14,5,3,2,2,2)$, $(9,14,3,2,2,2)$ and $(9,4,3,8,2,2)$.
+Divide by the corresponding binomial coefficients for the
+normalized Bernstein basis. Scale each row separately by a
+positive power of two and round down to integers. Bisect by
+adjacent averaging in the chosen variable, rounding down by
+signed shifts, so all coefficients retain lower bounds.
+The file gives three trees in preorder. A digit from 0 to 5
+selects the variable to bisect, lower child first. At an F
+leaf the indicated row has nonnegative lower bounds throughout.
+At an L leaf a nonempty list of row labels with positive integer
+weights, terminated by $-1$, gives a combination with nonnegative
+lower bounds. Either contradicts strict negativity. At a G leaf
+exact dyadic inequalities check inclusion in the exceptional
+region treated above. The checker bounds input magnitudes by
+$2^{87}$ and weights by $2^{35}$ with at most nine summands,
+depth at most 110 and comparison factors at most $2^{14}$.
+All fit signed 128-bit arithmetic. The trees have 1614, 589 and
+95 leaves with maximum depths 97, 23 and 14 respectively.
+There are four exceptional leaves in the first chart only.
+
+\section{Two tests without symmetry assumptions}\label{angular}
+The angular family from Section~7 gives two additional necessary
+conditions for a quintic to have eleven compact components. We
+derive them for a symmetric matrix $M$ of ternary cubics. The
+entries need not be second derivatives. This permits the same
+smoothing at isolated points as in Appendix~\ref{reflect}.
+
+For a ternary cubic $G$ put $H(G)=-\det(D^2G)/2$. Use the two
+coefficients
+\[
+ [s]H(G+sH(G))=3A(G)G,\qquad
+ [s^2]H(G+sH(G))=6B(G)G-3A(G)H(G).
+\]
+These identities define homogeneous polynomials of degrees four
+and six, as verified below. For $v=(u,t)$ take $G_v=v^tMv$ and
+write $A=A(G_v)$ and $B=B(G_v)$, binary forms of degrees eight
+and twelve. Set
+\[
+ D=A^3-B^2,\qquad W=A_u B_t-A_t B_u.
+\]
+
+\begin{theorem}\label{angtests}
+If $\det M=0$ is a geometrically irreducible projective sextic
+with eleven real components, including isolated points, then
+\begin{enumerate}
+\item $D$ has at least twenty real roots,
+\item $A$ has at least four real roots,
+\item all eighteen roots of $W$ are real.
+\end{enumerate}
+Here roots are projective and counted with multiplicity.
+Each test is vacuous when its own form is identically zero.
+\end{theorem}
+
+\subsection{Checking the cubic formulas}
+For $G=y^2z-x^3-a xz^2-bz^3$ direct expansion gives
+$A=-48a,\ B=-864b$. The identities transform under substitution
+of a matrix $S$ on the three variables by multiplying $A,B$ by
+$(\det S)^4,(\det S)^6$ respectively, since $H$ acquires the
+factor $(\det S)^2$. A scalar multiple of $G$ gives the
+indicated fourth and sixth powers.
+
+Every smooth real projective cubic has this form in suitable
+coordinates, up to a scalar. Indeed it has a real inflection
+point. The Hessian vanishes at a smooth point exactly at triple
+contact with the tangent line, by putting the point at $(0,0,1)$
+and the tangent at $y=0$ and expanding. The Hessian cannot vanish
+on the entire cubic, since then a real graph arc would have zero
+second derivative everywhere. A real point exists by odd degree.
+Of the nine intersections counted with multiplicity at least one
+is real by conjugation. Move that point to $(0,1,0)$ with tangent
+$z=0$. The restriction to $z=0$ is proportional to $x^3$,
+and the coefficient of $y^2z$ is nonzero. Completing the square,
+scaling and translating $x$ gives the assertion.
+
+Consequently the coefficients on the left of the first pencil
+identity form a vector proportional to the coefficient vector of
+$G$ on a dense set. Cross multiplication gives polynomial identities.
+The entries of the latter vector are independent variables and
+relatively prime, so the common multiplier is polynomial. The same
+argument after moving the $A$ term gives $B$. The expression
+$A^3-B^2$ is a positive multiple of the discriminant of $x^3+ax+b$
+in the displayed model, hence a smooth real cubic has two real
+circles for positive sign and one for negative sign.
+
+The nodal models with $(a,b)=(-3,\pm2)$ give $D=0$, with $B<0$
+for a crossing and $B>0$ for an isolated point. They suffice for
+all irreducible real cubics having one ordinary node. Put the
+node at $(0,0,1)$, giving $zQ_2+Q_3$ in binary forms. In the two
+linear factors of $Q_2$, real or conjugate, a shear of $z$ kills
+the mixed terms in $Q_3$. Both pure coefficients are nonzero by
+irreducibility. Real or conjugate cube roots normalize them, and
+rescaling $z$ finishes the reduction.
+Thus the universal degree-twelve polynomial $A^3-B^2$ coincides
+with the ternary cubic discriminant up to scale. Indeed the
+singular cubics form an irreducible hypersurface, by projecting the
+incidence over marked singular points with three independent linear
+conditions. Cubics with a unique ordinary node are dense there
+by the dimension counts in Section~7, and their real forms are
+Zariski dense by the same parametrization. The discriminant has
+degree twelve as there. Alternatively the zero has multiplicity
+one at the displayed models by varying $b$, and all its zeros
+are singular cubics by the same flex argument over $\mathbb C$.
+
+\subsection{Directions and changes of sign}
+\begin{proof}[Proof of Theorem~\ref{angtests}]
+First make a generic perturbation preserving the eleven components.
+Use the normalization and interpolation arguments of
+Appendix~\ref{reflect}, omitting the reflection and averaging.
+Each solitary point opens to an oval. We can take the determinant
+smooth, the entries without common zero, and all singular fibers
+of the angular projection ordinary nodal with distinct simple
+discriminant roots. Indeed use the dimension count of Section~7
+in projective charts over $\mathbb C$. At a fixed direction the
+cubic and its first angular derivative vary independently, since
+the three entries of $M$ are arbitrary. At a node the discriminant
+locally has equation the critical value, by solving out the
+spatial derivatives. This equation is reduced since varying a
+local constant changes the critical value to first order and the
+universal discriminant is reduced. The excluded coincidences and
+degeneracies are therefore contained in proper algebraic sets.
+
+As in Section~7, B\'ezout excludes three nested ovals here.
+Write $a,b$ for the numbers of outer and inner ovals. The exterior
+has negative determinant. Otherwise the matrix would be definite
+along a projective generator avoiding the disks, impossible since
+its lift changes sign. Over the exterior the surface
+$Y=\{G_v=0\}$ has Euler characteristic $2(1-a)$ as in Section~7.
+Over each inner disk it gives a sphere, the two sheets over the
+open disk joined along the boundary.
+
+At any regular direction the exterior supplies at least the
+noncontractible real component of the cubic. Thus the fiber on
+each sphere contains at most one circle. There are no saddles
+on it, since on an orientable surface a saddle merges two level
+circles or splits one into two. The sphere has two extrema, and
+its height lifts to the real line with range shorter than a
+period. Otherwise there would be two circles at some regular
+direction or two critical points over a single direction.
+Thus each sphere supplies one interval $D>0$ with both endpoints
+definite. If there are $e$ exterior extrema, there are
+$2(a-1)+e$ saddles by Euler characteristic. In total $D$
+has $2k=20+2e$ simple real roots. At most $e$ of its $k$
+positive intervals have different endpoint signs of $B$.
+Indeed any such interval uses an exterior extremum.
+
+The intervals whose endpoints have matching signs have at most
+two changes of sign in their cyclic list. To see this consider
+\[
+               P_v(x)=x^3-27A(v)x-54B(v)
+\]
+using unit direction representatives. On each such interval
+three distinct real roots occur. At both ends the same two
+coalesce, the lower two for $B>0$ and upper two for $B<0$,
+by factoring at a double root. Between the coalescing graphs lies
+a disk. If the cyclic list had at least four changes, choose five
+intervals retaining at least four changes. Take one from each of
+four consecutive runs, then any fifth matching interval among the
+at least ten available. Inserting it cannot decrease the number
+of changes. Prescribe a point inside
+each disk, and interpolate the five heights by a binary quartic
+$S(v)$. The homogeneous polynomial $P_v(S(v))$ of degree twelve
+is nonzero at each chosen point. Each of the five intervening
+arcs needs two zeros, one on leaving the first disk and one on
+entering the next. The four arcs with opposite signs need a
+third zero by parity. This contradicts degree twelve.
+
+Inserting the omitted opposite-sign pairs gives at most $2+2e$
+changes in the full sign sequence at the roots of $D$. At each
+root the angular derivative is
+\[
+           D'=-BW/(4A),\qquad A>0,
+\]
+and its sign alternates. Consequently $W$ is nonzero and has
+a zero in every gap with matching labels. This uses at least
+$2k-2-2e=18$ zeros, exhausting its degree. All inequalities are
+equalities. At least $2+e$ changes occur across negative gaps
+since at most $e$ occur across positive ones. In a negative gap
+with a change, $B$ vanishes somewhere with $A<0$, costing two
+real roots of $A$. This proves all three tests in the generic
+case. The multiplicity statements follow by continuity of the
+roots of nonzero binary forms.
+\end{proof}
+
+\subsection{A quartic which cannot be removed}
+For a concrete application take
+\[
+ f=\Re(x+iy)^5+\lambda(x^2+y^2)^2+F_3+F_2,\qquad \lambda>0,
+\]
+where the quadratic part $F_2$ is negative definite and the
+cubic part $F_3$ arbitrary. The quartic cannot be removed by
+translation because all first derivatives of the top part are
+harmonic. Nevertheless there are at most ten compact components
+of the Hessian curve, including isolated points. The same holds
+on a neighborhood of the three displayed fixed layers, uniformly
+over all cubic terms.
+
+Indeed rotate the spatial coordinates in each unit direction
+and rescale the directional cubic by a positive scalar so its top
+is $h=x^3-3xy^2$. The quadratic term is $\alpha(x^2+y^2)$ plus
+a harmonic part of amplitude $\sigma$, the Euclidean norm of
+the coefficients in $x^2-y^2,2xy$. Translate to remove this
+harmonic part, moving the old origin to a point $p$ of norm
+$\sigma/3$. In the new coordinates write the affine cubic as
+$G=h+\alpha(x^2+y^2)+L\cdot(x,y)+c$.
+Direct coefficient extraction in the pencil gives
+\[
+ \begin{split}
+ A(G)/16 &=\alpha^4+9|L|^2-54\alpha c\\
+ &\ge\alpha^4-27\alpha^2|p|^2-54|\alpha||p|^3
+                -54\alpha G(p).
+ \end{split}
+\]
+Indeed eliminate $c$ by evaluation at $p$, complete the square
+in $L$ and use $|h(p)|\le |p|^3$. Here $\alpha>0$ and
+$\sigma=\alpha/2$ by differentiating the radial quartic twice,
+so the first three terms of the bound sum to zero. The last
+term is strictly positive by the quadratic part. This is uniform
+over the unit circle and independent of the cubic part. Under
+small changes of the leading form one can still normalize $h$
+by locally continuous linear substitutions, since its three
+projective roots are distinct and real. Thus the strict lower
+bound persists. Eleven compact components would require an
+irreducible projective sextic with eleven components by the
+normalization count of Appendix~\ref{reflect}, contradicting
+Theorem~\ref{angtests}.
+\begin{thebibliography}{9}
+\bibitem{book} V.~I.~Arnold, ed., \emph{Arnold's Problems}, Springer,
+2004, problem 2001-1. Repository scan \path{book/arnolds-problems.pdf},
+PDF pages 152--153 and 635--636.
+\bibitem{BB} B.~Bertrand and E.~Brugall\'e, On the number of connected
+components of the parabolic curve, \url{https://arxiv.org/pdf/0904.4652}.
+\bibitem{BBjournal} B.~Bertrand and E.~Brugall\'e,
+On the number of connected components of the parabolic curve,
+\emph{C. R. Acad. Sci. Paris, Ser. I} 348 (2010), 287--289,
+\url{https://doi.org/10.1016/j.crma.2010.01.028}.
+\bibitem{GO} V.~A.~G\'omez-Guti\'errez and A.~Ortiz-Rodr\'iguez,
+On an Arnold's conjecture concerning the space of hyperbolic homogeneous
+polynomials, \url{https://arxiv.org/pdf/2503.12219v3}.
+\bibitem{OS} A.~Ortiz-Rodr\'iguez and F.~Sottile,
+Real Hessian curves, \url{https://arxiv.org/pdf/math/0504040}.
+\bibitem{Poonen} B.~Poonen, An explicit algebraic family of genus-one
+curves violating the Hasse principle, pp.~3--4,
+\url{https://math.mit.edu/~poonen/papers/cubics.pdf}.
+\bibitem{Stacks} The Stacks Project Authors, \emph{The Stacks Project},
+normalization of curves, plane arithmetic genus, and branch counts,
+\url{https://stacks.math.columbia.edu/tag/0BY4},
+\url{https://stacks.math.columbia.edu/tag/0BYA},
+\url{https://stacks.math.columbia.edu/tag/0C42}.
+\bibitem{sextic} N.~Kaihnsa, M.~Kummer, D.~Plaumann,
+M.~Sayyary Namin and B.~Sturmfels, Sixty-four curves of degree six,
+\href{https://arxiv.org/pdf/1703.01660}{arXiv:1703.01660v2}.
+\bibitem{mirror} S.~Yu.~Orevkov, Arrangements of an $M$-quintic
+with respect to a conic which maximally intersects its odd branch,
+\href{https://www.math.univ-toulouse.fr/~orevkov/5211e.pdf}{author's PDF},
+\S1.3, Theorem 1.4, p.~17.
+\end{thebibliography}
+\end{document}

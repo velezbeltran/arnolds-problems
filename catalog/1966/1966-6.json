@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The note locates the question in §4 of Arnold’s Moscow ICM paper without reporting an answer."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Burago, Chen and Ivanov construct arbitrarily small smooth perturbations of completely integrable systems in at least two degrees of freedom with positive metric entropy near a chosen Liouville torus. This existence theorem leaves the behavior of a given perturbation and ergodicity throughout the complement undetermined.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "D. Burago, D. Chen and S. Ivanov, Flexibility of sections of nearly integrable Hamiltonian systems, arXiv preprint (2020, revised 2022)",
+        "url": "https://arxiv.org/pdf/2009.11651",
+        "locator": "Theorem 1.1, p. 3, localized perturbations producing positive metric entropy."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Positive entropy can be generated locally. Understanding how regions of irregular motion communicate requires information beyond local return maps."
 }

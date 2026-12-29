@@ -22,14 +22,20 @@
     "note": "Sevryuk describes how branches and regularity change in several resonances of Hamiltonian and reversible systems."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Hanssmann, Marchesiello and Pucacco treat two-degree-of-freedom Hamiltonians near a detuned 1:2 resonance with two reflection symmetries. They describe bifurcations of periodic families and stability exchanges through period doubling. This covers a special resonant family, leaving the general classification and smoothness of the invariant surfaces beyond its scope.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "H. Hanssmann, A. Marchesiello and G. Pucacco, On the detuned 2:4 resonance, arXiv version (2020)",
+        "url": "https://arxiv.org/abs/2005.09686",
+        "locator": "Abstract, comparison of the 1:2 and reflection-symmetric 2:4 cases."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "Removing a reflection symmetry changes which resonant terms survive and can alter the branches of periodic orbits."
 }

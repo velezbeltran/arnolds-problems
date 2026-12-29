@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\D}{\mathcal D}
+\title{A polynomial counterexample on the disk\\[3pt]
+\large Arnold's problem 1997-3 and the role of orientability}
+\author{Research note for \texttt{catalog/1997/1997-3.json}}
+\date{29 December 2026 \quad Candidate proof}
+\begin{document}
+\maketitle
+\noindent
+In problem 1997-3, A.\,A.~Agrachev and M.\,Ya.~Zhitomirskii propose
+that $\dd\beta$ must vanish somewhere on a disk under the hypotheses
+below, and contrast this with other surfaces with boundary
+\cite[p.~118]{Arnold}. The disk assertion is false as printed.
+In fact the same construction principle works on every connected
+orientable surface with nonempty boundary.
+
+\paragraph{Boundary convention.}
+All forms are real and smooth up to the boundary. For the boundary
+inclusion $i\colon\partial M\to M$ we require
+\[
+ \alpha_p\ne 0\text{ in } T_p^*M\quad(p\in\partial M),
+ \qquad i^*\alpha=0,\qquad
+ \dd\alpha=\alpha\wedge\beta\quad\text{on }M .
+\]
+Thus the boundary tangent line is exactly the kernel there.
+Requiring the pullback itself to be nonzero would contradict the
+tangency condition. Requiring annihilation of every ambient tangent
+vector at a boundary point would contradict the first condition.
+Vanishing of $\dd\beta$ means zero as an ambient two-form at a point.
+Its pullback to the boundary is always zero by dimension.
+
+\begin{proposition}
+On the closed unit disk in $\mathbb R^2$ these conditions hold for
+polynomial one-forms with $\dd\beta=2\,\dd x\wedge\dd y$.
+\end{proposition}
+\begin{proof}
+Put $s=x^2+y^2$, $\lambda=x\,\dd y-y\,\dd x$, and take
+\[
+ \boxed{\quad\beta=\lambda,\qquad
+ \alpha=s(1-s)\lambda+(2-3s)\,\dd s.\quad}
+\]
+Writing $\omega=\dd x\wedge\dd y$, we have
+$\dd\lambda=2\omega$ and $\dd s\wedge\lambda=2s\omega$. Hence
+\[
+ \dd\alpha=\big[2s(1-2s)+2s(1-s)\big]\omega
+          =2s(2-3s)\omega=\alpha\wedge\beta .
+\]
+These are polynomial identities, including at the origin. At $s=1$
+the covector is $-\dd s$, nonzero and normal to the circle. For
+$0<s<1$, $\lambda$ and $\dd s$ are independent and $s(1-s)>0$.
+The sole zero of $\alpha$ is the origin, with linear part
+$4(x\,\dd x+y\,\dd y)$. Finally $\dd\beta=2\omega$ everywhere.
+\end{proof}
+
+The interior zero is permitted and even simple. A stronger requirement
+that $\alpha$ never vanish on the disk would be impossible regardless
+of the differential equation. Its normalized Euclidean dual on the
+circle would be the outward or inward unit normal, by continuity.
+Both maps have degree one and neither extends to a circle-valued map
+on the disk. Nor does Stokes' theorem force a zero of $\dd\beta$.
+In the example $\int_{\partial M}\beta=2\pi$, while
+$\int_M\dd\alpha=0$ is consistent with the sign change at $s=2/3$.
+
+\paragraph{Related question.}
+Zelenko and Zhitomirskii ask about contractible characteristic cycles
+on a Martinet surface under genericity hypotheses
+\cite[p.~294, conjecture and n.~5]{ZZ}. The connection is explicit.
+On $\mathbb R^3$ put $\eta=\dd z+\alpha+z\beta$ using the polynomials
+above. Then $\eta\wedge\dd\eta=z\,\dd z\wedge\dd\beta$.
+The degeneracy surface is the plane $z=0$, and the unit circle
+is tangent to $\ker\eta$ and bounds a disk in that plane.
+The disk calculation uses no genericity hypotheses.
+
+\newpage
+\section*{Other surfaces and prescribed boundary values}
+
+\begin{theorem}
+Let $M$ be a connected smooth surface with nonempty boundary.
+A pair satisfying the boundary convention with $\dd\beta$ nowhere
+zero exists if and only if $M$ is orientable. In that case any
+prescribed area form can serve as $\dd\beta$. For every such primitive
+$\beta$, any smooth nowhere-zero conormal along the boundary can
+be realized by $\alpha$.
+\end{theorem}
+
+\begin{proof}
+A nowhere-zero two-form selects at each point the ordered bases on
+which it is positive. These choices vary continuously, giving an
+orientation. Thus on a nonorientable surface every two-form has a zero.
+
+Conversely choose an area form $\omega$ on an orientable $M$.
+It has a smooth primitive $\beta$. Indeed the inclusion of the interior
+is a homotopy equivalence by pushing the boundary into a collar.
+The interior is connected and noncompact, so its second real homology
+is zero \cite[Ch.~20, \S4 and Ch.~21, \S4]{May}.
+The universal coefficient and de Rham theorems now give
+$H^2_{\mathrm{dR}}(M)=0$. Equivalently one can use smooth homotopy
+invariance to reduce de Rham cohomology to the interior first.
+This also handles noncompact $M$.
+
+Fix any such $\beta$. For a one-form $\gamma$ set
+\[
+ \D\gamma=\dd\gamma-\gamma\wedge\beta,\qquad
+ h=\frac{\D\gamma}{\omega},\qquad
+ \alpha=\gamma-\dd h-h\beta .
+\]
+The quotient denotes the unique scalar coefficient relative to
+$\omega$. The identity
+$\D(\dd h+h\beta)=\dd h\wedge\beta+h\dd\beta-\dd h\wedge\beta=h\omega$
+shows that $\D\alpha=0$. This operation is local and preserves
+solutions wherever $\D\gamma$ already vanishes on an open set.
+
+Use a collar $\partial M\times[0,1)$ with inward coordinate $t$.
+Write the prescribed conormal as $a\,\dd t$ at $t=0$ and extend $a$
+constantly in $t$. By a partition of unity choose a smooth cutoff $\chi$ on $M$
+equal to one near $\partial M$ with support contained in the collar. On the collar put
+\[
+ \gamma=-\tfrac12 t^2\chi a\,\iota_{\partial_t}\omega
+\]
+and extend by zero. Since $\dd t\wedge\iota_{\partial_t}\omega=\omega$,
+we have $h=-ta+t^2 b$ near the boundary for a smooth $b$.
+There $\gamma$ and $h$ vanish at $t=0$, and
+$-\dd h=a\,\dd t$ at $t=0$. This gives exactly the required
+boundary covector. A conormal as in the statement always exists,
+for example $\dd t$ along the boundary.
+\end{proof}
+
+The surface contrast therefore holds as an existence claim for
+orientable examples other than disks, but the disk belongs to the
+same class. A universal claim covering nonorientable surfaces fails.
+The collar proof allows an open zero set of $\alpha$ in the interior.
+The polynomial disk example needs no such freedom.
+
+\begin{thebibliography}{9}
+\bibitem{Arnold}
+V.\,I.~Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS,
+problem 1997-3, p.~118. English scan, PDF page 133.
+\bibitem{May}
+J.\,P.~May, \emph{A Concise Course in Algebraic Topology},
+\href{https://math.uchicago.edu/~chicagotopology2/ConciseRevised.pdf}{revised text},
+pp.~158--160 and 169.
+\bibitem{ZZ}
+I.~Zelenko and M.~Zhitomirskii,
+\href{https://people.tamu.edu/~zelenkotamu/zelzhit.pdf}{Rigid paths
+of generic 2-distributions on 3-manifolds},
+\emph{Duke Math. J.} \textbf{79} (1995), no.~2, p.~294.
+\end{thebibliography}
+\end{document}

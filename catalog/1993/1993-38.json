@@ -15,18 +15,24 @@
       }
     ],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The unsigned comment points to p. 267 of Arnold’s earlier list without settling either question."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searching for convex plane sections of projective hyperbolic surfaces led to Khovanskii and Novikov’s affine counterexample. They explicitly note that its projective closure fails hyperbolicity. The projective result they discuss assumes convex-concavity. Neither supplies the required section for every surface or establishes connectedness of the space.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Khovanskii and D. Novikov, On affine hypersurfaces with everywhere nondegenerate second quadratic form, Moscow Math. J. 6 (2006), 135–152",
+        "url": "https://www.math.toronto.edu/askold/2006-MMJ-1-Khovanskii-Novikov.pdf",
+        "locator": "Introduction, p. 136, and opening of §4 on the defect at infinity."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "An explicit deformation to a projective quadric would address connectedness while giving a model with convex sections."
 }

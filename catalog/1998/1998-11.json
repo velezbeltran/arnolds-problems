@@ -27,14 +27,20 @@
     "note": "Gabrielov explains how his bound with Khovanskii for generic maps applies to functions, while the leading asymptotic remains undetermined."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gabrielov and Khovanskii’s bound Q(m,n) for generic families of maps has order m³ᐟ² for n = 2. Gabrielov’s comment on p. 600 invokes the h-principle to transfer this upper bound to Milnor numbers of functions. The paper’s theorem directly concerns maps, so the gradient-family step is a separate attribution. I could not verify a matching asymptotic for the largest Milnor number.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "A. Gabrielov and A. Khovanskii, Multiplicity of a Noetherian intersection, Geometry of Differential Equations, AMS Translations (2) 186 (1998), 119–130",
+        "url": "https://www.math.toronto.edu/askold/noether.pdf",
+        "locator": "§5, Theorem 7, formula (13) and corollary for generic analytic mappings, p. 9 of the manuscript."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The map bound leaves room for better estimates using the special constraints on a gradient."
 }

@@ -10,18 +10,24 @@
     "page": 59,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement suggests a description by framed curves without specifying a classification or citing a comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A search for Smale–Hirsch theory for Lagrangian and Legendrian bands located the immersion h-principles of Gromov–Lees and Gromov–Duchamp. The statements checked concern immersions of a fixed source. I did not verify a classification for germs along the core curve or the corresponding framed curves.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "Lagrangian and Legendrian immersions, Humboldt University Berlin seminar notes, 2025",
+        "url": "https://www2.mathematik.hu-berlin.de/~wendl/Sommer2025/hPrinzip/20250620_Yelimeli.pdf",
+        "locator": "Gromov–Duchamp and Gromov–Lees theorem statements, including the pullback cohomology condition."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "A classification would specify which information in the transverse framing survives deformation of a narrow band."
 }

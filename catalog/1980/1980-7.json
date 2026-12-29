@@ -10,18 +10,24 @@
     "page": 41,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement distinguishes cobordism of caustics from that of Lagrangians but supplies neither a definition nor a construction."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Searches for caustic cobordism, wave fronts and characteristic classes found Arnold’s discussion of restrictions on local changes of caustics and his separate treatment of Legendre cobordism. I could not verify a cobordism relation defined on the projected caustics independently of the underlying Lagrangians.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Contact geometry and wave propagation, L’Enseignement Mathématique 36 (1990)",
+        "url": "https://doi.org/10.5169/seals-57908",
+        "locator": "Page 250, restrictions on changes of caustics and the ensuing discussion of Legendre cobordism."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A proposed invariant must specify how it handles two Lagrangian maps with the same critical value locus."
 }

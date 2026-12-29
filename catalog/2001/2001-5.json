@@ -1,7 +1,7 @@
 {
   "id": "2001-5",
   "title": "Chambers of the trigonometric discriminant",
-  "statement": "Describe the topology and incidence of singular strata of regions defined by critical-point counts for trigonometric polynomials with a fixed leading harmonic.",
+  "statement": "For cos((n+1)φ) plus arbitrary real sine and cosine terms of frequencies 1 through n, describe the topology and boundary singularities of the regions with 2, 4, …, 2n+2 critical points off the non-Morse discriminant.",
   "topics": [
     "singularity theory",
     "topology"
@@ -10,18 +10,29 @@
     "page": 140,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "partial",
+    "note": "The continuation on p. 141 describes a convex polyhedral model for the 2n+2 critical point region. It presents the affine Coxeter models for all regions as conjectural."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For n = 1 Arnold identifies the discriminant as an astroid parametrized by a double critical point. Its interior gives four critical points and its exterior two. The maximal-count domain in higher degree has the polyhedral model cited in the statement. I could not verify analogous models or complete incidence data for all intermediate counts.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "V. I. Arnold, Astroidal geometry of hypocycloids and the Hessian topology of hyperbolic polynomials, Russian Math. Surveys 56 (2001), 1019–1083",
+        "url": "https://doi.org/10.1070/RM2001v056n06ABEH000452",
+        "locator": "§9, Theorem 1, p. 1053, family A cos φ + B sin φ + cos 2φ."
+      },
+      {
+        "citation": "V. I. Arnold, Arnold’s Problems (2004)",
+        "url": "https://doi.org/10.1007/b138219",
+        "locator": "Page 141, maximal chamber and 1997 cyclic serpents reference."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The intermediate chamber for a fixed third harmonic tests how boundary incidence changes when some critical points cease to be real."
 }

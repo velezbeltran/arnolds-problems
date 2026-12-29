@@ -10,18 +10,24 @@
     "page": 70,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The statement distinguishes uniform perturbation bounds from the first approximation. Neither version receives a separate comment."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Kozlovski’s infinitesimal cyclicity results concern attracting periodic trajectories for perturbations of rotations by periodic functions. The search for algebraic correspondences of fixed bigenus and bidegree did not identify a comparable theorem for all period-n orbits, even to first order. Generic infinite cyclicity in larger function spaces does not refute a uniform bound in this family.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "O. Kozlovski, Cyclicity in families of circle maps, Ergodic Theory Dynam. Systems 33 (2013), 1502–1518",
+        "url": "https://wrap.warwick.ac.uk/id/eprint/56897/1/WRAP_Kozlovski_-ETS-ETS33_05-S0143385713000242a.pdf",
+        "locator": "§§1–2 and Theorem A, perturbations of rotations and attracting cycles."
+      }
+    ]
   },
   "priority": "unranked",
-  "interest": ""
+  "interest": "The first variation of the return map isolates the effect of the algebraic constraints on possible periodic orbits."
 }

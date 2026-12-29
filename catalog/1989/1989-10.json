@@ -30,14 +30,25 @@
     "note": "Bogaevsky describes front and ray singularities in two spatial dimensions and remaining questions involving parabolic degeneracies."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Bogaevsky treats ray scattering and front transformations for conic singularities of the light hypersurface in the plane. His later paper also gives front singularities and transitions in three dimensions. This extends the examples in the commentary but does not establish an exhaustive three-dimensional classification of rays and fronts including parabolic degeneracies.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "I.A. Bogaevsky, Singularities of the propagation of short waves on the plane, Sbornik: Mathematics 186 (1995), 1581–1597",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=84&wshow=paper",
+        "locator": "p. 1581, abstract on conic singularities and ray scattering."
+      },
+      {
+        "citation": "I.A. Bogaevsky, New singularities and perestroikas of fronts of linear waves, Moscow Mathematical Journal 3 (2003), 807–821",
+        "url": "https://doi.org/10.17323/1609-4514-2003-3-3-807-821",
+        "locator": "Abstract, selected front singularities in two and three dimensions."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "In three spatial dimensions the initial data can meet the singular set itself, changing the projected ray geometry."
 }

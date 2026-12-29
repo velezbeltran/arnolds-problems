@@ -24,14 +24,25 @@
     "note": "Yakovenko describes Shi Songling’s 1980 example with three small limit cycles near a focus and a fourth farther away."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes. Shi and, independently, Chen and Wang constructed quadratic systems with four limit cycles. Yu and Zeng reproduce both systems and date the Chinese publications to 1979, a year before the English Shi paper cited in the book. This is an existence question, so no upper bound is needed.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 1979,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "S. Shi, A concrete example of the existence of four limit cycles for plane quadratic systems, Scientia Sinica (Chinese, 1979), 1051–1056, English edition 23 (1980), 153–158, reproduced by P. Yu and Y. Zeng",
+        "url": "https://publish.uwo.ca/~pyu/pub/preprints/YZ_IJBC2020.pdf#page=3",
+        "locator": "Equations (10)–(11) and reference Shi [1979], giving both publication dates."
+      },
+      {
+        "citation": "P. Yu and Y. Zeng, Visualization of Four Limit Cycles in Near-Integrable Quadratic Polynomial Systems, Int. J. Bifurcation Chaos (2020)",
+        "url": "https://publish.uwo.ca/~pyu/pub/preprints/YZ_IJBC2020.pdf",
+        "locator": "Introduction and equations (10)–(13), including the independent Chen and Wang example."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "Local cyclicity near one focus cannot bound the number of cycles everywhere in the plane."
 }

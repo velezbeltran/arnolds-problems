@@ -16,18 +16,29 @@
     "related": [
       "1972-20"
     ],
-    "status": "unchecked",
-    "note": ""
+    "status": "solved",
+    "note": "The pointer to 1972-20 leads to p. 269, where Glutsyuk and Sevryuk report global analytic reducibility and identify the full-measure set with the Diophantine numbers."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes. Yoccoz’s global analytic linearization class H contains every Diophantine number. This gives the analytic change of variables without a smallness assumption. The book associates the full-measure result with Herman. I use the later explicit inclusion for the universal quantifier and leave precedence undated.",
     "first_resolution_year": null,
-    "known_by_year": null,
-    "resolution_evidence": null,
-    "sources": []
+    "known_by_year": 2002,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J.-C. Yoccoz, Analytic linearization of circle diffeomorphisms, Dynamical Systems and Small Divisors, LNM 1784 (2002)",
+        "url": "https://link.springer.com/book/10.1007/b83847",
+        "locator": "Chapter on global analytic linearization and condition H, as identified in [13] of the following survey."
+      },
+      {
+        "citation": "H. Eliasson, B. Fayad and R. Krikorian, Jean-Christophe Yoccoz and the theory of circle diffeomorphisms, survey (2018, arXiv:1810.07107)",
+        "url": "https://webusers.imj-prg.fr/~bassam.fayad/Yoccoz_Gazette.pdf",
+        "locator": "§1.6, Theorem 9, CD ⊂ H. Compare the smooth Theorem 7."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "low",
+  "interest": "The global arithmetic threshold distinguishes this problem from perturbative conjugacy."
 }

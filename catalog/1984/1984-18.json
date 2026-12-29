@@ -10,18 +10,24 @@
     "page": 54,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The complex Rolle analogy is proposed without proof or precise assumptions on the map or its boundary image."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For a nonconstant finite Blaschke product of even degree n, each value on the boundary circle has n preimages there and the derivative has n−1 zeros inside, counted with multiplicity. This covers even coverings of the circle of that type. The statement does not specify a target or regularity, and I could not verify an extension from these coverings to general mod-two boundary cancellation.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "S. R. Garcia, J. Mashreghi and W. T. Ross, Finite Blaschke products: a survey, preprint (2015, revised 2016)",
+        "url": "https://arxiv.org/abs/1512.05444",
+        "locator": "§7, p. 14 on boundary fibers, and §8, pp. 15–16 on zeros of the derivative."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "The degree of a circle covering controls branching. A self-intersecting boundary image need not come with a single covering degree."
 }

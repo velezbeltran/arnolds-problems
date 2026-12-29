@@ -10,18 +10,24 @@
     "page": 79,
     "comments": [],
     "related": [],
-    "status": "unchecked",
-    "note": ""
+    "status": "unclear",
+    "note": "The problem suggests curvature concentration and residues but leaves the equivalence relation unspecified."
   },
   "review": {
-    "status": "unchecked",
-    "as_of": null,
-    "finding": "",
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Harvey and Lawson announce a characteristic-current theory for singular connections induced by bundle maps. Their residue terms pair smooth forms with currents on singular sets, recovering characteristic forms up to exact transgression. This addresses the invariant construction without providing an equivalence that makes an arbitrary given connection flat away from a special submanifold.",
     "first_resolution_year": null,
     "known_by_year": null,
     "resolution_evidence": null,
-    "sources": []
+    "sources": [
+      {
+        "citation": "R. Harvey and H. B. Lawson Jr., A theory of characteristic currents associated with a singular connection, Bull. AMS 31 (1994), 54–63",
+        "url": "https://arxiv.org/abs/math/9407216",
+        "locator": "Research announcement, p. 54, residue and transgression formula for bundle maps."
+      }
+    ]
   },
-  "priority": "unranked",
-  "interest": ""
+  "priority": "medium",
+  "interest": "A useful distinction is whether the deformation preserves only characteristic classes or also holonomy."
 }
