@@ -93,9 +93,9 @@ Edit the JSON records, then regenerate the index, year guides, HTML and CSV toge
 
 ## Citing this project
 
-The proposed solutions in these manuscripts were generated entirely by AI. I make no claim to their authorship.
+The proposed solutions in these manuscripts were generated entirely by AI. I certainly make no claim to their authorship!
 
-If you’d like to cite the project or the repository, please use the reference below.
+However, if it would be useful for you to have a citation for this project or the repository, please use the reference below. 🙂
 
 > Beltran-Velez, Nicolas (maintainer). 2026. *Arnold’s Problems* [Research repository]. GitHub. [github.com/velezbeltran/arnolds-problems](https://github.com/velezbeltran/arnolds-problems)
 
