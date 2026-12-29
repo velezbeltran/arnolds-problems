@@ -1,0 +1,31 @@
+{
+  "id": "1996-2",
+  "title": "Topology of plane immersions avoiding fourfold points",
+  "statement": "Calculate the topology of the space of immersed plane circles with no fourfold self-intersections. One target is its first cohomology in each component of the space of immersions.",
+  "topics": [
+    "algebraic topology",
+    "plane curves"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Vassiliev, p. 4, footnote 1, attributes this calculation to 1996-2 in the forthcoming Phasis collection. Verify numbering and wording in the English edition."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev uses a resolution of the discriminant to compute the start of the order filtration on the first cohomology of the complement. Theorem 3 reaches order five with integer and finite coefficients. This finite-order calculation does not give the whole group.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, On finite order invariants of triple points free plane curves, revised version published in 1999, archived in 2014",
+        "url": "https://arxiv.org/abs/1407.7227v1",
+        "locator": "Pages 3–4, footnote 1 and Theorem 3 on the fourfold-point discriminant. The reference [8] predates the English edition."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The coefficient-dependent low-order calculation provides small test cases for a chain-complex computation of the next filtration stage."
+}

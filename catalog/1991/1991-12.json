@@ -1,0 +1,32 @@
+{
+  "id": "1991-12",
+  "title": "Lifting monodromy from mapping classes to maps",
+  "statement": "For an Aₙ plane-curve singularity, does the monodromy representation lift from mapping classes to actual fiber diffeomorphisms? Consider also the higher-dimensional and symplectic versions.",
+  "topics": [
+    "singularity theory",
+    "symplectic topology",
+    "braid groups"
+  ],
+  "book": {
+    "page": 80,
+    "status": "unchecked",
+    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 80. The commentary has not been checked."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Gong, Wang and Xue discuss lifts in Appendix C. Their flat transport on regular adjoint orbits and their braid relations in symplectic mapping class groups do not establish a lift on the stated Milnor fibers. The scope of known lifting obstructions requires a separate check.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.39272v1",
+        "locator": "Appendix C, p. 27, “Flat transport and braid relations”, and Theorems A, B and D."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Determine whether the braid generators can be chosen coherently before passing to isotopy classes. The A₂ case links this question to 1993-13 and 1994-9."
+}

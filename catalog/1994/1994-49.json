@@ -1,0 +1,41 @@
+{
+  "id": "1994-49",
+  "title": "Growth of local intersection multiplicities",
+  "statement": "For a finite holomorphic map germ fixing the origin, must the multiplicities of the intersections of one curve germ with successive images of a second grow at most exponentially if they are all finite?",
+  "topics": [
+    "holomorphic dynamics",
+    "complex geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Gignac cites both 1994-49 and 1994-50. Saleh and Yap, p. 4, specifically identify the exponential bound with 1994-49. The separate scope of 1994-50 needs checking."
+  },
+  "review": {
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Gignac constructs a counterexample already in two complex dimensions. Fix f(x,y) = (x² − y⁴, y⁴). Given any proposed growth function, one can choose two holomorphic curve germs whose intersection multiplicities are finite for all iterates yet exceed that function infinitely often. The first preprint contains the construction. The journal version appeared in 2014.",
+    "first_resolution_year": 2012,
+    "known_by_year": null,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, preprint (2012)",
+        "url": "https://arxiv.org/abs/1212.5272v1",
+        "locator": "Introduction and Main Theorem, p. 1, giving the map, quantifiers and connection to the book."
+      },
+      {
+        "citation": "W. Gignac, On the growth of local intersection multiplicities in holomorphic dynamics: a conjecture of Arnold, Mathematical Research Letters 21 (2014), 713–731, doi:10.4310/MRL.2014.v21.n4.a7",
+        "url": "https://arxiv.org/abs/1212.5272v2",
+        "locator": "Theorem A and the construction in §1."
+      },
+      {
+        "citation": "S. Saleh and J. W. Yap, Degree growth of iterates of curves and likely intersections, preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.20580v2",
+        "locator": "Page 4, discussion between Theorem 1.11 and Remark 1.13 on the scope and disproof of 1994-49."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The polynomial map is fixed and explicit. The freedom to choose the germs carries the complexity, making this a useful case for checking exactly where stronger assumptions restore a bound."
+}

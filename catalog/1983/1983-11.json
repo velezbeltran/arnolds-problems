@@ -1,0 +1,36 @@
+{
+  "id": "1983-11",
+  "title": "Chebyshev bounds for complete Abelian integrals",
+  "statement": "For a family of ovals H = h, do integrals of polynomial one-forms of bounded degree over those ovals form a Chebyshev system? If strict Chebyshev behavior fails, how far can the number of zeros exceed the dimension bound?",
+  "topics": [
+    "dynamical systems",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Bravo and coauthors reproduce 1983-11 on p. 6, including the weaker fallback question."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Rousseau and Żołądek gave counterexamples to the unrestricted strict Chebyshev property in 1991, before the English edition. The weaker request for a near-sharp bound has no precise tolerance in the quoted question. The later zero-cycle results concern a different class of integrals.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "J. L. Bravo, P. Mardešić, D. Novikov and J. Pontigo-Herrera, Infinitesimal and tangential 16-th Hilbert problem on zero-cycles (2023 preprint, published 2025)",
+        "url": "https://arxiv.org/abs/2312.03081v1",
+        "locator": "Page 6, discussion of 1983-11 and attribution to reference [16]."
+      },
+      {
+        "citation": "C. Rousseau and H. Żołądek, Zeroes of complete elliptic integrals for 1:2 resonance, Journal of Differential Equations 94 (1991), 41–54",
+        "url": "https://doi.org/10.1016/0022-0396(91)90101-E",
+        "locator": "Counterexample as attributed by Bravo et al., p. 6. The original reference is bibliographic here."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Fixing a Hamiltonian and a degree makes the weaker question quantitative. First compare the dimension with explicit counts for the resonance example."
+}

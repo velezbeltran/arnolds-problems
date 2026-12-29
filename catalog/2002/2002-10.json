@@ -1,0 +1,36 @@
+{
+  "id": "2002-10",
+  "title": "Two-sided affine geometry over the quaternions",
+  "statement": "Classify homeomorphisms of quaternionic affine space that carry each left or right affine subspace to an affine subspace of either handedness. Must such a map have the expected affine form, allowing interchange of left and right?",
+  "topics": [
+    "affine geometry",
+    "quaternions"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Gorinov explicitly identifies the quaternionic homeomorphism question as 2002-10 on p. 1 of his 2017 preprint. The general division-algebra question was a subsequent extension."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Gorinov reports an affirmative solution in his 2004 paper. The later paper gives a two-sided affine classification for injective maps over general division algebras in dimension at least three, distinguishing automorphisms from anti-automorphisms. The earlier result is the one he identifies as answering the printed problem. Its 2004 publication alone cannot determine precedence relative to the book.",
+    "first_resolution_year": null,
+    "known_by_year": 2004,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "A. G. Gorinov, Two-Sided Fundamental Theorem of Affine Geometry (2017 preprint, published 2022)",
+        "url": "https://arxiv.org/pdf/1702.07701",
+        "locator": "Theorem 1 and the immediately following discussion on p. 1 explicitly identify 2002-10 and the solution in reference [3]."
+      },
+      {
+        "citation": "A. G. Gorinov, Pseudocomplex and Pseudo(bi)quaternion Mappings, Functional Analysis and Its Applications 38 (2004)",
+        "url": "https://doi.org/10.1023/B:FAIA.0000034045.39410.47",
+        "locator": "Original 2004 paper, identified by Gorinov in reference [3] of the later work. The identification is based on his retrospective account."
+      }
+    ]
+  },
+  "priority": "low",
+  "interest": "A useful test of the chronology rules. The later generalization and the original quaternionic solution have very different dates."
+}

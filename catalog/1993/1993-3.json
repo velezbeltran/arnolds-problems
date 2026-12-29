@@ -1,0 +1,31 @@
+{
+  "id": "1993-3",
+  "title": "Vertex bifurcations and vanishing flattenings",
+  "statement": "Study the bifurcation of vertices near a generic umbilic in a two-parameter deformation, especially the transition between four and six vertices, and its relation to disappearing flattenings of space curves.",
+  "topics": [
+    "differential geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Capitanio and Diatta, pp. 2 and 6, connect this question to 1993-3 and Uribe-Vargas’s commentary. The precise scope of the printed problem needs verification."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Capitanio and Diatta credit Uribe-Vargas with proving that the four-to-six transition is described by a hypocycloidal cup. Their paper distinguishes this vertex bifurcation from a related flattening problem. It is unclear whether this resolves every part of the numbered entry.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "G. Capitanio and A. Diatta, Perestroikas of vertex sets at umbilic points, revised preprint (2007)",
+        "url": "https://arxiv.org/abs/math/0603342v2",
+        "locator": "Pages 2 and 6 cite 1993-3. Example 1, the ensuing parametrization and Figure 4 describe the bifurcation."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "An explicit two-parameter family allows the bifurcation to be visualized. Confirm which singularity is central in the book before assigning a resolution date."
+}

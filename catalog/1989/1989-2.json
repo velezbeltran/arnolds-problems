@@ -1,0 +1,36 @@
+{
+  "id": "1989-2",
+  "title": "Arbitrarily fast growth of periodic-point counts",
+  "statement": "For a prescribed positive sequence, can the number of fixed points of the nth iterate of a topologically generic smooth self-map of a compact manifold exceed that sequence along a subsequence?",
+  "topics": [
+    "dynamical systems",
+    "genericity"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Berger’s Theorem A gives a dimension-dependent answer. In dimension at least two there is a nonempty open set of diffeomorphisms in which, for any prescribed sequence, a residual subset exhibits the requested growth. The residual subset can depend on the sequence. In dimension one an exponential bound holds on an open dense set. Berger credits previous cases and supplies the remaining smooth higher-dimensional case in the 2017 preprint.",
+    "first_resolution_year": 2017,
+    "known_by_year": null,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "P. Berger, Generic family displaying robustly a fast growth of the number of periodic points, Acta Mathematica (2021), DOI 10.4310/ACTA.2021.v227.n2.a1",
+        "url": "https://arxiv.org/abs/1701.02393",
+        "locator": "Problem 0.1 and Theorem A, pp. 2–3, give the identification, genericity convention and prior results. The first version of January 2017 contains Theorem A."
+      },
+      {
+        "citation": "W. Gong and Z. Hu, Fast growth of periodic orbits, translated points and short Floer bars for contactomorphisms, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.29621v1",
+        "locator": "Introduction and Theorem 1.1 discuss the comparison sequence and extend the phenomenon to a contact setting."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "A good example for testing quantifier order in formal statements. The sequence is fixed before choosing the residual subset, and genericity holds within an open set."
+}

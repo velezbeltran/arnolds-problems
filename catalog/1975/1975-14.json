@@ -1,0 +1,36 @@
+{
+  "id": "1975-14",
+  "title": "Is Hessian corank a topological invariant?",
+  "statement": "For reduced holomorphic germs f and g at the origin of ℂⁿ, suppose an ambient homeomorphism germ carries the zero set of f to that of g. Must the Hessians at the origin have the same nullity?",
+  "topics": [
+    "singularity theory",
+    "complex geometry"
+  ],
+  "book": {
+    "page": 22,
+    "status": "unchecked",
+    "note": "Fernandes, Jelonek and Sampaio, p. 2, locate the question on p. 22 and report that Vassiliev knew of no result in the comment on p. 284. This is an indirect citation."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Fernandes, Jelonek and Sampaio give a positive answer for ambient bi-Lipschitz maps at singular points in all dimensions and for ambient homeomorphisms in three variables. Sampaio also proves topological invariance modulo two at critical points and constancy in continuous families with fixed positive finite Milnor number. These preprint results leave the general topological question beyond three variables unsettled in this review.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "A. Fernandes, Z. Jelonek and J. E. Sampaio, Proof of the metric Arnold’s corank problem, preprint (2025)",
+        "url": "https://arxiv.org/abs/2509.03447v2",
+        "locator": "Problem 1.1 on p. 2 gives the book and comment pages. Theorems 3.1 and 4.4 cover the metric case and three variables."
+      },
+      {
+        "citation": "J. E. Sampaio, On the Arnold corank, the Zariski multiplicity, and the tangent Milnor fiber problems, preprint (2026)",
+        "url": "https://arxiv.org/abs/2610.19357v1",
+        "locator": "Theorems 4.1, 4.3 and 4.5 establish parity, the three-variable case and constancy in families."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "For four variables, identify which distinct coranks of the same parity survive the known topological restrictions. This narrows the search to particular pairs of singularities."
+}

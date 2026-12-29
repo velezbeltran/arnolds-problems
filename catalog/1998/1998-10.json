@@ -1,0 +1,31 @@
+{
+  "id": "1998-10",
+  "title": "A complex analogue of finite-type knot invariants",
+  "statement": "Find a complex counterpart of the theory of Vassiliev invariants of knots.",
+  "topics": [
+    "knot theory",
+    "algebraic topology"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Vassiliev’s introduction explicitly identifies this question with 1998-10 and notes another possible interpretation."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev models complex knots by polynomial embeddings of the complex line into complex affine k-space for k ≥ 3. He establishes stabilization of cohomology in a fixed range as degree increases and calculates low-dimensional groups. This provides one precise extension of the theory. The question allows other notions of complexification.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Cohomology of spaces of complex knots, revised preprint (2023)",
+        "url": "https://arxiv.org/abs/2207.08247v2",
+        "locator": "Introduction and Theorems 1–2, pp. 1–2. Theorem 2 distinguishes k = 3 from k > 3."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Low-degree cohomology and stability ranges give concrete predictions to test in explicit polynomial embedding spaces."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1994-13",
+  "title": "Periodic orbits of divergence-free Legendrian fields",
+  "statement": "Study closed orbits of incompressible Legendrian fields on unit cotangent bundles of surfaces. On S³, can a nonsingular divergence-free field tangent to a contact structure have no periodic orbits?",
+  "topics": [
+    "contact geometry",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Bode and Peralta-Salas, p. 3, restate 1994-13 including the surface case and the Seifert question on S³."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For the standard contact structure on S³, Bode and Peralta-Salas prove a vanishing rotation-number condition on periodic orbits. They also construct nonvanishing divergence-free Legendrian fields realizing prescribed Legendrian links whose components have rotation number zero. These constructions with periodic orbits leave the aperiodic case undecided.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "B. Bode and D. Peralta-Salas, The topology of stable electromagnetic structures and Legendrian fields on the 3-sphere, revised preprint (2023)",
+        "url": "https://arxiv.org/abs/2302.01043v2",
+        "locator": "Page 3, Theorem 1.2 and Remark 3.2. Section 4.1 proves the realization result."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The topology restricts exactly which links can be prescribed. A global existence obstruction for a periodic orbit would require a different argument."
+}

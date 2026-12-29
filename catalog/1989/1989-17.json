@@ -1,0 +1,31 @@
+{
+  "id": "1989-17",
+  "title": "Counting cycles bifurcating from an integrable field",
+  "statement": "As a function of n, how many limit cycles can emerge from a family of closed orbits of an integrable planar polynomial vector field when both the field and the perturbation have degree at most n?",
+  "topics": [
+    "dynamical systems",
+    "limit cycles"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Lundberg’s 2026 preprint constructs systems of degree at most 12m with at least m⁴ nested hyperbolic limit cycles around a single equilibrium for each m ≥ 2. The unperturbed field has a positive polynomial speed factor. The result is a quartic lower bound for this setting and gives no matching upper bound.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "E. Lundberg, A quartic lower bound for the Hilbert number, preprint (2026)",
+        "url": "https://arxiv.org/abs/2612.01169v1",
+        "locator": "Introduction, pp. 1–2, identifies 1989-17 and specifies the integrable field in (1). Theorem 1 on p. 4 gives the single-nest bound."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The Melnikov integral in the construction is an explicit target for reproducing small-degree examples. It is important to retain the nonconstant speed factor when comparing with 1978-6."
+}

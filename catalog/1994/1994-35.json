@@ -1,0 +1,41 @@
+{
+  "id": "1994-35",
+  "title": "Two closed magnetic geodesics at each energy on a sphere",
+  "statement": "For a Riemannian two-sphere and a positive smooth magnetic field strength, must there be at least two closed magnetic geodesics on every positive energy level?",
+  "topics": [
+    "differential geometry",
+    "magnetic flows"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Schneider cites 1994-35 and 1996-18 together for the stated conjecture. The exact division between the two entries has not been checked. Count this as one line of research."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nonnegative Gaussian curvature, Schneider obtains two oriented Alexandrov-embedded closed magnetic geodesics on every positive energy level. Under strict quarter pinching he gets two simple orbits. Ketover’s 2026 preprint rules out a simple orbit for one metric and geodesic curvature 1/2. That leaves open the possibility of immersed closed orbits in that example.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "M. Schneider, Alexandrov embedded closed magnetic geodesics on S², revised preprint (2010)",
+        "url": "https://arxiv.org/abs/0903.1128v2",
+        "locator": "Pages 2–3. Equation (1.4) refers jointly to 1994-35 and 1996-18. Theorem 1.2 and Corollary 1.3 cover nonnegative Gaussian curvature."
+      },
+      {
+        "citation": "M. Schneider, Closed magnetic geodesics on S², revised preprint (2010)",
+        "url": "https://arxiv.org/abs/0808.4038v4",
+        "locator": "Corollary 1.2 and the ensuing remark on p. 3 cite both problems and give simple orbits under pinching."
+      },
+      {
+        "citation": "D. Ketover, Non-existence of closed embedded magnetic geodesics, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.16960v1",
+        "locator": "Theorems 1.2 and 1.3 concern embedded curves, a stronger requirement than closed orbits."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The distinction between a simple orbit and one bounding an immersed disk is consequential here. Test whether alternative multiplicity arguments still apply when curvature changes sign."
+}

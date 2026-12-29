@@ -1,0 +1,41 @@
+{
+  "id": "1996-18",
+  "title": "Multiplicity of periodic magnetic trajectories on S²",
+  "statement": "The version cited jointly with 1994-35 asks whether two distinct periodic magnetic trajectories occur at every positive energy on an arbitrary Riemannian two-sphere with positive field strength.",
+  "topics": [
+    "differential geometry",
+    "magnetic flows"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Schneider cites 1994-35 and 1996-18 together for the stated conjecture. The exact division between the two entries has not been checked. Count this as one line of research."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Schneider proves this multiplicity conclusion for nonnegatively curved metrics, including trajectories that bound immersed disks. With stricter curvature pinching he obtains embedded orbits. The cited results leave the unrestricted metric case unverified. See 1994-35 for the distinction between closed and embedded trajectories.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "M. Schneider, Alexandrov embedded closed magnetic geodesics on S², revised preprint (2010)",
+        "url": "https://arxiv.org/abs/0903.1128v2",
+        "locator": "Pages 2–3. Equation (1.4) refers jointly to 1994-35 and 1996-18. Theorem 1.2 and Corollary 1.3 cover nonnegative Gaussian curvature."
+      },
+      {
+        "citation": "M. Schneider, Closed magnetic geodesics on S², revised preprint (2010)",
+        "url": "https://arxiv.org/abs/0808.4038v4",
+        "locator": "Corollary 1.2 and the ensuing remark on p. 3 cite both problems and give simple orbits under pinching."
+      },
+      {
+        "citation": "D. Ketover, Non-existence of closed embedded magnetic geodesics, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.16960v1",
+        "locator": "Theorems 1.2 and 1.3 concern embedded curves, a stronger requirement than closed orbits."
+      }
+    ]
+  },
+  "priority": "low",
+  "interest": "First check the two printed formulations side by side, especially the required regularity and embeddedness of the trajectories."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "1994-47",
+  "title": "Almost-everywhere exponential bound for smooth periodic point counts",
+  "statement": "In a typical family of C∞ maps depending on sufficiently many parameters, is the number of periodic points bounded by an exponential function of the period for Lebesgue-almost all parameter values?",
+  "topics": [
+    "dynamical systems",
+    "smooth dynamics"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Berger and Turaev give the wording of 1994-47 in Conjecture 1.10 and distinguish the related 1992-13."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Asaoka obtains fast growth in the smooth area-preserving category on surfaces. Berger and Turaev give a higher-dimensional symplectic result for families exhibiting an elliptic point. Berger’s general family theorem assumes finite differentiability. Genericity in a restricted symplectic space cannot by itself disprove the conjecture for arbitrary C∞ families.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. Berger and D. Turaev, On Kolmogorov-typical properties of symplectic dynamics, preprint (2025)",
+        "url": "https://arxiv.org/abs/2507.11375v1",
+        "locator": "Theorem A and its proof. Conjecture 1.10, pp. 8–9, reproduces 1994-47 and identifies the symplectic restriction."
+      },
+      {
+        "citation": "P. Berger, Generic family displaying robustly a fast growth of the number of periodic points, Acta Mathematica 227 (2021), 205–262",
+        "url": "https://arxiv.org/abs/1701.02393v2",
+        "locator": "Definition 0.2 and Problem 0.3, p. 2. Theorem B and the discussion preceding Conjecture 0.4 on pp. 5–6."
+      },
+      {
+        "citation": "M. Asaoka, Abundance of fast growth of the number of periodic points in 2-dimensional area-preserving dynamics (2017)",
+        "url": "https://arxiv.org/abs/1603.08639v2",
+        "locator": "Introduction, statement of the second main result on typical growth and its relation to 1992-13 and 1994-47."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "This is a useful benchmark for distinguishing topological genericity in the space of maps from a measure statement inside generic parameter families."
+}

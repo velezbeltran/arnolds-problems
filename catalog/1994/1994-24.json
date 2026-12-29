@@ -1,0 +1,31 @@
+{
+  "id": "1994-24",
+  "title": "Rationality of the Poincaré function for local moduli",
+  "statement": "Determine when the Poincaré series counting independent local moduli of differential-geometric structures by order is rational.",
+  "topics": [
+    "differential geometry",
+    "invariant theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Kruglikov, p. 3, identifies the rationality conjecture as 1994-24 and specifies the scope of his result."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For an algebraic pseudogroup transitive on the base and preserving an algebraic differential equation, Kruglikov gives an algebraic stratification outside an infinite-codimension subset. On each stratum the series is rational with only possible pole at 1, of order at most the dimension of the submanifolds. The hypotheses and exceptional set limit this conclusion.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "B. Kruglikov, Poincaré function for moduli of differential-geometric structures, preprint (2018)",
+        "url": "https://arxiv.org/abs/1802.01322v1",
+        "locator": "Scope on p. 3 and Theorem 3 on p. 7. Section 3 gives examples."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The explicit rational functions can be checked against direct counts of differential invariants. Exceptional strata deserve separate attention."
+}

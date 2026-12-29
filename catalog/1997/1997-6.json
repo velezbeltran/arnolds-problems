@@ -1,0 +1,31 @@
+{
+  "id": "1997-6",
+  "title": "Panov’s count of special parabolic points",
+  "statement": "For a generic smooth function on the plane, consider a region of positive Hessian determinant bounded by a smooth connected curve. On the corresponding parabolic curve of the graph, can the asymptotic direction have a single special point of index +1? Must the number of index −1 points be at least the number of index +1 points?",
+  "topics": [
+    "differential geometry",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Guadarrama-García, §1, states both questions and attributes 1997-6 to D. A. Panov."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For polynomial graphs, Corollary 1 rules out a single positive special point under hypotheses including simple real factors in the leading form, a connected compact parabolic curve and unbounded hyperbolic locus. Theorem 2 proves the count inequality with transversality and Euler characteristic conditions. The unrestricted smooth case does not follow from these results.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "M. A. Guadarrama-García, On the non-existence of certain real algebraic surfaces, preprint (2025)",
+        "url": "https://arxiv.org/abs/2510.04025v1",
+        "locator": "Section 1, pp. 1–3. Corollary 1 and Theorems 1 and 2 specify the algebraic and topological assumptions."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The gap between polynomial and smooth graphs is explicit. Investigate whether one can preserve the special points and their indices under polynomial approximation while controlling the topology at infinity."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1970-13",
+  "title": "Topology of spaces of nonsingular cubics",
+  "statement": "Investigate the topology of the parameter space of nonsingular cubics, viewed as the complement of the discriminant.",
+  "topics": [
+    "algebraic topology",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Vassiliev §1 cites 1970-13 in an earlier PHASIS list, reference [3]. Check the English edition for the precise parameter space and scope before inferring a complete answer."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev’s 1999 paper, posted online in 2014, computes real cohomology for nonsingular cubic plane curves and cubic surfaces. In the projective parameter spaces the Poincaré polynomials are (1+t³)(1+t⁵) and (1+t³)(1+t⁵)(1+t⁷), respectively. These are the cases of projective planes and projective three-space. The review does not establish a full topological classification.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, How to calculate homology groups of spaces of nonsingular algebraic projective hypersurfaces, arXiv posting (2014)",
+        "url": "https://arxiv.org/abs/1407.7229v1",
+        "locator": "§1 links this question to 1970-13 in reference [3]. §4, Theorem 1, and §6, Theorem 4, compute the stated groups."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The matching cohomology of projective linear groups gives an explicit starting point for testing which finer invariants distinguish the spaces."
+}

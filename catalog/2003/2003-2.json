@@ -1,0 +1,31 @@
+{
+  "id": "2003-2",
+  "title": "Mean squared gaps of modular progressions",
+  "statement": "Take a and n coprime. Sort the T points 0,a,…,(T−1)a modulo n around a circle of circumference n. For successive gaps δᵢ, study the mean of (T/n²) Σ δᵢ². Consider a random length up to n/2 and lengths given by convergent denominators of a/n.",
+  "topics": [
+    "discrete geometry",
+    "continued fractions"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Cesaratto, Plagne and Vallée explicitly identify 2003-2 and give the two sampling rules in §1.3. Their shift of the origin leaves all circular gaps unchanged."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For coprime pairs with denominator at most N, the authors obtain a mean approaching 2/3 + 1/(4 log 2) ≈ 1.027 with power-saving error when T is a convergent denominator at a prescribed interior fraction of the continued-fraction depth. Their conclusion explicitly distinguishes this average from a fixed denominator n and leaves general lengths for future work. This theorem alone does not settle both sampling rules.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "E. Cesaratto, A. Plagne and B. Vallée, On the non-randomness of modular arithmetic progressions, DMTCS Proceedings AG (2006), 271–288",
+        "url": "https://dmtcs.episciences.org/3510/pdf",
+        "locator": "§§1.2–1.4, Theorem 1, pp. 272–274. §4, p. 287, lists the averaging limitations."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The distinction between averaging over all denominators and fixing one modulus is testable with exact sums. Check for follow-up work on the two sampling rules before trying new estimates."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1995-12",
+  "title": "Complete integrability in contact geometry",
+  "statement": "Develop a theory of completely integrable contact Hamiltonian systems, including contact analogues of the torus structures of symplectic integrability.",
+  "topics": [
+    "contact geometry",
+    "integrable systems"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Boyer’s introduction, p. 2, identifies 1995-12 as a research program and describes work already available when the question was posed."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Boyer reviews earlier local action and foliation approaches and develops the toric setting. In his formulation, when one of the commuting integrals is the constant 1, the Reeb field preserves all the integrals. The converse to the associated structural statement fails. This records progress on a broad program.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "C. P. Boyer, Completely integrable contact Hamiltonian systems and toric contact structures on S² × S³, SIGMA 7 (2011), 058",
+        "url": "https://arxiv.org/abs/1101.5587v3",
+        "locator": "Introduction, p. 2. Definition 6, Theorem 2 and Example 2 concern Reeb type and preservation by the Reeb field."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The toric examples isolate which additional assumptions are needed for the contact version of action-angle theory."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1992-13",
+  "title": "Periodic point growth for typical families of self-maps",
+  "statement": "For a smooth self-map of a compact manifold chosen at almost every parameter in a generic smooth finite-dimensional family, does the number of fixed points of its nth iterate grow at most exponentially?",
+  "topics": [
+    "dynamical systems",
+    "smooth dynamics"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Berger identifies this question as 1992-13 in Problem 0.3 of the paper cited below."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "In each finite differentiability class Cʳ with r ≥ 1, Berger gives open sets of parameter families in dimension at least two where a generic family has fast periodic point growth at every parameter. The unrestricted C∞ version needs a separate argument. Smooth symplectic counterexamples are relevant to 1994-47 but do not transfer genericity to all smooth families.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. Berger, Generic family displaying robustly a fast growth of the number of periodic points, Acta Mathematica 227 (2021), 205–262",
+        "url": "https://arxiv.org/abs/1701.02393v2",
+        "locator": "Definition 0.2 and Problem 0.3, p. 2. Theorem B and the discussion preceding Conjecture 0.4 on pp. 5–6."
+      },
+      {
+        "citation": "P. Berger and D. Turaev, On Kolmogorov-typical properties of symplectic dynamics, preprint (2025)",
+        "url": "https://arxiv.org/abs/2507.11375v1",
+        "locator": "Theorem A and its proof. Conjecture 1.10, pp. 8–9, reproduces 1994-47 and identifies the symplectic restriction."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The obstacle is quantifier-sensitive. A proof must handle almost every parameter in generic families in the chosen differentiability topology."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1975-1",
+  "title": "Recovering invariants from Newton polyhedra",
+  "statement": "For generic singularities with a prescribed Newton polyhedron, express discrete invariants directly in terms of its geometry and combinatorics.",
+  "topics": [
+    "singularity theory",
+    "Newton polyhedra"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Brzostowski, Krasiński and Oleksik compute the gradient Łojasiewicz exponent of a Newton-nondegenerate isolated surface singularity in three complex variables from its Newton diagram. Their formula uses intercepts of the nonexceptional faces, with the exceptional case handled separately. This gives one instance of the broader program.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "S. Brzostowski, T. Krasiński and G. Oleksik, The Łojasiewicz exponent of nondegenerate surface singularities, Canadian Mathematical Bulletin, DOI 10.4153/S0008439523000528 (online 2023)",
+        "url": "https://arxiv.org/abs/2010.06071v1",
+        "locator": "§1 identifies 1975-1. Theorem 1, its comments and Corollary 1 describe the formula and its hypotheses."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "For a computational test, compare the face formula on small examples with the corresponding gradient inequalities. Higher-dimensional generalizations require attention to exceptional faces."
+}

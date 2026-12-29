@@ -1,0 +1,36 @@
+{
+  "id": "1990-16",
+  "title": "Higher-order linking invariants of incompressible fields",
+  "statement": "Can higher-order knot or link invariants of long flow lines yield asymptotic invariants of divergence-free fields that capture information beyond helicity?",
+  "topics": [
+    "fluid dynamics",
+    "knot theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Komendarczyk and Volić, p. 2, associate the finite-type formulation with 1990-16. Melikhov discusses its relation to higher-order helicity. The full printed scope needs checking."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nonvanishing volume-preserving fields tangent to the boundary of a compact domain in three-space, Komendarczyk and Volić prove existence of order-2n asymptotic invariants from type-n knot invariants. For ergodic fields their leading values are constant multiples of powers of helicity. This restricts their ability to distinguish fields having equal helicity.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "R. Komendarczyk and I. Volić, On volume-preserving vector fields and finite type invariants of knots, preprint (2013)",
+        "url": "https://arxiv.org/abs/1309.3361v2",
+        "locator": "Introduction, p. 2. Theorems A and B on existence and the ergodic reduction."
+      },
+      {
+        "citation": "S. A. Melikhov, Satellites and invariants of links, preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.33309v4",
+        "locator": "Appendix A, pp. 56–57, discussion of Problem A.1 and Arnold’s question."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Fields with vanishing helicity provide a focused test of whether lower-order terms can retain linking information."
+}

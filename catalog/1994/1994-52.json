@@ -1,0 +1,46 @@
+{
+  "id": "1994-52",
+  "title": "An explicit uniform bound for zeros of Abelian integrals",
+  "statement": "Bound the isolated real zeros of the integral of P dx + Q dy over regular real ovals of H(x,y) = h as h varies, for prescribed polynomial degrees of H, P and Q.",
+  "topics": [
+    "dynamical systems",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Bravo and coauthors, p. 6, quote 1994-52 as the polynomial Hamiltonian case. The date here tracks the first explicit uniform bound."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Finiteness was known in 1984. The constructive question was answered by Binyamini, Novikov and Yakovenko, first posted in 2008. For deg H ≤ n+1 and form degree ≤ n, their bound is doubly exponential in n, counting multiplicities and summing over regular ovals. A 2026 preprint claims a polynomial improvement. The original explicit bound suffices for this assessment.",
+    "first_resolution_year": 2008,
+    "known_by_year": null,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "J. L. Bravo, P. Mardešić, D. Novikov and J. Pontigo-Herrera, Infinitesimal and tangential 16-th Hilbert problem on zero-cycles, preprint (2023)",
+        "url": "https://arxiv.org/abs/2312.03081v1",
+        "locator": "Page 6 reproduces the two questions on 1-cycles, 1994-51 and 1994-52. The paper’s new results concern 0-cycles."
+      },
+      {
+        "citation": "G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of Abelian integrals, first preprint (2008)",
+        "url": "https://arxiv.org/abs/0808.2952v1",
+        "locator": "Theorem 2 states the constructive Abelian integral bound in the first posted version."
+      },
+      {
+        "citation": "G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of Abelian integrals, Inventiones Mathematicae (2010), doi:10.1007/s00222-010-0244-0",
+        "url": "https://arxiv.org/abs/0808.2952v3",
+        "locator": "Section 1.2, Theorem 2 and equation (5), pp. 5–6. Section 1.3, Remark 4 on other integrable systems."
+      },
+      {
+        "citation": "G. Dong, C. Liu and Y. Sun, A polynomial bound for the zeros of Abelian integrals, preprint (2026)",
+        "url": "https://arxiv.org/abs/2612.22725v1",
+        "locator": "Section 1.1 on the chronology of finiteness and effective bounds. Theorem 1.1 states the proposed improvement."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The distinction between knowing a bound exists and computing one is essential here. The newer polynomial estimate provides a separate candidate for proof checking."
+}

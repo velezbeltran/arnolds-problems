@@ -1,0 +1,31 @@
+{
+  "id": "1986-7",
+  "title": "Asymptotics of planar meanders",
+  "statement": "Find the asymptotic number M(N) of isotopy classes of simple closed planar curves crossing a fixed oriented line transversely in exactly 2N points, with isotopies preserving the line.",
+  "topics": [
+    "enumerative combinatorics",
+    "topology"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "open",
+    "as_of": "2026-12-29",
+    "finding": "Delecroix and collaborators explicitly describe the precise asymptotic count as conjectural. Exponential upper and lower bounds are known. Their polynomial asymptotic with a fixed number of complementary bigons counts a restricted class of pairs of curves on a surface. It does not give the unrestricted planar asymptotic.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. Delecroix, É. Goujard, P. Zograf and A. Zorich, Higher genus meanders and Masur–Veech volumes, Annales de l’Institut Fourier (2026), DOI 10.5802/aif.3759",
+        "url": "https://aif.centre-mersenne.org/item/10.5802/aif.3759.pdf",
+        "locator": "Abstract, §1.1 and equation (1.1) identify 1986-7 and the conjectural asymptotics. §2 addresses the constrained count."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "A tractable experiment is to enumerate pairs of noncrossing matchings, retain connected unions and stratify by the number of bigons. This tests finite-size predictions while keeping the open asymptotic claim separate."
+}

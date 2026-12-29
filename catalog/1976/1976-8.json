@@ -1,0 +1,36 @@
+{
+  "id": "1976-8",
+  "title": "Stable Newton nondegeneracy of isolated singularities",
+  "statement": "Can every complex function germ with an isolated critical point be made Newton nondegenerate by adding a nondegenerate quadratic form in new variables and then changing local analytic coordinates?",
+  "topics": [
+    "singularity theory",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Both McLean–Smith and Stevens cite this entry and 1975-3. Any differences between their printed formulations still need checking."
+  },
+  "review": {
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "McLean and Smith’s 2026 preprint proves existence of isolated complex hypersurface singularities that remain Newton degenerate under all stabilizations. Their obstruction uses the mixed Hodge structure of a contact locus. Stevens had proposed candidate examples in characteristic zero, without proving their stable degeneracy. Both works link this question to 1975-3. The two entries cite one counterexample theorem.",
+    "first_resolution_year": 2026,
+    "known_by_year": null,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. McLean and I. Smith, Isolated Hypersurface Singularities May Be Stably Degenerate, preprint (2026)",
+        "url": "https://arxiv.org/abs/2607.03497v1",
+        "locator": "Theorem 1.1 and the following sentence identify both 1975-3 and 1976-8. Definitions 2.4–2.8 and §7 give the scope and proof."
+      },
+      {
+        "citation": "J. Stevens, Conjectures on Stably Newton Degenerate Singularities, Arnold Mathematical Journal (2021), DOI 10.1007/s40598-021-00178-8",
+        "url": "https://arxiv.org/abs/1406.0328v3",
+        "locator": "Introduction, pp. 1–2, identifies both entries. Example 3.8 and Conjecture 3.9 describe proposed examples."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The proof is existential. A small explicit example would clarify how the obstruction behaves under coordinate changes."
+}

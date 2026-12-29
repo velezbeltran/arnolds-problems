@@ -1,0 +1,36 @@
+{
+  "id": "1998-21",
+  "title": "Causal relations and linking of light rays",
+  "statement": "Can the causal relation between two events be read from how their skies are linked in the space of light rays? A sky consists of the null geodesics through one event. Distinguish smooth linking from Legendrian linking.",
+  "topics": [
+    "Lorentzian geometry",
+    "contact topology"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Chernov and Nemirovski, p. 1, identify the linking question as 1998-21, communicated by Roger Penrose."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For globally hyperbolic spacetimes, Chernov and Nemirovski prove ordinary linking in dimension 2+1 when the Cauchy surface has universal cover the plane. They establish Legendrian linking under a Euclidean cover hypothesis and describe counterexamples for round spherical quotients. Chernov further treats compact universal covers whose integral cohomology ring differs from that of every compact rank-one symmetric space. The conclusion depends on topology and the kind of linking.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. Chernov and S. Nemirovski, Legendrian links, causality, and the Low conjecture, revised preprint (2009)",
+        "url": "https://arxiv.org/abs/0810.5091v3",
+        "locator": "Introduction, Theorems A and B and the spherical quotient examples, pp. 1–2."
+      },
+      {
+        "citation": "V. Chernov, Causality and Legendrian linking for higher dimensional spacetimes, revised preprint (2018)",
+        "url": "https://arxiv.org/abs/1803.04590v2",
+        "locator": "Section 2, discussion of noncompact covers and Theorem 2.1 on compact universal covers."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The example of smooth unlinking with Legendrian linking supplies a diagnostic for proposed topological characterizations of causality."
+}

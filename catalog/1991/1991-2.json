@@ -1,0 +1,31 @@
+{
+  "id": "1991-2",
+  "title": "Real polynomials with prescribed branching",
+  "statement": "Investigate the real version of counting normalized polynomials with prescribed branch values and multiplicities of the roots over those values.",
+  "topics": [
+    "enumerative geometry",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Itenberg and Zvonkine, §1.1, associate 1991-2 with the real version and 1996-8 with complex polynomials. The full scope of the real problem needs checking."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "When the branch points are real, the ordinary real count can depend on their order. A signed count introduced by Itenberg and Zvonkine is invariant under rearranging them. They describe generating series, vanishing criteria and asymptotics for the signed counts. Those results do not identify every unsigned count.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "I. Itenberg and D. Zvonkine, Hurwitz numbers for real polynomials, revised preprint (2018)",
+        "url": "https://arxiv.org/abs/1609.05219v2",
+        "locator": "Section 1.1, p. 2, ties 1991-2 and 1996-8 to different counting questions and cites [5], [16], [17]. Theorems 1–5 concern the signed real counts."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Small degrees permit direct comparison of real counts before and after swapping two branch values. That offers a practical check of the sign rule."
+}

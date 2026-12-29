@@ -1,0 +1,36 @@
+{
+  "id": "1972-33",
+  "title": "Fixed points of Hamiltonian diffeomorphisms",
+  "statement": "How many fixed points must a Hamiltonian diffeomorphism of a closed symplectic manifold have? Compare topological lower bounds with the minimum number of critical points of a function, distinguishing nondegenerate fixed points from the unrestricted case.",
+  "topics": [
+    "symplectic topology",
+    "Floer homology"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The ID comes from a secondary index. The exact nondegeneracy hypothesis and chosen lower bound need verification in the English edition."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For nondegenerate Hamiltonians, Bai and Xu’s Theorem A gives a lower bound consisting of the total rational Betti number plus twice a count of torsion invariant factors in the appropriately graded integral homology. Their introduction distinguishes this homological bound from the stronger minimum over Morse functions. Neither the unrestricted degenerate case nor the full Morse-number comparison follows from this theorem. Which variant appears under this ID still requires direct checking.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "Arnold’s Problems, Wikipedia, revision 1353754513",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1353754513",
+        "locator": "The entry for 1972–33 identifies the Hamiltonian fixed-point question. Used only for the provisional ID mapping."
+      },
+      {
+        "citation": "S. Bai and G. Xu, Arnold conjecture over integers, preprint (2022)",
+        "url": "https://arxiv.org/abs/2209.08599v1",
+        "locator": "Introduction pp. 2–3 gives the nondegeneracy condition, fixed-point interpretation, Theorem A and the distinction between homological and strong versions."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "An initial project could compute the torsion correction for explicit homology groups and compare it with lower bounds over individual fields."
+}

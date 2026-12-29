@@ -1,0 +1,32 @@
+{
+  "id": "1992-2",
+  "title": "Flag monodromy and variation for non-isolated singularities",
+  "statement": "Describe the braid action coming from the coadjoint representation of SLₙ(C) on the full flag manifold and its tangent bundle. Seek a theory of variation for non-isolated singularities, including boundary conditions along strata, applicable to the characteristic-polynomial map.",
+  "topics": [
+    "Lie groups",
+    "braid groups",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 81,
+    "status": "unchecked",
+    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 81. The commentary has not been checked."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Theorem B of Gong, Wang and Xue describes the cotangent flag action with prescribed behavior at infinity. Theorem D treats the subregular slices. Appendix C identifies a remaining task of describing relative cycles under transport near every singular stratum.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.39272v1",
+        "locator": "Appendix C, pp. 27–28, “The full flag and its homology”, and Theorems B and D."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The explicit flag action is a starting point for comparing transport near strata of different Jordan types."
+}

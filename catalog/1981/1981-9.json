@@ -1,0 +1,41 @@
+{
+  "id": "1981-9",
+  "title": "Two closed magnetic curves on a Riemannian sphere",
+  "statement": "Does every Riemannian two-sphere admit at least two distinct smooth immersed closed curves of geodesic curvature c for every prescribed constant c > 0?",
+  "topics": [
+    "differential geometry",
+    "magnetic flows"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Schneider obtains two curves for every positive prescribed curvature when the sphere has nonnegative Gaussian curvature. Cheng and Zhou prove existence of one immersed curve for almost every c with no metric restriction and credit an earlier result of Asselle and Benedetti. Ketover’s 2026 preprint excludes embedded curves for one example, which still permits immersed curves. The unrestricted two-curve question remains unresolved in these sources.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "D. R. Cheng and X. Zhou, Existence of curves with constant geodesic curvature in a Riemannian 2-sphere (2021)",
+        "url": "https://arxiv.org/abs/2106.12374v1",
+        "locator": "Introduction p. 1 identifies 1981-9, states the conjecture and gives Theorem 1.1 and Remark 1.2."
+      },
+      {
+        "citation": "M. Schneider, Alexandrov-embedded closed magnetic geodesics on S², Ergodic Theory and Dynamical Systems (2012)",
+        "url": "https://arxiv.org/abs/0903.1128v2",
+        "locator": "Theorem 1.2 and equation (1.2) applied to constant positive k."
+      },
+      {
+        "citation": "D. Ketover, Non-existence of closed embedded magnetic geodesics, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.16960v1",
+        "locator": "Theorems 1.2 and 1.3 concern Novikov’s embedded version. The introduction distinguishes immersion from embedding."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "An informative test case is the capped hyperbolic surface constructed by Ketover. One can look specifically for self-intersections in candidate immersed orbits."
+}

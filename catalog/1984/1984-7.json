@@ -1,0 +1,41 @@
+{
+  "id": "1984-7",
+  "title": "Isomonodromy classes and coalescing singularities",
+  "statement": "Study isomonodromy classes of complex linear differential systems as singularities coalesce. In particular, can a Fuchsian isomonodromic family limit to a system with an irregular singularity?",
+  "topics": [
+    "complex differential equations",
+    "monodromy"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Witte and Bibilo–Filipuk discuss 1984-7 and 1987-12 together. This is a shared topic summary pending direct comparison of the two printed questions."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Bibilo and Filipuk credit Bolibrukh with a negative answer to the Fuchsian-to-irregular limit question. In a different setting Bibilo allows source singularities of minimal Poincaré rank and obtains irregular limits. Both the survey and the book review group this entry with 1987-12. They do not assign all questions about limits, deformations and bifurcation diagrams to individual IDs, so this review cannot certify either entire entry as resolved.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "Y. Bibilo and G. Filipuk, Non-Schlesinger Isomonodromic Deformations of Fuchsian Systems and Middle Convolution, SIGMA 11 (2015), 023",
+        "url": "https://arxiv.org/abs/1503.03959v1",
+        "locator": "Introduction, p. 2, explicitly groups both IDs. Reference [7] identifies Bolibrukh’s 1998 paper on confluences."
+      },
+      {
+        "citation": "N. Witte, Review of Arnold’s Problems, Gazette of the Australian Mathematical Society 33 (2006)",
+        "url": "https://austms.org.au/wp-content/uploads/Gazette/2006/Sep06/bookreviews.pdf#page=3",
+        "locator": "Printed p. 284, on the two problems and the additional deformation and bifurcation questions."
+      },
+      {
+        "citation": "Y. P. Bibilo, Isomonodromic confluence of singular points, Mathematical Notes (2010)",
+        "url": "https://doi.org/10.1134/S0001434610030028",
+        "locator": "Abstract specifies the distinct minimal-Poincaré-rank hypothesis."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Determine the exact restrictions on the moving poles and gauge transformations. A change of hypotheses changes which limits are possible."
+}

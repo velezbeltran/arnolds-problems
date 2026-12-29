@@ -1,0 +1,41 @@
+{
+  "id": "2002-3",
+  "title": "Does the Hessian cross index classify smooth components?",
+  "statement": "For D > 1 consider smooth homogeneous functions rᴰ F(φ) on the punctured plane with negative Hessian determinant everywhere, using the smooth topology on their angular functions. Does equality of the rotation index of the two null directions characterize membership in the same connected component?",
+  "topics": [
+    "differential geometry",
+    "Hessian topology"
+  ],
+  "book": {
+    "page": 142,
+    "status": "unchecked",
+    "note": "The cited manuscript associates 2002-3 with p. 142. Its source note distinguishes the smooth and polynomial versions, as well as the real-degree extension in 2001-3(a)."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "The pinned AI-assisted manuscript reports a positive answer. For 2m angular zeros it gives index 1−m/2, and interpolates inverse phase and log amplitude at fixed m. The associated Lean declaration states an equivalence between component membership and a common Cartesian index. This is a candidate resolution. The formal definitions have not been independently matched to the printed question, and the Lean checks have not been rerun locally. Historical priority is unverified.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "heineken11, Four entries from Arnold’s seminar, GitHub manuscript, commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-problems.tex#L137-L252",
+        "locator": "Theorem 3, the inverse-phase interpolation, the low-degree cases and the source note. The final note distinguishes the polynomial question."
+      },
+      {
+        "citation": "heineken11, Lean statement for 2002-3, commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/src/HyperbolicPlane.lean",
+        "locator": "ArnoldHyper.arnold_2002_3 and smooth_join_cartesian give the Cartesian formulation and connecting path."
+      },
+      {
+        "citation": "heineken11, Project README, commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/README.md",
+        "locator": "Entry table and “What to inspect” describe the verification scope, use of AI and limits on priority claims."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "A compact independent audit could compare the topology, the index convention and the class of allowed paths with the printed question before evaluating the formal proof."
+}

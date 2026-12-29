@@ -1,0 +1,36 @@
+{
+  "id": "1993-25",
+  "title": "Normal forms for neighborhoods of pseudoholomorphic elliptic curves",
+  "statement": "How far does the Floquet-type theory of neighborhoods of elliptic curves extend to nonintegrable almost complex structures? In particular, can a neighborhood be modeled by the normal bundle?",
+  "topics": [
+    "almost complex geometry",
+    "normal forms"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Kruglikov’s introduction, p. 2, cites 1993-25 and the 2004 edition. Proposition 23 addresses one precise version."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Kruglikov proves that the germs admitting the direct normal-bundle model form an infinite-codimension subset of almost complex structures. His argument uses restrictions on the Nijenhuis tensor. This obstructs direct linearization while leaving room for weaker neighborhood descriptions, including a proposed foliation by pseudoholomorphic cylinders.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "B. S. Kruglikov, Tangent and normal bundles in almost complex geometry, revised preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0304165v3",
+        "locator": "Introduction, p. 2, and Proposition 23, p. 16, including its proof and following example."
+      },
+      {
+        "citation": "B. S. Kruglikov, Nijenhuis tensors in pseudoholomorphic curves neighborhoods, preprint (2001)",
+        "url": "https://arxiv.org/abs/math/0105130v1",
+        "locator": "Pages 2–3, describing the obstruction to linearization in connection with 1993-25, and §2.2."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The Nijenhuis tensor supplies explicit tests of the obstruction. Weaker foliation models may avoid it."
+}

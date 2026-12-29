@@ -1,0 +1,32 @@
+{
+  "id": "1993-13",
+  "title": "An exact braid relation on a torus with boundary",
+  "statement": "Can one represent the two Dehn twists associated with a meridian and a longitude on a torus with one boundary component by diffeomorphisms a and b satisfying aba = bab exactly? Seek representatives fixing the boundary pointwise.",
+  "topics": [
+    "braid groups",
+    "surface topology",
+    "diffeomorphisms"
+  ],
+  "book": {
+    "page": 87,
+    "status": "unchecked",
+    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 87. The commentary has not been checked."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "The cited preprint restates the question and proves related braid relations on mapping classes of other spaces. Those identities alone do not give representatives on the torus satisfying equality as maps. No such inference is used here.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.39272v1",
+        "locator": "Appendix C, p. 27, discussion of the distinction between representatives and mapping classes."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The defining relation can be tested on explicit candidate maps. A construction must also check the boundary condition and the mapping classes of both generators."
+}

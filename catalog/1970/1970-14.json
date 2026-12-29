@@ -1,0 +1,31 @@
+{
+  "id": "1970-14",
+  "title": "Fundamental groups of knot spaces in a solid torus",
+  "statement": "Given a smooth knot f in the solid torus S¹ × D², compute the fundamental group of the component of f in the space of parametrized embeddings of S¹ into the solid torus.",
+  "topics": [
+    "geometric topology",
+    "knot theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Havens and Koytcheff encode the knot by a two-component link in the three-sphere. Their recursive description gives the homotopy type component by component, with separate formulas for irreducible and split links. It therefore determines the requested fundamental group. The preprint appeared in 2020 and the paper in 2021.",
+    "first_resolution_year": 2020,
+    "known_by_year": null,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "A. Havens and R. Koytcheff, Spaces of knots in the solid torus, knots in the thickened torus, and links in the 3-sphere, Geometriae Dedicata (2021), DOI 10.1007/s10711-021-00633-y",
+        "url": "https://arxiv.org/abs/2008.03192",
+        "locator": "Introduction p. 2 identifies 1970-14. See §1.2 under “Spaces of knots in a solid torus”, Theorem 1.1, Corollary 7.5 and Theorem 8.2. Version history dates the initial preprint."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The examples in §9 make useful tests for a program that recovers group presentations from decompositions of links."
+}

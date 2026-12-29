@@ -1,0 +1,36 @@
+{
+  "id": "1971-4",
+  "title": "Lyapunov instability away from a potential minimum",
+  "statement": "For the Newton equation with a real analytic potential in finite-dimensional Euclidean space, prove that an isolated critical point which is not a local minimum gives a Lyapunov-unstable equilibrium. Consider also isolation after complexification.",
+  "topics": [
+    "dynamical systems",
+    "classical mechanics"
+  ],
+  "book": {
+    "page": 10,
+    "status": "unchecked",
+    "note": "Yuan §1.1 cites p. 10 and discusses the optional stronger isolation hypothesis. The commentary has not been checked directly."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yuan’s 2026 preprint constructs a nonconstant zero-energy trajectory approaching the equilibrium without either isolation assumption. Time reversal gives instability. Appendix A identifies an error in the proof outline of a broader 1995 announcement. Beretti, Jentzen and Kuckuck also obtain the conclusion for analytic potentials with smooth kinetic metrics in a second 2026 preprint. The latter authors report a Lean formalization, which this review has not rerun.",
+    "first_resolution_year": 2026,
+    "known_by_year": null,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "X. Yuan, Zero-energy asymptotic motions and Arnold’s instability problem, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.19880v2",
+        "locator": "Theorem 1.1 and §1.1, pp. 1–2, identify the question and discuss prior work. Appendix A, Proposition A.1 addresses the earlier proof outline."
+      },
+      {
+        "citation": "T. Beretti, A. Jentzen and B. Kuckuck, Resolution of the converse Lagrange–Dirichlet conjecture: Stability classification for locally definable potentials, preprint (2026)",
+        "url": "https://arxiv.org/abs/2612.37970v1",
+        "locator": "Theorem 1.2, Corollary 1.3 and §1.4, including the identification of Problem 1971-4 and citation of Yuan’s proof."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Compare the escape-trajectory construction with the reported formalization. The passage from asymptotic motion to instability is a particularly small proof to verify."
+}

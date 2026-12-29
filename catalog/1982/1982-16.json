@@ -1,0 +1,36 @@
+{
+  "id": "1982-16",
+  "title": "Monotonicity of the Newton number",
+  "statement": "Show that the alternating sum of normalized volumes of a bounded region under a convenient integral Newton polyhedron and its coordinate sections cannot decrease as that region enlarges. Seek an elementary proof.",
+  "topics": [
+    "Newton polyhedra",
+    "singularity theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Brzostowski et al., p. 1, cite the printed ID and summarize Lando’s comment. Selyanin gives 1982-16 at the quotation on p. 2 but writes 1982-12 on p. 3. The former agrees with the independent identification."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "The monotonicity inequality was a consequence of semicontinuity results available by 1985, according to Brzostowski, Krasiński and Walewska. Their introduction lists other proofs in arbitrary dimension. Their Theorem 1 also characterizes equality in dimension three. Selyanin gives a nonnegative formula and distinguishes the original question from the stronger classification of all equality cases. No earliest year is assigned because the proof methods have different histories.",
+    "first_resolution_year": null,
+    "known_by_year": 1985,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "S. Brzostowski, T. Krasiński and J. Walewska, Arnold’s problem on monotonicity of the Newton number for surface singularities (2019)",
+        "url": "https://arxiv.org/abs/1705.00323v2",
+        "locator": "Introduction p. 1 quotes 1982-16 and summarizes Lando’s comment and earlier proofs. Theorem 1 treats the equality criterion for surfaces. References [12] and [13] identify Steenbrink and Varchenko."
+      },
+      {
+        "citation": "F. Selyanin, Arnold’s monotonicity problem, revised preprint (2024)",
+        "url": "https://arxiv.org/abs/2006.11795v3",
+        "locator": "§1, pp. 2–3, distinguishes the printed question from Problem 2. See Theorems 3.3, 3.6 and 5.10."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The alternating-volume formula and equality test in low dimensions admit small exact examples. A useful follow-up would be to certify when adding a lattice point preserves the Newton number."
+}

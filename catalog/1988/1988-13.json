@@ -1,0 +1,41 @@
+{
+  "id": "1988-13",
+  "title": "Algebraic cut volumes in even dimensions",
+  "statement": "Can the volumes on the two sides of a moving affine hyperplane satisfy a nontrivial polynomial equation in volume and plane coefficients for a bounded domain with smooth boundary in even-dimensional Euclidean space?",
+  "topics": [
+    "integral geometry",
+    "singularity theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Yaskin and Zawalski explicitly assign the even-dimensional question to 1988-13. The general and convex variants have separate entries."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "The answer is no in every even dimension for C∞ boundaries, with no convexity hypothesis. Vassiliev describes earlier results for convex bodies and general planar domains, then removes these restrictions. The earliest public full proof located is the 2014 preprint, published in 2015. Finite smoothness changes the conclusion.",
+    "first_resolution_year": 2014,
+    "known_by_year": null,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, There are no algebraically integrable ovals in even-dimensional spaces (2014 preprint). Published as Newton’s lemma XXVIII on integrable ovals in higher dimensions and reflection groups, Bull. London Math. Soc. (2015), DOI 10.1112/blms/bdv002",
+        "url": "https://arxiv.org/abs/1407.7221v1",
+        "locator": "Introduction, pp. 1–2 and §1.1, Theorem 1. The manuscript is dated 2013, the public arXiv posting July 2014."
+      },
+      {
+        "citation": "V. Yaskin and B. Zawalski, On separably integrable symmetric convex bodies (2023 preprint)",
+        "url": "https://arxiv.org/abs/2306.17127v1",
+        "locator": "Page 1, immediately following Theorem 1.1, identifies 1988-13 and credits Vassiliev."
+      },
+      {
+        "citation": "M. Agranovsky, J. Boman, A. Koldobsky, V. Vassiliev and V. Yaskin, Algebraically integrable bodies and related properties of the Radon transform (2022 survey preprint)",
+        "url": "https://arxiv.org/abs/2212.07510v2",
+        "locator": "§2, Theorem 2.1 and remarks 2–3 on smoothness and branching."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "This is a useful reference case for comparing a full obstruction with the remaining possibilities for less regular boundaries. Compare 1987-14 and 1990-27."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1983-4",
+  "title": "Checkerboard imbalance in a line arrangement",
+  "statement": "Draw N distinct straight lines in the real plane and color the complementary regions alternately across every edge. What is the largest possible absolute difference between the two color counts?",
+  "topics": [
+    "discrete geometry",
+    "combinatorics"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Parpalak and Utkin quote 1983-4 from the English edition on p. 1 of their paper. The wording does not impose general position."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For odd sizes, perfect arrangements saturate a bound obtained by counting segments of the favored color. Parpalak and Utkin describe a family of straight-line solutions with N = 18·2ᵗ + 1. Their exhaustive enumerations concern pseudolines, whose straight-line realizability needs a separate check. Their analysis excludes the general even case.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "R. Parpalak and D. Utkin, Enumeration and Classification of Triangle-Maximal Pseudoline Arrangements (2026 preprint)",
+        "url": "https://arxiv.org/abs/2607.29236v1",
+        "locator": "Introduction, pp. 1–2, particularly the distinction between the two optimization problems and the scope of the enumeration."
+      },
+      {
+        "citation": "R. Parpalak and D. Utkin, The 18·2ᵗ + 1 triangle-maximal series of straight lines (2026 preprint)",
+        "url": "https://arxiv.org/abs/2604.22035v1",
+        "locator": "§§4–5 establish the straight-line configurations. The companion paper connects them to the coloring question."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "A small arrangement can be checked using exact coordinates. A useful first target is to certify a sharp even-size color imbalance, allowing parallel lines and concurrent crossings."
+}

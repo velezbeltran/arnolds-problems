@@ -1,0 +1,41 @@
+{
+  "id": "2001-1",
+  "title": "Maximum number of ovals of a polynomial Hessian",
+  "statement": "Given degree d, how many compact components can a smooth plane curve det Hess f = 0 have for f in R[x,y] of degree d? These components correspond to parabolic curves on the graph of f. The wider question includes their relative positions.",
+  "topics": [
+    "real algebraic geometry",
+    "Hessian topology"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Ortiz-Rodríguez and Sottile explicitly identify 2001-1 and credit A. Ortiz-Rodríguez. Bertrand and Brugallé distinguish this graph case from 2001-2."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For d ≥ 4, Bertrand and Brugallé attain (d−2)² compact components. Harnack’s bound for degree 2d−4 gives at most (2d−5)(d−3)+1. The quartic case is sharp at four, with an explicit polynomial from Ortiz-Rodríguez and Sottile. For d = 5 these bounds leave 9 through 11. Gómez-Gutiérrez and Ortiz-Rodríguez report in 2026 that no quintic attaining eleven is known to them.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "A. Ortiz-Rodríguez and F. Sottile, Real Hessian Curves (2005 preprint, revised 2006)",
+        "url": "https://arxiv.org/pdf/math/0504040",
+        "locator": "Introduction, pp. 1–2, for attribution, numbering and upper bound. Theorem 2 realizes four ovals."
+      },
+      {
+        "citation": "B. Bertrand and E. Brugallé, On the number of connected components of the parabolic curve (2009 preprint, published 2010)",
+        "url": "https://arxiv.org/pdf/0904.4652",
+        "locator": "Introduction, pp. 1–2, and Theorem 1.1 for the general lower bound."
+      },
+      {
+        "citation": "V. A. Gómez-Gutiérrez and A. Ortiz-Rodríguez, On an Arnold’s Conjecture Concerning the Space of Hyperbolic Homogeneous Polynomials (2025 preprint, revised 2026)",
+        "url": "https://arxiv.org/pdf/2503.12219v3",
+        "locator": "Introduction, p. 1, for the quintic case and the distinction between count and arrangement."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "A single certified quintic with ten ovals would improve the cited construction. Eleven would meet the upper bound. A useful first test is to reproduce the quartic example with exact arithmetic."
+}

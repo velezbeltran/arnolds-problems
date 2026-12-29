@@ -1,0 +1,31 @@
+{
+  "id": "1984-12",
+  "title": "Higher analogues of asymptotic helicity",
+  "statement": "Extend the asymptotic ergodic description of the Hopf invariant for divergence-free vector fields to Novikov’s theory generalizing Whitehead products of homotopy groups of spheres.",
+  "topics": [
+    "topology",
+    "hydrodynamics"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Akhmetiev calls his construction a partial solution. He gives ergodic and quasi-ergodic expressions for terms of a higher invariant M and reports additional properties when the magnetic lines are closed. The examples on nonsimply connected manifolds include conjectural extensions. This does not supply the entire requested general theory.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. M. Akhmetiev, Higher Helicity of Magnetic Lines and Arf-invariants, preprint (2015)",
+        "url": "https://arxiv.org/abs/1503.05306v2",
+        "locator": "Introduction identifies 1984-12. Theorems 3–4 specify the ergodic terms and closed-line hypothesis. See the caveat before Examples I and II."
+      }
+    ]
+  },
+  "priority": "low",
+  "interest": "Explicit links with closed field lines give a concrete setting in which to compare higher helicity formulas before tackling the ergodic limit."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1996-5",
+  "title": "Multidimensional versions of Sturm and Chebyshev theory",
+  "statement": "Seek an analogue in several variables of the control on zeros of linear combinations of functions furnished by one-dimensional Chebyshev systems and Sturm theory.",
+  "topics": [
+    "analysis",
+    "differential equations"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Kounchev associates multidimensional Chebyshev systems and Sturm-type results with 1996-5 on pp. 37–38. Only the direction of the question is reconstructed here."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Kounchev proposes spaces based on higher-order elliptic equations and points to a possible application to multidimensional Sturm theory. The cited discussion itself presents that application as a direction. It does not establish that these spaces satisfy the exact demands of 1996-5.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "O. Kounchev, Multidimensional Chebyshev spaces, hierarchy of infinite-dimensional spaces and Kolmogorov-Gelfand widths, preprint (2011)",
+        "url": "https://arxiv.org/abs/1105.0786v2",
+        "locator": "Abstract on the construction and closing discussion on pp. 37–38, specifically reference [3]."
+      }
+    ]
+  },
+  "priority": "low",
+  "interest": "The first step is to check whether the relevant quantity in the original question is a zero count, a nodal-domain count or the topology of a zero set."
+}

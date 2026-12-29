@@ -1,0 +1,31 @@
+{
+  "id": "1996-21",
+  "title": "An irreversible flow with reversible time maps",
+  "statement": "Can a smooth autonomous vector field on Euclidean space fail to admit a time reverser even though its time-one map is reversible? Can the same happen along positive times tending to zero?",
+  "topics": [
+    "dynamical systems",
+    "reversibility"
+  ],
+  "book": {
+    "page": 117,
+    "status": "unchecked",
+    "note": "The repository manuscript attributes this to M. B. Sevryuk and cites pp. 117 and 588. It describes an earlier time-one example on a disconnected space. The printed entry still needs checking."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "A 2026 repository reports both properties for a real-analytic flow on ℝ × ℂ with x fixed and ż = (−cos(πx) + 2πix)z. Reflecting x about q/2 reverses the time-1/q map for odd positive q. The manuscript rules out a single homeomorphism reversing the flow. We have not replayed the Lean development or checked the original equivalence conventions.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "heineken11, Four entries from Arnold’s seminar (2026 repository manuscript, commit 4262808)",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-problems.tex",
+        "locator": "Theorems 1–2 and the first source note, pp. 1–2. GUIDE.md links Euclidean.arnold_1996_21_euclidean in src/FlowEuclidean.lean."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The distinction between one common reverser and a different involution for each time is visible in the formula. This is a short, well-defined audit of a claimed solution."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1994-28",
+  "title": "Smooth autonomous fast dynamos on the three-torus",
+  "statement": "Can a single smooth time-independent incompressible velocity on the flat three-torus produce exponential magnetic growth at a rate bounded uniformly away from zero for every sufficiently small positive diffusivity? The initial magnetic field may depend on diffusivity.",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems",
+    "partial differential equations"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Coti Zelati, Sorella and Villringer, p. 2, explicitly identify the Zeldovich–Sakharov conjecture with 1994-28."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "The 2026 preprint gives a nonempty family of such velocities, open in a finite differentiability topology among smooth divergence-free fields. It establishes uniform growth for all sufficiently small diffusivities. A later revision of Niebel’s preprint explicitly credits this resolution and distinguishes his Lipschitz example. This assessment reports a preprint result pending independent proof verification.",
+    "first_resolution_year": 2026,
+    "known_by_year": null,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Coti Zelati, M. Sorella and D. Villringer, Smooth autonomous fast dynamo action on the three-torus, preprint (2026)",
+        "url": "https://arxiv.org/abs/2609.04153v2",
+        "locator": "Page 2, Fast Dynamo Conjecture and Theorem 1.1. Section 6 proves the main result."
+      },
+      {
+        "citation": "L. Niebel, A fast dynamo with zero topological entropy, revised preprint (2026)",
+        "url": "https://arxiv.org/abs/2608.02586v3",
+        "locator": "Conjecture 1.1, Theorem 1.2 and Remark 1.3 on the subsequent resolution of the smooth case."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The quantifiers distinguish this theorem from results that allow time dependence, weaker regularity or a subsequence of diffusivities. Those distinctions give concrete checks for a proof review."
+}

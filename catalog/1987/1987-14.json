@@ -1,0 +1,41 @@
+{
+  "id": "1987-14",
+  "title": "Algebraic cut volumes beyond quadrics",
+  "statement": "Does a smooth nonquadric hypersurface bound a body whose volumes cut off by arbitrary affine hyperplanes satisfy an algebraic relation in the plane parameters and volume?",
+  "topics": [
+    "integral geometry",
+    "real algebraic geometry"
+  ],
+  "book": {
+    "page": 62,
+    "status": "unchecked",
+    "note": "Vassiliev identifies the question in his abstract. The 2026 manuscript reports p. 62 and commentary on pp. 463–464. These locators are indirect."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Vassiliev established finite branching for tube examples. Algebraicity remained a further conjecture. A December 2026 repository reports a full witness using a nonconvex tube around a two-sphere in five dimensions and supplies Lean files. The witness and formal statement need independent checking. This assessment credits the established finite-branching result pending that check.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Integrable bodies in odd-dimensional spaces (2020 preprint)",
+        "url": "https://arxiv.org/abs/2003.04665v2",
+        "locator": "Abstract and §1.1, Theorem 1, Conjecture 1 and Remark 5."
+      },
+      {
+        "citation": "M. Agranovsky, J. Boman, A. Koldobsky, V. Vassiliev and V. Yaskin, Algebraically integrable bodies and related properties of the Radon transform (2022 survey preprint)",
+        "url": "https://arxiv.org/abs/2212.07510v2",
+        "locator": "§2, Conjecture 2.2 and the discussion of finite branching."
+      },
+      {
+        "citation": "heineken11, Algebraic cut volumes of spherical tubes (2026 repository manuscript, commit 4262808)",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-1987-14.tex",
+        "locator": "Opening construction, first source note and Theorem 1. The companion GUIDE.md points to src/TubeAnswer.lean, theorem arnold_1987_14."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Check whether one polynomial works for both sides of every cut, including exceptional directions. The explicit tube makes this a concrete verification project."
+}

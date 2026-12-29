@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arnold’s Problems · Research catalog</title>
+<style>
+:root{--ink:#192f33;--muted:#536465;--line:#d6dcd5;--accent:#0a6159;--paper:#fbfaf6;--copper:#904621}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1280px;margin:auto;padding:28px 42px}a{color:var(--accent);text-underline-offset:3px}
+header,.row,.meta,.filters,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:2px solid var(--ink);padding:0 0 20px;margin-bottom:18px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.12;letter-spacing:-.028em;margin:7px 0}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(25px,3vw,36px);margin:10px 0 14px}
+h3,.eyebrow{font:700 12px/1.5 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+h3{margin:24px 0 5px}p{margin:4px 0 12px}small,footer,.small{font-size:13px;color:var(--muted)}
+header .small{max-width:440px;margin:0}nav{justify-content:start;gap:8px;margin-bottom:14px}
+button,input,select{font:inherit;color:inherit;border:1px solid #b9c5bf;background:white;border-radius:5px;padding:9px 12px;cursor:pointer}
+button,select{font-size:14px}button:hover,select:hover{background:#e7eee9}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+nav strong{font-variant-numeric:tabular-nums;margin-left:9px}input{flex:2;min-width:150px;cursor:text;min-height:43px}
+select{max-width:100%;min-height:43px}#reset{color:var(--accent);font-weight:600}
+:focus-visible{outline:3px solid #b65b2f;outline-offset:1px}
+.board{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(305px,37%) minmax(0,1fr);border:1px solid var(--line);border-radius:7px;background:white;margin:18px 0 10px;overflow:hidden}
+aside{min-height:0;background:#f6f6f0;border-right:1px solid var(--line);display:flex;flex-direction:column}
+aside>.row{padding:8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+aside select{min-height:auto;padding:4px 6px;font-size:13px}
+article,#results{overflow:auto;scrollbar-color:#a6b5ad transparent}
+.board{height:clamp(540px,calc(100vh - 332px),950px)}#results{min-height:0;flex:1}
+.item{width:100%;display:block;padding:13px 18px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;text-align:left}
+.item:focus-visible{outline-offset:-3px}.item[aria-current=true]{box-shadow:inset 4px 0 var(--accent);background:#dfede6}
+.item .name{font:normal 18px/1.27 Georgia,serif;display:block;margin-top:6px}
+.id{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.04em;color:var(--accent)}
+.badge{font-size:12px;color:#395160;padding:2px 7px;border-radius:4px;background:#e7edf1;display:inline-block}
+.partial,.unclear{color:#81401d;background:#f9eadd}.solved{background:#d6ede2;color:#145041}.disproved{background:#ece5f6;color:#57377b}
+article{padding:25px clamp(20px,3.2vw,45px) 36px;overflow-wrap:anywhere}
+.meta{justify-content:start;font-size:13px;gap:8px}
+.topic{font-size:13px;line-height:1.5;color:var(--muted)}.notice{border-left:3px solid #bb6f36;padding:8px 12px;background:#fcf5eb;font-size:14px;color:var(--copper)}
+ol{padding:0 0 0 18px;font-size:14px}li{margin:0 0 13px;padding-left:3px}li small{display:block;margin-top:3px}
+.empty{padding:20px}footer{padding-bottom:6px}#link{font-size:13px}
+@media(max-width:780px){main{padding:18px 14px}.board{display:block;height:auto}aside{border:0;border-bottom:1px solid var(--line)}#results{max-height:245px}article{padding:21px 16px}.filters{gap:7px}input{flex-basis:100%}select{min-width:0;max-width:48%;flex:1;padding:8px 4px}nav button{flex:1 1 40%;padding:8px 4px}aside select{flex:none}header{gap:2px}#reset{padding:9px}}
+@media print{aside,.filters,nav,#link{display:none}article,.board{display:block;overflow:visible;height:auto;border:0}a{color:inherit}li a:after{content:" (" attr(href) ")"}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">Research catalog &nbsp; / &nbsp; 1956–2003</div><h1>Arnold’s Problems</h1></div>
+<p class="small">A first pass through the literature for the <a href="https://doi.org/10.1007/b138219">2004 English edition</a>. Entries come from cited sources. The full book still needs checking. Counts are per problem number, and one result may cover several numbers.</p></header>
+<nav aria-label="Quick filters" id="quick"></nav>
+<div class="filters">
+<input type="search" id="search" aria-label="Search the catalog" placeholder="Search by ID, topic, author or keyword">
+<select id="status" aria-label="Review status"><option value="">All statuses</option></select>
+<select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+<button id="reset">Reset</button>
+</div>
+<div class="board">
+<aside><div class="row"><span id="count" role="status"></span>
+<select id="order" aria-label="Sort"><option value="book">Book order</option><option value="year">Latest resolution</option><option value="priority">Priority</option></select></div>
+<div id="results"></div></aside>
+<article id="entry" aria-label="Problem details" tabindex="0"></article>
+</div>
+<footer>“After 2004” uses the earliest public proof or counterexample located. Preprints are provisional. An incomplete search leaves the status unclear. All data and filters work offline. Source links require a connection.</footer>
+</main>
+<script id="records" type="application/json">{{ROWS}}</script>
+<script>
+const rows = JSON.parse(document.getElementById('records').textContent);
+const byId = id => document.getElementById(id);
+const make = (tag, text, css) => {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (css) node.className = css;
+  return node;
+};
+const statusSelect=byId('status'), topic=byId('topic'), search=byId('search'), order=byId('order');
+const results=byId('results'), entry=byId('entry');
+const badge = s => make('span',s,'badge '+s);
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[–—−]/g,'-');
+const haystacks = new Map(rows.map(r=>[r.id,norm([r.id,r.title,r.statement,r.topics.join(' '),r.interest,r.review.finding,r.book.note,
+  ...r.review.sources.map(s=>s.citation+' '+s.locator)].join(' '))]));
+let selected=location.hash.slice(1), mode=0;
+const modes=[
+ ['All entries',()=>true],
+ ['After 2004',r=>r.after==='Yes'],
+ ['High priority',r=>r.priority==='high'],
+ ['Open or partial',r=>['open','partial'].includes(r.review.status)]
+];
+for (const [index,[label,accept]] of modes.entries()){
+  const button=make('button',label);
+  button.append(make('strong',String(rows.filter(accept).length)));
+  button.onclick=()=>{mode=index; refresh()};
+  byId('quick').append(button);
+}
+function options(el,arr){
+  for (const value of [...new Set(arr)].sort((a,b)=>a.localeCompare(b,'en'))){
+    el.add(new Option(value,value));
+  }
+}
+options(statusSelect,rows.map(r=>r.review.status));
+options(topic,rows.flatMap(r=>r.topics));
+function display(r,scroll){
+  entry.replaceChildren();
+  if(!r){entry.append(make('p','No matching entries. Try a different filter or reset the search.')); return}
+  selected=r.id;
+  for (const el of results.children){
+    el.setAttribute('aria-current',String(el.dataset.id===r.id));
+    if(scroll && el.dataset.id===r.id) results.scrollTop=el.offsetTop-results.firstElementChild.offsetTop;
+  }
+  const v=r.review, top=make('div',null,'row'), meta=make('div',null,'meta');
+  meta.append(make('span',r.id,'id'),badge(v.status),make('span',r.priority==='unranked'?'Unranked':r.priority+' priority','small'));
+  const link=make('a','Link to entry');link.href='#'+r.id;link.id='link';
+  top.append(meta,link);
+  entry.append(top,make('h2',r.title),make('div',r.topics.join('  ·  '),'topic'));
+  function part(name,body){entry.append(make('h3',name),make('p',body))}
+  part('Question',r.statement);
+  if(v.resolution_evidence){
+    const year=v.first_resolution_year?'First proof located in '+v.first_resolution_year:
+          v.known_by_year?'Known by '+v.known_by_year:'First resolution date uncertain';
+    const wording={preprint:'Preprint · provisional',published:'Published result',indirect:'Retrospective attribution'};
+    entry.append(make('p',wording[v.resolution_evidence]+' · '+year,v.resolution_evidence==='published'?'small':'notice'));
+  }
+  part('Literature review'+(v.as_of?' · '+v.as_of:''),v.finding||'Pending');
+  if(r.interest)part('Why it matters',r.interest);
+  part('Book reference · '+(r.book.page?'reported p. '+r.book.page:'page unverified')+' · '+r.book.status,r.book.note||'Commentary pending');
+  if(v.sources.length){
+    const list=make('ol');
+    for(const s of v.sources){
+      const a=make('a',s.citation),li=make('li');
+      a.href=s.url; a.target='_blank'; a.rel='noopener noreferrer';
+      li.append(a,make('small',s.locator)); list.append(li);
+    }
+    entry.append(make('h3','Sources'),list);
+  }
+  entry.scrollTop=0;
+}
+function refresh(){
+  Array.from(byId('quick').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+  const words=norm(search.value.trim()).split(/\s+/);
+  const visible=rows.filter(r=>modes[mode][1](r) && (!statusSelect.value || r.review.status===statusSelect.value)
+    && (!topic.value || r.topics.includes(topic.value)) && words.every(w=>haystacks.get(r.id).includes(w)));
+  if(order.value==='year')visible.sort((a,b)=>(b.review.first_resolution_year||0)-(a.review.first_resolution_year||0));
+  if(order.value==='priority'){
+    const rank=['high','medium','low','unranked'];
+    visible.sort((a,b)=>rank.indexOf(a.priority)-rank.indexOf(b.priority));
+  }
+  byId('count').textContent=visible.length+' of '+rows.length+' entries';
+  results.replaceChildren();
+  for(const r of visible){
+    const button=make('button',null,'item'),line=make('span',null,'row');
+    button.dataset.id=r.id;
+    line.append(make('span',r.id,'id'),badge(r.review.status));
+    button.append(line,make('span',r.title,'name'));
+    button.onclick=()=>display(r,false);
+    results.append(button);
+  }
+  display(visible.find(r=>r.id===selected)||visible[0],true);
+}
+function reset(id=''){
+  mode=0;search.value='';statusSelect.value='';topic.value='';order.value='book';selected=id;refresh();
+}
+byId('reset').onclick=()=>reset();
+for (const el of [search,statusSelect,topic,order])el.oninput=refresh;
+window.onhashchange=()=>reset(location.hash.slice(1));
+refresh();
+</script>
+</body>
+</html>

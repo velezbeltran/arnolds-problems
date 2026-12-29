@@ -1,0 +1,36 @@
+{
+  "id": "1984-9",
+  "title": "Finiteness of Dynkin diagrams for an isolated singularity",
+  "statement": "For a fixed isolated complex hypersurface singularity, are there only finitely many Coxeter–Dynkin diagrams associated with distinguished bases of vanishing cycles?",
+  "topics": [
+    "singularity theory",
+    "vanishing cycles"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "disproved",
+    "as_of": "2026-12-29",
+    "finding": "Ebeling proves that singularities outside the simple and simple elliptic classes admit arbitrary integral intersection numbers between two members of a distinguished basis, giving infinitely many diagrams. In the simple elliptic case the diagrams are finite even though the bases are infinite. The classification is given in a 2016 preprint, but the earliest negative example has not been dated here.",
+    "first_resolution_year": null,
+    "known_by_year": 2016,
+    "resolution_evidence": "published",
+    "sources": [
+      {
+        "citation": "V. A. Vassiliev, Complements of Discriminants of Real Parabolic Function Singularities (2023)",
+        "url": "https://arxiv.org/abs/2208.10929v3",
+        "locator": "§2.5, p. 11, identifies 1984-9 and distinguishes the complex question from the real computation. For the simple elliptic exception use Ebeling’s precise classification."
+      },
+      {
+        "citation": "W. Ebeling, A note on distinguished bases of singularities, Topology and its Applications, DOI 10.1016/j.topol.2017.11.015",
+        "url": "https://arxiv.org/abs/1611.06074",
+        "locator": "§2, Theorem 1 and Corollary 1. Version 1 was posted in November 2016."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The finite-diagram and infinite-basis distinction makes a useful test of algorithms that explore braid actions on vanishing cycles."
+}

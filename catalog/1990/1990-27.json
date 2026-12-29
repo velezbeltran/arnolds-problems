@@ -1,0 +1,41 @@
+{
+  "id": "1990-27",
+  "title": "Do algebraic cut volumes characterize convex ellipsoids?",
+  "statement": "In odd dimension at least three, must a convex body with C∞ boundary be an ellipsoid if its cutoff volumes obey a single polynomial relation in the hyperplane parameters and the volume?",
+  "topics": [
+    "convex geometry",
+    "integral geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The 2022 survey singles out 1990-27 as the convex case. Shan identifies the same number and gives a precise joint-algebraicity definition."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Shan’s 2026 preprint gives the equivalence in odd dimensions. Combining this with Vassiliev’s even-dimensional obstruction yields the classification for smooth convex bodies. The earlier survey explicitly left the convex question unresolved. This is a reported preprint result. The argument and its priority have not been independently certified here.",
+    "first_resolution_year": 2026,
+    "known_by_year": null,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "J. Shan, Algebraically Integrable Smooth Convex Bodies (2026 preprint)",
+        "url": "https://arxiv.org/abs/2610.19660v1",
+        "locator": "Introduction, Definition 1.1, Theorem 1.2 and Corollary 1.3, pp. 1–2."
+      },
+      {
+        "citation": "M. Agranovsky, J. Boman, A. Koldobsky, V. Vassiliev and V. Yaskin, Algebraically integrable bodies and related properties of the Radon transform (2022 survey preprint)",
+        "url": "https://arxiv.org/abs/2212.07510v2",
+        "locator": "§2, paragraph after Conjecture 2.2, isolating the convex question."
+      },
+      {
+        "citation": "V. A. Vassiliev, There are no algebraically integrable ovals in even-dimensional spaces (2014 preprint). Published as Newton’s lemma XXVIII on integrable ovals in higher dimensions and reflection groups, Bull. London Math. Soc. (2015), DOI 10.1112/blms/bdv002",
+        "url": "https://arxiv.org/abs/1407.7221v1",
+        "locator": "Introduction, pp. 1–2 and §1.1, Theorem 1. The manuscript is dated 2013, the public arXiv posting July 2014."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Audit the transition from the algebraic cutoff relation to the ellipsoid characterization. This result would settle the convex case while leaving room for the nonconvex construction in 1987-14."
+}

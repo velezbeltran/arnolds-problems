@@ -1,0 +1,31 @@
+{
+  "id": "2001-2",
+  "title": "Parabolic curves of real projective surfaces",
+  "statement": "For a smooth real algebraic surface of degree d in real projective three-space with smooth parabolic curve, determine the maximum number of connected components of that curve, or its asymptotics.",
+  "topics": [
+    "real algebraic geometry",
+    "differential geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Bertrand and Brugallé, p. 1, explicitly identify this extremal question as part of 2001-2 and refer to 2000-2 for related work. Other parts need a check against the book."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For d ≥ 4, Bertrand and Brugallé construct a surface with d(d−2)² components. Their introduction gives the Harnack upper bound 2d(d−2)(5d−12)+2. This determines cubic growth but leaves a gap in the leading constant and the exact maximum.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "B. Bertrand and E. Brugallé, On the number of connected components of the parabolic curve (2009 preprint, published 2010)",
+        "url": "https://arxiv.org/pdf/0904.4652",
+        "locator": "Introduction, p. 1, for the ID and upper bound. Corollary 1.2, p. 2, for the lower bound using Theorem 1.1."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The construction turns one planar Hessian example into d copies on a surface. Improving the planar lower bound in 2001-1 could also improve this count."
+}

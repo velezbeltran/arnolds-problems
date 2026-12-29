@@ -1,0 +1,41 @@
+{
+  "id": "1999-8",
+  "title": "Typical growth of the conductor of a numerical semigroup",
+  "statement": "For a large primitive vector of m positive generators, study the conductor C, the least integer from which every integer is representable. In particular, test the proposed weak asymptotic C ∼ ((m−1)! d₁⋯dₘ)^(1/(m−1)).",
+  "topics": [
+    "number theory",
+    "numerical semigroups"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "For triples, Fel reports that the normalized conductor has an asymptotic lower bound √3, contradicting the proposed coefficient √2. Marklof describes a full limiting distribution of normalized Frobenius numbers for primitive vectors sampled in expanding domains via simplex covering radii. The sampling convention matters. A limit over fixed expanding regions does not alone imply a result in every shrinking relative neighborhood, so the broader statistical question is recorded separately from the failed coefficient.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "L. G. Fel, Arnold’s conjectures on weak asymptotics and statistics of numerical semigroups S(d₁,d₂,d₃), preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0512637v1",
+        "locator": "Section 5.1, Conjecture 1 and equations (53)–(59). Reference [2] identifies pp. 129–130 of the English edition."
+      },
+      {
+        "citation": "J. Marklof, The asymptotic distribution of Frobenius numbers, revised preprint (2010)",
+        "url": "https://arxiv.org/abs/0902.3557v2",
+        "locator": "Theorems 1 and 2 on normalized Frobenius numbers and simplex covering radii. The introduction specifies the positive-coefficient convention."
+      },
+      {
+        "citation": "A. Strömbergsson, On the limit distribution of Frobenius numbers, preprint (2011)",
+        "url": "https://arxiv.org/abs/1104.0108v1",
+        "locator": "Equation (1.1), Theorem 1 and the discussion of moments following (1.20), including Ustinov’s dimension-three result."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Compare the sampling regimes and the conductor versus Frobenius conventions before interpreting numerical averages. The adjacent problems address the density of representable integers."
+}

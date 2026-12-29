@@ -1,0 +1,46 @@
+{
+  "id": "2001-3",
+  "title": "Components of smooth and polynomial hyperbolic functions",
+  "statement": "For a real degree D, study the connected components of smooth periodic F such that rᴰ F(φ) has indefinite Hessian off the origin. Part (a) concerns the rotation index of the null directions. Part (b) concerns homogeneous polynomials, including the growth of the number of components as the degree increases.",
+  "topics": [
+    "differential geometry",
+    "Hessian topology"
+  ],
+  "book": {
+    "page": 138,
+    "status": "unchecked",
+    "note": "The pinned manuscript links 2001-3(a) to pp. 138–139. Its repository guide distinguishes part (b). Two polynomial papers locate the growth conjecture on p. 139. The precise extent of part (b) needs comparison with the book."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The cited notes claim a classification for (a) at every real degree, with a sign distinction between positive and negative functions of index one. The formal statement records that distinction. No local Lean replay or independent comparison with the book has been made. For (b), the polynomial family on p. 2 of Gómez-Gutiérrez and Ortiz-Rodríguez gives different indices for same-parity integers m with √D < m ≤ D, enough for a linear lower bound. The proposed exact count raises a separate question about polynomial paths, tracked under 2002-4.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "heineken11, Four entries from Arnold’s seminar, GitHub manuscript, commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-problems.tex#L137-L252",
+        "locator": "Theorem 3, the inverse-phase interpolation, the low-degree cases and the source note. The final note distinguishes the polynomial question."
+      },
+      {
+        "citation": "heineken11, Lean statement for 2001-3(a), commit 4262808",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/src/LowIndex.lean",
+        "locator": "ArnoldHyper.arnold_2001_3a states the equal-index and sign criterion. The repository README identifies the polynomial part as outside its scope."
+      },
+      {
+        "citation": "A. Ortiz Rodríguez and F. Sánchez-Bringas, On the Arnold’s conjecture on hyperbolic homogeneous polynomials (2013 preprint)",
+        "url": "https://arxiv.org/pdf/1301.2364v2",
+        "locator": "Introduction, p. 2, identifies the linear growth conjecture on p. 139. Theorem 13, pp. 16–17, claims a lower bound from distinct indices."
+      },
+      {
+        "citation": "V. A. Gómez-Gutiérrez and A. Ortiz-Rodríguez, On an Arnold’s Conjecture Concerning the Space of Hyperbolic Homogeneous Polynomials (2025 preprint, revised 2026)",
+        "url": "https://arxiv.org/pdf/2503.12219v3",
+        "locator": "Introduction, pp. 2–3, identifies the growth question on p. 139 of the book. Theorems 2.1–2.3 and the projection step on p. 7 concern polynomial components."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Check the sign exception against the formulation for real degrees. Distinguish a path through smooth functions from a path through forms of fixed polynomial degree."
+}

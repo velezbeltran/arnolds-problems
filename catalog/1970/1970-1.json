@@ -1,0 +1,36 @@
+{
+  "id": "1970-1",
+  "title": "Versal deformations of matrices",
+  "statement": "Study normal forms for parameter-dependent matrices and how the notion of a versal family extends to related group actions.",
+  "topics": [
+    "linear algebra",
+    "singularity theory"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Indirect topic attribution via Zusmanovich’s reference [S], M. B. Sevryuk’s comments on 1970-1, pp. 226–231. Confirm the scope against the printed statement."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Zusmanovich reviews Arnold’s 1971 normal forms for complex matrices and cites extensions to real and symmetric matrices. The link to 1970-1 is through Sevryuk’s commentary on the broader group-action setting. This does not identify which actions or classification conditions the printed problem specifies, so no resolution is assigned.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "P. Zusmanovich, On near and the nearest correlation matrix, revised preprint (2014)",
+        "url": "https://arxiv.org/abs/1303.3226v2",
+        "locator": "§1, especially the paragraph following the diagonal case, and reference [S], giving Sevryuk’s commentary on 1970-1 at pp. 226–231."
+      },
+      {
+        "citation": "V. I. Arnold, On matrices depending on parameters, Russian Mathematical Surveys 26 (1971)",
+        "url": "https://doi.org/10.1070/RM1971v026n02ABEH003827",
+        "locator": "Original theory of parametrized complex matrices, discussed in §1 of Zusmanovich. This reference supplies background only."
+      }
+    ]
+  },
+  "priority": "low",
+  "interest": "Small Jordan blocks allow exact dimension and transversality checks for proposed versal families. The group action needs to be specified first."
+}

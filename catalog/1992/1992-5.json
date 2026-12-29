@@ -1,0 +1,36 @@
+{
+  "id": "1992-5",
+  "title": "Growth of fixed-point multiplicities in positive words",
+  "statement": "For two holomorphic germs fixing zero, consider compositions of length n using only the given generators. How rapidly can the largest finite multiplicity at zero grow if every nonempty word has an isolated fixed point there?",
+  "topics": [
+    "holomorphic dynamics",
+    "singularity theory"
+  ],
+  "book": {
+    "page": 82,
+    "status": "unchecked",
+    "note": "The repository manuscript identifies p. 82. The exact conventions for the allowed words and ambient dimension need checking against the printed entry."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "The 2026 manuscript reports locally invertible germs on the complex line beating any prescribed growth function along a subsequence, while keeping every positive word of finite multiplicity. It also claims extensions to higher dimensions. The repository proof has not been replayed here. Allowing inverse letters changes the question, as does iterating a single map on two curve germs in 1994-49.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "heineken11, Four entries from Arnold’s seminar (2026 repository manuscript, commit 4262808)",
+        "url": "https://github.com/heineken11/Solution-to-Arnold-s-Problems/blob/4262808395ee6941476c43bd3e77f130679d0f06/notes/Arnold-problems.tex",
+        "locator": "Theorem 4 and concluding source note, pp. 6–8. See also src/GermsAnalytic.lean, analytic_1992_5."
+      },
+      {
+        "citation": "A. Seigal and S. Yakovenko, Local dynamics of intersections: V. I. Arnold’s theorem revisited (2013 preprint)",
+        "url": "https://arxiv.org/abs/1303.0472",
+        "locator": "§4.4, related growth question for a group of germs. The group and positive-word formulations differ."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Check the original semigroup convention, then audit the limiting construction for convergence and simultaneous avoidance of identity words."
+}

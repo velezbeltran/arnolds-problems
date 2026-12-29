@@ -1,0 +1,37 @@
+{
+  "id": "1994-17",
+  "title": "Projective curves equivalent to their duals",
+  "statement": "Classify projective curves carried to their osculating duals by a projective transformation, including the case of curves in the real projective plane.",
+  "topics": [
+    "projective geometry",
+    "differential geometry",
+    "algebraic geometry"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Fuchs and Tabachnikov quote 1994-17 in their introduction. Fedorov distinguishes real differential geometry from the algebraic interpretation."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Fuchs and Tabachnikov construct self-dual curves and wave fronts in the real projective plane using Legendrian lifts. Fedorov’s 2026 preprint gives a construction for every irreducible reflexive self-dual algebraic plane curve over an algebraically closed field of characteristic other than 2. This leaves the broader smooth real and higher-dimensional classification separate.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "D. Fuchs and S. Tabachnikov, Self-dual polygons and self-dual curves, preprint (2007), published 2009",
+        "url": "https://arxiv.org/abs/0707.1048v1",
+        "locator": "Introduction, question marked No. 1994-17. Section 6, especially Propositions 16, 17, 20 and 21."
+      },
+      {
+        "citation": "T. Fedorov, Self-dual plane curves and Appell’s construction, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.41112v1",
+        "locator": "Introduction, pp. 2–3. Theorems A and B describe the algebraic plane curves and their normalizations."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "The two approaches use related contact geometry. One could test how the explicit algebraic constructions behave over the reals before tackling arbitrary smooth curves."
+}

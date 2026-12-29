@@ -1,0 +1,31 @@
+{
+  "id": "1978-6",
+  "title": "Limit cycles near integrable planar systems",
+  "statement": "Study bounds on the number of limit cycles created by small polynomial perturbations of integrable planar vector fields, in particular the zeros of the associated first-order Abelian integrals.",
+  "topics": [
+    "dynamical systems",
+    "Abelian integrals"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Binyamini, Novikov and Yakovenko cite 1978-6 and commentary pp. 352–363. Confirm the printed subparts before assigning a complete resolution."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Binyamini, Novikov and Yakovenko give an explicit doubly exponential degree bound in the infinitesimal Hamiltonian case for nonconservative perturbations at regular ovals. The estimate excludes singular levels and does not apply directly when the first-order integral vanishes identically. The broader near-integrable question is kept separate from this solved subproblem.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of Abelian integrals: A constructive solution of the infinitesimal Hilbert sixteenth problem (2010)",
+        "url": "https://arxiv.org/abs/0808.2952v3",
+        "locator": "§1.1 links 1978-6 to the book discussion. Theorems 1–2 and §1.3, Remarks 3–5, delimit the estimate."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "A natural first task is to compute exact zero counts for low-degree perturbations and compare those counts with uniform estimates."
+}

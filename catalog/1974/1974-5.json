@@ -1,0 +1,36 @@
+{
+  "id": "1974-5",
+  "title": "Complex reflection groups in singularity theory",
+  "statement": "Exhibit an application of the complex reflection groups in the Shephard–Todd classification to singularity theory.",
+  "topics": [
+    "singularity theory",
+    "reflection groups"
+  ],
+  "book": {
+    "page": 20,
+    "status": "unchecked",
+    "note": "Sekiguchi, Remark 5, quotes the question on p. 20 and points to Goryunov’s commentary. The book was not inspected directly."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Applications exist. Sekiguchi identifies discriminants associated with families of E₆ and E₇ deformations with the discriminants of the complex reflection groups ST33 and ST34, up to multiplication by constants. Remark 5 explicitly connects this to Arnold’s request and cites earlier work, including Goryunov in 2001. The 2023 example is therefore not dated as the first answer.",
+    "first_resolution_year": null,
+    "known_by_year": 2001,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "J. Sekiguchi, The Construction Problem of Algebraic Potentials and Reflection Groups, preprint (2023)",
+        "url": "https://arxiv.org/abs/2312.15888v1",
+        "locator": "Theorems 2 and 4 and Remark 5, p. 29, including the printed ID, page and earlier work."
+      },
+      {
+        "citation": "V. V. Goryunov, Unitary reflection groups and automorphisms of simple hypersurface singularities, New Developments in Singularity Theory (2001)",
+        "url": "https://doi.org/10.1007/978-94-010-0834-1_13",
+        "locator": "Chapter pp. 305–328. Identified as an earlier treatment by Sekiguchi, Remark 5 and reference [9]."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The discriminant identities suggest exact symbolic checks on the E₆ and E₇ examples. Such checks would independently test the constants and parameter substitutions."
+}

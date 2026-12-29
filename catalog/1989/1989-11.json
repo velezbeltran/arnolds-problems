@@ -1,0 +1,36 @@
+{
+  "id": "1989-11",
+  "title": "Nonlinearizability and small periodic orbits",
+  "statement": "Investigate the relation between failure of analytic linearization near an irrationally indifferent fixed point and the presence of periodic orbits accumulating there.",
+  "topics": [
+    "complex dynamics",
+    "small divisors"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Filip and Tosatti explicitly cite 1989-11 in a discussion of exceptional examples. This is a topic-level identification until the exact printed statement can be checked."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Pérez-Marco constructs nonlinearizable circle diffeomorphisms without periodic orbits in their analytic extensions, and holomorphic germs with no other periodic orbits. Filip and Tosatti connect the exceptional character of such examples to 1989-11. Their discussion distinguishes quadratic polynomials, which behave differently. The precise genericity or arithmetic hypothesis intended in this entry has not been established from the sources, so the unrestricted counterexamples alone cannot settle its status.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "S. Filip and V. Tosatti, Nonlinearizable embeddings of elliptic curves in rational surfaces, preprint (2026)",
+        "url": "https://arxiv.org/abs/2605.04160v2",
+        "locator": "§§6.2.1–6.2.2, pp. 26–27, discuss periodic orbits and cite 1989-11."
+      },
+      {
+        "citation": "R. Pérez-Marco, Sur les dynamiques holomorphes non linéarisables et une conjecture de V. I. Arnold, Annales scientifiques de l’École normale supérieure (1993)",
+        "url": "https://www.numdam.org/item/ASENS_1993_4_26_5_565_0.pdf",
+        "locator": "Introduction pp. 567–570, Theorems 1 and 2, distinguish circle diffeomorphisms and local holomorphic germs."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "The hypotheses on the family are critical. A useful first step is to compare which arithmetic conditions allow examples in each class of germs."
+}

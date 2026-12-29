@@ -1,0 +1,31 @@
+{
+  "id": "1974-6",
+  "title": "Which topological theories have symplectic counterparts?",
+  "statement": "Identify constructions or theories from topology with meaningful counterparts in symplectic geometry.",
+  "topics": [
+    "symplectic topology",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": 20,
+    "status": "unchecked",
+    "note": "Gong, Wang and Xue report p. 20. Their brief description supports the general question, with any further prompts in the book still to be checked."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Gong, Wang and Xue cite the question in their discussion of Floer ranks. Their 2026 preprint gives examples on polarized K3 surfaces where a word in twists is smoothly isotopic to the identity, yet every representative of its symplectic mapping class has positive entropy. This shows how a symplectic invariant can detect dynamics invisible to smooth isotopy. The broader program has no stated completion criterion in the cited discussion.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.39272v1",
+        "locator": "Theorem E, p. 8, equations (1.16)–(1.17), and the appendix passage “Floer ranks and iterated intersections” identifying Problem 1974-6."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "An A₂ configuration gives a concrete small test case for the transition from a recurrence for Floer ranks to a bound on entropy."
+}

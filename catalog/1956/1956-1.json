@@ -1,0 +1,31 @@
+{
+  "id": "1956-1",
+  "title": "Can folds increase a square’s perimeter?",
+  "statement": "Can a sheet of square paper be folded into a flat figure whose outer boundary is longer than the boundary of the original square?",
+  "topics": [
+    "geometry",
+    "origami"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "Yes for ordinary origami folds. Petrunin and Yashinski describe a modified crane base, citing a 1998 construction, and explain Tarasov’s 2004 comb construction with unbounded perimeter. The model matters. If every move folds all layers together across a full line, the perimeter cannot increase. No single first year is assigned because of the older origami examples and differing fold conventions.",
+    "first_resolution_year": null,
+    "known_by_year": 1998,
+    "resolution_evidence": "indirect",
+    "sources": [
+      {
+        "citation": "A. Petrunin and A. Yashinski, Lectures on piecewise distance-preserving maps, revised preprint (2026)",
+        "url": "https://arxiv.org/abs/1405.6606v4",
+        "locator": "Lecture 5, Problem 5.1, Exercise 5.2 and pp. 42–44 on the crane and comb. Bibliography [23]–[24] cites Tarasov and Yashenko."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "A good benchmark for geometric verification. Encode one crease pattern and certify the perimeter of the actual union of folded faces without counting overlaps."
+}

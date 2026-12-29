@@ -1,0 +1,31 @@
+{
+  "id": "1994-48",
+  "title": "Topological growth in iterated intersections",
+  "statement": "Given compact submanifolds X and Y of a compact manifold and a differentiable self-map f, how fast can the complexity of fⁿ(X) ∩ Y grow? For smooth data, is the sum of the Betti numbers almost always bounded above exponentially?",
+  "topics": [
+    "dynamical systems",
+    "symplectic topology"
+  ],
+  "book": {
+    "page": 107,
+    "status": "unchecked",
+    "note": "Gong, Wang and Xue, Appendix C, give the problem number and book page 107. The commentary has not been checked."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "The preprint gives exponential lower bounds on transverse point counts in a family of Lagrangian sphere examples via Floer ranks. A general almost-everywhere upper bound is a different assertion. The analytic local counterexample in 1994-49 concerns a different measure of intersection complexity.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "W. Gong, Z. W. Wang and J. Xue, Dynkin plumbing, Dehn twists and entropy production, preprint (2026)",
+        "url": "https://arxiv.org/abs/2611.39272v1",
+        "locator": "Appendix C, p. 28, “Floer ranks and iterated intersections”, Corollary 1.3 and equation (1.19)."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Exponential lower bounds supply a scale against which to test upper bounds. The meaning of almost always and the transversality assumptions matter here."
+}

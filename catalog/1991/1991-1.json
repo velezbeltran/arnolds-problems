@@ -1,0 +1,36 @@
+{
+  "id": "1991-1",
+  "title": "Reducing magnetic energy by volume-preserving deformations",
+  "statement": "Can volume-preserving rearrangements drive the magnetic energy of a field in a three-dimensional ball arbitrarily close to zero? The model case discussed in the literature is a rotation field.",
+  "topics": [
+    "fluid dynamics",
+    "dynamical systems"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Navarro-Fernández, p. 5, connects 1991-1 to the Sakharov–Zeldovich energy minimization problem. Exact restrictions on the deformation and initial field need checking."
+  },
+  "review": {
+    "status": "partial",
+    "as_of": "2026-12-29",
+    "finding": "Freedman constructed a family of volume-preserving diffeomorphisms reducing the squared L² norm of a rotation field in the ball at rate O(1/t), without controlling the supremum norm. Navarro-Fernández distinguishes this family from iteration of a single flow and gives a periodic-flow example with exponential decay on the three-torus. The latter changes the domain.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "V. Navarro-Fernández, Exponential growth and decay in the ideal induction equation, preprint (2026)",
+        "url": "https://arxiv.org/abs/2608.05997v1",
+        "locator": "Introduction, p. 5, and Theorem 1.2. Reference [20] identifies Freedman’s result."
+      },
+      {
+        "citation": "M. H. Freedman, Zeldovich’s neutron star and the prediction of magnetic froth, The Arnoldfest (1999), 165–172",
+        "url": "https://doi.org/10.1090/fic/024/11",
+        "locator": "Ball construction, pp. 165–172, as described in Navarro-Fernández, p. 5."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Check which norm bounds and realization conditions survive when one replaces an arbitrary family of rearrangements by iterates of one flow."
+}

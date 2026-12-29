@@ -1,0 +1,36 @@
+{
+  "id": "1988-5",
+  "title": "Optimal Hölder exponent for filling a cube with a square",
+  "statement": "Determine the supremum of exponents α for which an α-Hölder continuous map from the unit square onto the unit cube exists. Is this supremum attained?",
+  "topics": [
+    "geometric measure theory",
+    "analysis"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "The first cited source identifies the printed problem number. The book page and commentary still need a direct check."
+  },
+  "review": {
+    "status": "solved",
+    "as_of": "2026-12-29",
+    "finding": "A volume estimate gives α ≤ 2/3. Shchepin previously obtained every smaller exponent. In 2026 Badger and Palmer constructed a surjection attaining 2/3, and Shchepin presented another construction. These are preprints. The first paper distinguishes an earlier announcement without proofs from the complete arguments.",
+    "first_resolution_year": 2026,
+    "known_by_year": null,
+    "resolution_evidence": "preprint",
+    "sources": [
+      {
+        "citation": "M. Badger and K. Palmer, Space-filling surfaces: Sharp Hölder continuous parameterizations from squares to cubes, preprint (2026)",
+        "url": "https://arxiv.org/abs/2608.21246v2",
+        "locator": "§1, pp. 2–3, equation (1.2), Theorem 1.1 with m = 2 and the discussion of Shchepin’s announcement."
+      },
+      {
+        "citation": "E. V. Shchepin, On Space-Filling Surfaces, preprint (2026)",
+        "url": "https://arxiv.org/abs/2610.36766v1",
+        "locator": "Introduction identifies 1988-5. Theorem 1 gives the endpoint for arbitrary cube dimensions m > n > 1."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Both arguments construct explicit maps. Comparing their distortion constants and finite approximations is a reproducible project with a simple sharp upper bound."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1999-10",
+  "title": "Density profile within a numerical semigroup’s initial segment",
+  "statement": "For a numerical semigroup with m large generators, study the local density of representable integers at a fraction t of the conductor C. Is the typical profile t^(m−1) on 0 ≤ t < 1?",
+  "topics": [
+    "number theory",
+    "numerical semigroups"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Fel observes that integrating the proposed profile yields the fraction 1/m of 1999-9 and relies on the claimed disproof of that prediction for triples. The argument needs a matching sampling convention and a justified averaging limit. No independent verification of that step has been made here.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "L. G. Fel, Arnold’s conjectures on weak asymptotics and statistics of numerical semigroups S(d₁,d₂,d₃), preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0512637v1",
+        "locator": "Sections 5.2–5.3. Conjecture 3 and equations (73)–(74) relate the profile to 1999-9. Reference [2] identifies pp. 129–130 of the English edition."
+      }
+    ]
+  },
+  "priority": "medium",
+  "interest": "Checking the implication from the local profile to its integral requires a precise choice of window size and probability distribution. This makes 1999-9 the natural prerequisite."
+}

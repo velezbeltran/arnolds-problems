@@ -1,0 +1,31 @@
+{
+  "id": "1999-9",
+  "title": "Proportion of representable integers below the conductor",
+  "statement": "For a fixed number m of positive generators of greatest common divisor one, as their magnitudes grow, determine the typical fraction of integers in [0,C) belonging to their numerical semigroup. Does the proportion approach 1/m?",
+  "topics": [
+    "number theory",
+    "numerical semigroups"
+  ],
+  "book": {
+    "page": null,
+    "status": "unchecked",
+    "note": "Fel cites pp. 129–130 of the English edition for 1999-8 through 1999-10 collectively. The individual start page has not been checked."
+  },
+  "review": {
+    "status": "unclear",
+    "as_of": "2026-12-29",
+    "finding": "Fel claims a refutation for three generators. The weighted ratio of totals in (65)–(66) and a probability statement for typical tuples require separate justification. In addition, the strict inequalities in (71) alone would yield only weak inequalities after passage to a limit. Section 6.3 supplies a stronger claimed lower bound in (97). Its averaging assumptions need independent verification before counting a resolution.",
+    "first_resolution_year": null,
+    "known_by_year": null,
+    "resolution_evidence": null,
+    "sources": [
+      {
+        "citation": "L. G. Fel, Arnold’s conjectures on weak asymptotics and statistics of numerical semigroups S(d₁,d₂,d₃), preprint (2005)",
+        "url": "https://arxiv.org/abs/math/0512637v1",
+        "locator": "Section 5.2, Conjecture 2, equations (64)–(72), and §6.3, equations (94)–(97). Reference [2] identifies pp. 129–130 of the English edition."
+      }
+    ]
+  },
+  "priority": "high",
+  "interest": "Compare unweighted sampling of tuples with sampling weighted by the conductor. The limiting argument has a concrete point where a uniform estimate is needed."
+}
