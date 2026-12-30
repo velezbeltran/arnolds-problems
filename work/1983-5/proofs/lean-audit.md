@@ -1,12 +1,24 @@
 # [1983-5](../../../catalog/1983/1983-5.json) · Statement and proof audit
 
-30 December 2026. Internal AI review of the [finite formulas](../exact.pdf) and [Lean statements](../lean/Maxima.lean). See also the [question and encoding audit](24-scope.md) and [geometric manuscript](../paper.pdf).
+30 December 2026. Internal AI review of the [planar formula](../plane.pdf), [finite formulas](../exact.pdf) and [Lean statements](../lean/Maxima.lean). See also the [question and encoding audit](24-scope.md) and [geometric manuscript](../paper.pdf).
 
 ## What is decided?
 
 The [location record](../../../book/locations.csv) points to the [English question on p. 50](../../../book/arnolds-problems.pdf#page=65) and [S. V. Chmutov’s comment on p. 423](../../../book/arnolds-problems.pdf#page=437). The theorem treats every positive dimension and exact positive total degree. It counts points of **strict local maximum** on real affine space. Heights may differ. The weak interpretation can have infinitely many maxima even in degree two. Asking for a largest number of global maximizers would impose an additional comparison with every point of the space.
 
-The status of the result depends on what form of answer one wants. Each formula gives an exact finite integer calculation with no remaining search over real polynomials. Neither formula is a practical numerical method for general inputs. Effective elimination over the reals is classical, as discussed in [Basu’s survey, §2](https://arxiv.org/abs/1409.1534). The claim here concerns the particular arithmetic constructions, their extremal interpretation and their formal verification. We have no priority finding.
+In general dimensions each formula gives an exact finite integer calculation with no remaining search over real polynomials. Neither formula is a practical numerical method for general inputs. Effective elimination over the reals is classical, as discussed in [Basu’s survey, §2](https://arxiv.org/abs/1409.1534). The claim here concerns the particular arithmetic constructions, their extremal interpretation and their formal verification. We have no priority finding.
+
+## The plane theorem
+
+The [closed formula](../plane.pdf) applies to every positive degree in two variables. The main statements in [PlaneAnswer.lean](../lean/PlaneAnswer.lean) are in the namespace `Arnold1983_5.Plane`.
+
+* **Upper bound.** `bound` quantifies over every real plane polynomial. It uses the actual total degree and the cardinality of the set of strict local maxima. The finite-list argument in [PlaneUpper.lean](../lean/PlaneUpper.lean) regularizes any selected maxima before evaluating the determinant. It allows degenerate maxima and critical curves elsewhere.
+* **Attainment.** `closed_form` is an `IsGreatest` statement for each of the four modes. The counts are $\lceil(d-1)^2/2\rceil$ except at $d=3$, where the answer is one. This gives zero for degree one. For cubics the restriction to a line rules out two strict maxima. For $d\ge4$ the formula strictly exceeds the upper bound for every smaller degree, so the examples attain the specified degree.
+* **Reality and simplicity.** For $d\ge2$, `simultaneous` supplies one polynomial meeting both `allSimple` and `noNonreal`. The simple real list is injective and exhaustive, and no complex affine gradient zero can lie outside it. These extra hypotheses give the same extremal count. The argument does not identify the underlying classes of polynomials.
+* **Coverage of all degrees.** The [even construction](../lean/PlaneTileEven.lean) begins at four. The [first odd construction](../lean/PlaneFirst.lean) begins at five and the [second](../lean/PlaneLast.lean) at seven. The latter includes the case where no further pairs follow the [three-way join](../lean/PlaneSectors.lean). The [lifting theorem](../lean/PlaneSeparate.lean) separates distinct scales and distinct points on the same face. Counts are taken on a single polynomial at one common value of the small parameter.
+* **Separate checks.** [PlaneAttain.lean](../lean/PlaneAttain.lean) also proves the values through degree five using explicit polynomials. The all-degree construction needs neither the quartic table nor the quintic box calculations. The latter use integer bounds checked in the kernel.
+
+This proof settles the planar count under the strict local interpretation. It leaves the original geometric argument, the classification of leading forms and the higher-dimensional numerical examples to separate review. No independent human review or literature priority finding is implied.
 
 ## Checks against weaker statements
 
@@ -39,8 +51,8 @@ The [standard-library Python calculation](../experiments/25-traces.py) implement
 | $X+Y$ | 9 | $(1,1)$ | Yes |
 | $X^2+Y^2$ | 25 | $(1,1)$ | Yes |
 
-These exercises check the zero subroutine. The [exact low-degree counts](../lean/Results.lean) use separate mathematical proofs. The Python program, the calculation in coefficient space in sections 8–9 and the [earlier numerical and geometric claims](../paper.tex) are outside the certificate. In particular the four-variable quartic maximum has not been numerically determined here.
+These exercises check the zero subroutine. The [exact low-degree counts](../lean/Results.lean) use separate mathematical proofs. The Python program, the calculation in coefficient space in sections 8–9 of the finite-formula draft and the full argument of the [earlier geometric paper](../paper.tex) are outside the certificate. In particular the four-variable quartic maximum has not been numerically determined here.
 
-All [55 named declarations](../lean/Checks.lean) used exactly `propext`, `Classical.choice` and `Quot.sound`. The [verification script](../lean/verify.sh) exported their proofs and dependencies. Lean’s kernel accepted the export in an empty environment. The five additional checks by `nanoda_bin`, `con-ron`, `con-leche`, `lean4lean` and `leanchecker-paranoid` passed. A second build from fresh copies of the 1983-4 and 1983-5 project sources with the same pinned mathlib cache produced a byte-identical export and passed another kernel replay.
+All [73 named declarations](../lean/Checks.lean) used exactly `propext`, `Classical.choice` and `Quot.sound`. The [verification script](../lean/verify.sh) exported their proofs and dependencies. Lean’s kernel accepted the export in an empty environment. The five additional checks by `nanoda_bin`, `con-ron`, `con-leche`, `lean4lean` and `leanchecker-paranoid` passed. A second build from fresh copies of the 1983-4 and 1983-5 project sources with the same pinned mathlib cache produced a byte-identical export and passed another kernel replay.
 
-The uncompressed export in this run contained 436,382,769 bytes with SHA-256 digest `57b720f7ced4306c68e3f2a720889e58299402d1071ed8b8a7c94af16521cf29`. The [proof guide](../lean/README.md) gives reproduction commands. Independent human review remains outstanding.
+The uncompressed export containing the planar theorem had 10,203,916 lines and 542,406,329 bytes. Its SHA-256 digest was `286dbf930699fab45e7ec6e9d189e27e1d4e955194dd37f04a90a43510f12251`. The previous 55-declaration export at commit `533d566` covered the finite formulas. It contained 436,382,769 bytes with SHA-256 digest `57b720f7ced4306c68e3f2a720889e58299402d1071ed8b8a7c94af16521cf29`. The [proof guide](../lean/README.md) gives reproduction commands. Independent human review remains outstanding.

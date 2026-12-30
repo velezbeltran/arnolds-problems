@@ -1,5 +1,5 @@
 module
-import Results
+import PlaneAnswer
 
 /-! Guard the exact axiom set of the exported declarations. -/
 
@@ -222,3 +222,75 @@ import Results
 /-- info: 'Arnold1983_5.Grid.no_nonreal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms Arnold1983_5.Grid.no_nonreal
+
+/-- info: 'Arnold1983_5.Plane.strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.strict_bound
+
+/-- info: 'Arnold1983_5.Plane.upper' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.upper
+
+/-- info: 'Arnold1983_5.Plane.four_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.four_witness
+
+/-- info: 'Arnold1983_5.Plane.five_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.five_witness
+
+/-- info: 'Arnold1983_5.Plane.greatest_through_five' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.greatest_through_five
+
+/-- info: 'Arnold1983_5.Plane.tri_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.tri_witness
+
+/-- info: 'Arnold1983_5.Plane.good_angular' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.good_angular
+
+/-- info: 'Arnold1983_5.Plane.good_angular3' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.good_angular3
+
+/-- info: 'Arnold1983_5.Plane.patch_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.patch_witness
+
+/-- info: 'Arnold1983_5.Plane.even_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.even_witness
+
+/-- info: 'Arnold1983_5.Plane.greatest_even' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.greatest_even
+
+/-- info: 'Arnold1983_5.Plane.one_mod_four_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.one_mod_four_witness
+
+/-- info: 'Arnold1983_5.Plane.three_mod_four_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.three_mod_four_witness
+
+/-- info: 'Arnold1983_5.Plane.odd_witness' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.odd_witness
+
+/-- info: 'Arnold1983_5.Plane.sharp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.sharp
+
+/-- info: 'Arnold1983_5.Plane.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.closed_form
+
+/-- info: 'Arnold1983_5.Plane.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.simultaneous
+
+/-- info: 'Arnold1983_5.Plane.bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Arnold1983_5.Plane.bound

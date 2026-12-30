@@ -1,0 +1,836 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=1.02in,headheight=25pt,headsep=13pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor,fancyhdr,titlesec}
+\usepackage{booktabs,tikz}
+\usetikzlibrary{calc}
+\definecolor{warm}{HTML}{AC5320}
+\definecolor{peach}{HTML}{FBEADC}
+\definecolor{pale}{HTML}{E3F2F0}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\dgr}{\operatorname{deg}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\test}{\mathcal T}
+\newcommand{\qedmark}{\hfill\(\square\)}
+\definecolor{ink}{HTML}{13394B}
+\definecolor{accent}{HTML}{126663}
+\definecolor{rulecolor}{HTML}{B9CFD0}
+\definecolor{mist}{HTML}{EDF5F4}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+ pdftitle={The sharp number of local maxima in the plane},pdfauthor={Arnold's Problems project}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Arnold's Problems}\quad\textcolor{accent}{1983-5}}
+\fancyhead[R]{\small\color{ink}The planar maximum}
+\fancyfoot[L]{\footnotesize\color{ink}Research draft\quad/\quad 30 December 2026}
+\fancyfoot[R]{\small\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecolor}\leaders\hrule height .6pt\hfill}}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{.7em}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.48em plus .1em minus .1em}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\lead}[1]{\textbf{\color{accent}#1}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sig}{\operatorname{sig}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\NF}{\operatorname{NF}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\step}[1]{\par\smallskip{\bfseries\color{ink}#1}\enspace}
+\newtheorem{lemma}{Lemma}
+\raggedbottom
+
+\newcommand{\core}[1]{{\color{accent}\texttt{\footnotesize #1}}}
+\newcommand{\face}[1]{\langle #1\rangle}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\mapline}[1]{\par\vfill{\color{rulecolor}\hrule}\vspace{4pt}\noindent{\footnotesize\color{ink}\textbf{Lean}\quad #1\par}}
+\newcommand{\sect}[1]{\clearpage\section{#1}}
+\newcommand{\T}{\mathcal T}
+\newcommand{\Mat}{\mathsf M}
+\newcommand{\bt}{\begin{center}\small\renewcommand{\arraystretch}{1.10}}
+\newcommand{\et}{\end{center}}
+\begin{document}
+
+\thispagestyle{plain}
+{\color{accent}\small\bfseries ARNOLD'S PROBLEMS\quad / \quad 1983-5\hfill 30 DECEMBER 2026}
+
+\vspace{14pt}
+{\fontsize{25}{28}\selectfont\bfseries\color{ink}
+The sharp number of local maxima\\of a plane polynomial\par}
+\vspace{6pt}
+{\large\color{ink}A divided-difference bound and real critical points on several scales\par}
+\vspace{8pt}
+{\color{rulecolor}\hrule height 1pt}
+\medskip
+
+How many hills can a polynomial surface have? A quartic can have five peaks,
+a quintic eight and a sextic thirteen. In each case one can also require
+\emph{all} the critical points allowed by the degree bound to be real and simple.
+We prove the exact result in every degree.
+
+\begingroup\setlength{\fboxsep}{11pt}
+\noindent\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\lead{Theorem}For real polynomials on \(\R^2\) of exact total degree \(d\ge1\),
+the largest number of distinct strict local maxima is
+\[
+ M(d)=
+ \begin{cases}
+ 1 & d=3,\\
+ \left\lceil (d-1)^2/2\right\rceil & d\ne3.
+ \end{cases}
+\]
+For \(d\ge2\) one extremizer has exactly \((d-1)^2\) distinct real critical
+points, all with invertible Hessian, and no other affine critical point over
+\(\C\). In degree one the gradient is a nonzero constant.
+\end{minipage}}\endgroup
+
+\bt\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Degree \(d\)&1&2&3&4&5&6&7&8&9&10&11\\
+\midrule
+Maximum \(M(d)\)&0&1&1&5&8&13&18&25&32&41&50\\
+Critical points in the example&0&1&4&9&16&25&36&49&64&81&100\\
+\bottomrule
+\end{tabular}\et
+
+\lead{Scope}Arnold asks for the maximum in several variables and singles out the plane
+with all critical points real \cite[pp.~50, 423]{Arnold}. We use strict local maxima
+on the real affine plane. Their values can differ. If weak local maxima are
+counted, every point on the line \(x=0\) qualifies for \(-x^2\).
+The present formula addresses dimension two. The companion paper
+\cite{exact} gives a finite calculation in general dimension.
+
+\lead{Why half?}At distinct critical points a determinant of divided differences
+vanishes. On the diagonal it records the Hessian determinant.
+Its middle homogeneous part has at most \(\lfloor d/2\rfloor\)
+positive squares. A dimension count then gives the upper bound.
+For equality, we choose the coefficients of a polynomial on different
+scales. Each scale supplies a small list of regular critical points that
+survive simultaneously. Odd degrees require a change of construction
+according to the residue of \(d\) modulo four.
+
+\mapline{See \core{Plane.closed\_form}, \core{Plane.bound}
+and \core{Plane.simultaneous} in \core{PlaneAnswer.lean}, within \core{Arnold1983\_5}.
+This AI-generated research draft makes no claim of priority.}
+
+\sect{A determinant at two critical points}
+Let \(f\in\R[x,y]\) have degree \(d=m+2\ge2\), and write
+\(F=\nabla f=(P,Q)^t\). For \(p=(x,y)\), \(q=(u,v)\), form a matrix \(D(p,q)\)
+whose row for \(R=P,Q\) is
+\[
+ \left(\frac{R(x,y)-R(u,y)}{x-u},\quad
+       \frac{R(u,y)-R(u,v)}{y-v}\right).
+\]
+The quotients are polynomials of total degree at most \(m\) in four
+variables, defined even when a denominator vanishes. Hence
+\[
+  D(p,q)(p-q)=F(p)-F(q),\qquad D(p,p)=\Hess f(p).
+\]
+Write \(K(p,q)=\det D(p,q)\). At any distinct critical points \(p,q\)
+the first identity gives \(K(p,q)=0\). At a regular local maximum,
+\(K(p,p)>0\). Thus the evaluation matrix on any list of distinct
+regular maxima is diagonal and positive definite.
+
+\step{The middle part.}Let \(K_{mm}\) be the sum of terms of degree \(m\)
+in each of \(p,q\). Write \(H\) for the degree-\(d\) homogeneous part of \(f\)
+and \(h(t)=H(t,1)\). We claim that for \(t\ne s\)
+\[
+ K_{mm}((t,1),(s,1))
+ =h'(t)h'(s)+d\,\frac{h'(t)h(s)-h(t)h'(s)}{t-s}.                 \tag{1}
+\]
+Indeed set \(a=(t,1)^t,\ b=(s,1)^t,\ p=\lambda a,\ q=\mu b\).
+Taking determinants of the two columns \(D(p,q)(p-q)\) and \(D(p,q)b\) gives
+\[
+ \lambda(t-s) K(p,q)
+ =\det\big(F(\lambda a)-F(\mu b),D(p,q)b\big).
+\]
+Extract the coefficient of \(\lambda^{m+1}\mu^m\). In the right column
+the total degree is at most \(m\), so the left column must contribute
+\(\lambda^{m+1}\nabla H(a)\). The pure \(\mu^m\) coefficient of the right
+column is \(\nabla H(b)\), by setting \(\lambda=0\) in the difference identity.
+Consequently the coefficient on the right is
+\(\det(\nabla H(a),\nabla H(b))\).
+Euler's homogeneous identity gives
+\(\nabla H(a)=(h'(t),dh(t)-t h'(t))^t\),
+proving (1). As a polynomial identity after division, it also determines the
+diagonal values by continuity.
+
+\step{Why this part suffices.}Take real weights \(z_i\) on points \(p_i\)
+so that \(\sum_i z_i p_i^\alpha=0\) for \(|\alpha|<m\).
+In \(\sum_{i,j}z_i z_j K(p_i,p_j)\) every term outside \(K_{mm}\)
+vanishes. Indeed \(K\) has total degree at most \(2m\),
+so at least one side of any such term has degree \(<m\).
+
+\mapline{\core{PlaneDiff}, \core{PlaneKernel}, \core{PlaneSlice}, \core{PlaneMiddle}
+and \core{PlaneTop} construct the polynomial identities. The argument uses no
+assumption on the other critical points.}
+
+\sect{Counting the positive squares}
+Put \(B_h(t,s)=(h'(t)h(s)-h(t)h'(s))/(t-s)\).
+We use \(a\otimes a\) for the function \(a(t)a(s)\). Factoring over
+\(\R\) gives
+\[
+ B_h=\sum_{i=1}^{\lfloor d/2\rfloor} a_i\otimes a_i
+       -\sum_{j=1}^{d} b_j\otimes b_j,\qquad
+ \sum_j b_j=h'.
+\]
+Here are all the factors needed. For \(X+c\) take one negative row \(1\).
+For an irreducible monic quadratic \(X^2+uX+v\), take the positive
+constant row \(\sqrt{2v-u^2/2}\) and two negative rows both equal to
+\(X+u/2\). Direct multiplication verifies both identities. For a product,
+\[
+ B_{fg}(t,s)=g(t)g(s)B_f(t,s)+f(t)f(s)B_g(t,s).
+\]
+Multiply each group of rows by the other factor and concatenate.
+This also handles a constant factor. Zero rows fill unused positions,
+including when \(\deg h<d\) or a factor repeats.
+
+By (1) the middle part on the chart is
+\[
+ d\sum_i a_i\otimes a_i
+  -d\sum_j(b_j-h'/d)\otimes(b_j-h'/d).                            \tag{2}
+\]
+To use (2) on the entire plane, on each side separately apply the linear
+map that takes a polynomial in \(t\) to its homogeneous form of degree
+\(m\) evaluated at \(p\), after discarding degrees \(>m\). It sends
+\(t^r\) to \(p_1^r p_2^{m-r}\) for \(0\le r\le m\). The left side then
+recovers \(K_{mm}(p,q)\). In particular, points with a zero coordinate
+require no division.
+
+\step{Dimension count.}In addition to the \(m(m+1)/2\) equations of
+the preceding page impose that the weights annihilate every positive
+row of (2). The resulting quadratic form in the weights is nonpositive.
+On a list of regular maxima it is positive for all nonzero weights.
+The equations therefore have trivial kernel, so the number of points is at most
+\[
+ \frac{m(m+1)}2+\lfloor d/2\rfloor
+ =\left\lceil\frac{(d-1)^2}2\right\rceil .
+\]
+
+\step{Strict maxima.}For any finite list of strict maxima choose disjoint
+small closed balls on which each center exceeds all boundary values.
+These inequalities persist under small linear perturbations.
+A small regular value \(v\) of \(\nabla f\) makes the maxima of
+\(f-v\cdot p\) in those balls regular. Thus every finite list satisfies
+the bound. In degree three two strict maxima would restrict to two strict
+maxima on their joining line, forcing at least three derivative zeros
+for a nonconstant polynomial of degree at most three. This proves the exception.
+
+\mapline{\core{PlaneGram}, \core{PlaneSignature}, \core{PlaneTransfer},
+\core{PlaneRank}, \core{PlaneCount} and \core{PlaneUpper} prove the bound.
+\core{Regularize} supplies the perturbation. \core{LowBound} handles the line.}
+
+\sect{How to assemble extremizers}
+Write \(T_j=\{(a,b)\in\Z_{\ge0}^2:a+b\le j\}\). On a finite support
+\(S\subset T_d\) choose nonzero real coefficients \(c_w\) and rational
+heights \(L_w\). For \(0<\tau<1\) consider
+\[
+ f_\tau(x,y)=\sum_{w=(a,b)\in S}c_w\tau^{L_w}x^a y^b.
+\]
+We call a subset \(U\) an \emph{exposed face} when some rational affine
+function \(l(a,b)=h+ua+vb\) satisfies \(L_w\ge l(w)\) throughout \(S\)
+with equality precisely on \(U\). Its model is \(f_U=\sum_{w\in U}c_w x^a y^b\).
+
+\begin{lemma}
+Mark finitely many regular critical points of the face models with both
+coordinates nonzero. Count each pair consisting of a face and a point just
+once. For all sufficiently small \(\tau>0\) the polynomial \(f_\tau\) has that
+many distinct regular critical points, preserving the marked local maxima.
+\end{lemma}
+\begin{proof}
+In the coordinates of one face,
+\[
+ \tau^{-h} f_\tau(\tau^{-u}X,\tau^{-v}Y)
+ = f_U(X,Y)+\sum_{w\notin U}c_w\tau^{L_w-l(w)}X^aY^b .
+\]
+Clear the denominators of the positive exponents by setting
+\(\tau=t^N\). At \(t=0\) the gradient has invertible derivative at
+each chosen point. The implicit function theorem continues these
+points. Negative definiteness persists, and the coordinate change and
+positive scaling preserve local maximality.
+
+Two supporting planes with equal slopes touch at the same height
+and define the same face. Separate the points there by disjoint small
+neighborhoods. For differing slopes, some coordinate has a ratio of
+absolute scales tending to zero or infinity. The corresponding normalized
+coordinates stay bounded and bounded away from zero. Thus the original
+points are distinct, simultaneously for the finite list.
+\end{proof}
+
+\step{Refining heights.}If \(L\) exposes \(U\) by \(l\), and \(K\) on \(U\)
+exposes \(V\) by \(k\), then \(NL+K\) exposes \(V\) by \(Nl+k\) for large
+\(N\). The gaps outside \(U\) are strictly positive and there are only
+finitely many. Below we specify successive heights in decreasing priority.
+The final height can be scaled and shifted to be nonnegative integral.
+
+\step{Gluing.}Suppose an affine line \(\ell=0\) separates two supports and
+each meets the line in the same two points. Choose matching coefficients
+there. Adding an affine function to one system of heights makes its two
+values agree with the other system. Give \(\max(0,\ell)\) first priority
+and the combined heights second priority. This preserves all exposed
+faces on both sides. Every face we use contains at least three points.
+
+\mapline{\core{PlanePersist}, \core{PlanePath}, \core{PlaneChart}, \core{PlaneSeparate},
+\core{PlaneLift} and \core{PlaneGlue} prove persistence, separation and the two-piece join.}
+
+\sect{Local tests and the number of points needed}
+\step{Triangles.}Let \(v_1,v_2,v_3\) be three exponent vectors forming a
+triangle of normalized area \(\Delta=|\det(v_2-v_1,v_3-v_1)|\).
+Assume no two lie on one line through the origin. Let
+\(\sum\lambda_i=1,\ \sum\lambda_i v_i=0\). All \(\lambda_i\) are nonzero.
+At a point off the axes write \(Z_i=c_i x^{v_{i1}}y^{v_{i2}}\).
+The gradient vanishes precisely when
+\[
+  \sum Z_i v_i=0,\qquad\text{equivalently}\qquad Z_i=S\lambda_i
+  \quad\text{with }S=\sum Z_i.
+\]
+The two absolute ratios fix \(|x|,|y|\) uniquely by taking logarithms.
+If \(\Delta=1\), the exponent differences are invertible modulo two,
+so the two sign ratios also have a unique solution.
+
+At a stationary point the Hessian in the coordinates
+\(\log|x|,\log|y|\) is \(S\sum_i\lambda_i v_i v_i^t\), with determinant
+\(S^2\lambda_1\lambda_2\lambda_3\Delta^2\), by expansion. One negative
+\(\lambda_i\) gives a saddle. Two negative entries give an extremum.
+If \(\lambda_1>0\) in the latter case, the ray from zero through
+\(v_1\) crosses the opposite edge beyond \(v_1\). Call this a triangle
+\emph{outward from} \(v_1\). It gives a maximum when \(S>0\), as seen
+by testing the form in a direction perpendicular to \(v_1\).
+
+Call an exponent \emph{even} if both coordinates are even. For a unit
+outward triangle the following three situations all give \(S>0\).
+\begin{itemize}\setlength\itemsep{1pt}\setlength\parskip{1pt}
+\item The inner vertex is even with positive coefficient.
+\item An outer endpoint is even with negative coefficient.
+\item All three vertices have distinct nonzero parities and the product of
+their coefficients is positive. The product \(Z_1 Z_2 Z_3\) then has positive sign.
+\end{itemize}
+For the area-two triangles used below both outer endpoints are even with
+negative coefficients, and the inner vertex has an odd coordinate and
+positive coefficient. Exactly two coordinate sign choices give the
+required positive value there. Both points are maxima.
+
+\step{Exhaustion.}It suffices to produce \(M(d)\) regular local maxima and
+\(N=(d-1)^2\) distinct regular real critical points in total.
+The two gradient polynomials of degrees at most \(d-1\) have no further
+common affine root over \(\C\). Indeed a common factor of positive degree
+would miss every regular root, since the gradients of the two components
+would be dependent on its zero set. Dividing out the full common divisor would give a strictly
+smaller B\'ezout bound. For coprime components the usual intersection
+bound is \(N\). The certificate also proves exhaustion by perturbation.
+For \(d\ge4\) the upper bound for every smaller degree is strictly below
+\(M(d)\), so attaining the count forces exact degree \(d\).
+
+\mapline{\core{PlaneTri} supplies the triangle test. \core{Simpler} and
+\core{ExtraRoots} prove exhaustion. \core{PlaneLift} checks the exact degree.}
+
+\sect{A grid shared by the constructions}
+Use exponent coordinates \((a,b)\), write \(s=a+b\), and let
+\[
+ E=(1,0),\quad N=(0,1),\quad D=(1,-1),\quad
+ W=-E,\quad S=-N,\quad U=-D.
+\]
+On \(T_l\) with \(l\) odd give even axis points coefficient \(-1\);
+every other coefficient is \(+1\).
+Start with \(q=a^2+ab+b^2\). Raise it by one at each even point
+with positive coordinates, obtaining \(G\). For the next height put
+\(z=a-b-\tfrac12\), \(g_r(z)=-z^4+6r^2z^2-5r^4\), and take
+\[
+ K(a,b)=
+ \begin{cases}
+ -z^4-16|z|-1 & a,b\ \text{even},\\
+ g_2(z)& a,b\ \text{odd},\\
+ g_1(z)&\text{otherwise}.
+ \end{cases}
+\]
+The ordinary unit triangles with offsets \(0,E,N\) and their negatives
+are exposed by \(q\). Up to translation and an affine summand, the gap is
+\[
+ q(a,b)-a-b=\tfrac12\{a(a-1)+b(b-1)+(a+b)(a+b-1)\}.
+\]
+They survive wherever no vertex is raised. Around each raised center \(P\)
+the six triangles coalesce under \(G\) into one exposed hexagon, including
+the center. After subtracting the tangent to \(q\), its supporting
+height is one. The only nonzero lattice vectors with \(q=1\) are the six
+displayed offsets. These hexagons have disjoint interiors, and they fit
+because a raised point has \(s\le l-1\).
+
+\begin{center}
+\begin{tikzpicture}[x=0.93cm,y=0.93cm, every node/.style={font=\footnotesize}]
+\foreach \dx/\tag in {0/0,4.45/1,8.9/2}{
+\begin{scope}[shift={(\dx,0)}]
+\coordinate (P) at (0,0);
+\foreach \v/\ang in {E/0,N/60,U/120,W/180,S/240,D/300}{
+\coordinate (\v) at (\ang:1.25);
+\node[text=ink] at (\ang:1.51) {\(\v\)};}
+\draw[line width=.65pt,ink,fill=mist] (E)--(N)--(U)--(W)--(S)--(D)--cycle;
+\ifnum\tag=0
+ \foreach \v in {E,N,U,W,S,D} \draw[ink] (P)--(\v);
+ \node[ink] at (0,-1.90) {Original grid};
+\fi
+\ifnum\tag=1
+ \draw[line width=.95pt,accent,fill=pale] (N)--(W)--(D)--cycle;
+ \fill[peach] (P)--(N)--(D)--cycle;
+ \draw[accent,thick] (N)--(P)--(D)--(N) (P)--(W);
+ \node[ink] at (0,-1.90) {Refinement for \(a\le b\)};
+\fi
+\ifnum\tag=2
+ \draw[line width=.95pt,accent,fill=pale] (U)--(E)--(S)--cycle;
+ \fill[peach] (P)--(U)--(E)--cycle;
+ \draw[accent,thick] (U)--(P)--(E)--(U) (P)--(S);
+ \node[ink] at (0,-1.90) {Refinement for \(a>b\)};
+\fi
+\fill[warm] (P) circle(2.35pt);
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+
+For \(t=16z(P)\), subtract from \(K\) at offset \((i,j)\) the affine
+function \(-z(P)^4+(4z(P)^3-24z(P))(-i+j)\).
+The residual heights at \(W,N,D\) are \(t\), at \(E,S,U\) they are
+\(-t\), and at the center \(-|t|-1\).
+If \(a\le b\), then \(t\le-8\). The lower triple forms a triangle
+containing \(P\). Lowering its center by one splits it into three unit
+triangles and leaves the three outer triangles. Indeed the supporting
+planes of the inner triangles reach at most \(t+1\) at an opposite
+vertex, and each outer plane has value \(3t\) at the center.
+For \(a>b\) transpose the picture.
+
+\mapline{\core{PlaneHeightLift}, \core{PlaneHeightGrid} and \core{PlaneHeightHex}.
+The orange triangular regions mark the faces outward from the center.}
+
+\sect{Counting the grid and completing even degrees}
+In the refined \(T_l\) all triangles have normalized area one.
+Only triangles incident with an axis edge have two vertices on a line
+through the origin. For the new edges \(WN,WD,ND\), with center
+\(P=(a,b)\) and \(a\le b\), the absolute determinants of the endpoint
+vectors are \(b+1-a,\ a+2b-1,\ 2a+b+1\), all positive.
+There are \(2l-1\) discarded triangles because the origin triangle
+uses two axis edges. This leaves \((l-1)^2\) regular critical points.
+
+Every interior lattice point has a unique outward triangle. Follow the ray
+from zero a little past that point. It falls inside just one incident
+triangle, since no incident edge is radial. Conversely only interior points
+can give such a triangle. None has a raised center as an outer endpoint.
+Indeed among the three triangles incident with \(P\) in the middle picture,
+\(PND\) is outward from \(P\), and \(PWD,PWN\) have one negative barycentric
+coordinate each. This follows by taking the three pairwise determinants.
+The transposed case is identical. Thus the sign tests on page 5 give
+\((l-1)(l-2)/2\) maxima. Each remaining triangle gives a saddle.
+
+\step{Even degree \(d\ge4\).}Use \(l=d-1\). Add just the even points
+\(e_i=(i,d-i)\) on row \(d\), with negative coefficients. Write
+\(p_i=(i,d-1-i)\), \(h=s-d+1\).
+Give \(\max(0,h)\) first priority. On the lower piece use \(G\), on the
+new row \(a^2-(d-1)a+(d-1)^2-4{\bf1}_{a=d}\), then use \(K\) everywhere.
+For the strip \(h=0,1\) the gap above the plane of each listed
+triangle is
+\[
+ (a-i)^2+B(a-i)-A h-4{\bf1}_{a=d}.
+\]
+\bt\begin{tabular}{@{}llrrl@{}}
+\toprule
+Triangle & Indices & \(A\) & \(B\) & Contribution\\\midrule
+\(p_i e_{i-1} e_{i+1}\)& \(1\le i\le d-3\), odd &1&0& two maxima\\
+\(p_i e_i e_d\)& \(i=d-2\)&0&0& two maxima\\
+\(p_i e_i p_{i+1}\)& \(0<i<d-2\), even &0&\(-1\)& one maximum\\
+\(e_i p_{i-1}p_i\)& \(2\le i\le d-2\), even &0&1& one saddle\\
+\bottomrule
+\end{tabular}\et
+Each gap is nonnegative with precisely the stated zeros. In the first
+row the top differences are odd, and in the last two use
+\(k(k\pm1)\ge0\) for integers. At \(a=d\) the minimum successive
+distances \(d-i\) are \(3,2,4,2\). The first two families have area
+two in normalized units. The ray from \(p_i\) reaches row \(d\) at
+abscissa \(di/(d-1)\), strictly between \(i\) and \(i+1\), giving the
+orientations and hence the indicated signs.
+
+The strip supplies \(d/2\) double maxima, \(d/2-2\) single maxima
+and \(d/2-1\) saddles. Altogether we get
+\((d-2)(d-3)/2+3d/2-2=M(d)\) maxima among \((d-1)^2\) points.
+
+\mapline{\core{PlaneHeight}, \core{PlaneTile}, \core{PlaneTilePack} and
+\core{PlaneTileCount} verify each exposed face, its signs, distinctness and the totals.}
+
+\sect{Odd degrees and the lower polygon}
+Put \(d=2m+1\ge5,\ n=d-2,\ L=(d-1)(d-3)/2\). Use four rows
+\[
+ R_i=(i,n-1-i),\quad Q_i=(i,n-i),\quad
+ P_i=(i,n+1-i),\quad E_i=(i,n+2-i).
+\]
+Set \(\sigma=0\) for \(d\equiv1\bmod4\) and \(\sigma=2\) otherwise.
+The lower support is
+\[
+ T_{n-1}\ \cup\ \{Q_j:\sigma\le j\le n\}\
+ \cup\ \{P_i:(d+\sigma+1)/2\le i\le d-1\}\ \cup\ \{E_d\}.
+\]
+Give even points on the axes negative signs and all other points positive
+signs. Coefficients have magnitude one except at \(Q_\sigma,E_d\),
+where arbitrary positive values allow later matching.
+
+\begin{center}
+\begin{tikzpicture}[x=.95cm,y=1.1cm, every node/.style={font=\footnotesize}]
+\begin{scope}[shift={(1,0)}]
+\draw[ink,fill=mist] (0,0)--(7,0)--(9,2)--cycle;
+\draw[accent,fill=pale,thick] (0,0)--(0,2)--(9,2)--cycle;
+\foreach \x in {3,5,7}\draw[accent](0,0)--(\x,2);
+\foreach \x in {0,1,...,7}\fill[ink] (\x,0) circle(1.5pt);
+\foreach \x in {5,6,7,8}\fill[ink] (\x,1) circle(1.5pt);
+\foreach \x in {0,1,...,9}\fill[ink] (\x,2) circle(1.5pt);
+\foreach \x in {0,1,2,3,4}\fill[accent] (\x,1) circle(1.5pt);
+\node[below] at (0,0){\(Q_0\)}; \node[above]at(9,2){\(E_9\)};
+\node[above] at (0,2){\(d=9\)}; \node[ink] at (5.55,.43){fan};
+\end{scope}
+\begin{scope}[shift={(0,-3.33)}]
+\draw[ink,fill=mist] (0,-1)--(2,0)--(11,2)--(8,-1)--cycle;
+\draw[accent,fill=pale,thick] (0,0)--(0,2)--(5,2)--cycle;
+\draw[accent] (0,0)--(3,2);
+\draw[accent,fill=pale,thick] (2,0)--(5,2)--(11,2)--cycle;
+\foreach \x in {7,9}\draw[accent](2,0)--(\x,2);
+\draw[warm,fill=peach,thick] (0,-1)--(0,0)--(5,2)--(2,0)--cycle;
+\draw[warm] (0,0)--(2,0) (0,0)--(3,1)--(2,0) (3,1)--(5,2);
+\foreach \x in {0,1,...,8}\fill[ink] (\x,-1) circle(1.45pt);
+\foreach \x in {0,1,...,9}\fill[ink] (\x,0) circle(1.45pt);
+\foreach \x in {0,1,...,10}\fill[ink] (\x,1) circle(1.45pt);
+\foreach \x in {0,1,...,11}\fill[ink] (\x,2) circle(1.45pt);
+\foreach \x/\y/\lab in {0/-1/R_0,2/0/Q_2,5/2/E_5,7/2/E_7,11/2/E_{11}}
+{\fill[warm] (\x,\y) circle(2.45pt);
+\ifnum\y=2 \node[above] at (\x,\y){\(\lab\)};
+\else \node[below] at (\x,\y){\(\lab\)};\fi}
+\node[above] at (0,2){\(d=11\)};
+\end{scope}
+\end{tikzpicture}
+
+{\small\color{ink}Exponents in coordinates \((a,a+b-n)\). Teal marks the
+angular pieces. Orange marks the change of apex after \(E_5\). Only the
+upper rows of the lower polygon are shown.}
+\end{center}
+
+The lower construction will give \((L,2L)\) maxima and total regular points
+for \(\sigma=0\), or \((L-3,2L-5)\) for \(\sigma=2\).
+In the second case the orange region recovers the missing \((3,5)\).
+The other angular pieces supply \((2m,4m)\) in either case.
+We next give the faces and the heights realizing this count.
+
+\mapline{\core{PlaneOddBase} and \core{PlaneOddThreeBase} define the supports.
+The distinction between the two cases makes the first retained index on row
+\(P\) odd.}
+
+\sect{The fan of unit triangles}
+Use the following heights in decreasing priority on the lower support,
+writing \(s=a+b\) as before,
+\[
+           \max(0,s-n),\qquad H_1,\qquad H_2,\qquad K.
+\]
+The first height separates the grid \(s\le n\) from the fan \(s\ge n\).
+Let \(B(j)=j^2+r(4-r)\), with \(r=(j+d-1)\bmod 4\) in \(\{0,1,2,3\}\).
+It interpolates \(j^2\) linearly between knots \(k\equiv1-d\bmod4\).
+On the grid put \(H_1=B(n-b)\), \(H_2=G\). At \(E_d\) take both
+heights zero. At \(P_i\), put \(J=2i-d\) and take
+\[
+ H_1=\frac{B(J)}2,\qquad H_2=\frac{B(J)-nJ+n^2}{2}
+ -\begin{cases}6&i\text{ odd},\\5/2&i\text{ even}.\end{cases}
+\]
+
+\step{The lower grid.}The knots of \(B(n-b)\) have odd \(b\), so the
+height is affine across each unit triangle and each raised hexagon
+centered at even \(b\). The refinements on page 6 therefore apply.
+When \(\sigma=2\), delete \(Q_0,Q_1\). Among the counted faces
+this removes the saddle \(R_0 R_1 Q_1\) and the maximum
+\(R_1 Q_1 Q_2\). Replace the latter by \(R_1 Q_2 R_0\), outward from
+\(R_1\) with negative coefficient at \(R_0\).
+In the corner block \(-2\le n-b\le2\) only these three points
+and \((0,n-2)\) remain in the grid.
+Relative to \(R_0\), write offsets \((u,v)\). After subtracting the
+tangent to \(q\), the plane \(2u+v\) agrees with the residual \(q(u,v)\)
+at the three vertices and lies two below it at the fourth.
+
+\step{Fan blocks.}Take odd \(i\) from \((d+\sigma+1)/2\) to \(n\) and let
+\(k=2i-1-d\). These \(k\) run from \(\sigma\) to \(n-3\) by fours.
+Abbreviate
+\[
+ E=E_d,\quad A=P_i,\quad F=P_{i+1},\quad
+ V_j=Q_{k+j}\quad (0\le j\le4,\ k+j\le n).
+\]
+For \(u=d-s,\ v=2(a-d)+(d-k)u\), the affine function
+\(\big(k^2u+(2k+4)v\big)/2\) supports \(H_1\) exactly at this block.
+For \(u>0\), \(k+v/u\) is the interpolation argument of \(B\), and
+the line through the knots \(k,k+4\) lies strictly below \(B\) elsewhere.
+Subtract \(\big((k^2-nk+n^2)u+(2k+4-n)v\big)/2\) from \(H_2\).
+The entire check now involves only the triples
+\[
+ (u,v,\text{height})\colon\quad E=(0,0,0),\quad A=(1,1,-6),\quad
+ F=(1,3,-5/2),\quad V_j=(2,2j,j^2-4j).
+\]
+
+\mapline{\core{PlaneHeightOddLift}, \core{PlaneHeightOddLow},
+\core{PlaneHeightOddCorner} and \core{PlaneHeightOddTable} check these priorities
+and the corner truncation.}
+
+\sect{The fan count and angular test}
+For each row of the table, \(\alpha u+\beta v+\gamma\) agrees with
+the heights on the indicated triangle and is strictly smaller at all
+other points of the block. Substitution in the triples on page 9 proves
+the assertion. Omit any row using \(V_4\) when \(i=n\).
+
+\bt\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Face & \(\alpha\)&\(\beta\)&\(\gamma\)& Critical point\\\midrule
+\(EAV_0\)& 0 & \(-6\)&0& maximum from \(A\)\\
+\(EAF\)&\(-31/4\)&\(7/4\)&0& maximum from \(F\) if \(i<n\)\\
+\(EFV_4\)&\(-10\)&\(5/2\)&0& saddle\\
+\(AFV_4\)&\(-25/4\)&\(7/4\)&\(-3/2\)& saddle\\
+\(AV_0V_1\)&\(9/2\)&\(-3/2\)&\(-9\)& maximum from \(V_1\)\\
+\(AV_1V_2\)&\(7/2\)&\(-1/2\)&\(-9\)& maximum from \(V_2\)\\
+\(AV_2V_3\)&\(1/2\)&\(1/2\)&\(-7\)& maximum from \(V_3\) if \(i<n\), else saddle\\
+\(AV_3V_4\)&\(-9/2\)&\(3/2\)&\(-3\)& maximum from \(V_4\)\\
+\bottomrule
+\end{tabular}\et
+All these triangles have normalized area one in the original coordinates.
+The last column follows by the barycentric test of page 5, using
+\(\det((a,s-a),(a',s'-a'))=as'-a's\).
+For \(i<n\) the inner vertex \(F\) of \(EAF\) is even with positive coefficient.
+When \(i=n\), \(E,F\) are on the axis and this face is discarded.
+The other maxima have three nonzero parities with positive coefficients.
+
+For \(\sigma=0\) the grid supplies maxima at labels strictly inside \(T_n\)
+and saddles indexed by all positive-coordinate points of \(T_n\).
+The fan adds one maximum for each \(Q_1,\ldots,Q_{n-1}\)
+and one of each type for each \(P_{m+1},\ldots,P_n\).
+Indeed a full block adds two saddles and the last adds one.
+Thus both counts equal \(n(n-1)/2+m-1=L\).
+For \(\sigma=2\) the grid loses one saddle, the fan loses the two
+\(Q\) maxima with indices \(1,2\) and one \(P\) of each type.
+This leaves \(L-3\) maxima and \(L-2\) saddles.
+
+\step{A two-row test.}For the rest of the proof set \(t=x/y\).
+For \(y^r(A(t)+yB(t))\), at \(AB\ne0\) the stationary equations become
+\[
+ y=-\frac{rA}{(r+1)B},\qquad D=(r+1)A'B-rAB'=0.
+\]
+In the directions \((y,0)\) and \((ty,y)\), the Hessian at such a
+point is \(y^r\) times the matrix with entries \(A''+yB'',yB',-rA\)
+in upper triangular order. Its determinant including the factor is
+\(y^{2r}yD'\). Thus a simple root is regular, and it gives a maximum
+if \(yD'>0\) and \(y^r A>0\).
+
+\mapline{\core{PlaneOddFan}, \core{PlaneOddCount}, \core{PlaneOddThreeCount}
+and \core{PlaneAngular}. Regularity and the maximum condition suffice for the count.}
+
+\sect{The initial cubic and each additional pair}
+\step{First face.}Use \(Q_0,P_0,P_1,E_0,E_1,E_2,E_3\) at equal height.
+Put \(t=x/y,\ u=-t-1,\ D=11d-24\), and use
+\(y^{d-2}\big(1/(d-2)+y A+y^2 B\big)\), where
+\[
+ A=\frac{(22d-24)/(d-1)+120u}{D},\quad
+ B=\frac{11+120u+375u^2-50u^3}{D}.
+\]
+This is an affine change in the angular variable of the initial model
+of \cite{geometric}. With \(z=1/y\), stationarity requires
+\(zA_u+B_u=0\) and \(\mathcal R=z^2+(d-1)Az+dB=0\). Substitute
+\(z=(-4-25u+5u^2)/4\). Direct expansion gives
+\[
+ 16D\mathcal R=u(u-1)
+ \big((275d-600)u^2+(3000-875d)u+480\big).
+\]
+The quadratic has signs \(+,-,+\) at \(0,1,4\). All four roots are
+simple and \(z<0,\ t\ne0\) there. In coordinates \((z,u)\) the negative
+Hessian multiplied by \(z^{d+1}>0\) has first diagonal entry
+\(2z+(d-1)A\) and determinant \(z A_u\,\mathcal R'(u)\), where the prime
+includes the substitution. At \(0,1\) the determinant is positive,
+and the entry is \(24/D,(10d+144)/D\) respectively. This gives two
+maxima and two saddles. The coefficient at \(E_3\) is \(50/D>0\).
+
+\step{Pair \(j\), \(1\le j\le m-1\).}Set \(g=0\) except that
+\(g=1\) when \(\sigma=2,\ j\ge2\). Use the five vertices
+\[
+ V=Q_{2g},\quad U=P_{j+1+g},\quad
+ W=E_{2j+1},\quad Z=E_{2j+2},\quad T=E_{2j+3}.
+\]
+Give \(V\) height one and the others zero. Since
+\(4U=2V+W+T\), the exposed faces are \(VUW,VUT,UWZT\).
+Take coefficients \(b,1,a,-2a,a\beta\) respectively, with \(a,b>0\).
+The unit face \(VUW\) is outward from \(U\) and supplies a maximum
+by the parity tests. The unit face \(VUT\) gives a saddle.
+
+The other face has the model
+\(y^{r}(t^{j+1+g}+ya t^{2j+1}(1-2t+\beta t^2))\), \(r=d-1\).
+Put \(k=(j-g)r-j-g-1>0\) and
+\(\beta=((k+r)^2-1)/(k(k+2r))>1\). For positive \(t\) the angular
+polynomial on page 10 is a positive monomial times
+\[
+ -k+2(k+r)t-\beta(k+2r)t^2 .
+\]
+Its simple roots are \(k/(k+r\pm1)\). Both have \(y<0\).
+The larger gives a maximum, the smaller a saddle. Thus each pair
+contributes two maxima and four regular points. Its last coefficient
+\(a\beta\) gives the first top coefficient of the next pair.
+
+\mapline{\core{PlaneCubic}, \core{PlaneWedgeBase}, \core{PlaneTileAngular},
+\core{PlanePair} and \core{PlanePairShift}. All roots used here are off the axes.}
+
+\sect{Where the two odd-degree constructions differ}
+For the current lower vertex \(Q_h\), \(h\in\{0,2\}\), put
+\(X=a-h,\ Y=a+b-n\). The line through \(Q_h,E_j\) has equation
+\(2X=(j-h)Y\). Use \(h=0\) through \(E_5\) in both cases.
+Successive angular pieces with the same lower vertex are separated
+by these lines. Each meets the next along just the two shared
+exponents. Their coefficients agree by construction.
+
+\step{Case \(d\equiv1\bmod4\).}Use \(b=1/(d-2)\) at every occurrence
+of \(Q_0\). Glue the initial cubic to the successive pairs by page 4.
+The assembled piece and the lower polygon meet on \(Q_0E_d\).
+Match their two endpoint coefficients. The count is
+\[
+   (L,2L)+m(2,4)=(2m^2,4m^2),
+\]
+where each pair of numbers lists maxima first and all marked points second.
+
+\step{Case \(d\equiv3\bmod4\).}Use \(Q_0\) with \(b=1/(d-2)\) through \(E_5\).
+The piece changing the lower vertex consists of \(R_0,Q_0,Q_1,Q_2,P_3,E_5\).
+Keep the positive coefficient at \(E_5\) from pair 1. Put coefficient
+\(-1\) at \(R_0\), one at \(P_3\), and use the three coefficients of
+\[
+             A(t)=\frac{(t+1)(t+2)}{2(d-2)}
+\]
+in order on \(Q_0,Q_1,Q_2\). First omit \(R_0\) and give only
+\(E_5\) height one, with the others at zero. This exposes the two unit
+triangles \(P_3 E_5 Q_0\) and \(P_3 Q_2 E_5\), yielding a maximum
+and a saddle, and the face \(Q_0 Q_1 Q_2 P_3\).
+The latter has model \(y^{d-2}(A+yt^3)\).
+For \(r=d-2\) its angular equation away from zero reduces to
+\[
+   (r+1)t A'-3rA=0 .
+\]
+This downward quadratic is positive at \(-2\), negative at \(-1\),
+and negative far to the left. At its two simple negative roots \(y\)
+has the sign of \(A\), positive and then negative. The angular derivative
+has the same respective signs, giving two maxima by page 10.
+
+Now give \(R_0\) sufficiently large height. The old faces persist.
+The three \(Q\) heights are collinear, so the plane through their edge
+and \(R_0\) exposes precisely \(R_0 Q_0 Q_1 Q_2\). Its model
+\(y^{d-3}(-1+yA)\) has a saddle at
+\(t=-3/2,\ y=-8(d-3)\) by the same test. The change of apex thus adds
+three maxima and five regular points. The remaining pairs use \(Q_2\)
+with coefficient \(1/(2(d-2))\).
+
+\mapline{\core{PlaneFirst} joins the first case. \core{PlaneBridgeAngular},
+\core{PlaneBridge}, \core{PlaneOddSaddle} and \core{PlaneOddCap} verify the change of apex.}
+
+\sect{The three-way join}
+For \(d\equiv3\bmod4\) set \(h=2\) and glue the lower polygon to the pairs with
+\(j\ge3\) in descending order along the lines \(Q_2 E_{2j+3}\).
+Take the coefficients already prescribed by continuing the pairs in
+ascending order. At \(d=7\) there is no such pair. With
+\(X=a-2,\ Y=a+b-n\), the resulting support \(\mathcal A\) satisfies
+\[
+  2Y\le X,\qquad 5Y\le 2X .
+\]
+In the first inequality equality occurs only at \(Q_2,R_0\) and in
+the second only at \(Q_2,E_7\). This follows from the row descriptions
+on pages 8 and 11. Let \(\mathcal B\) be pair 2 and \(\mathcal C\)
+the piece changing the apex.
+
+\begin{center}
+\begin{tikzpicture}[x=1.18cm,y=1.12cm,every node/.style={font=\footnotesize}]
+\draw[ink,fill=mist,thick](-2,-1)--(0,0)--(5,2)--(2,-1)--cycle;
+\draw[accent,fill=pale,thick] (0,0)--(3,2)--(5,2)--cycle;
+\draw[warm,fill=peach,thick] (-2,-1)--(-2,0)--(3,2)--(0,0)--cycle;
+\draw[warm] (-2,0)--(0,0) (-2,0)--(1,1)--(0,0) (1,1)--(3,2);
+\draw[accent] (0,0)--(2,1)--(3,2) (2,1)--(5,2);
+\node[below] at (-2,-1){\(R_0\)}; \node[below] at (0,0){\(Q_2\)};
+\node[above] at (3,2){\(E_5\)}; \node[above] at (5,2){\(E_7\)};
+\node[left] at (-2,0){\(Q_0\)};
+\node[ink,font=\large] at (1.43,-.38){\(\mathcal A\)};
+\node[accent] at (3.7,1.82){\(\mathcal B\)};
+\node[warm] at (-1.6,-.36){\(\mathcal C\)};
+\foreach \x/\y in {-2/-1,0/0,3/2,5/2} \fill[ink](\x,\y)circle(2.2pt);
+\foreach \x/\y in {-2/0,-1/0,1/1,2/1,4/2} \fill[ink](\x,\y)circle(1.45pt);
+\end{tikzpicture}
+
+{\small\color{ink}Junction in the first case \(d=7\). Only the part \(Y\ge-1\)
+is shown. Each pair of sectors shares two exponents.}
+\end{center}
+
+Give first priority to the height
+\[
+             \max(0,\ 5Y-2X,\ 8Y-4X).
+\]
+The three affine functions expose \(\mathcal A,\mathcal B,\mathcal C\)
+respectively. On \(\mathcal B\), in the order \(Q_2,P_4,E_5,E_6,E_7\),
+the last two functions give
+\((0,0),(1,0),(4,4),(2,0),(0,-4)\).
+On \(\mathcal C\), in the order \(R_0,Q_0,Q_1,Q_2,E_5,P_3\),
+they give \((-1,0),(4,8),(2,4),(0,0),(4,4),(3,4)\).
+
+On each piece separately subtract the affine function interpolating its
+heights at its three noncollinear points of contact. The adjusted heights
+agree at every shared point and give the next priority. Finally attach
+the cubic and pair 1 along \(Q_0 E_5\). The count is
+\[
+ (L-3,2L-5)+(3,5)+m(2,4)=(2m^2,4m^2).
+\]
+This finishes the construction in every odd degree at least five.
+
+\mapline{\core{PlaneTail}, \core{PlaneSectorGlue}, \core{PlaneSectors} and
+\core{PlaneLast} establish the separation and assemble the full count.}
+
+\sect{Small degrees and verification}
+A linear polynomial has no critical point. In degrees two and three
+one maximum is attained by summing two copies of \(-x^2\) or
+\(x^3-3x\), respectively, in separate variables. In the cubic case
+the independent choices \(x,y\in\{-1,1\}\) give all four simple real
+critical points. The grid, fan and angular arguments on pages 6--13
+apply from degree four onward. Together with the bound on page 3
+and exhaustion on page 5 this proves the theorem.
+
+\step{A quartic with integer critical points.}There is a short example
+independent of the choice of small parameters. Take
+\[
+ f=-3x^4-8x^3+966x^2+10584x+420x^2 y^2-48020y^2-17150y^4.
+\]
+The derivative in \(y\) is \(280y(3x^2-343-245y^2)\). At \(y=0\)
+the other derivative is \(-12(x+7)(x+9)(x-14)\). Substituting
+\(y^2=(3x^2-343)/245\) instead yields
+\(-12(x+21)(x+14)(x-21)/7\). The Hessian test gives
+\bt\begin{tabular}{@{}lrrl@{}}
+\toprule
+\((x,|y|)\)& \(f_{xx}\) & Hessian determinant & Type\\\midrule
+\((-9,0)\)&\(-552\)&\(15\,456\,000\)& maximum\\
+\((-21,2)\)&\(-9\,576\)&\(276\,595\,200\)& two maxima\\
+\((21,2)\)&\(-11\,592\)&\(1\,382\,976\,000\)& two maxima\\
+\((-7,0)\)&\(504\)&\(-27\,659\,520\)& saddle\\
+\((14,0)\)&\(-5\,796\)&\(-397\,605\,600\)& saddle\\
+\((-14,1)\)&\(-3\,612\)&\(-57\,624\,000\)& two saddles\\
+\bottomrule
+\end{tabular}\et
+
+\step{Formal statements.}The Lean theorem \core{Plane.closed\_form}
+asserts that the expression on page 1 is the greatest element of the
+set of realized counts, for each of the four modes defined in
+\core{Maxima.lean}. These allow any polynomial, require exactly
+\((d-1)^2\) distinct real critical points, additionally exclude nonreal
+affine roots, or require the full real list to be simple.
+\core{Plane.simultaneous} gives one extremizer meeting all the requirements.
+The simple-list argument proves that every such list exhausts the complex
+critical points. The construction does not prescribe the leading form.
+
+{\small
+\begin{thebibliography}{9}
+\bibitem{Arnold} V. I. Arnold (ed.), \emph{Arnold's Problems}, Springer and
+PHASIS, 2004, pp.~50 and 423. \url{https://doi.org/10.1007/b138219}.
+\bibitem{geometric} \emph{Local maxima of real polynomials. Sharp plane bounds
+and constructions with all critical points real}. Project draft, 29 December 2026.
+\bibitem{exact} \emph{Counting strict local maxima of real polynomials}.
+Project draft, 30 December 2026.
+\end{thebibliography}}
+\mapline{In \core{work/1983-5/lean} run \core{./verify.sh --all}.
+\core{PlaneFour} and \core{PlaneFive} give separate examples in degrees four and five.}
+
+\end{document}

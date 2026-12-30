@@ -16,7 +16,7 @@ echo "Polynomial maxima declarations passed the standard axiom checks."
 tmp=$(mktemp -d)
 trap 'rm -f "$tmp/maxima.ndjson" "$tmp/nanoda.json"; rmdir "$tmp"' EXIT
 dump="$tmp/maxima.ndjson"
-lake env leanexport Results -- Arnold1983_5.one_variable \
+lake env leanexport PlaneAnswer -- Arnold1983_5.one_variable \
   Arnold1983_5.two_or_three \
   Arnold1983_5.one_degree \
   Arnold1983_5.lower \
@@ -70,7 +70,25 @@ lake env leanexport Results -- Arnold1983_5.one_variable \
   Arnold1983_5.strict_max_bound_sharp \
   Arnold1983_5.Grid.full_grid \
   Arnold1983_5.Grid.simple_grid \
-  Arnold1983_5.Grid.no_nonreal > "$dump"
+  Arnold1983_5.Grid.no_nonreal \
+  Arnold1983_5.Plane.strict_bound \
+  Arnold1983_5.Plane.upper \
+  Arnold1983_5.Plane.four_witness \
+  Arnold1983_5.Plane.five_witness \
+  Arnold1983_5.Plane.greatest_through_five \
+  Arnold1983_5.Plane.tri_witness \
+  Arnold1983_5.Plane.good_angular \
+  Arnold1983_5.Plane.good_angular3 \
+  Arnold1983_5.Plane.patch_witness \
+  Arnold1983_5.Plane.even_witness \
+  Arnold1983_5.Plane.greatest_even \
+  Arnold1983_5.Plane.one_mod_four_witness \
+  Arnold1983_5.Plane.three_mod_four_witness \
+  Arnold1983_5.Plane.odd_witness \
+  Arnold1983_5.Plane.sharp \
+  Arnold1983_5.Plane.closed_form \
+  Arnold1983_5.Plane.simultaneous \
+  Arnold1983_5.Plane.bound > "$dump"
 lake env leanchecker --from-export "$dump"
 if [ -n "${EXPORT_DIR:-}" ]; then
     cp "$dump" "$EXPORT_DIR/Arnold-1983-5.ndjson"
