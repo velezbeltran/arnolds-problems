@@ -1,0 +1,66 @@
+#!/bin/sh
+# Run from any directory after fetching the pinned mathlib dependencies.
+set -eu
+cd "$(dirname "$0")"
+case "${1-}" in
+    ""|--all) ;;
+    *) echo "Usage: $0 [--all]" >&2; exit 2 ;;
+esac
+
+lake build
+lake env lean -DwarningAsError=true Checks.lean
+echo "Checkerboard declarations passed the standard axiom checks."
+
+# Export only these declarations and their transitive dependencies. Replaying
+# this file checks the proof terms again, starting from an empty kernel.
+tmp=$(mktemp -d)
+trap 'rm -f "$tmp/lines.ndjson" "$tmp/nanoda.json"; rmdir "$tmp"' EXIT
+dump="$tmp/lines.ndjson"
+lake env leanexport Certificate -- Arnold1983_4.arnold_1983_4 \
+  Arnold1983_4.upper_bound \
+  Arnold1983_4.attained \
+  Arnold1983_4.painted_finite \
+  Arnold1983_4.checkerboard_unique \
+  Arnold1983_4.remove_concurrences \
+  Arnold1983_4.signed_score \
+  Arnold1983_4.Stationary.sample_exists \
+  Arnold1983_4.Stationary.samples_card_le \
+  Arnold1983_4.Stationary.tables_matrix \
+  Arnold1983_4.Stationary.greatest_from_tables \
+  Arnold1983_4.Reduction.integerMatrix_apply \
+  Arnold1983_4.Hermite.variations_traceMatrix \
+  Arnold1983_4.momentAnswer_isGreatest \
+  Arnold1983_4.powerSum_eq \
+  Arnold1983_4.powerSum_nonneg \
+  Arnold1983_4.integer_root \
+  Arnold1983_4.arnold_integer_root > "$dump"
+lake env leanchecker --from-export "$dump"
+if [ -n "${EXPORT_DIR:-}" ]; then
+    cp "$dump" "$EXPORT_DIR/Arnold-1983-4.ndjson"
+fi
+
+if [ "${1-}" = --all ]; then
+    # Same five extra checkers as Lake's paranoid mode. Calling them directly
+    # also works on macOS, where Linux's bubblewrap sandbox is unavailable.
+    python3 - "$dump" > "$tmp/nanoda.json" <<'PY'
+from pathlib import Path
+import json
+import sys
+
+json.dump({
+    "export_file_path": str(Path(sys.argv[1]).resolve()),
+    "use_stdin": False,
+    "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "unpermitted_axiom_hard_error": True,
+    "num_threads": 2,
+    "nat_extension": True,
+    "string_extension": True,
+}, sys.stdout)
+PY
+    lake env nanoda_bin "$tmp/nanoda.json"
+    lake env con-ron "$dump"
+    lake env con-leche "$dump"
+    lake env lean4lean --import "$dump"
+    lake env leanchecker-paranoid --from-export "$dump"
+    echo "All five additional checkers accepted the export."
+fi

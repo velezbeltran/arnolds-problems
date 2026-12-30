@@ -1,0 +1,113 @@
+name = "arnold1983_4"
+version = "0.1.0"
+defaultTargets = ["Certificate"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Attainment"
+
+[[lean_lib]]
+name = "Axes"
+
+[[lean_lib]]
+name = "Board"
+
+[[lean_lib]]
+name = "Bracket"
+
+[[lean_lib]]
+name = "Certificate"
+
+[[lean_lib]]
+name = "Displace"
+
+[[lean_lib]]
+name = "HermiteDescartes"
+
+[[lean_lib]]
+name = "HermiteLift"
+
+[[lean_lib]]
+name = "HermiteMatrix"
+
+[[lean_lib]]
+name = "HermiteSignature"
+
+[[lean_lib]]
+name = "Moment"
+
+[[lean_lib]]
+name = "MomentPatterns"
+
+[[lean_lib]]
+name = "MomentRoots"
+
+[[lean_lib]]
+name = "MomentSamples"
+
+[[lean_lib]]
+name = "MomentSigns"
+
+[[lean_lib]]
+name = "MomentSize"
+
+[[lean_lib]]
+name = "MomentTable"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "ReductionTrace"
+
+[[lean_lib]]
+name = "Regions"
+
+[[lean_lib]]
+name = "Score"
+
+[[lean_lib]]
+name = "Simplify"
+
+[[lean_lib]]
+name = "Stationary"
+
+[[lean_lib]]
+name = "StationaryData"
+
+[[lean_lib]]
+name = "StationaryInteger"
+
+[[lean_lib]]
+name = "StationaryMatrix"
+
+[[lean_lib]]
+name = "StationaryPolynomial"
+
+[[lean_lib]]
+name = "StationarySample"
+
+[[lean_lib]]
+name = "Sweep"
+
+[[lean_lib]]
+name = "SweepDefs"
+
+[[lean_lib]]
+name = "SweepEvents"
+
+[[lean_lib]]
+name = "TraceCells"
+
+[[lean_lib]]
+name = "TraceCount"
+
+[[lean_lib]]
+name = "Unique"

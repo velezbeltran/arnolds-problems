@@ -1,6 +1,6 @@
 # Research notes and proof attempts
 
-**[Read the ten manuscripts](../README.md#research-manuscripts) · [Review findings and limitations](RESEARCH.md)**
+**[Read the manuscripts](../README.md#research-manuscripts) · [Review findings and limitations](RESEARCH.md)**
 
 Use one directory per catalog ID when there is work to save. Create only the files you need.
 
@@ -8,10 +8,13 @@ Use one directory per catalog ID when there is work to save. Create only the fil
 | --- | --- |
 | `paper.pdf` | Readable draft linked from the repository README |
 | `paper.tex` | Standalone LaTeX source for the draft. [Build instructions](RESEARCH.md#reproducing-the-work) |
+| `lean/` | Formal statements, proof modules and replay instructions |
 | `literature.md` | Queries, dates, relevant passages, terminology and excluded near-matches |
 | `attempts/` | Dated arguments, counterexamples, failed approaches and remaining gaps |
 | `experiments/` | Reproducible code, dependencies, seeds, commands and small outputs |
 | `proofs/` | Complete candidate arguments and independent verification notes |
+
+For [1983-4](1983-4/lean/README.md), the [all-size formula](1983-4/exact.pdf) has [separate source](1983-4/exact.tex). The original numerical manuscript remains in `paper.tex`.
 
 Start each attempt with a link to its catalog record, the exact claim and the assumptions. Mark it as a draft, a partial result, a failed approach or a candidate proof. Identify the first unresolved step. For a failed argument, preserve a concrete failure case when possible.
 

@@ -1,0 +1,433 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=1.02in,headheight=25pt,headsep=13pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor,fancyhdr,titlesec}
+\usepackage{tikz}
+\definecolor{ink}{HTML}{13394B}
+\definecolor{accent}{HTML}{126663}
+\definecolor{rulecolor}{HTML}{B9CFD0}
+\definecolor{mist}{HTML}{EDF5F4}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+ pdftitle={An exact formula for checkerboard imbalance},pdfauthor={Arnold's Problems project}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Arnold's Problems}\quad\textcolor{accent}{1983-4}}
+\fancyhead[R]{\small\color{ink}Checkerboard imbalance}
+\fancyfoot[L]{\footnotesize\color{ink}Research draft\quad/\quad 30 December 2026}
+\fancyfoot[R]{\small\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecolor}\leaders\hrule height .6pt\hfill}}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{.7em}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.48em plus .1em minus .1em}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\lead}[1]{\textbf{\color{accent}#1}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sig}{\operatorname{sig}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\NF}{\operatorname{NF}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\step}[1]{\par\smallskip{\bfseries\color{ink}#1}\enspace}
+\newtheorem{lemma}{Lemma}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+{\color{accent}\small\bfseries ARNOLD'S PROBLEMS\quad / \quad 1983-4\hfill 30 DECEMBER 2026}
+
+\vspace{13pt}
+{\fontsize{26}{29}\selectfont\bfseries\color{ink}
+An exact formula for\\checkerboard imbalance\par}
+\vspace{5pt}
+{\large\color{ink}A finite integer calculation for any number of real affine lines\par}
+\vspace{7pt}
+{\color{rulecolor}\hrule height 1pt}
+\medskip
+
+Take \(n\) distinct straight lines in the real plane. Color each connected component of their
+complement black or white so that colors change across every open edge. If there are \(B\)
+black and \(W\) white components, how large can \(\lvert B-W\rvert\) be?
+This is Problem 1983-4 in \cite[p.~50]{Arnold}. We count unbounded regions and
+allow both parallel lines and multiple crossings.
+
+\begingroup
+\setlength{\fboxsep}{11pt}
+\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\lead{Theorem.} For every \(n\geq 0\) the greatest possible difference is
+\[
+ \boxed{\displaystyle M(n)=\left\lfloor P(n)^{1/q}\right\rfloor
+       =\sum_{j=1}^{1+n^2}\mathbf 1\{j^q\leq P(n)\}.}
+\]
+Section~\ref{sec:formula} defines the nonnegative integer \(P(n)\) and even exponent \(q\)
+entirely in terms of \(n\), using polynomial reduction and determinants over \(\Z\).
+Every arrangement satisfies the bound and some arrangement attains it.
+\end{minipage}}
+\endgroup
+
+\step{Why a high power?}
+Suppose a finite list of nonnegative integers contains an optimum and no entry exceeds it.
+Summing sufficiently high powers of the entries recovers that optimum by taking a root and
+rounding down. The main difficulty is to build a list that accounts for \emph{straight}
+lines. Combinatorial sweeps can also describe curves for which no straight-line realization
+exists.
+
+We first eliminate finite multiple crossings without decreasing the imbalance. A sweep then
+expresses the signed count as a sum of polynomial signs. We exhibit a fixed polynomial system
+whose real roots sample every relevant sign pattern. Weighted trace matrices let us sum
+the powers without finding any of those roots. Repeated roots and repeated representations
+of one arrangement are both harmless, for different reasons.
+
+\step{What the formula gives.}
+No geometric realizability test is needed. With all directions
+different the order of one matrix at \(n=36\) is \(29\,821^{72}\). We give no numerical value
+at that size or simple pattern in \(n\). The companion manuscript \cite{companion} studies
+numerical bounds and explicit constructions for particular sizes. For related work on the odd
+case and the distinction between lines and pseudolines, see \cite[pp.~1--2]{PU}.
+
+\step{Verification.}
+Lean proves both forms of the theorem in \path{lean/Certificate.lean}.
+The last section gives an optional faster method. This AI-generated draft and proof
+await independent human review.
+
+\newpage
+\section{The integer formula}\label{sec:formula}
+Write \([n]=\{1,\ldots,n\}\), and let \(\ell(t)\) be the binary length of \(t\), with
+\(\ell(0)=0\). Use the constants
+\[
+ \begin{aligned}
+ U&=1+n^2, &D_*&=2\left(\binom n2+2\binom n3\right)+1,\\
+ b_*&=n\ell(n)+1+2n\ell(D_*), &q&=2Ub_* .
+ \end{aligned}
+\]
+Set \(\eps=1\) for even \(n\) and \(0\) for odd \(n\). Use every map \(c:[n]\to[n]\)
+once. When \(n=0\) the empty map occurs once. For each map make the following calculation.
+
+\lead{1. Polynomials.} In \(2n\) indeterminates \(X\) put \(m_i=X_{c(i)}\), \(b_i=X_{n+i}\).
+Let \(E\) consist of pairs \(i<j\) with \(c(i)\ne c(j)\), and \(T\) of triples \(i<j<k\)
+with \(c(i),c(j),c(k)\) pairwise distinct. For distinct indices in any order define
+\[
+ L_{ijk}=(m_k-m_i)(b_i-b_j)+(b_k-b_i)(m_j-m_i).
+\]
+Form the polynomials
+\[
+ \begin{aligned}
+ h&=\left(\prod_{i<j}d_{ij}\right)\prod_{(i,j,k)\in T}L_{ijk},
+ &d_{ij}&=\begin{cases}
+ b_j-b_i& c(i)=c(j),\\
+ m_j-m_i& c(i)\ne c(j),
+ \end{cases}\\
+ p_{ij}&=-(m_j-m_i)^{n-2}\prod_{k\notin\{i,j\}}L_{ijk}
+ &&\text{for }(i,j)\in E .
+ \end{aligned}
+\]
+
+\lead{2. Integer matrices.}
+Set \(H=\binom n2+2\card T\), \(D=2H+1\) and \(\mathcal B=\{0,\ldots,D-1\}^{2n}\).
+To compute \(\NF(f)\), expand \(f\) and repeatedly replace \(X_i^D\) by
+\(Q_i=\partial_i(h^2)\) in any monomial divisible by that power. The result is
+independent of the choices by Section~\ref{sec:trace}. For \(J\subseteq E\) set
+\(w_J=h^2\prod_{e\in J}p_e\) and form the symmetric matrix
+\[
+ (A_J)_{\alpha\beta}=\sum_{\gamma\in\mathcal B}
+ [X^\gamma]\,\NF\!\left(w_J X^{\alpha+\beta+\gamma}\right)
+ \qquad(\alpha,\beta\in\mathcal B).
+\]
+Here \([X^\gamma]\) takes a coefficient. If \(V(f)\) counts sign changes in the coefficient
+list of a univariate polynomial in descending order, omitting zeros, put
+\[
+ \lambda(c,J)=V(\det(tI-A_J))-V(\det(tI+A_J)).
+\]
+
+\lead{3. The moment.} Start with \(a_0(J)=\mathbf 1\{J=\varnothing\}\). Perform \(q\)
+updates, where \(\triangle\) denotes symmetric difference, and sum over the maps to get
+\[
+ a_{r+1}(J)=\eps a_r(J)+\sum_{e\in E}a_r(J\triangle\{e\}),
+ \qquad
+ \boxed{\displaystyle P(n)=\sum_c\sum_{J\subseteq E} a_q(J)\lambda(c,J).}
+\]
+All quantities inside the outer sum use the current map \(c\). Empty products are one.
+The threshold count on the first page completes the calculation.
+
+\newpage
+\section{Removing finite multiple crossings}\label{sec:move}
+
+A change of axes makes all lines graphs \(y=m_i x+b_i\), since only finitely many
+directions are forbidden. Give the region containing a point the sign \((-1)^r\) where
+\(r\) lines lie below the point. Indeed, each strict side pattern gives an intersection
+of open half-planes, hence a single region if nonempty. The signs alternate across edges.
+Paths between interior points can be chosen to cross edges away from all vertices, so any
+checkerboard coloring agrees with these signs up to a global reversal. Write \(S\) for
+the sum of signs, one per region. The desired difference is \(\lvert S\rvert\).
+
+\begin{lemma}\label{lem:translate}
+Any arrangement can be replaced by one with the same slopes and only double finite
+crossings, with at least as large an absolute difference.
+\end{lemma}
+
+\begin{center}
+\begin{tikzpicture}[x=1.04cm,y=1cm]
+\foreach \s/\u/\word in {-1/0/{down},0/4.8/{original},1/9.6/{up}}{
+\begin{scope}[shift={(\u,0)}]
+\fill[mist] (-2.05,-1.06) rectangle (2.05,1.06);
+\ifnum\s=1
+\fill[accent!35] (-.96,.54)--(.96,.54)--(0,0)--cycle;
+\node[ink,font=\small] at (0,.33) {$+$};
+\fi
+\ifnum\s=-1
+\fill[orange!38] (-.96,-.54)--(.96,-.54)--(0,0)--cycle;
+\node[ink,font=\small] at (0,-.33) {$-$};
+\fi
+\draw[ink,line width=.9pt] (-1.884,-1.06)--(1.884,1.06) (-1.884,1.06)--(1.884,-1.06);
+\draw[accent,line width=1.35pt] (-2.05,.54*\s)--(2.05,.54*\s);
+\node[ink,font=\small] at (0,-1.37) {\word\quad \(S=\s\)};
+\end{scope}}
+\end{tikzpicture}
+
+{\small The two displacements of a triple crossing. Each creates a triangle of the indicated sign.}
+\end{center}
+
+\begin{proof}
+Remove one line \(L\), keeping the others fixed. For each remaining region \(C\) let
+\(w(C)\) be its sign in this smaller arrangement. Restoring \(L\) gives a contribution of
+\(w(C)\) if \(C\) is below \(L\), of \(-w(C)\) if above, and of zero if \(L\) cuts \(C\),
+since then the two convex halves have opposite signs.
+
+Choose one witness point in each region of the original arrangement. Translate \(L\)
+slightly up and down, retaining all witness signs, preserving the order of parallel lines,
+and avoiding all vertices of the fixed lines. This is possible by finiteness. Every old
+cut persists because both halves have witnesses. A new cut on moving down removes a
+contribution \(w(C)\), while one on moving up removes \(-w(C)\). No uncut region
+can change sides.
+
+Each translate meets the same number of nonparallel lines at distinct points. The resulting
+intervals on it lie in different fixed regions by convexity. Along both translates the signs
+\(w(C)\) alternate from the same initial sign at the far left, determined by slopes and
+parallel order. Thus the two lists of cut regions have equal sign sums. Subtracting the old
+cuts shows equality for the new cuts alone. Hence
+\(S_{\rm up}+S_{\rm down}=2S\). Choose the translate with greater absolute sum.
+Process each line once. Every new multiple point would involve the moving line and a fixed
+vertex, which was excluded. This proves the lemma.
+\end{proof}
+
+\newpage
+\section{Sampling the crossing signs}\label{sec:sample}
+
+Use \(c\) to record the parallel classes. Every choice of slopes and intercepts with those
+classes can be encoded in \(X\), using one slope slot per class. The unused slots can be
+set arbitrarily. The condition \(h\ne 0\) says exactly that the lines are distinct, that
+the parallel classes are those specified by \(c\), and that there is no finite triple
+crossing. Indeed, the pair factors enforce the first two conditions. A triple from distinct
+classes is concurrent precisely when its determinant \(L_{ijk}\) vanishes.
+
+\step{The sweep.}
+Start with a vertical line to the left of all crossings. Its \(n+1\) gaps have alternating
+signs starting at \(+1\), with sum \(\eps\). Passing a crossing replaces exactly the gap
+between the two crossing lines. The new gap requires the opposite vertical order
+of those two lines and could never have appeared earlier. All other gaps persist.
+Simultaneous crossings at different heights make disjoint replacements. This counts every
+region, since each projects onto a nonempty open interval.
+
+For \((i,j)\in E\), write \(d=m_j-m_i\) and let \(v_k\) be the height of line \(k\)
+relative to the crossing of \(i,j\) at its abscissa. Substitution gives
+\[
+ L_{ijk}=d v_k,\qquad
+ p_{ij}=-d^{2(n-2)}\prod_{k\notin\{i,j\}}v_k.
+\]
+None of the factors vanishes, including for lines parallel to \(i\) or \(j\).
+If \(r\) of the \(v_k\) are negative, the new gap has \(r+1\) lines below it.
+Its sign is therefore \(\sgn(p_{ij})\). In particular, on \(h\ne0\),
+\begin{equation}\label{eq:score}
+ S(X)=\eps+\sum_{e\in E}\sgn(p_e(X)).
+\end{equation}
+
+\begin{lemma}\label{lem:sample}
+For fixed \(c\), every tuple of signs of the \(p_e\) realized on \(h\ne0\) is realized on
+\[
+ Z_c=\{X\in\R^{2n}: X_i^D=Q_i(X)\text{ for every }i,\quad h(X)\ne0\}.
+\]
+\end{lemma}
+
+\begin{proof}
+Take a witness \(y\) and put \(s_e=\sgn(p_e(y))\). On the closed set cut out by
+\(s_e p_e(X)\ge0\) for all \(e\), maximize
+\[
+ F(X)=h(X)^2-\frac{1}{2H+2}\sum_i X_i^{2H+2}.
+\]
+The polynomial \(h\) is homogeneous of degree \(H\), and each \(p_e\) is homogeneous.
+Thus \(ty\) is feasible for \(t>0\) and \(F(ty)>0\) for small \(t>0\). The higher
+even power forces \(F\) to tend to \(-\infty\) at infinity, so the maximum exists.
+It has \(h\ne0\), hence every sign constraint is strict. At this interior maximum the
+partial derivatives vanish, giving exactly the required equations. For \(n=0\) the
+empty tuple suffices.
+\end{proof}
+
+Every such sample represents a legal arrangement. Conversely, Lemmas~\ref{lem:translate}
+and~\ref{lem:sample} show that some sample matches or exceeds the absolute difference of
+any given arrangement. We next count their contributions using integer arithmetic.
+
+\newpage
+\section{Counting real samples by integer signatures}\label{sec:trace}
+
+\lead{A basis.} Over either \(\Z\) or \(\R\) use the quotient algebra
+\[
+ \mathcal A=K[X_1,\ldots,X_{2n}]/(X_i^D-Q_i:1\le i\le 2n),\qquad K=\Z\text{ or }\R .
+\]
+All monomials of \(Q_i\) have degree \(2H-1<D\), with \(Q_i=0\) if \(H=0\).
+Reduction therefore terminates. For a monomial with two eligible coordinates \(i\ne j\),
+write it as \(u X_i^D X_j^D\). Starting in either coordinate, one can next reduce the
+other displayed power to obtain \(u Q_i Q_j\). By induction on total degree and
+linearity on the resulting monomials, the final reductions coincide. This also shows
+that the reduction kills every monomial multiple of a defining relation. It fixes the
+box monomials \(X^\alpha\) for \(\alpha\in\mathcal B\), which therefore form a basis.
+Reduction commutes with extension of coefficients from \(\Z\) to \(\R\).
+
+\lead{A trace.} Work now over \(\R\). Denote by \(\tr(f)\) the trace of multiplication by
+\(f\) on \(\mathcal A\). Summing the diagonal entries in the box basis shows that
+\(A_J\) represents the symmetric pairing \((u,v)\mapsto\tr(w_J uv)\). For clarity,
+we recall the weighted trace identity \cite[Theorem~5.3]{Cox} and the reason
+multiplicities cause no extra terms.
+
+A finite-dimensional commutative real algebra is a product of local Artinian algebras.
+Here each residue field is \(\R\) or \(\C\). In a local factor with maximal ideal
+\(\mathfrak m\) and residue field \(K'\), filter by powers of \(\mathfrak m\) down to zero.
+On each successive quotient multiplication by \(f\) acts by the scalar \(\bar f\in K'\).
+Consequently the contribution to \(\tr(wu^2)\) is
+\[
+ d\,\tr_{K'/\R}(\bar w\,\bar u^2),
+ \qquad d=\sum_{a\ge0}\dim_{K'}(\mathfrak m^a/\mathfrak m^{a+1})>0.
+\]
+Only the residue of \(u\) matters. A real factor contributes signature
+\(\sgn(\bar w)\). A complex factor contributes zero, since multiplying the residue
+by \(\sqrt{-1}\) negates the form. Real factors correspond one-to-one to distinct
+real roots of the equations, by evaluation of the coordinate classes. In particular
+\(\card{Z_c}\le\dim_\R\mathcal A=D^{2n}\). At \(h=0\) the weight vanishes.
+It follows that
+\begin{equation}\label{eq:signature}
+ \sig(A_J)=\sum_{x\in Z_c}\prod_{e\in J}\sgn(p_e(x)).
+\end{equation}
+
+\lead{Integer signs.} For \(f(t)=\det(tI-A_J)\) all roots are real. Descartes' rule
+bounds its positive and negative root counts with multiplicities by \(V(f)\) and
+\(V(f(-t))\). For consecutive nonzero coefficients with exponent gap \(g\), the sum of
+the two changes is one for odd \(g\), and at most two for even \(g\). Thus it is at most
+\(g\). Summing gives at most the degree minus the order at zero, which the two root counts
+already exhaust. Both bounds are equalities. Since the second determinant differs from
+\(f(-t)\) only by a global sign, \(\lambda(c,J)=\sig(A_J)\).
+
+\newpage
+\section{Extracting the greatest difference}\label{sec:moment}
+
+Use formal variables \(Y_e\) subject to \(Y_e^2=1\). Multiplying a squarefree monomial
+by \(Y_e\) toggles the membership of \(e\) in its index set. The recurrence in
+Section~\ref{sec:formula} gives
+\[
+ \left(\eps+\sum_{e\in E}Y_e\right)^q
+   =\sum_{J\subseteq E}a_q(J)\prod_{e\in J}Y_e .
+\]
+At each sample put \(Y_e=\sgn(p_e(x))\), which is always \(1\) or \(-1\).
+Equations~\eqref{eq:score} and~\eqref{eq:signature} now identify the integer in the theorem,
+since \(q\) is even,
+\begin{equation}\label{eq:moment}
+ \boxed{\displaystyle P(n)=\sum_c\sum_{x\in Z_c}\lvert S(x)\rvert^q.}
+\end{equation}
+
+There is at least one arrangement, for example \(n\) parallel lines. Hence the disjoint
+union of the sample sets is nonempty. Let \(M\) be the largest absolute score on it.
+Section~\ref{sec:sample} proves both that \(M\) occurs for actual lines and that it bounds
+all arrangements. Formula~\eqref{eq:score} gives \(M\le 1+\card E\le U\) using a maximizing
+map. Counting repeated encodings separately, the total number of samples is at most
+\[
+ n^n D_*^{2n}<2^{b_*}.
+\]
+This uses \(t\le 2^{\ell(t)}\) and \(0^0=1\). If \(M=0\), then \(P(n)=0\). Otherwise
+the binomial expansion gives
+\[
+ (M+1)^U\ge M^U+UM^{U-1}\ge 2M^U.
+\]
+Raising to the power \(2b_*\) and using~\eqref{eq:moment} gives
+\[
+ M^q\le P(n)<2^{b_*}M^q\le(M+1)^q.
+\]
+Thus the integer threshold count recovers \(M\) exactly, proving the theorem.
+\hfill\(\square\)
+
+\step{A complete example.}
+For two lines there are four maps \(c\), two constant and two injective. In each case
+\(h=v-u\) for two of the four variables and \(D=3\), so each matrix has order \(81\).
+The two unused coordinates vanish at a real root. The other equations read
+\[
+ u^3=2(u-v),\qquad v^3=2(v-u).
+\]
+Thus \(v=-u\) and \(u^3=4u\). The two roots with \(u=\pm2\) survive the filter.
+For a constant map \(E\) is empty and both scores are \(1\). For an injective map
+\(p_{12}=-1\), so both scores are \(0\). Hence \(P(2)=4\), \(q=130\) and \(M(2)=1\).
+Keeping the parallel classes is essential even here.
+
+With no lines the empty tuple has score \(1\). With one line the sole sample has
+score \(0\). The accompanying direct integer calculation reproduces the one- and
+two-line results. Reduced calculations using different coordinates give
+\(M(3)=1\), \(M(4)=2\) and \(M(5)=4\). The reductions are documented separately
+in \path{proofs/23-hermite.md} and are unnecessary for the theorem.
+
+\newpage
+\section{A shorter evaluation of the same sum}\label{sec:fast}
+
+The displayed expression uses \(2^{\card E}\) signatures per map. For a fixed \(c\)
+write \(R=D^{2n}\). One can recover its contribution to~\eqref{eq:moment} with at most
+\(1+\card E R\) signatures. This is a two-sign version of incremental sign determination
+by Tarski queries \cite[Section~1]{Perrucci}.
+
+\lead{Keep only observed prefixes.}
+Order the edges. After some steps, suppose \(r\) different sign prefixes occur with
+positive counts \(N_s\). Retain \(r\) subsets \(J_i\) of the processed edges for which
+the matrix \(C_{is}=\prod_{e\in J_i}s_e\) is invertible. Start with \(C=(1)\)
+and total count \(\lambda(c,\varnothing)\). Skip the map if the count is zero.
+
+For the next edge \(f\), ask for \(\lambda(c,J_i\cup\{f\})\), \(1\le i\le r\). By
+\eqref{eq:signature} the answers form the vector \(C\delta\), with
+\(\delta_s=N_{s,+}-N_{s,-}\). Solve for \(\delta\), giving the two new counts
+\((N_s\pm\delta_s)/2\). The new rows, indexed by the old subsets and those with \(f\)
+adjoined, have matrix
+\[
+ \begin{pmatrix}C&C\\ C&-C\end{pmatrix}.
+\]
+This matrix is invertible. Remove columns of count zero and choose independent rows to
+restore a square matrix. There are at most \(R\) surviving columns at every stage.
+Full tuples and their counts give the required sum directly.
+
+\lead{Cost.}
+This takes \(n^{O(n)}\) arithmetic operations and comparisons for \(n\ge2\).
+Indeed \(D_*=O(n^3)\), so both \(R\) and the number of maps have this bound.
+Collect like terms after each multiplication in \(h^2\), keeping at most
+\((2H+1)^{2n}\) monomials. Precompute the reductions of monomials up to degree \(2n(D-1)+1\) in increasing
+total degree. There are at most \((2nD+2)^{2n}\) of them. This gives the multiplication
+matrices of all \(X_i\). Use matrix products and sums to evaluate the factored weights
+and compute the traces in each entry. Characteristic polynomials can be computed from
+traces of powers by Newton's identities. All these operations and the intervening linear
+systems take polynomial cost in \(n\), the table size and \(R\). This count treats
+rational arithmetic as unit cost. It gives no practical bound on memory at large \(n\).
+
+\lead{Scope of the certificate.}
+Lean proves both integer formulas in Sections~\ref{sec:formula}--\ref{sec:moment}.
+The acceleration in this section, running-time estimates and the separate small-case
+computations are outside that certificate.
+
+{\footnotesize
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{Arnold} V. I. Arnold (ed.), \emph{Arnold's Problems}, Springer and PHASIS, 2004,
+pp.~50 and 423. \url{https://doi.org/10.1007/b138219}.
+\bibitem{Cox} D. A. Cox, \emph{Stickelberger and the Eigenvalue Theorem}.
+\url{https://arxiv.org/abs/2007.12573}.
+\bibitem{PU} R. Parpalak and D. Utkin, \emph{Enumeration and Classification of Triangle-Maximal
+Pseudoline Arrangements}. \url{https://arxiv.org/abs/2607.29236v1}.
+\bibitem{Perrucci} D. Perrucci, \emph{Linear Solving for Sign Determination}.
+\url{https://arxiv.org/abs/0911.5707}.
+\bibitem{companion} \emph{Checkerboard imbalance for even numbers of affine lines}. Companion draft, 29 December 2026.
+\end{thebibliography}}
+\end{document}
