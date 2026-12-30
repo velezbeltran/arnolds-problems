@@ -1,0 +1,388 @@
+name = "arnold1983_5"
+version = "0.1.0"
+defaultTargets = ["PlaneAnswer"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "arnold1983_4"
+path = "../../1983-4/lean"
+
+[[lean_lib]]
+name = "Bound"
+
+[[lean_lib]]
+name = "BoundSharp"
+
+[[lean_lib]]
+name = "Curvature"
+
+[[lean_lib]]
+name = "Eliminate"
+
+[[lean_lib]]
+name = "Encode"
+
+[[lean_lib]]
+name = "EncodeComplex"
+
+[[lean_lib]]
+name = "EncodeExample"
+
+[[lean_lib]]
+name = "EncodePolynomial"
+
+[[lean_lib]]
+name = "EncodeProblem"
+
+[[lean_lib]]
+name = "EncodeSimple"
+
+[[lean_lib]]
+name = "ExtraRoots"
+
+[[lean_lib]]
+name = "GridLower"
+
+[[lean_lib]]
+name = "LexSigns"
+
+[[lean_lib]]
+name = "LiftRoot"
+
+[[lean_lib]]
+name = "LowBound"
+
+[[lean_lib]]
+name = "LowExample"
+
+[[lean_lib]]
+name = "Maxima"
+
+[[lean_lib]]
+name = "MultiTrace"
+
+[[lean_lib]]
+name = "OneBound"
+
+[[lean_lib]]
+name = "Panel"
+
+[[lean_lib]]
+name = "Penalty"
+
+[[lean_lib]]
+name = "PersistRoots"
+
+[[lean_lib]]
+name = "Polys"
+
+[[lean_lib]]
+name = "Project"
+
+[[lean_lib]]
+name = "RealTerms"
+
+[[lean_lib]]
+name = "RegularBalls"
+
+[[lean_lib]]
+name = "Regularize"
+
+[[lean_lib]]
+name = "Results"
+
+[[lean_lib]]
+name = "Sampling"
+
+[[lean_lib]]
+name = "SignPatterns"
+
+[[lean_lib]]
+name = "Signs"
+
+[[lean_lib]]
+name = "Simpler"
+
+[[lean_lib]]
+name = "SplitVar"
+
+[[lean_lib]]
+name = "SymTrace"
+
+[[lean_lib]]
+name = "Translate"
+
+[[lean_lib]]
+name = "TwoForms"
+
+[[lean_lib]]
+name = "UnivTrace"
+
+[[lean_lib]]
+name = "VariationSigns"
+
+[[lean_lib]]
+name = "WitnessData"
+
+[[lean_lib]]
+name = "WitnessEquation"
+
+[[lean_lib]]
+name = "WitnessHessian"
+
+[[lean_lib]]
+name = "WitnessPoints"
+
+[[lean_lib]]
+name = "PlaneAngular"
+
+[[lean_lib]]
+name = "PlaneAnswer"
+
+[[lean_lib]]
+name = "PlaneAttain"
+
+[[lean_lib]]
+name = "PlaneBox"
+
+[[lean_lib]]
+name = "PlaneBridge"
+
+[[lean_lib]]
+name = "PlaneBridgeAngular"
+
+[[lean_lib]]
+name = "PlaneChart"
+
+[[lean_lib]]
+name = "PlaneCount"
+
+[[lean_lib]]
+name = "PlaneCubic"
+
+[[lean_lib]]
+name = "PlaneDiff"
+
+[[lean_lib]]
+name = "PlaneFirst"
+
+[[lean_lib]]
+name = "PlaneFive"
+
+[[lean_lib]]
+name = "PlaneFiveCheck"
+
+[[lean_lib]]
+name = "PlaneFiveData"
+
+[[lean_lib]]
+name = "PlaneFiveModel"
+
+[[lean_lib]]
+name = "PlaneFivePoly"
+
+[[lean_lib]]
+name = "PlaneFour"
+
+[[lean_lib]]
+name = "PlaneGlue"
+
+[[lean_lib]]
+name = "PlaneGood"
+
+[[lean_lib]]
+name = "PlaneGram"
+
+[[lean_lib]]
+name = "PlaneHeight"
+
+[[lean_lib]]
+name = "PlaneHeightBase"
+
+[[lean_lib]]
+name = "PlaneHeightCells"
+
+[[lean_lib]]
+name = "PlaneHeightFaces"
+
+[[lean_lib]]
+name = "PlaneHeightGrid"
+
+[[lean_lib]]
+name = "PlaneHeightHex"
+
+[[lean_lib]]
+name = "PlaneHeightLift"
+
+[[lean_lib]]
+name = "PlaneHeightOdd"
+
+[[lean_lib]]
+name = "PlaneHeightOddCorner"
+
+[[lean_lib]]
+name = "PlaneHeightOddFaces"
+
+[[lean_lib]]
+name = "PlaneHeightOddLift"
+
+[[lean_lib]]
+name = "PlaneHeightOddLow"
+
+[[lean_lib]]
+name = "PlaneHeightOddTable"
+
+[[lean_lib]]
+name = "PlaneHeightOddThree"
+
+[[lean_lib]]
+name = "PlaneHeightStrip"
+
+[[lean_lib]]
+name = "PlaneKernel"
+
+[[lean_lib]]
+name = "PlaneLast"
+
+[[lean_lib]]
+name = "PlaneLift"
+
+[[lean_lib]]
+name = "PlaneMesh"
+
+[[lean_lib]]
+name = "PlaneMiddle"
+
+[[lean_lib]]
+name = "PlaneOddBase"
+
+[[lean_lib]]
+name = "PlaneOddCap"
+
+[[lean_lib]]
+name = "PlaneOddCount"
+
+[[lean_lib]]
+name = "PlaneOddFan"
+
+[[lean_lib]]
+name = "PlaneOddSaddle"
+
+[[lean_lib]]
+name = "PlaneOddSeeds"
+
+[[lean_lib]]
+name = "PlaneOddThreeBase"
+
+[[lean_lib]]
+name = "PlaneOddThreeCount"
+
+[[lean_lib]]
+name = "PlaneOddThreeSeeds"
+
+[[lean_lib]]
+name = "PlaneOddTile"
+
+[[lean_lib]]
+name = "PlanePair"
+
+[[lean_lib]]
+name = "PlanePairData"
+
+[[lean_lib]]
+name = "PlanePairShift"
+
+[[lean_lib]]
+name = "PlanePatchBase"
+
+[[lean_lib]]
+name = "PlanePath"
+
+[[lean_lib]]
+name = "PlanePersist"
+
+[[lean_lib]]
+name = "PlaneRank"
+
+[[lean_lib]]
+name = "PlaneScale"
+
+[[lean_lib]]
+name = "PlaneSectorGlue"
+
+[[lean_lib]]
+name = "PlaneSectors"
+
+[[lean_lib]]
+name = "PlaneSeeds"
+
+[[lean_lib]]
+name = "PlaneSeparate"
+
+[[lean_lib]]
+name = "PlaneSignature"
+
+[[lean_lib]]
+name = "PlaneSlice"
+
+[[lean_lib]]
+name = "PlaneStar"
+
+[[lean_lib]]
+name = "PlaneTail"
+
+[[lean_lib]]
+name = "PlaneTailBuild"
+
+[[lean_lib]]
+name = "PlaneTailGeometry"
+
+[[lean_lib]]
+name = "PlaneTile"
+
+[[lean_lib]]
+name = "PlaneTileAngular"
+
+[[lean_lib]]
+name = "PlaneTileCount"
+
+[[lean_lib]]
+name = "PlaneTileEven"
+
+[[lean_lib]]
+name = "PlaneTilePack"
+
+[[lean_lib]]
+name = "PlaneTop"
+
+[[lean_lib]]
+name = "PlaneTransfer"
+
+[[lean_lib]]
+name = "PlaneTri"
+
+[[lean_lib]]
+name = "PlaneTriAlgebra"
+
+[[lean_lib]]
+name = "PlaneTriData"
+
+[[lean_lib]]
+name = "PlaneTriSigns"
+
+[[lean_lib]]
+name = "PlaneUpper"
+
+[[lean_lib]]
+name = "PlaneWedge"
+
+[[lean_lib]]
+name = "PlaneWedgeAll"
+
+[[lean_lib]]
+name = "PlaneWedgeBase"
+
+[[lean_lib]]
+name = "PlaneWedgeShift"

@@ -1,6 +1,6 @@
 # Project handoff · Arnold’s Problems
 
-**29 December 2026.** All 772 entries have literature reviews. The [manuscript index](README.md#research-manuscripts) covers six candidate answers and four partial results. Review the [evidence and limitations](work/RESEARCH.md) alongside the [catalog](catalog/README.md) and [source edition](book/README.md). The project’s drafts do not change the assessments of the literature.
+**30 December 2026.** All 772 entries have literature reviews. The [manuscript index](README.md#research-manuscripts) covers eight problems with Lean proofs of varying scope and two partial results without certificates. Read each statement audit before treating a numbered problem as resolved. Review the [evidence and limitations](work/RESEARCH.md) alongside the [catalog](catalog/README.md) and [source edition](book/README.md). The project’s drafts do not change the assessments of the literature.
 
 ## Earlier catalog checkpoint
 
