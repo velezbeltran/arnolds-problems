@@ -1,0 +1,116 @@
+name = "arnold2001_5"
+version = "0.1.0"
+defaultTargets = ["Answer"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Answer"
+
+[[lean_lib]]
+name = "Astroid"
+
+[[lean_lib]]
+name = "BoundaryWeight"
+
+[[lean_lib]]
+name = "Chart"
+
+[[lean_lib]]
+name = "Chord"
+
+[[lean_lib]]
+name = "Cylinder"
+
+[[lean_lib]]
+name = "DegreeTwo"
+
+[[lean_lib]]
+name = "Division"
+
+[[lean_lib]]
+name = "Dominant"
+
+[[lean_lib]]
+name = "Essential"
+
+[[lean_lib]]
+name = "Factor"
+
+[[lean_lib]]
+name = "Family"
+
+[[lean_lib]]
+name = "Fourier"
+
+[[lean_lib]]
+name = "Incidence"
+
+[[lean_lib]]
+name = "Limit"
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Morse"
+
+[[lean_lib]]
+name = "OpenChamber"
+
+[[lean_lib]]
+name = "Orbit"
+
+[[lean_lib]]
+name = "Parity"
+
+[[lean_lib]]
+name = "Phase"
+
+[[lean_lib]]
+name = "Plane"
+
+[[lean_lib]]
+name = "Products"
+
+[[lean_lib]]
+name = "Realization"
+
+[[lean_lib]]
+name = "RootProduct"
+
+[[lean_lib]]
+name = "Rotation"
+
+[[lean_lib]]
+name = "Uniqueness"
+
+[[lean_lib]]
+name = "Weights"
+
+[[lean_lib]]
+name = "Winding"
+
+[[lean_lib]]
+name = "ZeroSet"
+
+[[lean_lib]]
+name = "CombModel"
+
+[[lean_lib]]
+name = "Comb"
+
+[[lean_lib]]
+name = "CombCount"
+
+[[lean_lib]]
+name = "Common"
+
+[[lean_lib]]
+name = "Collision"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"

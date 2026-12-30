@@ -1,0 +1,80 @@
+name = "arnold1997_6"
+version = "0.1.0"
+defaultTargets = ["Panov"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Simple"
+
+[[lean_lib]]
+name = "Calculus"
+
+[[lean_lib]]
+name = "Positive"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_lib]]
+name = "Coefficient"
+
+[[lean_lib]]
+name = "Hessian"
+
+[[lean_lib]]
+name = "Contact"
+
+[[lean_lib]]
+name = "Regularity"
+
+[[lean_lib]]
+name = "Focus"
+
+[[lean_lib]]
+name = "Statement"
+
+[[lean_lib]]
+name = "Certificate"
+
+[[lean_lib]]
+name = "Jets"
+
+[[lean_lib]]
+name = "Dimension"
+
+[[lean_lib]]
+name = "JetCoordinates"
+
+[[lean_lib]]
+name = "JetBasis"
+
+[[lean_lib]]
+name = "Generic"
+
+[[lean_lib]]
+name = "Variation"
+
+[[lean_lib]]
+name = "Incidence"
+
+[[lean_lib]]
+name = "Perturbation"
+
+[[lean_lib]]
+name = "Transport"
+
+[[lean_lib]]
+name = "Panov"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"

@@ -4,24 +4,24 @@ The goal of this project is to build a complete solutions manual for V. I. Arnol
 
 ## Research manuscripts
 
-**10 manuscripts · [6 candidate answers](#candidate-answers) · [4 partial results](#partial-results) · 29 December 2026**
+**10 manuscripts · [6 candidate answers with Lean certificates](#candidate-answers) · [4 partial results](#partial-results) · 29 December 2026**
 
-These drafts await independent human review. The [research report](work/RESEARCH.md) records which arguments passed internal checks, which failed, and what remains uncertain.
+Each certificate proves specific statements from a manuscript. The table separates those results from what remains to be checked. All ten drafts await independent human review, and their originality remains to be established.
 
-Select a **title** to read the PDF or a **problem number** to compare the claim with the book and the literature.
+Select a **title** for the PDF or a **problem number** for the book and literature record. The [research report](work/RESEARCH.md) describes the internal reviews and failed arguments. You can also [replay the Lean proofs](#checking-the-lean-certificates).
 
 ### Candidate answers
 
-Each draft proposes an answer under the assumptions stated in the paper. At least two AI reviewers from other teams and the coordinator checked the main argument. Originality remains to be established.
+Each **proof guide** explains the definitions and how to run the checks. The **statement audit** compares the formal theorem with Arnold’s question.
 
-| Problem | Manuscript (PDF) | Proposed answer | Files |
+| Problem | Manuscript (PDF) | What Lean proves | Outside the certificate |
 | --- | --- | --- | --- |
-| [1997-3](catalog/1997/README.md#problem-1997-3) | **[A polynomial counterexample on the disk](work/1997-3/paper.pdf)** | The boundary conditions allow $d\beta$ to be nonzero everywhere. The example uses one interior zero of $\alpha$. | [TeX](work/1997-3/paper.tex) · [Review](work/1997-3/proofs/00-verdict.md) |
-| [1988-24](catalog/1988/README.md#problem-1988-24) | **[Matrix discriminants as sums of squares](work/1988-24/paper.pdf)** | In size three the minimum numbers of squares are 5, 7 and 13 for real symmetric, complex Hermitian and quaternionic Hermitian matrices. In real size four the minimum is 5. | [TeX](work/1988-24/paper.tex) · [Review](work/1988-24/proofs/00-verdict.md) |
-| [1997-6](catalog/1997/README.md#problem-1997-6) | **[A single elliptic point on a parabolic oval](work/1997-6/paper.pdf)** | A smooth graph can have just one parabolic oval with one special point. The construction also realizes prescribed cyclic lists of saddles, nodes and foci. | [TeX](work/1997-6/paper.tex) · [Review](work/1997-6/proofs/00-verdict.md) |
-| [1999-9](catalog/1999/README.md#problem-1999-9) | **[Representable integers below the conductor](work/1999-9/paper.pdf)** | For primitive triples sampled uniformly in expanding regions, the limiting distribution of the represented fraction has support $[4/9,1/2]$. This rules out concentration at $1/3$ in that model. | [TeX](work/1999-9/paper.tex) · [Review](work/1999-9/proofs/00-verdict.md) |
-| [2001-5](catalog/2001/README.md#problem-2001-5) | **[Critical points of trigonometric polynomials](work/2001-5/paper.pdf)** | With the leading harmonic fixed, each region below the maximum critical-point count has the topology of a circle times Euclidean space. A polyhedral model describes how the regions meet. | [TeX](work/2001-5/paper.tex) · [Review](work/2001-5/proofs/00-verdict.md) |
-| [2002-8](catalog/2002/README.md#problem-2002-8) | **[Cycles of block permutations](work/2002-8/paper.pdf)** | For three reversed blocks with positive lengths chosen uniformly at fixed total, the probability of equal cycle lengths tends to $6/\pi^2$ along prime totals and to 1 along factorials. | [TeX](work/2002-8/paper.tex) · [Review](work/2002-8/proofs/00-verdict.md) |
+| [1997-3](catalog/1997/README.md#problem-1997-3) | **[A polynomial counterexample on the disk](work/1997-3/paper.pdf)**<br>[TeX](work/1997-3/paper.tex) · [Review](work/1997-3/proofs/00-verdict.md) | The boundary conditions and $d\alpha=\alpha\wedge\beta$ allow $d\beta$ to be nonzero everywhere on the disk. The example has one interior zero of $\alpha$.<br>[Proof guide](work/1997-3/lean/README.md) · [Lean](work/1997-3/lean/Certificate.lean) · [Statement audit](work/1997-3/proofs/lean-audit.md) | Extension to other surfaces. |
+| [1988-24](catalog/1988/README.md#problem-1988-24) | **[Matrix discriminants as sums of squares](work/1988-24/paper.pdf)**<br>[TeX](work/1988-24/paper.tex) · [Review](work/1988-24/proofs/00-verdict.md) | For real symmetric, complex Hermitian and quaternionic Hermitian matrices, the minima in size two are 2, 3 and 5 squares. Every larger size needs at least 3, 5 and 9 respectively.<br>[Proof guide](work/1988-24/lean/README.md) · [Lean](work/1988-24/lean/Answer.lean) · [Statement audit](work/1988-24/proofs/lean-audit.md) | The proposed exact minima of 5, 7 and 13 in size three and 5 in real size four. |
+| [1997-6](catalog/1997/README.md#problem-1997-6) | **[A single elliptic point on a parabolic oval](work/1997-6/paper.pdf)**<br>[TeX](work/1997-6/paper.tex) · [Review](work/1997-6/proofs/00-verdict.md) | A positive Hessian disk can have one elliptic focus and no hyperbolic special points on its boundary. This refutes the proposed count inequality.<br>[Proof guide](work/1997-6/lean/README.md) · [Lean](work/1997-6/lean/Panov.lean) · [Statement audit](work/1997-6/proofs/lean-audit.md) | Excluding other parabolic curves and prescribing lists of saddles, nodes and foci. |
+| [1999-9](catalog/1999/README.md#problem-1999-9) | **[Representable integers below the conductor](work/1999-9/paper.pdf)**<br>[TeX](work/1999-9/paper.tex) · [Review](work/1999-9/proofs/00-verdict.md) | For every fixed $n\ge 3$, the probability that the represented fraction lies in a sufficiently small fixed neighborhood of $1/n$ tends to zero under uniform sampling of primitive tuples in expanding regions.<br>[Proof guide](work/1999-9/lean/README.md) · [Lean](work/1999-9/lean/Answer.lean) · [Statement audit](work/1999-9/proofs/lean-audit.md) | The proposed full limiting distribution and its endpoint behavior. |
+| [2001-5](catalog/2001/README.md#problem-2001-5) | **[Critical points of trigonometric polynomials](work/2001-5/paper.pdf)**<br>[TeX](work/2001-5/paper.tex) · [Review](work/2001-5/proofs/00-verdict.md) | In degree $n+1$ for $n\ge 1$, the two-critical-point region is homeomorphic to $S^1\times\mathbb R^{2n-1}$. Lean identifies its closure and boundary, a point shared by all boundaries, and infinitely many based loop classes in each nonmaximal region. In degree two it classifies both regions and the four cusps of the astroid.<br>[Proof guide](work/2001-5/lean/README.md) · [Lean](work/2001-5/lean/Answer.lean) · [Statement audit](work/2001-5/proofs/lean-audit.md) | The full classification of the other regions in higher degrees and the polyhedral model of how they meet. |
+| [2002-8](catalog/2002/README.md#problem-2002-8) | **[Cycles of block permutations](work/2002-8/paper.pdf)**<br>[TeX](work/2002-8/paper.tex) · [Review](work/2002-8/proofs/00-verdict.md) | For three reversed blocks with uniformly chosen positive lengths of a given total, the single-cycle probability tends to $6/\pi^2$. The equal-cycle-length probability has no limit. It tends to $6/\pi^2$ along primes and to 1 along factorials.<br>[Proof guide](work/2002-8/lean/README.md) · [Lean](work/2002-8/lean/Certificate.lean) · [Statement audit](work/2002-8/proofs/lean-audit.md) | General block orders and explicit error rates. |
 
 ### Partial results
 
@@ -79,6 +79,20 @@ For a short argument, start with the [two-page disk counterexample](work/1997-3/
 
 Other questions worth checking include the [counting conventions for meanders](catalog/1986/README.md#problem-1986-7) and the [formal statement about flow reversibility](catalog/1996/README.md#problem-1996-21). See the [literature leads](catalog/LEADS.md), [review guide](CONTRIBUTING.md), [research notes guide](work/README.md) and [project handoff](HANDOFF.md).
 
+## Checking the Lean certificates
+
+All six projects use Lean and mathlib 4.37.1. Each proof passed Lean’s kernel and five additional checkers locally. GitHub Actions runs the catalog checks and Python tests.
+
+To reproduce the [disk counterexample](work/1997-3/lean/README.md), install Elan and run the following from the repository root. The first run downloads the pinned dependencies.
+
+```sh
+cd work/1997-3/lean
+MATHLIB_NO_CACHE_ON_UPDATE=1 lake exe cache get Certificate.lean Mathlib.Tactic.NormNum
+./verify.sh
+```
+
+The script builds the proof, checks its axioms and replays the exported proof in an empty Lean environment. Run `./verify.sh --all` to include the five additional checkers. Each proof guide above gives the initial download command for that project.
+
 ## Local checks
 
 Run from the repository root with Python 3.11 or newer. The tools use the standard library and work offline.
@@ -89,7 +103,7 @@ python3 tools/catalog.py check
 python3 -m unittest discover -s tests
 ```
 
-Edit the JSON records, then regenerate the index, year guides, HTML and CSV together. See [rebuilding the manuscripts](work/RESEARCH.md#reproducing-the-work) for the LaTeX workflow. Keep the supplied book scan in this private repository and downloaded papers and OCR working files under the ignored `private/` directory.
+Edit the JSON records, then regenerate the index, year guides, HTML and CSV together. See [rebuilding the manuscripts](work/RESEARCH.md#reproducing-the-work) for the LaTeX workflow. Keep downloaded papers, OCR files and local proof exports under the ignored `private/` directory.
 
 ## Citing this project
 
