@@ -1,0 +1,597 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=1.02in,headheight=25pt,headsep=13pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor,fancyhdr,titlesec}
+\usepackage{booktabs}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\dgr}{\operatorname{deg}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\test}{\mathcal T}
+\newcommand{\qedmark}{\hfill\(\square\)}
+\definecolor{ink}{HTML}{13394B}
+\definecolor{accent}{HTML}{126663}
+\definecolor{rulecolor}{HTML}{B9CFD0}
+\definecolor{mist}{HTML}{EDF5F4}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+ pdftitle={Counting strict local maxima of real polynomials},pdfauthor={Arnold's Problems project}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Arnold's Problems}\quad\textcolor{accent}{1983-5}}
+\fancyhead[R]{\small\color{ink}Polynomial maxima}
+\fancyfoot[L]{\footnotesize\color{ink}Research draft\quad/\quad 30 December 2026}
+\fancyfoot[R]{\small\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecolor}\leaders\hrule height .6pt\hfill}}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{.7em}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.48em plus .1em minus .1em}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\lead}[1]{\textbf{\color{accent}#1}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sig}{\operatorname{sig}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\NF}{\operatorname{NF}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\step}[1]{\par\smallskip{\bfseries\color{ink}#1}\enspace}
+\newtheorem{lemma}{Lemma}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+{\color{accent}\small\bfseries ARNOLD'S PROBLEMS\quad / \quad 1983-5\hfill 30 DECEMBER 2026}
+
+\vspace{14pt}
+{\fontsize{25}{28}\selectfont\bfseries\color{ink}
+Counting strict local maxima\\of real polynomials\par}
+\vspace{5pt}
+{\large\color{ink}Finite formulas for every dimension and degree\par}
+\vspace{7pt}
+{\color{rulecolor}\hrule height 1pt}
+\medskip
+How many maxima can a real polynomial of total degree \(d\) in \(n\) variables have?
+Arnold singles out the plane when all \((d-1)^2\) critical points are real
+\cite[pp.~50, 423]{Arnold}. We count distinct \emph{strict local maxima} on
+\(\R^n\). They may have different heights. For weak maxima the count can be
+infinite, as \(-X_1^2\) shows in the plane.
+
+Fix \(n,d\ge1\). Write \(N=(d-1)^n\). Let \(M\) denote the greatest count at
+exact degree \(d\), and \(M_{\rm s}\) the greatest count when there are exactly
+\(N\) real critical points and the Hessian is nonsingular at each.
+
+\begingroup
+\setlength{\fboxsep}{10pt}
+\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\lead{Theorem.} For \(m=0,N\), form the integer polynomial \(h_{k,m}\) and the two
+symmetric polynomial matrices on page~\pageref{sec:recipe}. Then
+\[
+ \boxed{\displaystyle M=\sum_{k=1}^N \test(h_{k,0}),\qquad
+ M_{\rm s}=\sum_{k=1}^N \test(h_{k,N}).}
+\]
+Each summand is a bit obtained from signs of integer coefficients.
+Both bounds are attained. The first includes degenerate strict maxima.
+In the second, every complex affine critical point is real.
+\end{minipage}}
+\endgroup
+
+\step{Two further readings.}
+Let \(M_{\rm r}\) require exactly \(N\) distinct real critical points, allowing
+singularities. Let \(M_{\rm c}\) additionally exclude every nonreal complex affine critical point.
+Section~\ref{sec:general} gives finite integer formulas for both, in particular
+for the planar question. We prove
+\[
+ \lfloor d/2\rfloor^n\le M_{\rm s}\le M_{\rm c}\le M_{\rm r}\le M\le N.
+\]
+All four answers equal \(\lfloor d/2\rfloor\) in one variable. In every positive dimension
+they equal \(0,1,1\) in degrees \(1,2,3\), respectively.
+
+\step{Scope.}
+Lean verifies these statements. The formulas are very large. They give no new
+numerical determination for quartics in four variables. The companion draft
+\cite{companion} pursues geometric bounds and simple expressions in the plane.
+General decidability by real quantifier elimination is classical \cite{Basu}.
+Here the main calculation uses just two trace forms per threshold.
+
+\newpage
+\section{The integer calculation}\label{sec:recipe}
+For \(1\le k\le N\) we have \(d\ge2\). Introduce the polynomial
+\(f(X)=\sum_{|\alpha|\le d}c_\alpha X^\alpha\) with variable coefficients.
+Let \(G=\nabla f\) and \(A=-\nabla^2 f\). Introduce points \(x_1,\ldots,x_k\),
+points \(y_1,\ldots,y_m\), square matrices \(L_1,\ldots,L_k\) of order \(n\)
+and one scalar \(u\). The array \(Z\) of all variables, including the coefficients, has
+\(v=\binom{n+d}{n}+n(k+m)+kn^2+1\) entries.
+
+\lead{One polynomial.}
+For a list \(a\) put \(J(a)=\prod_{i<j}\|a_i-a_j\|^2\). Empty products equal one.
+Use the sum of squares of entries for each squared norm, also for matrices. Put
+\begin{align*}
+ P&=\Big(\sum_{|\alpha|=d}c_\alpha^2\Big)J(x)J(y)
+       \prod_{i=1}^k\det A(x_i)\prod_{j=1}^m\det A(y_j),\\
+ h_{k,m}&=(uP-1)^2+\sum_{i=1}^k\left(
+   \|G(x_i)\|^2+\|A(x_i)-L_i^\top L_i\|^2\right)
+                  +\sum_{j=1}^m\|G(y_j)\|^2 .
+\end{align*}
+There are no separation factors between the two lists. When \(m=N\),
+the selected maxima will themselves appear among the \(y_j\).
+
+\lead{Two matrices.}
+For \(h=h_{k,m}\) set \(D=2\deg h+1\), \(q=D+1\). Work over
+\(\Z[b,t]\) and write
+\[
+ S=\sum_{\ell=1}^v Z_\ell^q+q t^2 h^2,\qquad w=b-S,\qquad
+ Z_\ell^D\longmapsto -t^2\partial_\ell(h^2).
+\]
+Apply the indicated replacements linearly until every exponent is below \(D\).
+Use the least eligible index to fix an order. For a polynomial \(p\), let
+\(\tau(p)\) be the sum, over box exponents \(a\in\{0,\ldots,D-1\}^v\),
+of the coefficient of \(Z^a\) in the reduction of \(pZ^a\).
+For \(p=w,w^2\) form the order-\(D^v\) matrix
+\[
+       \HH(p)_{a,c}=\tau(pZ^{a+c}).
+\]
+\lead{One bit.}
+Let \(V(B)\) count sign changes in the coefficients of \(\det(zI-B)\)
+in descending order of \(z\), omitting zeros. For each nonzero coefficient take
+the sign of the term of highest \(t\)-degree, breaking ties by highest \(b\)-degree.
+With \(\sigma(B)=V(B)-V(-B)\), return
+\[
+ \boxed{\test(h)=\mathbf 1\big\{\sigma(\HH(w))+\sigma(\HH(w^2))>0\big\}.}
+\]
+This finishes the recipe. It uses only finite polynomial operations over the integers,
+signs and counting. The next pages explain why it works.
+
+\newpage
+\section{Why the two matrices find a real zero}\label{sec:trace}
+
+We show \(\test(h)=1\) exactly when \(h\) has a real zero, for any
+\(h\in\Z[Z_1,\ldots,Z_v]\). Set \(\deg 0=0\).
+
+\lead{A compactness argument.}
+Here \emph{eventually} means for every sufficiently large real \(b\)
+and then for every sufficiently large real \(t\), with the threshold for \(t\)
+allowed to depend on \(b\). A real zero exists if and only if eventually there
+is a real stationary point of \(S\) with \(S<b\).
+
+Indeed, let \(B(Z)=\sum Z_\ell^q\). If \(h(a)=0\), fix \(b>B(a)\).
+Minimize \(S\) over \(B\le b\), compact because \(q\) is even. On its
+boundary \(S\ge b\), while \(S(a)<b\). A minimizer is interior and stationary.
+Conversely, fix one sufficiently large positive \(b\). All the proposed points
+lie in \(B\le b\). If \(h\) had no zero, \(h^2\) would have positive minimum
+\(\delta\) there. Then \(S\ge qt^2\delta>b\) for large \(t\), a contradiction.
+Fixing \(b\) first prevents approximate zeros at infinity from passing
+the test. For example \(h(X,Y)=X^2+(XY-1)^2\) has no zero, although
+\(h(1/j,j)=1/j^2\) tends to zero.
+
+\lead{The stationary algebra.}
+Dividing the equations for stationarity by \(q\) gives the replacement relations
+of Section~\ref{sec:recipe}. Each replacement strictly lowers total degree in \(Z\).
+If two different powers can be replaced, making both replacements on the original
+factors gives the same polynomial in either order. Induction on degree therefore
+gives a unique reduced form. It kills every monomial multiple of every relation
+and fixes the box monomials. They form a basis of the quotient. In particular
+\(\tau(p)\) is the trace of multiplication by \(p\).
+
+\lead{Counting distinct points.}
+At fixed \(b,t\) the matrix \(\HH(p)\) represents the symmetric pairing
+\((a,c)\mapsto\tau(pac)\). Its signature is the sum of \(\sgn p\) over
+\emph{distinct} real solutions \cite[Theorem 5.3]{Cox}. In the local algebra at a
+real point the trace gives a positive multiplicity times evaluation, leaving one
+sign. A conjugate pair contributes zero signature. Thus at a real solution the
+sum for \(w,w^2\) contributes two when \(S<b\), and zero otherwise.
+
+\lead{Reading the signatures.}
+The characteristic polynomial of a real symmetric matrix has only real roots.
+Descartes' rule is then exact for positive roots. Indeed the variations for
+\(z\) and \(-z\) add to at most the degree after removing powers of \(z\), and
+the positive and negative roots already account for that degree.
+Consequently \(V(B)-V(-B)\) gives its signature. Each coefficient has eventual
+sign given by its leading coefficient in \(t\), then in \(b\). Finitely many
+such signs stabilize together. This proves the test.\qedmark
+
+\newpage
+\section{A bound that survives degeneracies}\label{sec:box}
+
+We need a uniform cutoff for the sum, even if the critical set is infinite.
+The same argument will later exclude hidden complex critical points. Write
+\(r=d-1\), so \(N=r^n\).
+
+\lead{Interpolation lemma.}
+Let \(Q_1,\ldots,Q_n\) be polynomials of degree at most \(r\) over
+\(\R\) or \(\C\). Fix a positive integer \(s\). Outside a finite set of scalars
+\(\lambda\), any list of \(s\) distinct simultaneous solutions of
+\[
+                     Q_i(X)=\lambda X_i^r\quad(1\le i\le n)
+\]
+satisfies \(s\le r^n\).
+
+On polynomials of degree at most \(s\), define a linear map \(T\) monomial by
+monomial. If some \(X_i^r\) divides a monomial, choose one such index and
+replace that factor by \(Q_i\). Send each remaining monomial to zero. This
+preserves the degree bound. Choose \(\lambda\) outside the spectrum of \(T\).
+
+The map \(T-\lambda I\) is onto. At the listed points its value on a monomial
+outside the box \(\{0,\ldots,r-1\}^n\) vanishes. On a box monomial it is
+\(-\lambda\) times that monomial. Hence all evaluation vectors of polynomials
+of degree at most \(s\) belong to a span of dimension at most \(r^n\).
+For each listed point a product of \(s-1\) affine factors separates it from
+the other points. Choose one coordinate that differs for each pair and
+normalize each factor to one at the chosen point. These evaluation vectors
+span the whole space of dimension \(s\), as required.\qedmark
+
+\step{The cutoff.}
+Take any \(s\) distinct strict local maxima of \(f\). Choose disjoint closed
+balls so that the value at each center exceeds every boundary value. For all
+sufficiently small \(t>0\), the same inequalities hold for
+\[
+                   f_t=f-t\sum_{i=1}^n X_i^{r+1}.
+\]
+This follows from the positive boundary gaps and compactness. Maximizing
+\(f_t\) on each ball gives distinct interior critical points. Apply the lemma
+with \(Q_i=\partial_i f\) and \(\lambda=(r+1)t\), avoiding finitely many
+exceptions. Thus \(s\le N\). This works for every finite list, so the entire
+set of strict maxima is finite. When \(d=1\) the box is empty and the bound
+is zero. A constant also has no strict maximum in positive dimension.
+
+The cutoff is only a limit on the number of tests. For example, Section~\ref{sec:values} gives
+just one maximum for cubics, where the cutoff is \(2^n\).
+
+\newpage
+\section{From maxima to one polynomial equation}\label{sec:full}
+
+\lead{Regularizing selected maxima.}
+Take \(d\ge2\). For any \(k\) distinct strict maxima, there is a polynomial of
+the same degree with at least \(k\) local maxima having nonsingular Hessians.
+Start with the disjoint balls of Section~\ref{sec:box}. Maintain strict boundary
+gaps in every ball. In a processed ball also require the Hessian to be
+nonsingular throughout the ball.
+
+To process another ball, maximize the current polynomial there, obtaining
+an interior point \(a\). Subtract
+\(\varepsilon\sum_i(X_i-a_i)^2\). For every \(\varepsilon>0\) this makes
+\(a\) a strict local maximum. The Hessian at \(a\) shifts by
+\(-2\varepsilon I\), so it is nonsingular outside finitely many exceptions.
+Choose \(\varepsilon\) sufficiently small to preserve the previous conditions
+by compactness and to keep a chosen nonzero degree-\(d\) coefficient nonzero.
+Shrink the new ball about \(a\) to secure both conditions. At the end take
+interior maxima on the final balls. The earlier centers may have moved.
+
+\lead{Exhausting the complex zeros.}
+For \(d=1\) the gradient is a nonzero constant. For \(d\ge2\)
+suppose \(N\) distinct real zeros of \(G\) have invertible Jacobians.
+If \(a\in\C^n\) were any further zero, consider
+\[
+                G_i(X)=\lambda(X_i-a_i)^r.
+\]
+The point \(a\) persists since \(r\ge1\). Each listed zero also persists in
+its own neighborhood disjoint from \(a\) for all small complex \(\lambda\).
+Indeed the differential in \(X\) at parameter zero is the same invertible
+matrix over \(\C\). Apply the inverse function theorem to the map taking
+\((\lambda,X)\) to \(\lambda\) and the vector of residuals. Translate by
+\(a\) and apply the interpolation lemma with \(s=N+1\). A small parameter
+off its finite exceptional set gives a contradiction.
+
+\lead{The equation.}
+At a critical point with nonsingular Hessian, local maximality is equivalent
+to positive definiteness of \(A\). Necessity follows by restriction to lines,
+and sufficiency follows from the second derivative test. A real symmetric
+matrix is positive definite precisely when it is invertible and equals
+\(L^\top L\) for some square \(L\).
+
+Consequently \(h_{k,m}=0\) enforces exact degree, distinctness within each
+list and the required nonsingularity via \(uP=1\). The remaining squares
+enforce the gradient and matrix equations. If \(m=N\), the second list
+exhausts all critical points by the preceding argument. Conversely, use the
+regularization only for \(m=0\). In the simple case use the given polynomial
+unchanged. Choose the Gram factors and \(u=1/P\) to obtain a zero.
+
+\newpage
+\section{Attainment and explicit values}\label{sec:values}
+
+\lead{A common family of examples.}
+For \(d\ge2\) let \(r=d-1\), take \(p\) with
+\(p'(T)=\prod_{j=0}^{r-1}(T-j)\), and use
+\[
+                      f(X)=-\sum_{i=1}^n p(X_i).
+\]
+The degree is exactly \(d\). Even over \(\C\) its critical points form the
+grid \(\{0,\ldots,r-1\}^n\). The Hessian is diagonal and nonsingular at
+each one. At \(T=r-1-2j\) in the grid, \(p''(T)\) is a product of nonzero
+integers with exactly \(2j\) negative factors. There are
+\(\lfloor d/2\rfloor\) such choices per coordinate. All combinations give
+strict maxima. A nonconstant affine polynomial supplies the case \(d=1\).
+
+\lead{Why the answer is attained.}
+Each class is nonempty by these examples. Its realized counts are integers
+between zero and \(N\), hence have a largest member \(a\). The feasible
+positive thresholds are exactly \(1,\ldots,a\). Sections~\ref{sec:trace}
+and~\ref{sec:full} prove that the two tests count these thresholds for \(M\)
+and \(M_{\rm s}\). This proves the boxed formulas, including attainment.
+Exhaustion of complex roots gives the first comparison between the
+restricted classes. The rest follow by inclusion.
+
+\lead{One variable.}
+If there are \(k\ge1\) strict maxima in increasing order, the minimum
+between each consecutive pair is attained in the open interval. These
+\(k-1\) minima and the maxima give \(2k-1\) distinct derivative zeros.
+The derivative is nonzero of degree \(d-1\), so \(k\le\lfloor d/2\rfloor\).
+The grid attains this under every condition.
+
+\lead{Degrees two and three.}
+Two different strict maxima would restrict to two strict maxima on their
+joining line, impossible for a nonconstant polynomial of degree at most
+three. A constant restriction is impossible as well. The grid again attains
+one. In particular the answer for a cubic in one hundred variables is one
+even with all \(2^{100}\) critical points real and simple.
+
+\step{The size of the direct calculation.}
+In the joint variables, gradient entries have degree at most \(d\), and
+Hessian entries at most \(d-1\). Put
+\[
+ U=2+k(k-1)+m(m-1)+(k+m)n(d-1).
+\]
+Then \(\deg P\le U\), and \(D\le4\max(d,U+1)+1\).
+Even \(n=d=2,\ k=1,\ m=0\) gives \(v=13\) and \(D=21\), hence
+\(21^{13}\) rows in each matrix. The low-degree proofs above avoid
+building them. The size calculation is separate from the Lean verification.
+
+\newpage
+\section{All-real conditions without simplification}\label{sec:general}
+
+We give a second formula with a larger cost. It works for all four counts
+without assuming that a prescribed number of distinct real critical points
+forces nonsingularity. This lets us address Arnold's planar clause even
+if its wording is read without any regularity assumption.
+
+\lead{Sentences.}
+Use the coefficients of \(f\) from Section~\ref{sec:recipe}. For
+each \(k=1,\ldots,N\), require exact degree by the positivity of the
+sum of squares of its leading coefficients. Ask for \(k\) distinct points
+\(x_i\) and numbers \(\rho_i>0\) such that for each \(i\),
+\[
+ \forall z\in\R^n,\quad
+ \left(z\ne x_i \ \land\ \bigwedge_{\ell=1}^n
+      |z_\ell-x_{i\ell}|<\rho_i\right)\Longrightarrow f(z)<f(x_i).
+\]
+Boxes give a neighborhood basis. Thus this condition says precisely that
+the listed points are strict maxima, regardless of degeneracy.
+
+For \(M_{\rm r},M_{\rm c},M_{\rm s}\), ask also for distinct \(y_1,\ldots,y_N\)
+such that
+\[
+           \forall z\in\R^n,\quad
+           G(z)=0\ \Longleftrightarrow\ \bigvee_{j=1}^N z=y_j .
+\]
+For \(M_{\rm c}\) impose the additional implication
+\(G(a+\mathrm i b)=0\Rightarrow b=0\) for all \(a,b\in\R^n\), using real
+and imaginary parts. For \(M_{\rm s}\) instead require that at every real
+critical point \(z\) the equation \(A(z)v=0\) implies \(v=0\) for every
+\(v\in\R^n\). Bind the coefficients and all requested witnesses existentially.
+Write \(\Phi_k\) for the resulting closed sentence in the chosen class.
+
+\lead{Finite rule.}
+Atoms are tests of signs of integer polynomials. Use negation, conjunction
+and existential quantification, expressing the other connectives in terms
+of these. Retain a finite list of tests in the remaining variables and
+a Boolean rule on their signs. Combine lists for Boolean operations.
+To remove a scalar existential quantifier, use Section~\ref{sec:project}
+to return all attainable sign vectors as a function of further polynomial
+signs. Accept if any vector makes the inner rule true. Remove a tuple one
+coordinate at a time. After all eliminations the tests are on integers.
+Call the resulting bit \(E(\Phi_k)\). In each of the four classes the answer is
+\[
+                    \boxed{\displaystyle\sum_{k=1}^N E(\Phi_k).}
+\]
+Indeed each bit decides threshold feasibility and Section~\ref{sec:values}
+applies. For \(M\) and \(M_{\rm s}\), Lean also proves equality to the
+direct calculation.
+
+\newpage
+\section{Eliminating one variable}\label{sec:project}
+
+Consider the sign tests \(p_1,\ldots,p_s\) as univariate polynomials in \(X\)
+with parameters. Put \(C=\sum_i\deg_X p_i\) before specialization. Branch on
+coefficient signs to identify polynomials becoming identically zero. At fixed
+parameters set \(F=\prod_{p_i\ne0}p_i\) and
+\[
+            g=F\big((1+X^2)F'-(C+1)XF\big).
+\]
+The second factor has leading term
+\((\deg F-C-1)\operatorname{lc}(F)X^{\deg F+1}\), so \(g\ne0\).
+
+\lead{Sampling.}
+Every sign vector attained on the real line occurs at a root of \(g\).
+If a nonzero test polynomial vanishes, this is immediate. Otherwise maximize
+\(F^2/(1+X^2)^{C+1}\) on the closed set given by the corresponding weak
+sign inequalities. The function takes a positive value and tends to zero at
+infinity. At a maximizer \(F\ne0\), so all relevant inequalities are strict
+and the derivative vanishes. The zero polynomials continue to have sign zero.
+This includes the empty product \(F=1\).
+
+\lead{Queries.}
+For \(e\in\{0,1,2\}^s\) set \(p=\prod_i p_i^{e_i}\).
+Compute the sum of \(\sgn p\) over distinct real roots of \(g\) by the
+trace pairing in \(\R[X]/(g)\). To express this using polynomial sign tests on
+the parameters, branch on the actual degree \(l\) of \(g\) and set
+\(c=[X^l]g\). Write \(U\) for multiplication by \(X\) in the power basis.
+The matrix \(cU\) has polynomial entries by the companion relation.
+For a degree bound \(B\) on \(p\), use the matrix with entries
+\[
+ \sum_{j=0}^B [X^j]p\ c^{2(B+l)-j-a-b}
+                 \tr\!\left((cU)^{j+a+b}\right),\qquad 0\le a,b<l .
+\]
+It is the trace matrix scaled by \(c^{2(B+l)}>0\).
+Thus its signature gives the query using only signs of characteristic
+coefficients. Every branch supplies finitely many further tests.
+
+\lead{Reconstructing signs.}
+For \(a\in\{-1,0,1\}\) let \(R_0(a)=2(1-a^2)\) and
+\(R_{\pm1}(a)=a^2\pm a\). For a target vector \(\eta\), expand
+\(\prod_i R_{\eta_i}(\sgn p_i)\) and sum over roots using the queries.
+Each matching root contributes \(2^s\), all others zero. Positivity detects
+exactly the attainable vectors. The construction handles degree drops,
+coincident roots and unbounded intervals without a genericity hypothesis.
+
+\newpage
+\section{A smaller calculation in coefficient space}\label{sec:fast}
+
+This and the next section give a separate speedup for \(M\) and \(M_{\rm s}\),
+outside the certificate. They avoid variables for all the critical points.
+For \(d\ge2\), let \(L=\binom{n+d}{n}\), \(r=d-1\), \(H=n(r-1)+1\).
+We show that \(d^{O(nL)}\) rational operations and comparisons suffice.
+In particular for fixed \(d\) the exponent is polynomial in \(n\).
+We make no bit complexity or practical runtime claim.
+
+\lead{An explicit open set.}
+Use the \(L\) coefficients of \(f\) as parameters. In the space of
+polynomials of degree at most \(H\), retain the \(N\) box monomials
+\(X^a\), \(0\le a_i<r\). Replace every other \(X^a\) by
+\(X^{a-r e_i}G_i\) for the first eligible \(i\). Let \(\delta\) be the
+determinant of these columns in the original basis. It is nonzero at the
+grid example of Section~\ref{sec:values}, by triangularity. Where \(\delta\ne0\),
+the degree is exactly \(d\), since otherwise all columns have degree below \(H\).
+
+Express each \(X_i\) times each box monomial in these columns and retain
+just the box coordinates. This gives matrices \(T_i\) with denominator
+\(\delta\). They describe multiplication in the gradient quotient. Indeed,
+the box spans the quotient since its span contains one and is stable under
+these products. Near the grid example all \(N\) simple points persist, so
+interpolation gives dimension at least \(N\). There the box is a basis.
+Consequently the \(T_i\) commute, \(G_i(T)=0\) and \(T^a e_0=e_a\)
+for box exponents. Clearing denominators gives polynomial identities on a
+nonempty open set, hence everywhere. On \(\delta\ne0\) the map
+\(p\mapsto p(T)e_0\) now proves independence of the box.
+
+\lead{Counting by signs.}
+Let \(A_j\) be the leading principal minor of order \(j\) of \(A\).
+Require also \(\det A_j(T)\ne0\) for all \(j\), true at the grid.
+No \(A_j\) can vanish at a complex critical point, since evaluation there
+would annihilate the image of an invertible multiplication map.
+All critical points are therefore simple. For \(J\subseteq\{1,\ldots,n\}\)
+compute the signature \(s_J\) of the trace pairing with weight
+\(\prod_{j\in J} A_j\) by the \(T_i\). Then
+\[
+ \#\{\text{real critical points}\}=s_\varnothing,\qquad
+ \#\{\text{maxima}\}=2^{-n}\sum_J s_J .
+\]
+Indeed a real point contributes \(\prod_j(1+\sgn A_j)\) to the sum.
+By Sylvester's criterion this equals \(2^n\) at a maximum and zero elsewhere.
+
+\newpage
+\section{Sampling the coefficients}\label{sec:cost}
+Form a list of polynomial tests in coefficient space from \(\delta\),
+the determinant conditions above, and the characteristic coefficients
+for the signatures. Clear denominators by even powers of \(\delta\).
+Drop identically zero tests, retaining their known answers. Let \(\Delta\)
+be the product of the remaining polynomials.
+
+\lead{Why generic coefficients suffice.}
+The set \(\Delta\ne0\) is dense. A polynomial realizing \(M\) retains at least
+that many interior local maxima under all sufficiently small perturbations,
+by the boundary gaps. Choose a perturbation in this set, so the local maxima
+are strict. For \(M_{\rm s}\) all \(N\) real simple critical points persist
+and still exhaust the complex critical set. Thus both optima occur among
+the sign vectors on \(\Delta\ne0\).
+
+\lead{Finding every needed sign vector.}
+Put \(D=2\deg\Delta+1\). For sufficiently large \(t>0\), each realized
+strict sign vector occurs among the real solutions of
+\[
+                       c_i^D=t\,\partial_i(\Delta^2).
+\]
+Indeed maximize \(t\Delta^2-\sum_i c_i^{D+1}/(D+1)\) on the closure
+of its sign region. This function tends to \(-\infty\) at infinity, is
+nonpositive on the boundary, and is positive at any fixed interior point
+for large \(t\). The maximum is interior. Finitely many vectors suffice.
+The system has box dimension \(R=D^L\). Use trace queries as in
+Section~\ref{sec:trace}, now taking leading signs in \(t\) alone.
+
+\lead{Keeping the number of queries small.}
+Process tests successively \cite{Perrucci}. For realized prefixes retain
+a square invertible evaluation matrix of sign monomials on those prefixes,
+initially \((1)\). Extend each prefix by three candidate signs. Multiply
+the rows by powers \(0,1,2\) of the new sign. The enlarged matrix is a
+tensor product with an invertible Vandermonde matrix. Solve for the counts
+using the queried row sums, drop zero-count columns and retain independent
+rows. At most \(R\) prefixes survive. All possible queries come from a finite family, so
+their signatures stabilize simultaneously. Discard final vectors with any zero.
+Maximize the count from Section~\ref{sec:fast}, requiring \(s_\varnothing=N\)
+for \(M_{\rm s}\).
+
+\lead{Cost.}
+The initial column count \(\binom{n+H}{n}\le (ed)^n\), \(N\) and \(2^n\) are
+\(d^{O(n)}\). By Cramer's rule, matrix products and determinants the number
+and degrees of tests and the degree of \(\Delta\) are \(d^{O(n)}\).
+Dense coefficient arrays thus have \(d^{O(nL)}\) entries. Precompute
+reductions in increasing degree through the largest query degree plus
+\(3L(D-1)\), still \(d^{O(n)}\). Each reduction step adds at most one to
+the \(t\)-degree along a branch. Traces, characteristic polynomials by
+Newton identities, and the linear systems now take polynomial cost in
+these array sizes and \(R\), as claimed.
+
+\newpage
+\section{Examples and scope of the certificate}
+
+\lead{Testing the inner calculation.}
+Consider \(h=X^2-1\). The two matrices have order five. The stationary
+equation becomes
+\[
+                   X(X^4+4t^2X^2-4t^2)=0 .
+\]
+For \(t>0\) there are three real stationary points. The origin has
+\(S=6t^2\). The other two minimize \(S\) on their respective half-lines,
+and their values are at most \(S(\pm1)=1\). Thus for \(b>1\) and
+large \(t\) the signs of \(w\) are positive twice and negative once.
+The signatures are \(1\) and \(3\). For comparison, the following table
+includes a multiple stationary root and an infeasible equation.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\(h\)& Order & \(\sigma(\HH(w))\) & \(\sigma(\HH(w^2))\) & \(\test(h)\)\\
+\midrule
+\(X^2-1\)&5&1&3&1\\
+\(X^2\)&5&1&1&1\\
+\(X^2+1\)&5&\(-1\)&1&0\\
+\(X+Y\)&9&1&1&1\\
+\(X^2+Y^2\)&25&1&1&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+For \(X^2\) the only real stationary point is zero, of multiplicity three.
+For \(X^2+1\) the origin is again the only real stationary point,
+now with \(S=6t^2\). In the two bivariate examples the dot product of
+\((X,Y)\) with \(\nabla S\) is strictly positive away from the origin,
+which is therefore the unique stationary point.
+
+\lead{Formal statements.}
+In the accompanying Lean project the namespace is
+\texttt{Arnold1983\_5}. The theorems \texttt{unrestricted} and
+\texttt{full\_simple} identify the two sums with greatest elements.
+The theorem \texttt{arnold\_1983\_5} handles all four versions by elimination.
+Theorems \texttt{one\_variable}, \texttt{two\_or\_three} and
+\texttt{one\_degree} give the evaluations on page one.
+The proof uses classical choices over finite sets. It supplies no efficient
+Lean evaluator. The optional speedup, size estimates, worked examples
+and claims in the companion draft are outside this certificate.
+
+{\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{Arnold} V. I. Arnold (ed.), \emph{Arnold's Problems},
+Springer and PHASIS, 2004, pp.~50 and 423.
+\url{https://doi.org/10.1007/b138219}.
+\bibitem{Basu} S. Basu, \emph{Algorithms in Real Algebraic Geometry:
+A Survey}, \S2. \url{https://arxiv.org/abs/1409.1534}.
+\bibitem{Cox} D. A. Cox, \emph{Stickelberger and the Eigenvalue Theorem}.
+\url{https://arxiv.org/abs/2007.12573}.
+\bibitem{Perrucci} D. Perrucci, \emph{Linear Solving for Sign Determination}.
+\url{https://arxiv.org/abs/0911.5707}.
+\bibitem{companion} \emph{Local maxima of real polynomials. Sharp plane bounds
+and constructions with all critical points real}. Companion draft, 29 December 2026.
+\end{thebibliography}}
+\end{document}

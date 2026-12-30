@@ -1,0 +1,136 @@
+name = "arnold1983_5"
+version = "0.1.0"
+defaultTargets = ["Results"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "arnold1983_4"
+path = "../../1983-4/lean"
+
+[[lean_lib]]
+name = "Bound"
+
+[[lean_lib]]
+name = "BoundSharp"
+
+[[lean_lib]]
+name = "Curvature"
+
+[[lean_lib]]
+name = "Eliminate"
+
+[[lean_lib]]
+name = "Encode"
+
+[[lean_lib]]
+name = "EncodeComplex"
+
+[[lean_lib]]
+name = "EncodeExample"
+
+[[lean_lib]]
+name = "EncodePolynomial"
+
+[[lean_lib]]
+name = "EncodeProblem"
+
+[[lean_lib]]
+name = "EncodeSimple"
+
+[[lean_lib]]
+name = "ExtraRoots"
+
+[[lean_lib]]
+name = "GridLower"
+
+[[lean_lib]]
+name = "LexSigns"
+
+[[lean_lib]]
+name = "LiftRoot"
+
+[[lean_lib]]
+name = "LowBound"
+
+[[lean_lib]]
+name = "LowExample"
+
+[[lean_lib]]
+name = "Maxima"
+
+[[lean_lib]]
+name = "MultiTrace"
+
+[[lean_lib]]
+name = "OneBound"
+
+[[lean_lib]]
+name = "Panel"
+
+[[lean_lib]]
+name = "Penalty"
+
+[[lean_lib]]
+name = "PersistRoots"
+
+[[lean_lib]]
+name = "Polys"
+
+[[lean_lib]]
+name = "Project"
+
+[[lean_lib]]
+name = "RealTerms"
+
+[[lean_lib]]
+name = "RegularBalls"
+
+[[lean_lib]]
+name = "Regularize"
+
+[[lean_lib]]
+name = "Results"
+
+[[lean_lib]]
+name = "Sampling"
+
+[[lean_lib]]
+name = "SignPatterns"
+
+[[lean_lib]]
+name = "Signs"
+
+[[lean_lib]]
+name = "Simpler"
+
+[[lean_lib]]
+name = "SplitVar"
+
+[[lean_lib]]
+name = "SymTrace"
+
+[[lean_lib]]
+name = "Translate"
+
+[[lean_lib]]
+name = "TwoForms"
+
+[[lean_lib]]
+name = "UnivTrace"
+
+[[lean_lib]]
+name = "VariationSigns"
+
+[[lean_lib]]
+name = "WitnessData"
+
+[[lean_lib]]
+name = "WitnessEquation"
+
+[[lean_lib]]
+name = "WitnessHessian"
+
+[[lean_lib]]
+name = "WitnessPoints"

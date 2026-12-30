@@ -4,9 +4,9 @@ The goal of this project is to build a complete solutions manual for V. I. Arnol
 
 ## Research manuscripts
 
-**11 manuscripts on 10 problems · [7 candidate answers with Lean certificates](#candidate-answers) · [3 partial results](#partial-results) · 30 December 2026**
+**12 manuscripts on 10 problems · [8 candidate answers with Lean certificates](#candidate-answers) · [2 partial results](#partial-results) · 30 December 2026**
 
-Each certificate proves specific statements from a manuscript. The table separates those results from what remains to be checked. All eleven drafts await independent human review, and their originality remains to be established.
+Each certificate proves specific statements from a manuscript. The table separates those results from what remains to be checked. All twelve drafts await independent human review, and their originality remains to be established.
 
 Select a **title** for the PDF or a **problem number** for the book and literature record. The [research report](work/RESEARCH.md) describes the internal reviews and failed arguments. You can also [replay the Lean proofs](#checking-the-lean-certificates).
 
@@ -16,6 +16,7 @@ Each **proof guide** explains the definitions and how to run the checks. The **s
 
 | Problem | Manuscript (PDF) | What Lean proves | Outside the certificate |
 | --- | --- | --- | --- |
+| [1983-5](catalog/1983/README.md#problem-1983-5) | **[Counting strict local maxima of real polynomials](work/1983-5/exact.pdf)**<br>[TeX](work/1983-5/exact.tex) · [Matrix examples](work/1983-5/experiments/25-traces.py) | For every positive dimension and degree, finite integer formulas give the sharp count, unrestricted and under three readings of the all-real condition. In one variable the answer is $\lfloor d/2\rfloor$. In degrees two and three it is one in every dimension.<br>[Proof guide](work/1983-5/lean/README.md) · [Lean](work/1983-5/lean/Results.lean) · [Statement audit](work/1983-5/proofs/lean-audit.md) | The matrices are too large to settle individual high-dimensional examples in practice. The [companion draft](work/1983-5/paper.pdf) proposes a simple plane formula and gives bounds of 38 to 41 for quartics in four variables.<br>[TeX](work/1983-5/paper.tex) · [Quartic checks](work/1983-5/proofs/00-fourteen.md) |
 | [1983-4](catalog/1983/README.md#problem-1983-4) | **[An exact formula for checkerboard imbalance](work/1983-4/exact.pdf)**<br>[TeX](work/1983-4/exact.tex) · [Small cases](work/1983-4/proofs/23-hermite.md) | For every $n$, a finite integer formula gives the greatest possible difference between the two region counts for $n$ distinct real lines. The bound is attained. Parallel lines and multiple crossings are allowed.<br>[Proof guide](work/1983-4/lean/README.md) · [Lean](work/1983-4/lean/Certificate.lean) · [Statement audit](work/1983-4/proofs/lean-audit.md) | The formula is too large to evaluate at 36 lines. The [companion paper](work/1983-4/paper.pdf) reports values through 35 and bounds of 216 to 218 at 36.<br>[TeX](work/1983-4/paper.tex) · [32-line diagram](work/1983-4/arrangement.pdf) · [Checks](work/1983-4/proofs/00-cells.md) |
 | [1997-3](catalog/1997/README.md#problem-1997-3) | **[A polynomial counterexample on the disk](work/1997-3/paper.pdf)**<br>[TeX](work/1997-3/paper.tex) · [Review](work/1997-3/proofs/00-verdict.md) | The boundary conditions and $d\alpha=\alpha\wedge\beta$ allow $d\beta$ to be nonzero everywhere on the disk. The example has one interior zero of $\alpha$.<br>[Proof guide](work/1997-3/lean/README.md) · [Lean](work/1997-3/lean/Certificate.lean) · [Statement audit](work/1997-3/proofs/lean-audit.md) | Extension to other surfaces. |
 | [1988-24](catalog/1988/README.md#problem-1988-24) | **[Matrix discriminants as sums of squares](work/1988-24/paper.pdf)**<br>[TeX](work/1988-24/paper.tex) · [Review](work/1988-24/proofs/00-verdict.md) | For real symmetric, complex Hermitian and quaternionic Hermitian matrices, the minima in size two are 2, 3 and 5 squares. Every larger size needs at least 3, 5 and 9 respectively.<br>[Proof guide](work/1988-24/lean/README.md) · [Lean](work/1988-24/lean/Answer.lean) · [Statement audit](work/1988-24/proofs/lean-audit.md) | The proposed exact minima of 5, 7 and 13 in size three and 5 in real size four. |
@@ -29,7 +30,6 @@ Each **proof guide** explains the definitions and how to run the checks. The **s
 | Problem | Manuscript (PDF) | Progress and remaining question | Files |
 | --- | --- | --- | --- |
 | [2001-1](catalog/2001/README.md#problem-2001-1) | **[Ten Hessian ovals for a quintic](work/2001-1/paper.pdf)** | An explicit quintic has ten smooth, unnested Hessian ovals. Can a quintic attain eleven? | [TeX](work/2001-1/paper.tex) · [Checks](work/2001-1/proofs/00-ten.md) |
-| [1983-5](catalog/1983/README.md#problem-1983-5) | **[Local maxima of real polynomials](work/1983-5/paper.pdf)** | The draft proposes sharp counts in the plane and 14 maxima for quartics in three variables. In four variables the quartic maximum lies between 38 and 41. | [TeX](work/1983-5/paper.tex) · [Checks](work/1983-5/proofs/00-fourteen.md) |
 | [1970-6](catalog/1970/README.md#problem-1970-6) | **[Conjugate times for Euler flows on surfaces](work/1970-6/paper.pdf)** | The draft gives a counting law for smooth steady flows on closed oriented surfaces. The case of three equal-amplitude waves on the triangular torus remains unresolved. | [TeX](work/1970-6/paper.tex) · [Checks](work/1970-6/proofs/07-smoothbook.md) |
 
 ## Catalog status
@@ -81,7 +81,7 @@ Other questions worth checking include the [counting conventions for meanders](c
 
 ## Checking the Lean certificates
 
-All seven projects use Lean and mathlib 4.37.1. Each proof passed Lean’s kernel and five additional checkers locally. GitHub Actions runs the catalog checks and Python tests.
+All eight projects use Lean and mathlib 4.37.1. Each proof passed Lean’s kernel and five additional checkers locally. GitHub Actions runs the catalog checks and Python tests.
 
 To reproduce the [disk counterexample](work/1997-3/lean/README.md), install Elan and run the following from the repository root. The first run downloads the pinned dependencies.
 

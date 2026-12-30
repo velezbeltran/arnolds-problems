@@ -1,6 +1,6 @@
 # Project handoff · Arnold’s Problems
 
-**29 December 2026.** All 772 entries have literature reviews. The [manuscript index](README.md#research-manuscripts) covers six candidate answers and four partial results. Review the [evidence and limitations](work/RESEARCH.md) alongside the [catalog](catalog/README.md) and [source edition](book/README.md). The project’s drafts do not change the assessments of the literature.
+**30 December 2026.** All 772 entries have literature reviews. The [manuscript index](README.md#research-manuscripts) covers eight candidate answers and two partial results. Review the [evidence and limitations](work/RESEARCH.md) alongside the [catalog](catalog/README.md) and [source edition](book/README.md). The project’s drafts do not change the assessments of the literature.
 
 ## Earlier catalog checkpoint
 
