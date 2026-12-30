@@ -26,6 +26,16 @@ In the original run the catalog checks and all 20 unit tests passed. All ten ori
 
 The [torus rerun](1970-6/experiments/00-six.py) regenerated both tables and verified both sign tests. A separate [equal-amplitude extension](1970-6/attempts/18-front.md) was withdrawn after a reviewer found a reversed inequality. The later [dimension estimate](1983-5/proofs/00-coupled.md) did not complete independent review. Neither is counted as an established result.
 
+## What the certificates establish
+
+On 30 December 2026, a fresh Lean 4.37.1 kernel replay accepted all eight saved proof exports. We also inspected the axiom dependencies of all 229 declarations named by the eight verification scripts. Each used only a subset of `propext`, `Classical.choice` and `Quot.sound`. These checks concern the formal statements. The statement audits compare their definitions and quantifiers with the English edition.
+
+* **Exact answers.** The checkerboard maximum has a finite integer formula for every number of distinct affine lines. The planar strict local maximum has a closed formula for every degree. The general-dimensional formula is finite but too large for many numerical examples.
+* **Yes or no questions.** The disk example disproves the assertion as printed. The discriminant certificate decides the proposed square counts in all sizes starting at two. The parabolic oval answers both questions under the [genericity conditions in the proof](1997-6/proofs/lean-audit.md#what-genericity-covers).
+* **Parts of broader problems.** The semigroup result refutes concentration at $1/n$. The trigonometric result classifies some regions. The permutation result answers both probabilities for reversal of three blocks. The full distribution, the remaining regions and arbitrary block orders lie outside those respective proofs.
+
+Priority is a separate question. For example, [Pak and Redlich](https://www.math.ucla.edu/~pak/papers/abc4.pdf) had already established the single-cycle limit for three blocks. The [catalog entry](../catalog/2002/2002-8.json) records that earlier result. The two drafts on Hessian ovals and Euler flows remain partial and have no Lean certificates.
+
 ## Questions and limits
 
 Six of the first ten drafts gave candidate answers under the stated conventions. Each passed at least two readings outside its original team and a coordinator check. They cover the [disk](1997-3/proofs/00-verdict.md), [parabolic points](1997-6/proofs/00-verdict.md), [matrix discriminants](1988-24/proofs/00-verdict.md), [representability](1999-9/proofs/00-verdict.md), [trigonometric discriminants](2001-5/proofs/00-verdict.md) and [interval permutations](2002-8/proofs/00-verdict.md). The last three depend especially on the precise choice of model. The subsequent [checkerboard formula](1983-4/exact.tex) and [polynomial maxima formulas](1983-5/exact.tex) give two further candidate answers as finite arithmetic expressions. The Hessian ovals and Euler flow projects remain partial.
